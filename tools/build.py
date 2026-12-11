@@ -1,0 +1,129 @@
+"""Checks games/*.json against schema/game.schema.json and compiles them into dist/miniweb-db.sqlite.
+
+Usage:
+  python3 -I tools/build.py [--check]
+
+--check only validates (no output file). Standard library only: the validator handles the subset of JSON Schema
+the schema uses (type, enum, pattern, required, properties, additionalProperties: false, items).
+
+The SQLite file is what miniWEB reads. Tables:
+  meta(key, value)                     version (UTC date and time of the build), schema, games
+  games(id, title, entry)              entry = the whole JSON
+  unavailable(id, since, reason)       zips missing from the Flashpoint download server
+  franchises(id, name)                 franchise corrections (replace Flashpoint's copyright tags)
+  controls(id, status)                 controls status, for task lists
+  remasters(id, pack, since)           games with a remaster pack
+"""
+import json
+import os
+import re
+import sqlite3
+import sys
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TYPES = {"object": dict, "array": list, "string": str, "boolean": bool, "integer": int, "number": (int, float)}
+
+
+def validate(value, schema, path, errors):
+    t = schema.get("type")
+    if t and not isinstance(value, TYPES[t]):
+        errors.append(f"{path}: expected {t}")
+        return
+    if "enum" in schema and value not in schema["enum"]:
+        errors.append(f"{path}: {value!r} not in {schema['enum']}")
+    if "pattern" in schema and isinstance(value, str) and not re.search(schema["pattern"], value):
+        errors.append(f"{path}: {value!r} does not match {schema['pattern']}")
+    if isinstance(value, dict):
+        props = schema.get("properties", {})
+        for k in schema.get("required", []):
+            if k not in value:
+                errors.append(f"{path}: missing {k}")
+        for k, v in value.items():
+            if k in props:
+                validate(v, props[k], f"{path}.{k}", errors)
+            elif schema.get("additionalProperties") is False:
+                errors.append(f"{path}: unknown field {k}")
+    if isinstance(value, list) and "items" in schema:
+        for i, v in enumerate(value):
+            validate(v, schema["items"], f"{path}[{i}]", errors)
+
+
+def load():
+    with open(os.path.join(ROOT, "schema", "game.schema.json"), encoding="utf-8") as f:
+        schema = json.load(f)
+    games, errors = [], []
+    folder = os.path.join(ROOT, "games")
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(folder, name), encoding="utf-8") as f:
+            try:
+                g = json.load(f)
+            except json.JSONDecodeError as e:
+                errors.append(f"{name}: {e}")
+                continue
+        validate(g, schema, name, errors)
+        if isinstance(g, dict) and g.get("id") + ".json" != name:
+            errors.append(f"{name}: id {g.get('id')} differs from the file name")
+        games.append(g)
+    return games, errors
+
+
+def build(games, out):
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    tmp = out + ".tmp"
+    if os.path.exists(tmp):
+        os.remove(tmp)
+    con = sqlite3.connect(tmp)
+    con.executescript("""
+        CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL);
+        CREATE TABLE games(id TEXT PRIMARY KEY, title TEXT NOT NULL, entry TEXT NOT NULL);
+        CREATE TABLE unavailable(id TEXT PRIMARY KEY, since TEXT NOT NULL, reason TEXT NOT NULL);
+        CREATE TABLE franchises(id TEXT NOT NULL, name TEXT NOT NULL);
+        CREATE INDEX franchises_name ON franchises(name);
+        CREATE TABLE controls(id TEXT PRIMARY KEY, status TEXT NOT NULL);
+        CREATE TABLE remasters(id TEXT PRIMARY KEY, pack TEXT NOT NULL, since TEXT NOT NULL);
+    """)
+    for g in games:
+        gid = g["id"]
+        con.execute("INSERT INTO games VALUES (?, ?, ?)", (gid, g["title"], json.dumps(g, ensure_ascii=False, separators=(",", ":"))))
+        u = g.get("download", {}).get("unavailable")
+        if u:
+            con.execute("INSERT INTO unavailable VALUES (?, ?, ?)", (gid, u["since"], u["reason"]))
+        for n in g.get("franchises", []):
+            con.execute("INSERT INTO franchises VALUES (?, ?)", (gid, n))
+        if "controls" in g:
+            con.execute("INSERT INTO controls VALUES (?, ?)", (gid, g["controls"]["status"]))
+        r = g.get("remaster")
+        if r:
+            con.execute("INSERT INTO remasters VALUES (?, ?, ?)", (gid, r["pack"], r["since"]))
+    meta = {
+        "version": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"),
+        "schema": "1",
+        "games": str(len(games)),
+    }
+    con.executemany("INSERT INTO meta VALUES (?, ?)", meta.items())
+    con.commit()
+    con.execute("VACUUM")
+    con.close()
+    os.replace(tmp, out)
+    return meta
+
+
+def main():
+    games, errors = load()
+    for e in errors:
+        print("error:", e, file=sys.stderr)
+    if errors:
+        sys.exit(1)
+    if "--check" in sys.argv:
+        print(f"ok: {len(games)} games")
+        return
+    out = os.path.join(ROOT, "dist", "miniweb-db.sqlite")
+    meta = build(games, out)
+    print(f"{out}: {meta['games']} games, version {meta['version']}")
+
+
+if __name__ == "__main__":
+    main()

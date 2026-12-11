@@ -1,0 +1,46 @@
+{
+  "id": "fd1c061e-99ad-4c9e-a30b-28f57302f14f",
+  "title": "Fight-O-Sphere",
+  "engine": {
+    "name": "Yamago",
+    "language": "AS3",
+    "packages": ["net.yamago", "com.cn.CNAdventureTime4"]
+  },
+  "controls": {
+    "status": "tested",
+    "keys": [
+      {"keys": ["ArrowLeft", "ArrowRight", "KeyA", "KeyD"], "action": "walk"},
+      {"keys": ["ArrowUp", "KeyW"], "action": "jump; hold in the air to glide"},
+      {"keys": ["ArrowDown", "KeyS"], "action": "booty slam in the air (breaks the floor)"},
+      {"keys": ["Space"], "action": "sword", "where": "level"},
+      {"keys": ["Space"], "action": "buttons that show \"Press\"", "where": "menus"}
+    ],
+    "mouseOnly": ["level choice", "pause menu", "quit menu"],
+    "notes": "Keys come from config.xml (control_*, disableArrows); texts from strings.xml; screens and button positions from GUI_structure.xml."
+  },
+  "scenes": {
+    "method": "Hooks injected into GameEngine send the screen to the page.",
+    "menus": ["showTC", "showStory", "showChoiceMenu", "showTCLevel", "showHowtoPlayInGame", "switchPause", "showWinMenu", "showLoseMenu", "showFinalWinMenu"],
+    "gameplay": ["launchLevel", "closeHowToPlayInGame"],
+    "notes": "With gameFullScreen=false the game uses NO_SCALE and draws the level past the 600x400 frame."
+  },
+  "remaster": {
+    "pack": "assets/patches/fd1c061e-99ad-4c9e-a30b-28f57302f14f",
+    "since": "0.15.0",
+    "options": ["responsive", "navigation", "instructions", "cheats"],
+    "improvements": [
+      "Responsive screen with no bars at any aspect ratio; responsive buttons and frames",
+      "Gamepad navigation of every menu, highlighted by the game itself",
+      "Instructions show gamepad buttons (strings.xml and art)",
+      "Cartoon Network loading screen fills the screen",
+      "On-screen gamepad per screen with sword and jump icons; B as another jump",
+      "Turbo on X and Y",
+      "Cheats in the pause menu: invincible, 100 coins, win or lose the level",
+      "Savestate hooks: the pack's own state goes into miniWEB savestates"
+    ],
+    "tested": [
+      {"on": "Retroid Pocket Classic", "version": "0.15.1", "notes": "played: turbo, invincible, sound"},
+      {"on": "Retroid Pocket Classic", "version": "0.17.2", "notes": "touch policy: title and story"}
+    ]
+  }
+}
