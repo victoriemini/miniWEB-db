@@ -1,0 +1,35 @@
+{
+ "id": "98ab4a20-9bd1-4eda-87e1-8e9f2f77efe2",
+ "title": "Shnissugah.com",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/billymandy/shnissugah/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/billymandy/shnissugah/index.html",
+   "size": 1888,
+   "sha256": "10f2415b4026ed2f6f486b71741e5026becbb8a28a8b532a40a7c6c8d480b6b8",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/billymandy/shnissugah/shnissugah.swf",
+   "size": 151931,
+   "sha256": "763cec3ceb57a73950eeba704ada9d8047831bf0a500e1ab1e938383f9b1eaf6",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 50,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

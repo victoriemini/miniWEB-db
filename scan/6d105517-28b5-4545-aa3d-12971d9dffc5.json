@@ -1,0 +1,62 @@
+{
+ "id": "6d105517-28b5-4545-aa3d-12971d9dffc5",
+ "title": "Legends of Chima: Laval Unleashed",
+ "platform": "Flash",
+ "url": "http://www.joy.land/uploads/games/game_files/287/legends-of-chima-laval-unleashed.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.joy.land/uploads/games/game_files/287/legends-of-chima-laval-unleashed.swf",
+   "size": 8246396,
+   "sha256": "14204bacc82e0cf7edcc767b29fd38c2052728774810b438b461709dfaa62769",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 13,
+    "as": 3,
+    "classes": 253,
+    "packages": [
+     "LavalUnleashed_fla",
+     "com.greensock.plugins",
+     "fl.motion",
+     "mochi.as3",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.greensock.events",
+     "com.senocular.utils",
+     "EndArrayPlugin.as$367"
+    ],
+    "loaders": [
+     "HitSplash1",
+     "HitSplash2",
+     "HitSplash3",
+     "HitSplash4",
+     "HitSplasher",
+     "LavalUnleashed_fla.CNpreloader_2"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "b3c988a8-2ff6-4b51-aa01-ff9c666074cf",
+ "title": "Cartoon Network Coloring: Augie Doggy and Doggie Daddy",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/boomerang/color/color_08.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/boomerang/color/color_08.swf",
+   "size": 74911,
+   "sha256": "e3b9250d8709e1a8a232077ec5e59ea90954bd59ab73bbafc566e50a9cb77fff",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

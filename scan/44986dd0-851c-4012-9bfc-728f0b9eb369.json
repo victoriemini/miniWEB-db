@@ -1,0 +1,25 @@
+{
+ "id": "44986dd0-851c-4012-9bfc-728f0b9eb369",
+ "title": "Christmas in July",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/cowchicken_christmasinjuly/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/cc_xmas/game.dcr",
+   "size": 522461,
+   "sha256": "f66d3f9855e6762080c502312eab29d0d8bf6c6a56775dc8527797124ff7cff7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/cowchicken_christmasinjuly/game.dcr",
+   "size": 546497,
+   "sha256": "6f482335be9c1ef3bb6b0bf5064cb68b890e29910cffbc30d995a9d64f0d9362",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/christmasinjuly/CCCHRISTMASIT.DCR",
+   "size": 721560,
+   "sha256": "9d8d0d62205778bee0843ffd5cffa85b5c21d3f141a30ebc4a46272829b04291"
+  }
+ ]
+}

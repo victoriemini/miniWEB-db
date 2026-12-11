@@ -1,0 +1,20 @@
+{
+ "id": "ab5b5646-b90c-4502-8fe4-0150663d7977",
+ "title": "Traffic Jam!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/traffic_jam/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/traffic_jam/game.dcr",
+   "size": 480266,
+   "sha256": "c8339a748a2e696949ed3559311f523e873412159c757fdd579dcb8e332c2842"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/traffic_jam/game.dcr",
+   "size": 478666,
+   "sha256": "505ed8304a143f34dea8ac8425d855adf213be11746eefd02fe80ba3952495fe",
+   "main": true
+  }
+ ]
+}

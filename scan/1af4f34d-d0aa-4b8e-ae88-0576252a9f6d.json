@@ -1,0 +1,78 @@
+{
+ "id": "1af4f34d-d0aa-4b8e-ae88-0576252a9f6d",
+ "title": "Toxic Targets",
+ "platform": "Flash",
+ "url": "http://media.numuki.com/total-drama/games/toxic-targets/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.numuki.com/total-drama/games/toxic-targets/main.swf",
+   "size": 1688816,
+   "sha256": "feb07e8d96dc9788122f6fb0a661aa8ed950b34859c48c4c7048a5b17664bc42",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 349,
+    "packages": [
+     "assets",
+     "src",
+     "assets_fla",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "src.factories",
+     "Box2D.Common.Math",
+     "progress_fla",
+     "cb.actions",
+     "Box2D.Collision.Shapes"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "assets.CutsceneIntro",
+     "assets.Preloader",
+     "assets.SplashCandy2",
+     "assets.SplashCandy3",
+     "assets.SplashCandy4",
+     "assets.SplashCandy5",
+     "assets.SplashEndLevel",
+     "assets.SplashIntro",
+     "assets.TutorialIntro",
+     "assets.WaterSplash",
+     "assets_fla.WaterSplashAnimation_6",
+     "cb.data.TextLoader",
+     "cb.events.SoundLoaderEvent",
+     "cb.media.SoundLoader",
+     "splash_fla.Button3_9",
+     "splash_fla.contGame_5",
+     "splash_fla.newGame_3"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_UP",
+     "KeyboardEvent",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Preloader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

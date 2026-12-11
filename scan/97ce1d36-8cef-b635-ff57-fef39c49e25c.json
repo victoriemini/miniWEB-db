@@ -1,0 +1,25 @@
+{
+ "id": "97ce1d36-8cef-b635-ff57-fef39c49e25c",
+ "title": "Virus Raider",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/virus_raider/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/virus_raider/game.dcr",
+   "size": 281203,
+   "sha256": "267c02519ab2b50cd8e2f869745674a89fff596f0632962a1dccb36f993c6bce"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/virusrider/Dexter_VirusRaider_IT.dcr",
+   "size": 403457,
+   "sha256": "edf39a5c5f4d9da274268e3d26652d230eab2a498e07b967f4ccee0944a8c5b3"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/virus_raider/game.dcr",
+   "size": 278031,
+   "sha256": "e585e35883a7fee3f8dbc99cb881f80e1c355f8bceba72bd1305f49d6e4289ae",
+   "main": true
+  }
+ ]
+}

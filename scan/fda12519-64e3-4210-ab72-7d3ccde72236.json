@@ -1,0 +1,54 @@
+{
+ "id": "fda12519-64e3-4210-ab72-7d3ccde72236",
+ "title": "Cannonball Follies",
+ "platform": "Flash",
+ "url": "http://d2lv662meabn0u.cloudfront.net/boomerang/dynamic/web_game/00000002/2210/desktop_game/CannonBallFollies01.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "CD1/Soft/503/cannonball_folies.swf",
+   "size": 772138,
+   "sha256": "bb461a124ad05d5500dddc4db9630474005064eeefb2ef9bd2a0869b8410ac99",
+   "swf": {
+    "version": 4,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1272,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "finishedloading"
+    ]
+   }
+  },
+  {
+   "path": "d2lv662meabn0u.cloudfront.net/boomerang/dynamic/web_game/00000002/2210/desktop_game/CannonBallFollies01.swf",
+   "size": 744888,
+   "sha256": "f76628bf47e3a3ccaf4e11b1168895c412207952289e8000b544657319833cc8",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1272,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "finishedloading"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "01cc08bc-f24c-4d72-bbfb-9e1c5bcf25f3",
+ "title": "Max Steel: N-Tek Training",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/maxsteel/juego_archivos.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/maxsteel/juego_archivos.swf",
+   "size": 1181180,
+   "sha256": "2c22c271ae93fb0d61277149e4293087e43ad2b77100260e4ca75fdf2e833522",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 840.0,
+    "height": 440.0,
+    "fps": 24.0,
+    "frames": 63,
+    "as": 3,
+    "classes": 82,
+    "packages": [
+     "juego_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  }
+ ]
+}

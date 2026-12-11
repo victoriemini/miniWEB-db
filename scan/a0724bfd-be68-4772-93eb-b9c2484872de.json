@@ -1,0 +1,42 @@
+{
+ "id": "a0724bfd-be68-4772-93eb-b9c2484872de",
+ "title": "Fantastic Four: Rush Crush",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/fantastic4/rush_crush/thing.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/fantastic4/rush_crush/thing.swf",
+   "size": 979139,
+   "sha256": "39da27a80bdecc5777682311e494a5aa6e2d4784008a5685573bf1da78e0ecfd",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "Key",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  }
+ ]
+}

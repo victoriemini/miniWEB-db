@@ -1,0 +1,33 @@
+{
+ "id": "56d52a98-9ed0-4fd3-9239-30977e203c55",
+ "title": "The Squirrel of Sandwich",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/squirrelboy/thesquirrelofsandwich/squirrel.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/squirrelboy/thesquirrelofsandwich/squirrel.swf",
+   "size": 728038,
+   "sha256": "c7379eeeb0aa139aadb8cd44b7eb4a76bef91edf9d93e812a853ed3384759297",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 90,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

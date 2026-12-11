@@ -1,0 +1,68 @@
+{
+ "id": "300d3c93-1a82-4124-a6ec-1401f23f5b8c",
+ "title": "3M Nexcare",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201004_3mnexcare/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_3mnexcare/index.html",
+   "size": 16196,
+   "sha256": "1bc455ae9081cf48b949291d7ebebc1b8772b3162c08767988378ba83b97ab70"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_3mnexcare/nexcare.swf",
+   "size": 955549,
+   "sha256": "f9326536e5df4b8f9734e01e2539c0b69835b88a0fdc5ffb1db1746c58b17219",
+   "swf": {
+    "version": 10,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 118,
+    "packages": [
+     "com.cartoonnetwork.nexcare",
+     "com.toolbox9.components",
+     "com.omniture",
+     "nexcare_fla",
+     "com.toolbox9.sound",
+     "com.toolbox9.events",
+     "gs",
+     "gs.easing"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.nexcare.Preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  }
+ ]
+}

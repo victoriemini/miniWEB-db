@@ -1,0 +1,36 @@
+{
+ "id": "851c78f7-ed17-eb04-17bd-298b962e35cc",
+ "title": "Time Squad: Time Travel",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/play/arcade/timesquad_timetravel/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/timesquad_timetravel/game.swf",
+   "size": 286412,
+   "sha256": "67c9af4550ec7eee0c862075fcd8d1995a8a57143ead3bd7fa41b650749488fe",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 380.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

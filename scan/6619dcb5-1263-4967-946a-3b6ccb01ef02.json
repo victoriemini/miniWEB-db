@@ -1,0 +1,71 @@
+{
+ "id": "6619dcb5-1263-4967-946a-3b6ccb01ef02",
+ "title": "Shadow Mission",
+ "platform": "Flash",
+ "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120424/2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120424/2.swf",
+   "size": 9523270,
+   "sha256": "fce0146a2de9d8636d1f75e55420765f796fcda9342df87bf494abeb263bba15",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 800.0,
+    "height": 480.0,
+    "fps": 40.0,
+    "frames": 8,
+    "as": 3,
+    "classes": 309,
+    "packages": [
+     "com.danielSun.culmination",
+     "CulminationCNv11_fla",
+     "com.newgrounds",
+     "fl.motion",
+     "mochi.as3",
+     "com.demonsters.debugger",
+     "com.adobe.serialization",
+     "FlashAd_fla",
+     "com.danielSun.blackMist",
+     "com.newgrounds.components",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "CulminationCNv11_fla.AssestLoader_7",
+     "CulminationCNv11_fla.CNpreloader_2",
+     "CulminationCNv11_fla.menusplashbutton_299",
+     "com.danielSun.culmination.HitSplash",
+     "com.danielSun.culmination.Intro",
+     "com.danielSun.culmination.Intro_mc",
+     "com.newgrounds.SmartURLLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "SPLASH",
+     "SPLASH1",
+     "SPLASH2",
+     "SPLASH3",
+     "SPLASH4"
+    ]
+   }
+  }
+ ]
+}

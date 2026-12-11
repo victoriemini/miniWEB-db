@@ -1,0 +1,44 @@
+{
+ "id": "8e864eb5-73c3-4c46-808d-818554ec9a6f",
+ "title": "Ben 10: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Ben10-E-Card.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Ben10-E-Card.swf",
+   "size": 1166366,
+   "sha256": "95e8babb3354441c486de767f59da9875defa9a2fc4b94833f9e087213706eb8",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

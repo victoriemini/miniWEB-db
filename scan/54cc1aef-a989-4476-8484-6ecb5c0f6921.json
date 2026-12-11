@@ -1,0 +1,29 @@
+{
+ "id": "54cc1aef-a989-4476-8484-6ecb5c0f6921",
+ "title": "Scooby-Doo: Monster Manor",
+ "platform": "Shockwave",
+ "url": "http://localsw/iceboxCN/Scooby%20Doo%20-%20Monster%20Manor/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/scoobmonster_it.dcr",
+   "size": 796072,
+   "sha256": "b154f66c96457692b46d3eeb1baae19ec3516ac1f9047f76a3463666658e3213"
+  },
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/scooby95_meta.xml",
+   "size": 5279,
+   "sha256": "e3985e8aec2f389b5a362d7ac0f8b0f486f097458d876645bd2d55aa1604b614"
+  },
+  {
+   "path": "localsw/iceboxCN/Scooby Doo - Monster Manor/game.dcr",
+   "size": 803790,
+   "sha256": "a675490b27765f78294d06ebaf5ebeb3105b294209818e0d69637edfc832bbb3"
+  },
+  {
+   "path": "localsw/iceboxCN/Scooby Doo - Monster Manor/scooby95_meta.xml",
+   "size": 5279,
+   "sha256": "e3985e8aec2f389b5a362d7ac0f8b0f486f097458d876645bd2d55aa1604b614"
+  }
+ ]
+}

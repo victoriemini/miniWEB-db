@@ -1,0 +1,126 @@
+{
+ "id": "ecbec81c-7ea3-440d-a037-bec755b7edce",
+ "title": "Island Hopper",
+ "platform": "Flash",
+ "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/as3_preloader.swf?swf_filename=game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetwork.com/crossdomain.xml",
+   "size": 82,
+   "sha256": "3f9ea97bf6f817bd07891a6ca7e940fec6ab34262dc445cb895a74e84f1de085"
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/as3_preloader.swf",
+   "size": 13567,
+   "sha256": "ffbf4a81e7b269ee67f263303e61c24ffac752d65b51daf305ba9bc9dc157bd4",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.classes.globalClasses"
+    ],
+    "loaders": [
+     "graphicLoader",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/game.swf",
+   "size": 1252158,
+   "sha256": "8dc774a33b2822099fab913fb95fa4e7c6f0941a4623102e0bcde2e8fdb44567",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 135,
+    "packages": [
+     "islandHopperProto_fla",
+     "be.boulevart.as3",
+     "com.monsterPatties.modules",
+     "levels_fla",
+     "com.monsterPatties.utils",
+     "com.monsterPatties.Gui",
+     "com.monsterPatties.components",
+     "com.omniture",
+     "com.monsterPatties.config",
+     "com.classes.globalClasses",
+     "DisplayManager.as$39",
+     "com.cartoonnetwork.util"
+    ],
+    "loaders": [
+     "com.monsterPatties.modules.PreloaderScreen",
+     "gameIntroBgm",
+     "islandHopperProto_fla.splash_86",
+     "waterSplashSfx"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_UP",
+     "KeyboardEvent",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/includes/media/games/domainSettings.xml",
+   "size": 116,
+   "sha256": "c8259cf107005f58d2c98e47448ed59e01e74ea7ae4b8a29582c17ea7e22a472"
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/settings.xml",
+   "size": 66,
+   "sha256": "3e4bea4a301fc90dc27fd7124054738548758b7a1ada12a96a8385727ea42b79"
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/tracker_3_0.swf",
+   "size": 15964,
+   "sha256": "b349b84abfc0226d27036f1c72be23aae5a4fe1a90425d22d01ffa7ae6b76bcd",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "org.phprpc.util",
+     "org.phprpc",
+     "tracker_3_0_fla"
+    ],
+    "loaders": [
+     "org.phprpc.ClassLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

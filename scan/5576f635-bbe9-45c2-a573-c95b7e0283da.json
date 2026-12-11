@@ -1,0 +1,32 @@
+{
+ "id": "5576f635-bbe9-45c2-a573-c95b7e0283da",
+ "title": "Firehouse Tales: Put it Together",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/firehouse/game/putittogether/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/firehouse/game/putittogether/game.swf",
+   "size": 482904,
+   "sha256": "e30e915b1e6efce6ac15fffe0bcbfe939aab90a5bb86513212521fdcb62087a6",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

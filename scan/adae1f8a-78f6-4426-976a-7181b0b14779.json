@@ -1,0 +1,88 @@
+{
+ "id": "adae1f8a-78f6-4426-976a-7181b0b14779",
+ "title": "Angry Birds Star Wars 2 Telepods",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201309_telepods/abgo_microsite.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201309_telepods/abgo_microsite.swf",
+   "size": 3719289,
+   "sha256": "772a3725c8df9a98e7e843fa8c30fb14f7c7fc064d3f455f32981f5dd6c2360d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 820.0,
+    "fps": 24.0,
+    "frames": 139,
+    "as": 3,
+    "classes": 87,
+    "packages": [
+     "fl.video",
+     "fl.controls",
+     "abgo_microsite_fla",
+     "fl.managers",
+     "com.greensock.plugins",
+     "com.omniture",
+     "fl.core",
+     "com.greensock.core",
+     "com.mysite.utils",
+     "fl.events",
+     "com.greensock.easing",
+     "com.greensock"
+    ],
+    "loaders": [
+     "PreloaderArrow"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/promos/201309_telepods/SkinOverPlaySeekMute.swf",
+   "size": 5871,
+   "sha256": "64bff630558c674cc1265d67ecc4ba9bf13275e7d469eb41be8843772be2844b",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "fl.video.skin",
+     "SkinOverPlaySeekMute_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

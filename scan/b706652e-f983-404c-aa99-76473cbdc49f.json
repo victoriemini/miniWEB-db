@@ -1,0 +1,102 @@
+{
+ "id": "b706652e-f983-404c-aa99-76473cbdc49f",
+ "title": "Regular Show: Just a Regular Game",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regularshow/justaregulargame/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/justaregulargame/game.swf",
+   "size": 1139048,
+   "sha256": "26b3a0d35e98e7c89112357d2773add1fa2c706b48f9981a078fc654da601456",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 232,
+    "packages": [
+     "achievegame_fla",
+     "com.game3",
+     "com.game2",
+     "com.game",
+     "com.game4",
+     "com.game1",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.motion"
+    ],
+    "loaders": [
+     "achievegame_fla.CNLoadingProgress_2",
+     "achievegame_fla.CNPreLoaderOut_6",
+     "achievegame_fla.loaderingbar2copy_779",
+     "achievegame_fla.loading_782",
+     "com.fox.CNpreloader",
+     "com.fox.preloader",
+     "com.game.loadingassets"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tvjogos.com.br/apenas-um-show/apenas-um-jogo/game.swf",
+   "size": 1185569,
+   "sha256": "87724258543f8f40c3d156d12ac4421e152a5735f6938780d030d2ee958694b4",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 196,
+    "packages": [
+     "game_fla",
+     "com.game3",
+     "com.game2",
+     "com.game",
+     "com.game4",
+     "com.game1",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "fl.motion",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.fox.preloader",
+     "com.game.loadingassets",
+     "game_fla.loading_4"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

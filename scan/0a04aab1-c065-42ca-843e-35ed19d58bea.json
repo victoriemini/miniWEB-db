@@ -1,0 +1,30 @@
+{
+ "id": "0a04aab1-c065-42ca-843e-35ed19d58bea",
+ "title": "The Banana Splits in \"Drooper Dives for Dubloons.\"",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/bsep3.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/bsep3.swf",
+   "size": 2512864,
+   "sha256": "5e99d9dd96946e0b5020870834ab48da5d60dd1e3567f7e974a906804f36297c",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 3002,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

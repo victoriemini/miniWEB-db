@@ -1,0 +1,54 @@
+{
+ "id": "cd1e3df9-bbd8-4e96-a714-e50654426de6",
+ "title": "Courage the Cowardly Dog: Slide Puzzler",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Courage-SlidePuzzle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Courage-SlidePuzzle.swf",
+   "size": 191573,
+   "sha256": "646bf9aa7213ebc6715a7af34fedceb7bc8bfdf669f63f07468a45f34c41674c",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/courage_slide_puzzler/game.swf",
+   "size": 174884,
+   "sha256": "a90e140b4cedb32b1e7347efe92a7cdb41ad1211da458c78c03aadf887d5fb7c",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

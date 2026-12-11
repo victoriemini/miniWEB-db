@@ -1,0 +1,88 @@
+{
+ "id": "88c470f2-ca88-46cd-bb04-0be13445df0e",
+ "title": "Looney Tunes Futbol Frenzy",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/looneyFutbolFrenzy/preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/looneyFutbolFrenzy/futboljuggler.swf",
+   "size": 4054239,
+   "sha256": "cc00e4170d3ad308e36dda207e74d80738e1c0801b7d78a2a8ae813e3a67c04c",
+   "swf": {
+    "version": 11,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 129,
+    "packages": [
+     "futboljuggler_fla",
+     "com.greensock.plugins",
+     "org.puremvc.as3",
+     "com.liquidmindcreative.site",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.easing",
+     "com.liquidmindcreative.utils",
+     "org.catapult.utils",
+     "com.liquidmindcreative.events",
+     "com.greensock.events",
+     "EndArrayPlugin.as$253"
+    ],
+    "loaders": [
+     "futboljuggler_fla.intro1_28",
+     "futboljuggler_fla.intro2_32",
+     "futboljuggler_fla.intro3_40",
+     "futboljuggler_fla.intro4_42"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyFutbolFrenzy/preloader.swf",
+   "size": 104895,
+   "sha256": "4c4e8b625141cbda32f6521ce72c9e21809586a099162993c750ab7022e21dce",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "preloader_fla.MainTimeline",
+     "preloader_fla.Tween3_3",
+     "preloader_fla.ball_mc_2",
+     "preloader_fla.loading_mc_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyFutbolFrenzy/xml/data.xml",
+   "size": 85,
+   "sha256": "4d17d4931febcfda5c81c60a5db43e710e26dea4e1c0978648627b84c548b902"
+  }
+ ]
+}

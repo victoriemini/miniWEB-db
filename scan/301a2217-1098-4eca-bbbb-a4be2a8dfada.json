@@ -1,0 +1,84 @@
+{
+ "id": "301a2217-1098-4eca-bbbb-a4be2a8dfada",
+ "title": "Uncle Grandpa's Reckless Roadtrip",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/uncle-grandpa/reckless-road-trip/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/uncle-grandpa/reckless-road-trip/game.swf",
+   "size": 4475488,
+   "sha256": "4ab3ef60ae7399702916b28419a63e8f632156d36963751aef84e50703af1d59",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 1443,
+    "packages": [
+     "scripts",
+     "cmodule.Box2D",
+     "stencyl.api.engine",
+     "org.flixel",
+     "org.flixel.data",
+     "Box2DAS.Dynamics.Joints",
+     "com.newgrounds",
+     "Box2DAS.Dynamics",
+     "Box2DAS.Common",
+     "Box2DAS.Collision",
+     "mx.core",
+     "caurina.transitions"
+    ],
+    "loaders": [
+     "cmodule.Box2D.FSM__ZSt16__introsort_loopIP6b2PairiPFbRKS0_S3_EEvT_S6_T0_T1_",
+     "com.newgrounds.BitmapLoader",
+     "org.flixel.CustomPreloader",
+     "org.flixel.FlxPreloader",
+     "org.flixel.FlxPreloader_CloseButton",
+     "org.flixel.FlxPreloader_ImgLogo",
+     "org.flixel.FlxPreloader_ImgLogoLight",
+     "org.flixel.FlxPreloader_banner1",
+     "org.flixel.FlxPreloader_banner2",
+     "org.flixel.FlxPreloader_banner3",
+     "scripts.Design_384_384_introExtra",
+     "scripts.Preloader",
+     "scripts.Preloader_bg",
+     "scripts.Preloader_mySWF",
+     "stencyl.api.data.AssetLoader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loading",
+     "scripts_Preloader"
+    ]
+   }
+  }
+ ]
+}

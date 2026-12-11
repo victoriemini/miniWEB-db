@@ -1,0 +1,212 @@
+{
+ "id": "a9fb0447-f11c-4784-b80f-ae6ef6b46596",
+ "title": "Froot Loops Eco-Venture: Discover what you can do!",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.com/promos/200808_frootloops/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/AC_RunActiveContent.js",
+   "size": 9386,
+   "sha256": "3c05f2c09fc70d5907ed199d0fb60b50d6f978e480bd85dfe6555432ca3ed28b"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/discover.html",
+   "size": 7347,
+   "sha256": "e481d72a9ae10d01eebbba327d35d4417aeabe031da2bb9204fe3ff10605b5d9"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/game.html",
+   "size": 1918,
+   "sha256": "fd5f413e7ad40c63afcf36e9fbb13502d04dd56fcc4d0a88439a35ed9aabee3e"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/game.swf",
+   "size": 404170,
+   "sha256": "a38094b53d7ced2003f852cf50153d2decf16dd11ec9239de556a5e13d472c84",
+   "swf": {
+    "version": 9,
+    "width": 980.0,
+    "height": 660.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 3,
+    "classes": 41,
+    "packages": [
+     "game_fla",
+     "com.ecoventure.game",
+     "com.ecoventure.main",
+     "com.ecoventure.utils",
+     "com.ecoventure.nav"
+    ],
+    "loaders": [
+     "mcMap_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/index.html",
+   "size": 7280,
+   "sha256": "20310673a055a3893b87a5d7e600f913d5d69c4173d426d2efb7765a622c123c",
+   "main": true
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/index.swf",
+   "size": 245113,
+   "sha256": "abdcc68857aa39753391085141a2978ebde74f9989578e032659e609b3238485",
+   "swf": {
+    "version": 8,
+    "width": 980.0,
+    "height": 690.0,
+    "fps": 30.0,
+    "frames": 122,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/logo.swf",
+   "size": 1069,
+   "sha256": "6bf5bb90c812f85eefd51632fc85e577b366e4cd29f4ba9fe71c8fc980010068",
+   "swf": {
+    "version": 8,
+    "width": 80.0,
+    "height": 52.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/pledge.html",
+   "size": 4507,
+   "sha256": "2d88916b41436115d8a86876f995d6d72713556910e6d47b0d9871a3867cd7ae"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/pledge.swf",
+   "size": 219610,
+   "sha256": "8db6a595b32bb5e84c5151c0aa5119b90f4b9a5f0718a92059db77a790624400",
+   "swf": {
+    "version": 8,
+    "width": 980.0,
+    "height": 750.0,
+    "fps": 20.0,
+    "frames": 122,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/sendtoafriend.html",
+   "size": 3068,
+   "sha256": "cf229b2c638aeaa1268290d835d7efec7fcb24e97db3c3bc1d6284bb886a890e"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/tools/js/s_flashObj.js",
+   "size": 1921,
+   "sha256": "0d652559297532ebf79b2d0dc1032d6338571e501d6c34e6954e5acc163018fe"
+  },
+  {
+   "path": "cartoonnetwork.com/promos/200808_frootloops/vote6.swf",
+   "size": 271014,
+   "sha256": "971f487e114c75695e2e905dd71c0e563e9a89bfcc9cf24c1348b1a92ee98ba4",
+   "swf": {
+    "version": 8,
+    "width": 980.0,
+    "height": 750.0,
+    "fps": 30.0,
+    "frames": 60,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/com/dreamsocket/apps/jetstream/JetstreamUtils.js",
+   "size": 1557,
+   "sha256": "97bc1ce5185fa70ac961b6b8a4053aabfbf78477c7db9e4ec5529e516801ec69"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/com/dreamsocket/utils/CodeManager.js",
+   "size": 1369,
+   "sha256": "c17f39583923018a957e2ef05d162d50fe0b9028c570c082124203cfb0f7a851"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/flashobject.js",
+   "size": 8239,
+   "sha256": "8cb89d406aba99d81d2470b8b3563acb4aa6cb81a4c263aea084adb552fee45c"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/JetstreamUtils.js",
+   "size": 1558,
+   "sha256": "64316a45eb33a20f03859297420e9534153fc3494f76c7ff52259b3f069f58a3"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/parseTime.js",
+   "size": 2894,
+   "sha256": "bdbf05c65594100fe15d601594b9f40adf1302c78f6cec2a8aa8fec2eda894f0"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/s_code.js",
+   "size": 19441,
+   "sha256": "4c66d3d000d3012992c623c5f327d460b8112003adc6d0d72cfec8ecbf3402aa"
+  },
+  {
+   "path": "cartoonnetwork.com/tools/js/utilities.js",
+   "size": 13355,
+   "sha256": "dc4a204c642d63bc0acfa048e72c10142e0df5f4b821eb53875db69973b59f6c"
+  }
+ ]
+}

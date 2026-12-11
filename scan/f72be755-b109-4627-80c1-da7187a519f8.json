@@ -1,0 +1,32 @@
+{
+ "id": "f72be755-b109-4627-80c1-da7187a519f8",
+ "title": "LEGO Mixels: The Flexers Game",
+ "platform": "Flash",
+ "url": "http://ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels%20Games%20international/English/Flexers.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels Games international/English/Flexers.swf",
+   "size": 1538754,
+   "sha256": "89e5e3a3d87c4988a8033194d99d600272cdbc981373f5bf90dc89896724b56f",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 41,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

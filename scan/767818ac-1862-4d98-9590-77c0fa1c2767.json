@@ -1,0 +1,15 @@
+{
+ "id": "767818ac-1862-4d98-9590-77c0fa1c2767",
+ "title": "Scooby's Haunted Kitchen",
+ "platform": "Shockwave",
+ "url": "http://localsw/scooby/kitchen.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/scooby/kitchen.dcr",
+   "size": 482396,
+   "sha256": "6c4caae651ad8973c8cdec0b606212798d47ae3a647ba01eee868222d7ee64ce",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "3637c607-ab37-446e-8b2f-6b0325f620f0",
+ "title": "Alert Area 003 Mucus Madness!",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/OzzyDrix-MucusMadness.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/flash/gallery/1.swf",
+   "size": 20686,
+   "sha256": "7bf73ac8f3178e5b11157fee88696ee97dc23e0c79ec246acba760f1f1fd6dbd",
+   "swf": {
+    "version": 8,
+    "width": 300.0,
+    "height": 200.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/flash/gamezhero2.swf",
+   "size": 6867,
+   "sha256": "e20ba53a4ddb2930b625d7ba9008d931d771b9cf8f4a071451e7226751ade790",
+   "swf": {
+    "version": 8,
+    "width": 320.0,
+    "height": 275.0,
+    "fps": 20.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/OzzyDrix-MucusMadness.swf",
+   "size": 233831,
+   "sha256": "a606d2d05fad1237aeab9fdf318864ed476d828a8bef5a51709b6bae7aee5f2c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 15.0,
+    "frames": 85,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

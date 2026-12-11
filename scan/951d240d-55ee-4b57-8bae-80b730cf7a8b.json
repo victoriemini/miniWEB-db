@@ -1,0 +1,35 @@
+{
+ "id": "951d240d-55ee-4b57-8bae-80b730cf7a8b",
+ "title": "Scooby-Doo!: Ghost Chaser",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-1580/scooby-doo-games-ghost-chaser.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-1580/scooby-doo-games-ghost-chaser.swf",
+   "size": 417254,
+   "sha256": "90f4edefbe6f9f96c974c12f63ccd47ed8b86474c6aa2102012b98473cf28201",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 238,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

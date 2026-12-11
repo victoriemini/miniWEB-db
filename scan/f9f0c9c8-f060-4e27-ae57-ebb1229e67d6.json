@@ -1,0 +1,30 @@
+{
+ "id": "f9f0c9c8-f060-4e27-ae57-ebb1229e67d6",
+ "title": "Cartoon Network Coloring: Dexter's Laboratory",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/color_dexter/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/color_dexter/game.swf",
+   "size": 67545,
+   "sha256": "ac644615ec275229466a1c127096409360318ebae73cc87c7ebbe6e4e7174cf4",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

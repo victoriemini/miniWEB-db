@@ -1,0 +1,25 @@
+{
+ "id": "38a6048c-1b59-2a92-6c7c-6d4046db06c5",
+ "title": "Cartoon Cartoons: Toon Hoops",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/cc/toonhoops/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/toonhoops/game.dcr",
+   "size": 2405904,
+   "sha256": "cc6a03c4164e55eaface69056278d34af54c3dfdc7dc1b08ffe179e28a4c10f5",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/toon_hoops/game.dcr",
+   "size": 2985049,
+   "sha256": "5916a78a4efd099f15ea6c4703967173fd2ab4da8277fd477cf614e11b4bc5c1"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/toonhoops/Toon_Hoops_IT.dcr",
+   "size": 2801399,
+   "sha256": "82bbaeda4c696a32cac1da701814af5d9aa211882f97659b6dff4267898e46ee"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "63c7abbc-81e5-4410-84ab-24d014d24690",
+ "title": "To the Eds-treme!",
+ "platform": "Shockwave",
+ "url": "http://swf.badybox.com/skateboarden2.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/edstreme/config/instructions.swf",
+   "size": 56177,
+   "sha256": "2990ce119370f6bbda0591d16a3713fc0d5a4473bdde9373ef519d7a5afba7c7",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 43,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/edstreme/config/logomovie.swf",
+   "size": 68863,
+   "sha256": "f2820ceadf14add1d1bc5dc51f46e7adab843fa45df223563a8ef80932ad9c0b",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 200,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/edstreme/pop.dir",
+   "size": 2093535,
+   "sha256": "d103956c74fdc356719afa961198112f02a948ee477b0dbe5e6d9cec76406d44"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/edstreme/powerplayAA8.dcr",
+   "size": 417387,
+   "sha256": "f1d3ab16dd4f0812e5880c004b478d857fd979a50c6fdbff5523d683b6c4e67b"
+  },
+  {
+   "path": "swf.badybox.com/skateboarden2.dcr",
+   "size": 831895,
+   "sha256": "772c1eb3abb4d7a5ce52485e1c0e5ed6c0a09cb886d1a8d268ce15dcfe7e253f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/edstreme/game.dcr",
+   "size": 968632,
+   "sha256": "f0e7ca3f9d42e859e29a1da4eebb511c08e52b4c0b2036ca6ac6ec0b0cc4fb76"
+  }
+ ]
+}

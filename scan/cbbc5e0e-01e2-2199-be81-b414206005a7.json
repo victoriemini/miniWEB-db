@@ -1,0 +1,20 @@
+{
+ "id": "cbbc5e0e-01e2-2199-be81-b414206005a7",
+ "title": "Johnny Bravo Goes to Hollywood",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/2080/jb_hollywood.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2080/jb_hollywood.dcr",
+   "size": 1798583,
+   "sha256": "66ccb1aa1796da60ea1fa2cf8778eb36b54ace4119e1d26d914eedcb715c47ae",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/jhonny_hollywood/game.dcr",
+   "size": 1455423,
+   "sha256": "0f9eae1659c779869e45d25e10d7e23bcb7e4ca16a2c674ded60f50b78947bc9"
+  }
+ ]
+}

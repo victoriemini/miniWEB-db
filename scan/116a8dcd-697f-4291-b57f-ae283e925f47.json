@@ -1,0 +1,72 @@
+{
+ "id": "116a8dcd-697f-4291-b57f-ae283e925f47",
+ "title": "Drillionaire",
+ "platform": "Flash",
+ "url": "http://www.jocuri-funny.ro/files/swf/Drillionaire-Teen-Titans-Go_1425814674.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.jocuri-funny.ro/files/swf/Drillionaire-Teen-Titans-Go_1425814674.swf",
+   "size": 8755648,
+   "sha256": "2ea07a466c8d3bfbf68b79f3f55ad1c941848eb44930a78d11bead22cc57b1d4",
+   "main": true,
+   "swf": {
+    "version": 12,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1100,
+    "packages": [
+     "cmodule.Box2D",
+     "Box2DAS.Dynamics.Joints",
+     "com.greensock.plugins",
+     "Box2DAS.Common",
+     "Box2DAS.Dynamics",
+     "misc",
+     "Box2DAS.Collision",
+     "wck",
+     "shapes",
+     "Box2DAS.Collision.Shapes",
+     "Main_fla",
+     "extras"
+    ],
+    "loaders": [
+     "LavaSplash01",
+     "LavaSplash02",
+     "WaterSplash01",
+     "WaterSplash02",
+     "cmodule.Box2D.FSM__ZSt16__introsort_loopIP6b2PairiPFbRKS0_S3_EEvT_S6_T0_T1_"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

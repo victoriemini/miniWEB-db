@@ -1,0 +1,29 @@
+{
+ "id": "adead7cb-72f9-496d-ad1f-73ab9a5fef96",
+ "title": "Dexter's Laboratory: Don't Press the Button",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/DontPressTheButton/Dexters%20Laboratory%20-%20Dont%20Press%20The%20Button.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/DontPressTheButton/Dexters Laboratory - Dont Press The Button.swf",
+   "size": 108935,
+   "sha256": "ab0a9e1399801193f45f10eb95b145abb58d91bfd3ea1d04833ab80ff61ba822",
+   "swf": {
+    "version": 4,
+    "width": 492.0,
+    "height": 205.0,
+    "fps": 30.0,
+    "frames": 341,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

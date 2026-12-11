@@ -1,0 +1,1408 @@
+{
+ "id": "3fe35cb2-ddd9-48e8-aac5-8f3415e3ae99",
+ "title": "Botfight",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/votatoon_hacked/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "poll.cartoonnetworkla.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/hud/RobotsHud.swf",
+   "size": 44561,
+   "sha256": "03aed2f1d75a189c11def73ddf74a1261de98ae1042a1dad48cd29226a6e46f7",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/intro/RobotsIntro.swf",
+   "size": 29927,
+   "sha256": "7c5c2c5d857a68b66244a75ac96cbe62ef6f77ddf1758c606b0b492e8251480e",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Batman.swf",
+   "size": 269552,
+   "sha256": "550dba367567f7698701f4e1422c3b1d842b09626b8d3c8e57e836d327819470",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Bellota.swf",
+   "size": 293322,
+   "sha256": "10505af9767e4720202699e0e6bedaaab9fc4d5a476ae3c61cca83946435f2fe",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Ben.swf",
+   "size": 274864,
+   "sha256": "26591b5195606868e382b70f6f2c2cce1962de7f9d5dc57e3d5efb1a6e10dd1f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Bloo.swf",
+   "size": 276947,
+   "sha256": "657cb22a5290d5da177a5f8e43a64a4249c52674ea37fd0b9ed6ebcfb71db121",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Coraje.swf",
+   "size": 274241,
+   "sha256": "0274cbe09c8ce7b1670e8348ffb48281c588bcdb48ea47087e77207d10a2364f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Cyborg.swf",
+   "size": 276017,
+   "sha256": "57a8a8ca37568fac9ff639dc19abb443371fcf79e7c0bdb183155b0976cefbda",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Dexter.swf",
+   "size": 274851,
+   "sha256": "cc64d23d20d1059ac1d34b794b4a831a05e0d4e98117ed5ab9feb779a7852829",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Ed.swf",
+   "size": 275123,
+   "sha256": "25a3232d317230b54b4d47a3ef816f0c40f95d3e565e2540039637b782c1a676",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Generico.swf",
+   "size": 276132,
+   "sha256": "6659038bb490ef46c8d952acabbd39e41577456d88f89ca767696c15ff3f7c79",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Goku.swf",
+   "size": 269939,
+   "sha256": "cbe6bd768a9a6f8e4f2bc98e2e8ddc9e4dd346243e088cf243c33f1a90de3b50",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Jake.swf",
+   "size": 275539,
+   "sha256": "4b9d1e50824d8f07d94fd1cf92c83a6d384c90c10cc62f5f97c19823f559b0a9",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_JuniperLee.swf",
+   "size": 275976,
+   "sha256": "d1014bfec62e87792104f01fe2963a5153622b40aa7614a81fbff9f072824665",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_JusticeLeague.swf",
+   "size": 280581,
+   "sha256": "8606be1ec781d97ff482bbfdb5789172f03c0be0ba110b69955b1d6469e68937",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Krypto.swf",
+   "size": 276764,
+   "sha256": "83dc0671ffdd4803c29a04504e1763b5dba66518e1c8a9d82662323757055274",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Lazlo.swf",
+   "size": 276149,
+   "sha256": "200a0031877cdc931a2aee1087fe8b1e9326cc54b149c0bb7a9db30479826b49",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Mole.swf",
+   "size": 272800,
+   "sha256": "9a6507caa0450c6711b7fc5220b16839c802a9623eaada8b8ac528767df7a34c",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_MuchaLucha.swf",
+   "size": 274772,
+   "sha256": "0808438d1bae0606a0326bad6d18ae99377a1f515652b0500f04ca5548bcd167",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Naruto.swf",
+   "size": 272377,
+   "sha256": "4eb1774a587f9e891ab3c4c5ae2ac268856543534cb873ad9cf8527fbf0739a4",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Omi.swf",
+   "size": 276672,
+   "sha256": "8fcd7ef71328e63de14fc41db0e028f8cefb480e0d0f52fe0cdcf51e4288b241",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Pokemon.swf",
+   "size": 273329,
+   "sha256": "34608af9fe17c3e4538f02753a743c2e1c4add58adfa89b4cb65ccaa733fea4f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_PuroHueso.swf",
+   "size": 272480,
+   "sha256": "a6526560f26be579ea48dcf09b81205fc4c0781d1f7efa7a767669b968825233",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_RobotBoy.swf",
+   "size": 274419,
+   "sha256": "1b691a3df5dc42cad74525ce73f042011e5d88f264c84dc13c1f04325d4f0e1f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Rodney.swf",
+   "size": 284404,
+   "sha256": "9dd13a3e68f943cf9125f7948c05feb3b3573271bf79ce0d49528ddb0b571d13",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_ScoobyDoo.swf",
+   "size": 281027,
+   "sha256": "8847258d3cbe58e7555898a51f69f581a2bd11bcf4c09b9d04738bc36573a133",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Uno.swf",
+   "size": 284741,
+   "sha256": "540b898bebf89c41328015dba0186a3996846b2c0a6cd26e296633a65775955b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Winnie.swf",
+   "size": 278437,
+   "sha256": "32da36a81a6901009c98ffca01691f8b353e70301e851a36a6975be661ada89f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Winx.swf",
+   "size": 279302,
+   "sha256": "65e2dc53230082df0bc98d52d6050cd6874cdc6e2579ff072e2bf0bd92f072fc",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots/Robot_Yumi.swf",
+   "size": 355346,
+   "sha256": "34b4592d7cc8dee4f92db979239cff9bc2d64e8057188441eb350a77b5da9e45",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/robots_config.xml",
+   "size": 2037,
+   "sha256": "6f7aad94d3dc33afc32eead6e13d1690fc7a9c493240b6daf13cde3e071430d8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon/RobotsGame.swf",
+   "size": 1463321,
+   "sha256": "d201703938a3543699387bc52db130659be917e31a1f35ebd8bdb81095148c6a",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/hud/RobotsHud.swf",
+   "size": 44561,
+   "sha256": "03aed2f1d75a189c11def73ddf74a1261de98ae1042a1dad48cd29226a6e46f7",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/index.html",
+   "size": 4348,
+   "sha256": "fb059942e35bcc722d92c289d37dfc3e200d7d1f098f9e92a18251c800303f1b",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/intro/RobotsIntro.swf",
+   "size": 29927,
+   "sha256": "7c5c2c5d857a68b66244a75ac96cbe62ef6f77ddf1758c606b0b492e8251480e",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Batman.swf",
+   "size": 269552,
+   "sha256": "550dba367567f7698701f4e1422c3b1d842b09626b8d3c8e57e836d327819470",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Bellota.swf",
+   "size": 293322,
+   "sha256": "10505af9767e4720202699e0e6bedaaab9fc4d5a476ae3c61cca83946435f2fe",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Ben.swf",
+   "size": 274864,
+   "sha256": "26591b5195606868e382b70f6f2c2cce1962de7f9d5dc57e3d5efb1a6e10dd1f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Bloo.swf",
+   "size": 276947,
+   "sha256": "657cb22a5290d5da177a5f8e43a64a4249c52674ea37fd0b9ed6ebcfb71db121",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Coraje.swf",
+   "size": 274241,
+   "sha256": "0274cbe09c8ce7b1670e8348ffb48281c588bcdb48ea47087e77207d10a2364f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Cyborg.swf",
+   "size": 276017,
+   "sha256": "57a8a8ca37568fac9ff639dc19abb443371fcf79e7c0bdb183155b0976cefbda",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Dexter.swf",
+   "size": 274851,
+   "sha256": "cc64d23d20d1059ac1d34b794b4a831a05e0d4e98117ed5ab9feb779a7852829",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Ed.swf",
+   "size": 275123,
+   "sha256": "25a3232d317230b54b4d47a3ef816f0c40f95d3e565e2540039637b782c1a676",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Generico.swf",
+   "size": 276132,
+   "sha256": "6659038bb490ef46c8d952acabbd39e41577456d88f89ca767696c15ff3f7c79",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Goku.swf",
+   "size": 269939,
+   "sha256": "cbe6bd768a9a6f8e4f2bc98e2e8ddc9e4dd346243e088cf243c33f1a90de3b50",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Jake.swf",
+   "size": 275539,
+   "sha256": "4b9d1e50824d8f07d94fd1cf92c83a6d384c90c10cc62f5f97c19823f559b0a9",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_JuniperLee.swf",
+   "size": 275976,
+   "sha256": "d1014bfec62e87792104f01fe2963a5153622b40aa7614a81fbff9f072824665",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_JusticeLeague.swf",
+   "size": 280581,
+   "sha256": "8606be1ec781d97ff482bbfdb5789172f03c0be0ba110b69955b1d6469e68937",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Krypto.swf",
+   "size": 276764,
+   "sha256": "83dc0671ffdd4803c29a04504e1763b5dba66518e1c8a9d82662323757055274",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Lazlo.swf",
+   "size": 276149,
+   "sha256": "200a0031877cdc931a2aee1087fe8b1e9326cc54b149c0bb7a9db30479826b49",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Mole.swf",
+   "size": 272800,
+   "sha256": "9a6507caa0450c6711b7fc5220b16839c802a9623eaada8b8ac528767df7a34c",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_MuchaLucha.swf",
+   "size": 274772,
+   "sha256": "0808438d1bae0606a0326bad6d18ae99377a1f515652b0500f04ca5548bcd167",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Naruto.swf",
+   "size": 272377,
+   "sha256": "4eb1774a587f9e891ab3c4c5ae2ac268856543534cb873ad9cf8527fbf0739a4",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Omi.swf",
+   "size": 276672,
+   "sha256": "8fcd7ef71328e63de14fc41db0e028f8cefb480e0d0f52fe0cdcf51e4288b241",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Pokemon.swf",
+   "size": 273329,
+   "sha256": "34608af9fe17c3e4538f02753a743c2e1c4add58adfa89b4cb65ccaa733fea4f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_PuroHueso.swf",
+   "size": 272480,
+   "sha256": "a6526560f26be579ea48dcf09b81205fc4c0781d1f7efa7a767669b968825233",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_RobotBoy.swf",
+   "size": 274419,
+   "sha256": "1b691a3df5dc42cad74525ce73f042011e5d88f264c84dc13c1f04325d4f0e1f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Rodney.swf",
+   "size": 284404,
+   "sha256": "9dd13a3e68f943cf9125f7948c05feb3b3573271bf79ce0d49528ddb0b571d13",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_ScoobyDoo.swf",
+   "size": 281027,
+   "sha256": "8847258d3cbe58e7555898a51f69f581a2bd11bcf4c09b9d04738bc36573a133",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Uno.swf",
+   "size": 284741,
+   "sha256": "540b898bebf89c41328015dba0186a3996846b2c0a6cd26e296633a65775955b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Winnie.swf",
+   "size": 278437,
+   "sha256": "32da36a81a6901009c98ffca01691f8b353e70301e851a36a6975be661ada89f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Winx.swf",
+   "size": 279302,
+   "sha256": "65e2dc53230082df0bc98d52d6050cd6874cdc6e2579ff072e2bf0bd92f072fc",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 500.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots/Robot_Yumi.swf",
+   "size": 355346,
+   "sha256": "34b4592d7cc8dee4f92db979239cff9bc2d64e8057188441eb350a77b5da9e45",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/robots_config.xml",
+   "size": 2037,
+   "sha256": "6f7aad94d3dc33afc32eead6e13d1690fc7a9c493240b6daf13cde3e071430d8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/votatoon_hacked/RobotsGame.swf",
+   "size": 1463387,
+   "sha256": "7a52a1d06a59a986224005f84bdac6477d9363c766609a0c62548dc413af88bc",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

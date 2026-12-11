@@ -1,0 +1,62 @@
+{
+ "id": "9dd5e586-2c1d-eba8-0a27-ba4fd14add9e",
+ "title": "Ed, Edd n Eddy in \"Nightmare in Space\"",
+ "platform": "Flash",
+ "url": "http://cdn.wowsomegames.com/swf/ed_espaciall.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cdn.wowsomegames.com/swf/ed_espaciall.swf",
+   "size": 799365,
+   "sha256": "20cbee4710be3889af99adf471f486a4a6cccf7f05e12067719367992c44ce1f",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/edinspace/Ed_InSpace_IT.swf",
+   "size": 783877,
+   "sha256": "a34c91d3befe31adf6d622fdab7f2d7c5b46fc78e206a37a698e8ef39f802abf",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "d589a7c0-f3ab-4fdc-b134-bdb306d547ad",
+ "title": "The Big Picture",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/total-drama/thebigpicture/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/total-drama/thebigpicture/achieveGame.swf",
+   "size": 1209474,
+   "sha256": "8b41edce6f3466f39103ff25ab0c0846acdd9086d9e46eedbe19c36bf18c75c1",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 46,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

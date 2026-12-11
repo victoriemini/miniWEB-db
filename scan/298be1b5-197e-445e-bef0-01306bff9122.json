@@ -1,0 +1,67 @@
+{
+ "id": "298be1b5-197e-445e-bef0-01306bff9122",
+ "title": "Upchuck Unleashed!",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/2725/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2725/game.swf",
+   "size": 2057268,
+   "sha256": "ea4dd59751bac87ca9bfac1aa4644bf3289a468356ccffb37537abb65ee89f6d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 230,
+    "packages": [
+     "game_fla",
+     "Box2D.Collision",
+     "gs.plugins",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics",
+     "com.playerthree.platform3",
+     "de.polygonal.ds",
+     "Box2D.Common.Math",
+     "gs",
+     "gs.utils.tween"
+    ],
+    "loaders": [
+     "SplashScreen"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2725/towerassault.xml",
+   "size": 930,
+   "sha256": "fcff384d902b1f0848eadd5f24f6165974af110356522a1642da3b4351b122fd"
+  }
+ ]
+}

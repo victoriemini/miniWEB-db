@@ -1,0 +1,48 @@
+{
+ "id": "68153ac5-6aa2-47b8-9d46-a5602cc591fc",
+ "title": "Suitcase Sling",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/11897/original/suitcase_sling.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/11897/original/suitcase_sling.swf",
+   "size": 905906,
+   "sha256": "cb1ccb916a4d4b301cb540837af94cd80d8266b30ba0f7a52b66190270b5b35f",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 6,
+    "as": 3,
+    "classes": 97,
+    "packages": [
+     "suitcasesling_fla"
+    ],
+    "loaders": [
+     "BrosephIntroScreen",
+     "BrosephIntroScreen_fr",
+     "LoadingScreen",
+     "WipeoutIntroScreen",
+     "WipeoutIntroScreen_fr"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "brosephIntro",
+     "brosephIntroDoneAnim",
+     "wipeoutIntro",
+     "wipeoutIntroDoneAnim"
+    ]
+   }
+  }
+ ]
+}

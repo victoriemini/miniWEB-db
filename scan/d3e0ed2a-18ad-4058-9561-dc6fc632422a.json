@@ -1,0 +1,75 @@
+{
+ "id": "d3e0ed2a-18ad-4058-9561-dc6fc632422a",
+ "title": "Mônica No Mundo Perdido",
+ "platform": "Flash",
+ "url": "http://data.733online.com/wp-content/uploads/2014/07/aventura-monica.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "data.733online.com/wp-content/uploads/2014/07/aventura-monica.swf",
+   "size": 19608099,
+   "sha256": "3bb6b74c0356340222b6da2881c608fb127ec727be4848665ea576a967868d3d",
+   "main": true,
+   "swf": {
+    "version": 18,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 632,
+    "packages": [
+     "sound",
+     "zpp_nape.util",
+     "zpp_nape.geom",
+     "nape.callbacks",
+     "nape.geom",
+     "game.enemies",
+     "nape.phys",
+     "nape.dynamics",
+     "game.environment",
+     "flashpunk2.global",
+     "zpp_nape.space",
+     "game.collectibles"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_imgLoading",
+     "game.fx.Splash",
+     "sound.SoundManager_splash0",
+     "sound.SoundManager_splash1"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

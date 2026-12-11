@@ -1,0 +1,168 @@
+{
+ "id": "653ee05f-8dc7-ed0e-8bbd-985fee2a9268",
+ "title": "Coco's Egg Scramble",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/eggscramble/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/cocoseggscramble/game.swf",
+   "size": 366190,
+   "sha256": "5100cb4cc59220b30d7cf62b87d6911c2233c2545559cbc47098089335e40b79",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 70,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/eggscramble/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/eggscramble/cn_files/config.xml",
+   "size": 949,
+   "sha256": "d00b3b96faa2496d7dc5d0fe948af7a6ac0d7d73b1eb8d96959c05e699123a83"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/eggscramble/game.swf",
+   "size": 366947,
+   "sha256": "9eab5df0923b88e3bcbf35bcf64a4c47c27849eed8de3158dc2657ff5fb33195",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 67,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_eggscramble/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_eggscramble/cn_files/config.xml",
+   "size": 842,
+   "sha256": "f23ad03aa091ec65d75900c3e1f181b5c432e312c26eceabaeac44097e8fc266"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_eggscramble/game.swf",
+   "size": 391514,
+   "sha256": "c60fe2eb9e1e0beb281920e7693c6db71d9356603e56b3c2fda53153334fa5d2",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 67,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/sangsang/egg/game.swf",
+   "size": 501903,
+   "sha256": "fa2b1387329b826996d2315fcc07f9b6b3cccb1ba101ea826c3c7d50c638d840",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 63,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

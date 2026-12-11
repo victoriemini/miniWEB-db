@@ -1,0 +1,20 @@
+{
+ "id": "8df50310-cbdd-dad9-ed7a-63ad428c1644",
+ "title": "Race of the Century",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/race_of_century/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/race_of_century/game.dcr",
+   "size": 502808,
+   "sha256": "550b2c8cc403f0a7e94505f973323a3db2affa3a01fad10fc0421313a71a3313"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/race_of_century/game.dcr",
+   "size": 494065,
+   "sha256": "cfba764041b2b86b8e6b51483ab063075a002a1f0ddbfed35e31f37ee77746a1",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "5298d360-9f4e-415e-ba3f-8b89141baddb",
+ "title": "The Life & Times of Juniper Lee: Out of Charm's Way",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/OutofCharmsWay/The%20Life%20And%20Times%20Of%20Juniper%20Lee%20-%20Out%20Of%20Charms%20Way.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/OutofCharmsWay/The Life And Times Of Juniper Lee - Out Of Charms Way.swf",
+   "size": 6317585,
+   "sha256": "94004f1cdd9b5085034a010de42733d4e64ee7c551659ada57db0a1d1c2b5404",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 170,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "PreLoader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/OutofCharmsWay/tracker.swf",
+   "size": 25,
+   "sha256": "40b52876431c5b1fab8d9d6e68bc20ed29b731cf24d6846eb1c164a7564f05a2",
+   "swf": {
+    "version": 99,
+    "width": -195.04999999999998,
+    "height": -234.64999999999998,
+    "fps": 52.21,
+    "frames": 12600,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/OutofCharmsWay/tracker1.swf",
+   "size": 26,
+   "sha256": "9c26fdcb2d1a860e9eb6ee7e675ca3c57cb28db27ade28a5eb55eeb6f4259000",
+   "swf": {
+    "version": 99,
+    "width": 0.0,
+    "height": 1.15,
+    "fps": 49.25,
+    "frames": 12854,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/crossdomain.xml",
+   "size": 12189,
+   "sha256": "76a68ffe5135a8c2dbcecaff48c6b0e2dc6a76492c1c06122a38bf72578f7994"
+  }
+ ]
+}

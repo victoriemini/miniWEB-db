@@ -1,0 +1,79 @@
+{
+ "id": "ef07d1b8-b519-4328-9fb3-541949fcf30a",
+ "title": "The Amazing Spider-Man 2: With Great Gear Comes Great Responsibility.",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_spiderman/SpidermanSite-1.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_spiderman/SkinOverPlaySeekMute.swf",
+   "size": 5871,
+   "sha256": "64bff630558c674cc1265d67ecc4ba9bf13275e7d469eb41be8843772be2844b",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "fl.video.skin",
+     "SkinOverPlaySeekMute_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_spiderman/SpidermanSite-1.swf",
+   "size": 1083758,
+   "sha256": "b56a8ea14d4714b93452358dcecf8f990d620fa69f3bf3c50041a549918b6ea0",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 1200.0,
+    "height": 750.0,
+    "fps": 24.0,
+    "frames": 290,
+    "as": 3,
+    "classes": 49,
+    "packages": [
+     "fl.video",
+     "SpidermanSite_fla",
+     "fl.transitions",
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "galleryIntro"
+    ]
+   }
+  }
+ ]
+}

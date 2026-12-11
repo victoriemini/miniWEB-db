@@ -1,0 +1,57 @@
+{
+ "id": "ede7d615-a88c-4e8c-bdcf-5ff5a78b7df7",
+ "title": "Rex Rider",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com.au/games/generator_rex/rexrider/GRexRacer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.au/games/generator_rex/rexrider/allText.xml",
+   "size": 12518,
+   "sha256": "bd757383205b34d1609a413a30d45c95a93f5e6196d7ba5771646fb88ab5f433"
+  },
+  {
+   "path": "www.cartoonnetwork.com.au/games/generator_rex/rexrider/checkPoints.xml",
+   "size": 708,
+   "sha256": "a3b18515ede57f54fa02ba2605e84a08738cece0bf0a5febe1dd16cfb2e5d5dd"
+  },
+  {
+   "path": "www.cartoonnetwork.com.au/games/generator_rex/rexrider/GRexRacer.swf",
+   "size": 11916561,
+   "sha256": "70ddc004c38c209d4d75c781b779ad0a618737204bd57587a2ea9c8be3dce3ab",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "INTRO",
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.au/games/generator_rex/rexrider/levels.xml",
+   "size": 498438,
+   "sha256": "319deefb0d4b5c62c8b15b948b20bd8218577b56c89402e9b5ef7cbd5e20a6d3"
+  }
+ ]
+}

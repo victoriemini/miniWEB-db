@@ -1,0 +1,35 @@
+{
+ "id": "62360466-cc52-4fd8-8ae7-eb4688558e9d",
+ "title": "Toon Cup 2006",
+ "platform": "Flash",
+ "url": "http://www.paisdelosjuegos.co.ve/juego/toon-cup-2006.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.paisdelosjuegos.co.ve/juego/toon-cup-2006.swf",
+   "size": 478777,
+   "sha256": "46f6c8b266929be578789eb4de0cd3b8a79feef1037bd8dfcdae353418d8fbc9",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 115,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

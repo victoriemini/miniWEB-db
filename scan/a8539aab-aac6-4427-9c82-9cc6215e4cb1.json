@@ -1,0 +1,44 @@
+{
+ "id": "a8539aab-aac6-4427-9c82-9cc6215e4cb1",
+ "title": "The Flintstones: Paint a Picture",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Flintstones-PaintAPicture.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Flintstones-PaintAPicture.swf",
+   "size": 247014,
+   "sha256": "8bd030a282dab99d451ebb11987aa40e6407bfd5c640b5b95442ebc99a4715ce",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "caurina.transitions",
+     "src",
+     "eng_small_PaintFlintstonesv2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "9ea62a76-5e0c-4430-a8d5-783bf7939239",
+ "title": "Copa Toon: Superestrellas",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/Main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/cards.swf",
+   "size": 456156,
+   "sha256": "df5cc4e6ad65e982b51c949c39f2a5660a82a6aef53cc885e0e74e5468e72c9b",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "cards_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/cutscenes.swf",
+   "size": 1317326,
+   "sha256": "9212c56aa5265df150c13813674b32d01308894711887108330995cc2467fac1",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 79,
+    "packages": [
+     "cutscenes_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/deck.swf",
+   "size": 563000,
+   "sha256": "6293dae3b882ebee4e20dea6dcc96c44b4ed6ae9759048426a287eb27f690ae0",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "deck_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/map.swf",
+   "size": 3771239,
+   "sha256": "4e8ce91f25982b706bdd31ff05bf87bb0945fbdaef08a571de391a07146bf215",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "map_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/preload.swf",
+   "size": 127638,
+   "sha256": "45686289a4adcb90b6b31fb510833428bcc1944330e8557b8f2da0936e82eb1d",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "assets",
+     "preload_fla"
+    ],
+    "loaders": [
+     "assets.Preload",
+     "preload_fla.game_logo_3"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/screens.swf",
+   "size": 3593353,
+   "sha256": "7f33cc38241650e7ac9c024325aaabd371b82a0e299e56323c6038ceb0993bc6",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "screens_fla",
+     "assets"
+    ],
+    "loaders": [
+     "screens_fla.intro_2_teams_108"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/stadium.swf",
+   "size": 1533202,
+   "sha256": "45641e7901c725768ffb67232a1f646435f83574700fe11316a7576f34d7f033",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 69,
+    "packages": [
+     "stadium_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/tutorials.swf",
+   "size": 171042,
+   "sha256": "0327bd10696759a521a5ec6972a8242d7fe525e82e5814b5413e942cf6cb2de5",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "tutorials_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/Main.swf",
+   "size": 204072,
+   "sha256": "b88c5345f84e05ba28ece6937b1eb41a155f7a3cd80bb15829f26a1dc4bcf4f7",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 202,
+    "packages": [
+     "results",
+     "effects",
+     "views",
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "cb.display",
+     "graph",
+     "cb.data",
+     "map.views",
+     "cb.conditions",
+     "cb.actions"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.CsvLoader",
+     "cb.data.TextLoader",
+     "cb.display.ImageLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "graph.GraphLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

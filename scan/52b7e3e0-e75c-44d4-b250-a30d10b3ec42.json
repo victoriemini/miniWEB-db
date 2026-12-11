@@ -1,0 +1,105 @@
+{
+ "id": "52b7e3e0-e75c-44d4-b250-a30d10b3ec42",
+ "title": "Ben 10 / How to Train Your Dragon Child's Day Invasion Marathon",
+ "platform": "Flash",
+ "url": "http://livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/assets/js/swffit.js",
+   "size": 4239,
+   "sha256": "0ee969a9622af52d02e97342874cf33b5fe4d8e94374081225a5b491ca9bf567"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/assets/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/assets/xml/config.xml",
+   "size": 13745,
+   "sha256": "e70445c348b709c963e6487b90de6c7119d19fc6880ffcc4fc8fea130df7b2cc"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/index.html",
+   "size": 1271,
+   "sha256": "0d56d19ec16ea0c8c33ac07aa4b948edcdcbce46265f27887c3a96ee24fca98e"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/promo.swf",
+   "size": 2317537,
+   "sha256": "104c349f6641522af3200f271a265c669cdb84ae2044ffc16c3bcad47b19d163",
+   "swf": {
+    "version": 11,
+    "width": 955.0,
+    "height": 840.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl"
+    ],
+    "loaders": [
+     "Main__LoadingAnimation__",
+     "Main__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/assets/js/swffit.js",
+   "size": 4239,
+   "sha256": "0ee969a9622af52d02e97342874cf33b5fe4d8e94374081225a5b491ca9bf567"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/assets/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/assets/xml/config.xml",
+   "size": 11845,
+   "sha256": "529d782a94b191d3b34bb1a3d3687785262756bfbe02d98abb41f79ad2b10235"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/index.html",
+   "size": 1271,
+   "sha256": "0d56d19ec16ea0c8c33ac07aa4b948edcdcbce46265f27887c3a96ee24fca98e"
+  },
+  {
+   "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/promo.swf",
+   "size": 2317030,
+   "sha256": "b2195f801a778425ca39de4f0bb5f526c2dcf0f8061766726920c3bc15035654",
+   "swf": {
+    "version": 11,
+    "width": 955.0,
+    "height": 840.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl"
+    ],
+    "loaders": [
+     "Main__LoadingAnimation__",
+     "Main__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

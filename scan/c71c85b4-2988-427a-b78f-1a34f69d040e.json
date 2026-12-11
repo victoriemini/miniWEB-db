@@ -1,0 +1,177 @@
+{
+ "id": "c71c85b4-2988-427a-b78f-1a34f69d040e",
+ "title": "Get it Together!",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/getItTogether/start.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/getItTogether/ben.swf",
+   "size": 240015,
+   "sha256": "ad5a6c9f230c90d824f2a20fad6d1fc4489fbad4b4b0bda748123a1f078ad214",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 19,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/fosters.swf",
+   "size": 210353,
+   "sha256": "6d16bc25c7fd4211a046c1ce7d574d8ae7ed2e213dfb345f3faa4805b1abe93b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 17,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/grim.swf",
+   "size": 246065,
+   "sha256": "969f9496cdfe5458098f7560a0f95e3ab240548e51c848359808acccde6c9e89",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/juniper.swf",
+   "size": 235467,
+   "sha256": "682fcb386a930fd7b48d0c026acb5c15a8cfe52ab33acac797aa97805884241a",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/lazlo.swf",
+   "size": 258107,
+   "sha256": "c187225201186bcb9fcacbbe858488b59ad212e44d63954bae458d646e14ac9a",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1198,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/puffy.swf",
+   "size": 213106,
+   "sha256": "de6af034ae705665e224e95546c4bbc0451a0f428a45e33af79424503627a423",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1369,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/getItTogether/start.swf",
+   "size": 141393,
+   "sha256": "7864d8575895ad015c8749485c6cc505580093083cfb69c28d00288d44ccb91f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 76,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Intro",
+     "Loader"
+    ]
+   }
+  }
+ ]
+}

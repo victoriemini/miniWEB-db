@@ -1,0 +1,101 @@
+{
+ "id": "551ebccf-b467-4323-b85c-71beb3962da6",
+ "title": "Laugh Trapped",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/LaughTrapped/Squirrel%20Boy%20-%20Laugh%20Trapped.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/LaughTrapped/asia version/cn_5sec_as2.swf",
+   "size": 22499,
+   "sha256": "dd64cfc94dc0c21f7e2f5a8b61d001c4a79709797714b2ff785af1f25663078a",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 18.0,
+    "frames": 92,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/LaughTrapped/asia version/game.swf",
+   "size": 1830502,
+   "sha256": "98f20219dd8a6806e8d45004b4a4c832cf67f6356f517890ebf0f612cb0873e3",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/LaughTrapped/asia version/tracker.swf",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "swf_error": "IndexError('index out of range')"
+  },
+  {
+   "path": "localflash/iceboxCN/LaughTrapped/Squirrel Boy - Laugh Trapped.swf",
+   "size": 1827621,
+   "sha256": "87e510d2177650b506c24b7672389b36ae917ef636431bd907cb34fc4a14ac16",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/LaughTrapped/tracker.swf",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "swf_error": "IndexError('index out of range')"
+  }
+ ]
+}

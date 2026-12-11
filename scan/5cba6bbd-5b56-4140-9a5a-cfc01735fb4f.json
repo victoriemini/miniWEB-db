@@ -1,0 +1,80 @@
+{
+ "id": "5cba6bbd-5b56-4140-9a5a-cfc01735fb4f",
+ "title": "Titanic Heartbreak",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/teen-titans-go/titanic-heartbreak/titanic-heartbreak.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/titanic-heartbreak/titanic-heartbreak.swf",
+   "size": 11947176,
+   "sha256": "f741890375429bd2f21fbf4d028fe3012a5b2e40cd28d9cddb7d3d80dacb2cfd",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 569,
+    "packages": [
+     "lime.app",
+     "motion.easing",
+     "lime.graphics",
+     "gameplay",
+     "lime.audio",
+     "motion.actuators",
+     "scenes",
+     "gameplay.blocks",
+     "lime.graphics.opengl",
+     "utils.particles",
+     "motion",
+     "lime.system"
+    ],
+    "loaders": [
+     "NMEPreloader",
+     "Preloader",
+     "Splash",
+     "__ASSET__audio_fx_fanfare_intro_mp3",
+     "__ASSET__audio_fx_fanfare_intro_ogg",
+     "lime.app.Event_lime_net_URLLoader_Int_Int_Void",
+     "lime.app.Event_lime_net_URLLoader_Int_Void",
+     "lime.app.Event_lime_net_URLLoader_String_Void",
+     "lime.app.Event_lime_net_URLLoader_Void",
+     "lime.app.Preloader",
+     "lime.net.URLLoader",
+     "openfl.display.Preloader",
+     "utils.LevelLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

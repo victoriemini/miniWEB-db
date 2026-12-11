@@ -1,0 +1,33 @@
+{
+ "id": "a4392551-9e8c-4ef8-9c2b-ffca9b9d88c6",
+ "title": "The Flintstones: Matching Pairs",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Flintstones-MatchingPairs.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Flintstones-MatchingPairs.swf",
+   "size": 62734,
+   "sha256": "2f113576479645537f52e023ebe5754cc65c1b0caba1ed2b96b60d9650a8539f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

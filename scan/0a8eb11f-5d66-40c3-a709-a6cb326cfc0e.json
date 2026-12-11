@@ -1,0 +1,110 @@
+{
+ "id": "0a8eb11f-5d66-40c3-a709-a6cb326cfc0e",
+ "title": "Regular Show: Nightmare-athon",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regularshow/nightmare-athon/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/nightmare-athon/game.swf",
+   "size": 1659105,
+   "sha256": "74a68afb4b21fbf63c3a6421b7e9ee7fdd990330fdfb4306055ec029ac9b0213",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 26,
+    "as": 3,
+    "classes": 190,
+    "packages": [
+     "game_fla",
+     "com.game4",
+     "com.game",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.motion",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.game.loadingassets",
+     "com.game4.intro4",
+     "game_fla.CNLoadingProgress_2",
+     "game_fla.CNPreLoaderOut_6"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "img.clickjogos.com.br/dl/4/424d897aa44eaa8b6739e5f82a205e71/game.swf",
+   "size": 1338170,
+   "sha256": "1a15e831b1d28151ae8c6a11a2664cc9dc8ed4c524f8733f42b8c7269fecaf02",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 26,
+    "as": 3,
+    "classes": 191,
+    "packages": [
+     "game_fla",
+     "com.game4",
+     "com.game",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.turner.cnla",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.motion",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.game.loadingassets",
+     "com.game4.intro4",
+     "game_fla.CNLoadingProgress_2",
+     "game_fla.CNPreLoaderOut_6"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "img.clickjogos.com.br/dl/4/424d897aa44eaa8b6739e5f82a205e71/index.html",
+   "size": 337,
+   "sha256": "7bfa3c69078a09a7a741ff92d4d85e9d7d1cf3f5f25c20197d6d420fa63029e4"
+  }
+ ]
+}

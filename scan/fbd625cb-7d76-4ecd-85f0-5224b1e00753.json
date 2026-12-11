@@ -1,0 +1,127 @@
+{
+ "id": "fbd625cb-7d76-4ecd-85f0-5224b1e00753",
+ "title": "Robotic Birthday",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/promos/10birthday/game01.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonbr/promos/10birthday/game01.swf",
+   "size": 876223,
+   "sha256": "00fe935af77127fc93fb1d62baba89cdbfec070b1abb2e6fe3f85cbafdfe1d39",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 674,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonbr/promos/10birthday/objdefs.xml",
+   "size": 27330,
+   "sha256": "c8ccb76e923c3405b104abfb4118e6c1d534f596eb3623eb83e1dc039f9bddb4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonbr/promos/10birthday/world1.xml",
+   "size": 55156,
+   "sha256": "8eddbb4e5f7a10c8d1704f18bd210057e4072897a8b2562ece0bba12c9d17b01"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/promos/10birthday/game01.swf",
+   "size": 869731,
+   "sha256": "ecf920d9516313f4bb8630797ee7e9831aa77c5a0eb78ee8263dacf379cc1d06",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 673,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/promos/10birthday/objdefs.xml",
+   "size": 27330,
+   "sha256": "c8ccb76e923c3405b104abfb4118e6c1d534f596eb3623eb83e1dc039f9bddb4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/promos/10birthday/world1.xml",
+   "size": 55156,
+   "sha256": "8eddbb4e5f7a10c8d1704f18bd210057e4072897a8b2562ece0bba12c9d17b01"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/promos/10birthday/game01.swf",
+   "size": 873731,
+   "sha256": "7996d2138f8e1948cd02332b6d03f9704df44c52222856e9b615ddcbc0e3dddf",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 674,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/promos/10birthday/objdefs.xml",
+   "size": 27330,
+   "sha256": "c8ccb76e923c3405b104abfb4118e6c1d534f596eb3623eb83e1dc039f9bddb4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/promos/10birthday/world1.xml",
+   "size": 55156,
+   "sha256": "8eddbb4e5f7a10c8d1704f18bd210057e4072897a8b2562ece0bba12c9d17b01"
+  }
+ ]
+}

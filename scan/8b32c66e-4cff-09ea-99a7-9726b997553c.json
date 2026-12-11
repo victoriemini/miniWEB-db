@@ -1,0 +1,24 @@
+{
+ "id": "8b32c66e-4cff-09ea-99a7-9726b997553c",
+ "title": "Rave Slaves",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/samjack_raveslave/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/rave_slaves/game.dcr",
+   "size": 893714,
+   "sha256": "fd3b8796b15d1c309e1e53fd75e7808ece42f741a3c6a4887e947543cf6394f8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/samjack_raveslave/game.dcr",
+   "size": 772293,
+   "sha256": "fbbca79d8d247108faae6968be4b85098c9871e6c5e02481b590051d60827d23"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/raveslaves/RaveSlave_It.dcr",
+   "size": 1095814,
+   "sha256": "27c62beafa9bb3af238ab80433239139adbfbc62ad1ef11382ba3f97cf8e0040"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "3e110254-02a2-49a4-8df4-5f129c9fe36e",
+ "title": "Stoked: Wipeout's Wipe Outs",
+ "platform": "Flash",
+ "url": "http://www.teletoon.com/fun/games/stoked/wipeout/Stoked-WipeoutsWipeouts.swf?baseURL=/fun/games/stoked/wipeout/&gameID=157&createGamePlayURL=/fun/games/common/createGamePlay.php&updateGamePlayURL=/fun/games/common/updateGamePlay.php&showHighScoresURL=/fun/games/common/showHighScores.php&language=En&user=0&xVar=&userName=Guest",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.teletoon.com/fun/games/stoked/wipeout/Stoked-WipeoutsWipeouts.swf",
+   "size": 937509,
+   "sha256": "7921831cf285ff08161a58a0f60fbd2cdb25afb160408372bfe275497183e4a1",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 525.0,
+    "fps": 36.0,
+    "frames": 12,
+    "as": 3,
+    "classes": 76,
+    "packages": [
+     "stoked_wipeout_fla"
+    ],
+    "loaders": [
+     "stoked_wipeout_fla.loaderspinner_3"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

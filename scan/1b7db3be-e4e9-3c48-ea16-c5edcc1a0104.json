@@ -1,0 +1,212 @@
+{
+ "id": "1b7db3be-e4e9-3c48-ea16-c5edcc1a0104",
+ "title": "Tag-Team Titans",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/GameContainer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/datasets.js",
+   "size": 8359,
+   "sha256": "542e35f9b5780bcd536a318fd4c9c9efefee775ed72c632a5edd79a5d76adf0b"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/game.js",
+   "size": 163,
+   "sha256": "e13eb5d9f82ff06da5818be81ec9b7be4d25f9134148602fc45c6a6c75d8fb1a"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/game.swf",
+   "size": 10122787,
+   "sha256": "37c63684abafe9da1f29329ab937a05f66a179d04374812e56263e7fe2c8ebaf",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro",
+     "intro1",
+     "intro11",
+     "intro6"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/GameContainer.swf",
+   "size": 10649,
+   "sha256": "dfcaec4a46bea6f3208fdb83da19024ea127691962dbbc249375c2ac92d93d3b",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/instructions.swf",
+   "size": 65226,
+   "sha256": "41691365766c46fe11d4e93d698884ce51d4b0e52a6eece67d464d13698bc464",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/preloader.swf",
+   "size": 10308,
+   "sha256": "cb6f6e93297a7b55697d645b19d7caf7427da56ee5393fb161e12d7aa3004cf7",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/tiles/tiles1.swf",
+   "size": 830995,
+   "sha256": "46649acc06974de9eab81a155cbfb16a4441cd0cc908d92a19baedd68281cf82",
+   "swf": {
+    "version": 6,
+    "width": 70.0,
+    "height": 70.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/tiles/tiles2.swf",
+   "size": 98791,
+   "sha256": "95b530976bb3a0db2bbff639dcd472de41cd3d8424448166dadbd3ac9caed899",
+   "swf": {
+    "version": 6,
+    "width": 70.0,
+    "height": 70.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/tiles/tiles3.swf",
+   "size": 330241,
+   "sha256": "23473d12c1f838c726418c52c1e014ff5cbe043eb38711926653f7f477594550",
+   "swf": {
+    "version": 6,
+    "width": 70.0,
+    "height": 70.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/tiles/tiles4.swf",
+   "size": 140684,
+   "sha256": "0e8e00416d4bfc1aebb5f1bfd26e73ffc03e4266a0881ef89ed91680881429ad",
+   "swf": {
+    "version": 6,
+    "width": 70.0,
+    "height": 70.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/tiles/tiles7.swf",
+   "size": 228973,
+   "sha256": "20a743d40f82ea1cac6c7f64d049ee3640209b04179e90d173f86ba50cbf61bb",
+   "swf": {
+    "version": 6,
+    "width": 70.0,
+    "height": 70.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

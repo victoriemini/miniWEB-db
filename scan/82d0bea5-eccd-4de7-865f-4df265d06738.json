@@ -1,0 +1,97 @@
+{
+ "id": "82d0bea5-eccd-4de7-865f-4df265d06738",
+ "title": "Jake's Tough Break",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/jake%27s-tough-break/uk/jakestoughbreak/JakesToughBreak.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/jake's-tough-break/uk/jakestoughbreak/JakesToughBreak.swf",
+   "size": 3129916,
+   "sha256": "3cee73cb9668c075494cb8779b66264c5284dc6b78bd8013fb46ea73716fe309",
+   "swf": {
+    "version": 9,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 50.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 368,
+    "packages": [
+     "classes",
+     "Box2D.Collision",
+     "JakesToughBreak_fla",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "classes.app.menu",
+     "Box2D.Common.Math",
+     "classes.app.interfaces",
+     "Box2D.Collision.Shapes",
+     "classes.b2d",
+     "classes.seesaw"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/576/game/AR/ab/jakestoughbreak/JakesToughBreak.swf",
+   "size": 3184928,
+   "sha256": "ca6b97208c0ad0a8daac06aca7e1bcf4c1f8f91660e4cae184e0190f5b77b3a9",
+   "swf": {
+    "version": 9,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 50.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 368,
+    "packages": [
+     "classes",
+     "Box2D.Collision",
+     "JakesToughBreak_fla",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "classes.app.menu",
+     "Box2D.Common.Math",
+     "classes.app.interfaces",
+     "Box2D.Collision.Shapes",
+     "classes.b2d",
+     "classes.seesaw"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

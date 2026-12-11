@@ -1,0 +1,35 @@
+{
+ "id": "0118a1f7-81fa-454e-af29-a1b2517ee9c6",
+ "title": "Hero: 108 Presents \"Jumpy Ghost Face\" in... Chameleon Army Invasion",
+ "platform": "Flash",
+ "url": "http://hero108.tv/system/games/chameleon-army-invasion/sources/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "hero108.tv/system/games/chameleon-army-invasion/sources/game.swf",
+   "size": 562793,
+   "sha256": "b7d9274f08b3ee621fc2a46178d25d52c769928981388b0371dd97c9dd95aa92",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 138,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

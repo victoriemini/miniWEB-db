@@ -1,0 +1,71 @@
+{
+ "id": "c816b4ce-58c2-4551-a550-55405d629ad8",
+ "title": "Flambo's Inferno",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventure-time/flambos-inferno/FlambosInferno.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/flambos-inferno/FlambosInferno.swf",
+   "size": 4980703,
+   "sha256": "385bba737a385b20dc8a2bed1ce7991d0add92d62078c32d81663fdfbc8cbf03",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 660.0,
+    "height": 540.0,
+    "fps": 24.0,
+    "frames": 102,
+    "as": 3,
+    "classes": 516,
+    "packages": [
+     "_-P",
+     "_-Hw",
+     "_-MK",
+     "_-0S",
+     "_-3R",
+     "fl.controls",
+     "com.ussgames.editor",
+     "_-Ii",
+     "fl.managers",
+     "fl.events",
+     "_-f",
+     "_-Lh"
+    ],
+    "loaders": [
+     "_-P.LoadingProgress_4",
+     "_-P.PreLoaderOut_8",
+     "com.ussgames.editor.LevelSaveLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loader",
+     "podgeSplash"
+    ]
+   }
+  }
+ ]
+}

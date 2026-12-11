@@ -1,0 +1,110 @@
+{
+ "id": "b8b6e3a7-1d77-4765-ba65-773a20f2cdbe",
+ "title": "ThunderCats: Sword of Omens",
+ "platform": "Flash",
+ "url": "http://files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/embed.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/data.xml",
+   "size": 12283,
+   "sha256": "d77db817ee4959d833621f0b59c380028be8c3a83fde81249def1f376cc949a9"
+  },
+  {
+   "path": "files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/embed.html",
+   "size": 451,
+   "sha256": "dce992683acdf9e9a857bd664fd9b542df7e09cb2b1f29e4d1c14721c15f44b5",
+   "main": true
+  },
+  {
+   "path": "files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/preloader.swf",
+   "size": 1049101,
+   "sha256": "c8856d56ac98e76f5b51d486b65bb2032232cf30bb41ecc03c41734af287cbd0",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.dulldude.loaders",
+     "swordofomens"
+    ],
+    "loaders": [
+     "PreloadingAnimation",
+     "com.dulldude.loaders.BasePreloader",
+     "swordofomens.Preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/SwordOfOmens.swf",
+   "size": 18527552,
+   "sha256": "bae00cf09aafc53baada4721b1d6b571b2481321e6e140d50115196c87ac625e",
+   "swf": {
+    "version": 11,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1172,
+    "packages": [
+     "swordofomens",
+     "com.greensock.plugins",
+     "org.osflash.signals",
+     "com.dulldude",
+     "com.dulldude.physics",
+     "com.dulldude.flashview",
+     "com.dulldude.helpers",
+     "thundercats_introduction_fla",
+     "com.greensock.core",
+     "com.greensock",
+     "com.iainlobb.gamepad",
+     "MineLevels_fla"
+    ],
+    "loaders": [
+     "IntroAnimation",
+     "Water_splash",
+     "com.dulldude.loaders.XMLLoader",
+     "forest_intro_final",
+     "thundercats_introduction_fla.text2_6",
+     "thundercats_introduction_fla.text3_8",
+     "thundercats_introduction_fla.text4_10",
+     "thundercats_introduction_fla.text_1_4"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

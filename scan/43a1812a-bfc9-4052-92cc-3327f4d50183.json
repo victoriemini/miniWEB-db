@@ -1,0 +1,1688 @@
+{
+ "id": "43a1812a-bfc9-4052-92cc-3327f4d50183",
+ "title": "Adventure Time: Game Collection",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/backgrounds_AT.swf",
+   "size": 1158738,
+   "sha256": "725e32080eec209a716ac9b89ec69f9903dde15002e2cbdfed11f1772bf1e105",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 80,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools",
+     "net.yamago.system",
+     "com.cn.gmaker",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/blocks_AT.swf",
+   "size": 161115,
+   "sha256": "5d2662befc4fb202aaf708ec7fc9f73a4e5d956217c3953ed0cedcc11c37430e",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 323,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/bmo.swf",
+   "size": 205495,
+   "sha256": "06235a9dce7940e463b635a99f22e6a1a8557d6884e2943e9bba56d08be1087e",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 240,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/bmo_sound.swf",
+   "size": 414659,
+   "sha256": "d0ffd349e31d6c9adc811d9381e8943cfd5b4bf9c9fad29561b981db1ea0278b",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/enemies_AT.swf",
+   "size": 176808,
+   "sha256": "ca4f1e2c2250be6dc95c318710b2bd16755a0b329b7d8def410c9f0a2e3b47c1",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 213,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/finn.swf",
+   "size": 200679,
+   "sha256": "5975ce903222efebe3a6eae45b4f58542c1bba11e0bd943e2ae71ddebc84749f",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 232,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "finn_fla",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/finn_sound.swf",
+   "size": 301305,
+   "sha256": "d85073cb0e0fed19aca18b35544bd3baf0958bf0aa7cdf4e57f1690ee0ea278a",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/flameprincess.swf",
+   "size": 221375,
+   "sha256": "6a7c48543adc64cf75260a9cce573e4ba346f8a47824f712fb8f939e3d931df8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 229,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "flameprincess_fla",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/flameprincess_sound.swf",
+   "size": 375068,
+   "sha256": "dc2a2cafd0c52ee00cc0d635b192489e7672e8c86bbd9c7ce92262f3818eb782",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/gunter.swf",
+   "size": 222018,
+   "sha256": "ba9cac29ee72d36e11d317fbe442280efb5e1213fb9d6eb7175b6f3184b02168",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 245,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/gunter_sound.swf",
+   "size": 491452,
+   "sha256": "adbbdd9797cc547ba422c8881f44501668e3aa0308c3c6b0cce4528fce8accef",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/help_AT.swf",
+   "size": 232632,
+   "sha256": "d58c8d3dcc9c9cf2aad1d583d313a69439867082af8977cce88f4d67663fad36",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 221,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "help.sub1",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "help_AT_fla",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/iceking.swf",
+   "size": 203644,
+   "sha256": "f6f6732d859f75d8b44300fc617a27ee8017733bf40b98c6671073bbe301b593",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 237,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "iceking_fla",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/iceking_sound.swf",
+   "size": 353523,
+   "sha256": "7491c3ea91cdf2dbe57cc97423cb2e77961e1af6d98e40de9e430883e05c2470",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/jake.swf",
+   "size": 227698,
+   "sha256": "edac32a65a2f445ceea724420271b48c83f61f23f830147380348e34c609f2f7",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 244,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/jake_sound.swf",
+   "size": 498098,
+   "sha256": "49980de32e129a8c43fce5d04253109a8884fd41596693c6f50726f0a5cbac83",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/lsp.swf",
+   "size": 193626,
+   "sha256": "af529cbf31e21b7a3be04e0294f48d21a700d3a186a6eb628c00578513660d3d",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 241,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/lsp_sound.swf",
+   "size": 441626,
+   "sha256": "eeda6c4d2783b6f393bdd12a0280a90ccf07c6f461701bcdbcd46218a2433844",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/marceline.swf",
+   "size": 200521,
+   "sha256": "aef09ee26527596162841656ff5825b0d1201befa8d518935b118bcf129bbd58",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 232,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "marceline_fla",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/marceline_sound.swf",
+   "size": 334773,
+   "sha256": "a04486ba58a97573d906a3479aa759e851a5fe3b1beef899a908affe511a3ba3",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/princessbubblegum.swf",
+   "size": 215685,
+   "sha256": "666af8b645e64098f0d2df4b91611fa601990f5d044d2f8add4acc5b458647f3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 245,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "princessbubblegum_fla",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/characters/princessbubblegum_sound.swf",
+   "size": 285432,
+   "sha256": "1b6e4192e7c04ec06e117ccd6bec9a4d6e799f6d54fe5249984c8a1118e2f139",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/CNuk_AdventureTime_Collection.swf",
+   "size": 925699,
+   "sha256": "9ec281a19b21c04c8aa29e8fdca43f2798aa5a73831f57a80498e9783457238c",
+   "swf": {
+    "version": 17,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 571,
+    "packages": [
+     "com.cn.gmaker",
+     "com.google.analytics",
+     "net.yamago.ultimatecollection",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "net.yamago.gui",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "com.bit101.components",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property"
+    ],
+    "loaders": [
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesCloseS",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingCart",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.shell.LoadingMgr",
+     "net.yamago.shell.events.LoadingCartEvent",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.PreloadUltimateCollection"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/config.xml",
+   "size": 643,
+   "sha256": "0d977baf590de4443ef301ac0637742b52af7cbfc30e1cc094859c94f2d0cd7f"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/config_characters.xml",
+   "size": 2040,
+   "sha256": "22ae78e23ff7a61605c28092bd0b546a3cdf3b357f1685ab4da9066d6943304e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/config_player_AT.xml",
+   "size": 1185,
+   "sha256": "aeddd459e3a70e9c8c249e06ce673a8d01ec0d17bb8d4be479cfbf234f77b91e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/debugHelp.swf",
+   "size": 163804,
+   "sha256": "9875dbe550173d558bcbc44c9ff40b1b953f6dc2d3af4dd256393f8b7d143986",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "debugHelp_fla",
+     "help.sub1",
+     "net.yamago.event",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.ultimatecollection",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "help.bt"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/index.html",
+   "size": 359,
+   "sha256": "257c1ccc5daab704d12a8b9c5a95e9cf2f232dc9d43ac52d723e3a8aff0cce1b",
+   "main": true
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/lang/en/Fontoon.swf",
+   "size": 24509,
+   "sha256": "0e44ad81a9a425fbc2eb3ee381a32a90effb31906bc47523760a7dc150f16507",
+   "swf": {
+    "version": 20,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "FontoonITC_Regular_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/lang/en/main_en.xml",
+   "size": 11266,
+   "sha256": "7b9cd8377785ff4f53a6b1afacb71f89e0ccf0775e74676dcd4e62efd5f578ad"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/lang/en/Strangelove Text.swf",
+   "size": 23065,
+   "sha256": "1461889af53494df0837984ff44d776c13779fd456ef8e10f92f13bef18fc7b5",
+   "swf": {
+    "version": 20,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "Strangelove_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/lang/en/YWFT Trithart.swf",
+   "size": 49169,
+   "sha256": "fcda2c031d7fbdfa34cf758316e6db3c6a1bf0872a65c45665d9614b4a6dbe1e",
+   "swf": {
+    "version": 20,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "YWFTTrithart_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/launcher_AT.swf",
+   "size": 933586,
+   "sha256": "ab58835f00da25bfb4e125d1f38ba0ed2aa7585c2855232dd85ba3e23822eff9",
+   "swf": {
+    "version": 14,
+    "width": 910.0,
+    "height": 620.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 568,
+    "packages": [
+     "com.cn.gmaker",
+     "com.google.analytics",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "com.bit101.components",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.gui",
+     "net.yamago.event"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/lava_AT.swf",
+   "size": 160002,
+   "sha256": "da8e4ea598b8fce5ddc5946361bbd7aeab0453bf0314d692f4edf1e89236bc54",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 293,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/player_main_AT.swf",
+   "size": 231724,
+   "sha256": "1f96c387850a86d1475acb4b7ebba72282bb7c6f87f53f4696540d773e90878d",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 277,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "player_main_AT_fla",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/player_preload_AT.swf",
+   "size": 164877,
+   "sha256": "d8bab4871c1f28b5b4e217ea4039609a67bd7f90b42a25a49fb1d087e9e22893",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 53,
+    "as": 3,
+    "classes": 204,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.event",
+     "net.yamago.gui",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "_Loading",
+     "bmc_preload_bg",
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "player_preload_AT_fla.fpsbg_7"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/player_sound_AT.swf",
+   "size": 230012,
+   "sha256": "e1cb8592e6609f0aa669cbef9e8b6f5ef6773d9441b914b6ff45c84b2738a6ac",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/preload.swf",
+   "size": 147072,
+   "sha256": "4ee8066e685cdf0f37157a22152ccec68f1ed794f69b82d921ba9451f9a775d4",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.gui",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.text",
+     "net.yamago.loader",
+     "net.yamago.lang",
+     "net.yamago.system",
+     "preload_fla"
+    ],
+    "loaders": [
+     "SWFPreload",
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesCloseS",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.PreloadUltimateCollection",
+     "preload_fla.LoadingProgress_4",
+     "preload_fla.fpsbg_19"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/BMO_easy.xml",
+   "size": 21398,
+   "sha256": "8021f705ef234c15b334fde8f9e2af10a19fd649e5209aa1a87b543208dfb018"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/BMO_hard.xml",
+   "size": 27775,
+   "sha256": "c1c027d56f9eba7fb6c9fff09c1395d042c0b96bebff1dd94a1ec2a7219a7a3b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Finn_easy.xml",
+   "size": 29569,
+   "sha256": "bb3e9ef710428b9317b84fede5fd3c9b010198e795039e8bdc588ad01f12206b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Finn_hard.xml",
+   "size": 31676,
+   "sha256": "0970ff0ae830b34bcf9b45b8627102e643b2b84db4c2fc9d431751b5a5460132"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/FlamePrincess_easy.xml",
+   "size": 24810,
+   "sha256": "285f211531ce1a89e55510721f2cc9e9537223c07eed8c76a518bd17a4a6f3b6"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/FlamePrincess_hard.xml",
+   "size": 29087,
+   "sha256": "d4cec31d726bb9322ec44790028d2f163f24b79f9cd3b54033a883afb916884b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Gunter_easy.xml",
+   "size": 31941,
+   "sha256": "b69506dd1ed5e0d0389424054329ede819a3141f45b20efa4cb8ea5a7c4fbc21"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Gunter_hard.xml",
+   "size": 31647,
+   "sha256": "fd275471006051b3d8f8c2043f8a4568efe45722d974d733d1c0f1648169b7a0"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/IceKing_easy.xml",
+   "size": 29243,
+   "sha256": "1f7793c418d9f88d6cfd09f0ca00f92279b63d53e7d596352f4bbcae3c7dfd2f"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/IceKing_hard.xml",
+   "size": 25326,
+   "sha256": "d5b97e3dc87c6c5af70bc9bfd86d5ccfb2df58ec8ad62304c12e79779d1521d2"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Jake_easy.xml",
+   "size": 27561,
+   "sha256": "14a93050cbdc7ad7886be9252cf65badd67e6b0e77cd294f1ddc509a5cb0efb8"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Jake_hard.xml",
+   "size": 32504,
+   "sha256": "144ad0a5c92d1073aea300c7481b5715736ee2b4d56f67ffa41f24f981888c51"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/LSP_easy.xml",
+   "size": 34419,
+   "sha256": "5c68dbf96f134032632ca9f1fec9439b32f3372faab310cd9dee048031d3ff83"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/LSP_hard.xml",
+   "size": 34164,
+   "sha256": "3a91a629fd313e37d80524a00dda0fcbbe7a86638f17964911e63978a0d828b9"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Marceline_easy.xml",
+   "size": 23914,
+   "sha256": "42b9d560370e55ac01af9da9278b327c99dbe91e280e5ab151bb0c064c5cdfe4"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/Marceline_hard.xml",
+   "size": 30139,
+   "sha256": "9de88f04060196433a913440dbd953cba1891a9214c5e764a217b5d614e106f3"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/PrincessBubblegum_easy.xml",
+   "size": 22199,
+   "sha256": "e7a6111dc8d06fecc35c7a1927a00cecd03ca48c89fd55b886eeca091c1977cb"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/save/PrincessBubblegum_hard.xml",
+   "size": 24503,
+   "sha256": "b1f27f1ea1475324e1fae8e354f738d3c58e7db5275ecc92077abd4d9b354935"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/shell.swf",
+   "size": 4052819,
+   "sha256": "7fe45a885521a042e7b31e34a2580a65b1a8775d444be62dea933684e5a8b0e2",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 468.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 424,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "net.yamago.gui",
+     "shell_fla",
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "net.yamago.lang",
+     "net.yamago.shell",
+     "net.yamago.text",
+     "net.yamago.tools",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "_anim_loading",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/shell_sound.swf",
+   "size": 157782,
+   "sha256": "c9152b922735e25dccbb8bc6e0aaefe4a6c3adc2f96bdf14f94da6d4e683582d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/sound_AT.xml",
+   "size": 10940,
+   "sha256": "6139793015a17e3ac5ef8c09fe3453502121ae8f9376be3248716ef7bb6db682"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/sprites_AT.swf",
+   "size": 293339,
+   "sha256": "fbaf13cb83c9897638feb57673503cbe75d2cf821b6582677ba80e1aed852183",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 347,
+    "packages": [
+     "com.cn.gmaker",
+     "sprites_AT_fla",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/testXml/gallery.xml",
+   "size": 1943,
+   "sha256": "1b877a89d19a165bef72932f5606a84245ddf123e1154e72a26a56fcd3915ecc"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/adventure-time-game-collection/water_AT.swf",
+   "size": 159721,
+   "sha256": "669362fd9be2ab94d6de313032f50c00111b459195befbf93a2289011a8cbc91",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 235,
+    "packages": [
+     "com.cn.gmaker",
+     "com.bit101.components",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.math",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

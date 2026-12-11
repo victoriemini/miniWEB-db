@@ -1,0 +1,44 @@
+{
+ "id": "47e14df2-7a42-45f1-be0a-891fee04bbf8",
+ "title": "The Powerpuff Girls: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/PowerPuffGirls-E-Card.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/PowerPuffGirls-E-Card.swf",
+   "size": 866283,
+   "sha256": "ed9e58b574e510beba966b76bf7745ce9263abba86e8044e1f45d1186b0c6728",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

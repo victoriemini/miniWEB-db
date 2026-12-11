@@ -1,0 +1,32 @@
+{
+ "id": "1b890b8a-21b1-4025-a4ed-3c251dabbcb0",
+ "title": "Johnny Test: Dukey Bath",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/8857/original/johnny_test_dukey_bath.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/8857/original/johnny_test_dukey_bath.swf",
+   "size": 179893,
+   "sha256": "4448ccc3465a1a6736891bde0233fb91ad3b37a4deae175ddc8cc92862698028",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  }
+ ]
+}

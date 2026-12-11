@@ -1,0 +1,32 @@
+{
+ "id": "4b169e1b-a43a-4998-b4b5-b2be2f21fb9b",
+ "title": "Cartoon Network Holiday Countdown",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/walmart.roll.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/walmart.roll.swf",
+   "size": 78358,
+   "sha256": "64216aa270118e680f1f20a9e5e4c3fc82a32791e4092f4bc386ae0f4dcc8e14",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 162.0,
+    "height": 225.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

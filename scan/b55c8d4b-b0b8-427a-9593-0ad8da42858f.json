@@ -1,0 +1,33 @@
+{
+ "id": "b55c8d4b-b0b8-427a-9593-0ad8da42858f",
+ "title": "Legion of Super Heroes: Hypergrid",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/LegionOfSuperHeroes-HyperGrid.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/LegionOfSuperHeroes-HyperGrid.swf",
+   "size": 206139,
+   "sha256": "a40a2b46fe1db5ceb581bb76a6d343838338354db71cd82cad4e2066398077ca",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 103,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

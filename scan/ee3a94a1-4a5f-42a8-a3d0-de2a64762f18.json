@@ -1,0 +1,42 @@
+{
+ "id": "ee3a94a1-4a5f-42a8-a3d0-de2a64762f18",
+ "title": "Cartoon Network Asia E-Card Maker",
+ "platform": "Flash",
+ "url": "http://static5.cartoonnetworkasia.com/ecard/shows/2011/ecard.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static5.cartoonnetworkasia.com/ecard/shows/2011/ecard.swf",
+   "size": 3601977,
+   "sha256": "2b24ceaa022a390c9e6518717153dfb0f7f7f7261b759540b1313bda246b3ee2",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 977.0,
+    "height": 682.0,
+    "fps": 30.0,
+    "frames": 142,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

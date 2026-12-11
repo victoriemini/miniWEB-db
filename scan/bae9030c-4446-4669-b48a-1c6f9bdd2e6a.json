@@ -1,0 +1,30 @@
+{
+ "id": "bae9030c-4446-4669-b48a-1c6f9bdd2e6a",
+ "title": "Cartoon Network Coloring: Arbok",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/pokemon/swf/1.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/1.swf",
+   "size": 80403,
+   "sha256": "61b2dc20b24d6d547e180c79334becca995caa436dd18f7ea526c91ff1a46a63",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

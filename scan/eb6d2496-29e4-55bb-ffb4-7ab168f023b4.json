@@ -1,0 +1,89 @@
+{
+ "id": "eb6d2496-29e4-55bb-ffb4-7ab168f023b4",
+ "title": "Tom and Jerry in What's the Catch?",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/tj/whatsthecatch/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/tj/whatsthecatch/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/tj/whatsthecatch/cn_files/config.xml",
+   "size": 833,
+   "sha256": "f639511fee50592087c8a908481bf81bcd0d496c969e611277c22c7d46ec1a55"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/tj/whatsthecatch/game.swf",
+   "size": 472820,
+   "sha256": "da4ee44468190091408eab2b3384cca04c95d092fbad2964400c0ba055829311",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 184,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.oyunkuzusu.com/oyunlar/tom_ve_jerry_kac_kacabilirsen_secure.swf",
+   "size": 569854,
+   "sha256": "e118048c3f1c29d647b9cb471e04591ef6c3abc89c7d67c60173c1f493acdfce",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 184,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "UP",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

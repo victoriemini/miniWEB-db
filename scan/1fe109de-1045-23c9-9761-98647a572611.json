@@ -1,0 +1,30 @@
+{
+ "id": "1fe109de-1045-23c9-9761-98647a572611",
+ "title": "Tom and Jerry in Midnight Snack",
+ "platform": "Flash",
+ "url": "http://playtomjerry.com/games/midnight-snack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "playtomjerry.com/games/midnight-snack.swf",
+   "size": 640864,
+   "sha256": "63171c5f20685342b19355a46310550dc8fc9c350b07185e457428ff3f7c528e",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 95,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

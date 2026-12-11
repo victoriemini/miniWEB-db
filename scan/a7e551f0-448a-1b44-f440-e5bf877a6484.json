@@ -1,0 +1,50 @@
+{
+ "id": "a7e551f0-448a-1b44-f440-e5bf877a6484",
+ "title": "Dexter's Laboratory: Runaway Robot",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/runawayrobot/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/dexter_runaway_robot/game.swf",
+   "size": 528456,
+   "sha256": "2ccf2a8a16390b809309c306050c0a27dcaf1536fc62189eb592fe9917fe30ed",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 76,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/runawayrobot/game.swf",
+   "size": 519168,
+   "sha256": "af62baa9457b229a5e0f6bc5927f63a6c00de5523ee5168291dd8be358373058",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 76,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "652d447a-9e99-4b4b-b503-deeeadd8cf22",
+ "title": "Scooby-Doo!: Monster Match",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/scoobyl.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/scoobyg.swf",
+   "size": 105274,
+   "sha256": "efb3bc872c2ac5604d60a9f0c45dc7028946739cbdf7de1ba3cf28355611a9a9",
+   "swf": {
+    "version": 5,
+    "width": 160.0,
+    "height": 160.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/scoobyl.swf",
+   "size": 11891,
+   "sha256": "ee395402120438783d25aa78a241b4c9b9dfd43042b3c9cba370d8b55329702d",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

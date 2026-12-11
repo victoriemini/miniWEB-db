@@ -1,0 +1,39 @@
+{
+ "id": "e0ffa409-e2cb-4c48-9f69-4be6a8d312c9",
+ "title": "The Powerpuff Girls: Beebos",
+ "platform": "Shockwave",
+ "url": "http://i.cartoonnetwork.com/toon/games/powerplay/beebos/wrapper_budapi2.dcr --do \"member('movie').text = 'Beebos_Game.dcr'\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/Beebos_Game.dcr",
+   "size": 31258,
+   "sha256": "70a75d6b74f69011923657635a60db6053f448a3a462a41bbd31e8fbff93e702"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/components/lib-art-skunk.cct",
+   "size": 905368,
+   "sha256": "b2522060887287e9c5ebca4a0e0eab45deb2046b29f19070f6e7b9f79fd578d7"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/components/lib-code.cct",
+   "size": 37995,
+   "sha256": "c972350772f1707608c1ddd41c2dfc00c76673edb7324e87cb05a4c613fefaec"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/components/lib-online.cct",
+   "size": 13012,
+   "sha256": "3b8c6441ddfd512785ece16714c5371bc4ce54a0170e7bf4913ba0f78dcf21bb"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/components/lib-snd.cct",
+   "size": 1067623,
+   "sha256": "950f22f70e4b18d496a55c0702c41bc744dd645ab3e8f67fd67eb3e9d6527ce7"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/beebos/wrapper_budapi2.dcr",
+   "size": 8098,
+   "sha256": "ce5c5bb30b3c1228c789b2c49baa8d85bdd5867f1242b5c44ee1c7791aa30d91"
+  }
+ ]
+}

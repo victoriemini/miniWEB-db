@@ -1,0 +1,25 @@
+{
+ "id": "a75538a9-68cd-3502-c42a-119830619470",
+ "title": "Courage the Cowardly Dog: Codebreaker",
+ "platform": "Shockwave",
+ "url": "http://img-hws.y8.com/cloud/y8-dcr-game/contents/item_versions/dcr_games/192/original/code_cracker.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/dog.dcr",
+   "size": 195825,
+   "sha256": "9d7b59bc06a0d744a9a3aa4275605d797a2a5421225f43a299926fa1cec4dc4a"
+  },
+  {
+   "path": "img-hws.y8.com/cloud/y8-dcr-game/contents/item_versions/dcr_games/192/original/code_cracker.dcr",
+   "size": 192235,
+   "sha256": "3fd9ac487c67b5a8fb1b42ca00140e3190130eed4fcfc206a630d5e0eaab06e4",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/code_breaker/game.dcr",
+   "size": 274716,
+   "sha256": "623c487cb83884eb0616a94cd633173fa6430174cce56aa7ee2ade7b3e3d379a"
+  }
+ ]
+}

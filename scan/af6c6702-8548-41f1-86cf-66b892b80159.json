@@ -1,0 +1,1018 @@
+{
+ "id": "af6c6702-8548-41f1-86cf-66b892b80159",
+ "title": "Ben 10 Hack Promoción",
+ "platform": "Flash",
+ "url": "http://i.cdn.turner.com/toonla/images/games/ben10hack/es/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js",
+   "size": 85925,
+   "sha256": "8f0a19ee8c606b35a10904951e0a27da1896eafe33c6e88cb7bcbe455f05a24a"
+  },
+  {
+   "path": "ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js",
+   "size": 200719,
+   "sha256": "50ea31c0452a869e41485170ab3ca8d90a7824b99860f4c707c97ed728598a3f"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/game1.swf",
+   "size": 120060,
+   "sha256": "9a7dc0b9f4d69d9fe32f74661436560549dc6beeca5596372414e82591afebd6",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/game2.swf",
+   "size": 152727,
+   "sha256": "e82c8d563f99c8668142ed079bdf7b4b147df13f8dfece74e9ef66f57ab9af03",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "fl.motion",
+     "assets",
+     "game2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/game3.swf",
+   "size": 135712,
+   "sha256": "3dfea618f8ebe5b45401b8c85ff7a14291d1ea3d34e714def523b8e94218f012",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/game4.swf",
+   "size": 148597,
+   "sha256": "4810c2fa2b0b7f0f222de6c4344987dcfed497f86f9e1e1f5a7e48777e0b833e",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/intro.swf",
+   "size": 357109,
+   "sha256": "83f34da3f7bfddfc7b304ab10f20e028561e3324f561e69d997419595c7aef74",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 279,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "intro_fla",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "assets.Intro",
+     "intro_fla.EpisodeUnlock_4",
+     "intro_fla.MainTimeline",
+     "intro_fla.WenusRising_2",
+     "intro_fla.button_15",
+     "intro_fla.button_icon_17",
+     "intro_fla.cartel_derecho_1_49",
+     "intro_fla.cartel_derecho_2_46",
+     "intro_fla.cartel_gfx_1_50",
+     "intro_fla.cartel_gfx_2_47",
+     "intro_fla.cube_51",
+     "intro_fla.episodeUnlock_waves_26",
+     "intro_fla.episode_7",
+     "intro_fla.loading_circle_spin_33",
+     "intro_fla.manga_anima_22",
+     "intro_fla.pixel_48",
+     "intro_fla.screenshot_8",
+     "intro_fla.tunelforintro_45"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/levels.swf",
+   "size": 241451,
+   "sha256": "8691fd2d4a9cf891430a204b2eb2ce673b030216000feea642f4e2e76635fdd4",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "assets",
+     "fl.motion",
+     "levels_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/main.swf",
+   "size": 99833,
+   "sha256": "20acb5691b59bc418665e954c2bad95c5ae178c15b6f6a5f344b2931e7bc74a8",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 104,
+    "packages": [
+     "bonus.states",
+     "minigames.hack3",
+     "caurina.transitions",
+     "bonus.errors",
+     "screens",
+     "minigames",
+     "minigames.hack2",
+     "cb.display",
+     "bonus",
+     "cb.utils",
+     "cb.media",
+     "cb.data"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "screens.Intro",
+     "screens.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/preloader.swf",
+   "size": 25737,
+   "sha256": "705a694357d1c9eb523821668f9290d5f0fa2ff236de281934328a5d12b8f19a",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "assets",
+     "preloader_fla"
+    ],
+    "loaders": [
+     "assets.Preloader",
+     "preloader_fla.loading_circle_spin_8"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/en/screens.swf",
+   "size": 931269,
+   "sha256": "f3df9e216274043480979faa55ef4139b7fcfba3f2cacc11e86a6a28e4d497e2",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 294,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "screens_fla",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/game1.swf",
+   "size": 120060,
+   "sha256": "9a7dc0b9f4d69d9fe32f74661436560549dc6beeca5596372414e82591afebd6",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/game2.swf",
+   "size": 152727,
+   "sha256": "e82c8d563f99c8668142ed079bdf7b4b147df13f8dfece74e9ef66f57ab9af03",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "fl.motion",
+     "assets",
+     "game2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/game3.swf",
+   "size": 135712,
+   "sha256": "3dfea618f8ebe5b45401b8c85ff7a14291d1ea3d34e714def523b8e94218f012",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/game4.swf",
+   "size": 148597,
+   "sha256": "4810c2fa2b0b7f0f222de6c4344987dcfed497f86f9e1e1f5a7e48777e0b833e",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/intro.swf",
+   "size": 357109,
+   "sha256": "83f34da3f7bfddfc7b304ab10f20e028561e3324f561e69d997419595c7aef74",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 279,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "intro_fla",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "assets.Intro",
+     "intro_fla.EpisodeUnlock_4",
+     "intro_fla.MainTimeline",
+     "intro_fla.WenusRising_2",
+     "intro_fla.button_15",
+     "intro_fla.button_icon_17",
+     "intro_fla.cartel_derecho_1_49",
+     "intro_fla.cartel_derecho_2_46",
+     "intro_fla.cartel_gfx_1_50",
+     "intro_fla.cartel_gfx_2_47",
+     "intro_fla.cube_51",
+     "intro_fla.episodeUnlock_waves_26",
+     "intro_fla.episode_7",
+     "intro_fla.loading_circle_spin_33",
+     "intro_fla.manga_anima_22",
+     "intro_fla.pixel_48",
+     "intro_fla.screenshot_8",
+     "intro_fla.tunelforintro_45"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/levels.swf",
+   "size": 241451,
+   "sha256": "8691fd2d4a9cf891430a204b2eb2ce673b030216000feea642f4e2e76635fdd4",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "assets",
+     "fl.motion",
+     "levels_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/main.swf",
+   "size": 91805,
+   "sha256": "1c098aeebb0f5ffb41859c3e050883849c924beaa9a794aabf3ad4206a98dba7",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 104,
+    "packages": [
+     "bonus.states",
+     "minigames.hack3",
+     "caurina.transitions",
+     "bonus.errors",
+     "screens",
+     "minigames",
+     "minigames.hack2",
+     "cb.display",
+     "bonus",
+     "cb.utils",
+     "cb.media",
+     "cb.data"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "screens.Intro",
+     "screens.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/preloader.swf",
+   "size": 25737,
+   "sha256": "705a694357d1c9eb523821668f9290d5f0fa2ff236de281934328a5d12b8f19a",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "assets",
+     "preloader_fla"
+    ],
+    "loaders": [
+     "assets.Preloader",
+     "preloader_fla.loading_circle_spin_8"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/screens.swf",
+   "size": 931269,
+   "sha256": "f3df9e216274043480979faa55ef4139b7fcfba3f2cacc11e86a6a28e4d497e2",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 294,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "screens_fla",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/es/swfobject.js",
+   "size": 25560,
+   "sha256": "73e3fbd3b6c791205f9b2b90a80b881f418fb06ed8b18924638eb907e904d2b9"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/game1.swf",
+   "size": 120060,
+   "sha256": "9a7dc0b9f4d69d9fe32f74661436560549dc6beeca5596372414e82591afebd6",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/game2.swf",
+   "size": 152727,
+   "sha256": "e82c8d563f99c8668142ed079bdf7b4b147df13f8dfece74e9ef66f57ab9af03",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "fl.motion",
+     "assets",
+     "game2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/game3.swf",
+   "size": 135712,
+   "sha256": "3dfea618f8ebe5b45401b8c85ff7a14291d1ea3d34e714def523b8e94218f012",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/game4.swf",
+   "size": 148597,
+   "sha256": "4810c2fa2b0b7f0f222de6c4344987dcfed497f86f9e1e1f5a7e48777e0b833e",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "game4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/intro.swf",
+   "size": 357109,
+   "sha256": "83f34da3f7bfddfc7b304ab10f20e028561e3324f561e69d997419595c7aef74",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 279,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "intro_fla",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "assets.Intro",
+     "intro_fla.EpisodeUnlock_4",
+     "intro_fla.MainTimeline",
+     "intro_fla.WenusRising_2",
+     "intro_fla.button_15",
+     "intro_fla.button_icon_17",
+     "intro_fla.cartel_derecho_1_49",
+     "intro_fla.cartel_derecho_2_46",
+     "intro_fla.cartel_gfx_1_50",
+     "intro_fla.cartel_gfx_2_47",
+     "intro_fla.cube_51",
+     "intro_fla.episodeUnlock_waves_26",
+     "intro_fla.episode_7",
+     "intro_fla.loading_circle_spin_33",
+     "intro_fla.manga_anima_22",
+     "intro_fla.pixel_48",
+     "intro_fla.screenshot_8",
+     "intro_fla.tunelforintro_45"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/levels.swf",
+   "size": 241451,
+   "sha256": "8691fd2d4a9cf891430a204b2eb2ce673b030216000feea642f4e2e76635fdd4",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "assets",
+     "fl.motion",
+     "levels_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/main.swf",
+   "size": 99833,
+   "sha256": "20acb5691b59bc418665e954c2bad95c5ae178c15b6f6a5f344b2931e7bc74a8",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 104,
+    "packages": [
+     "bonus.states",
+     "minigames.hack3",
+     "caurina.transitions",
+     "bonus.errors",
+     "screens",
+     "minigames",
+     "minigames.hack2",
+     "cb.display",
+     "bonus",
+     "cb.utils",
+     "cb.media",
+     "cb.data"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "screens.Intro",
+     "screens.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/preloader.swf",
+   "size": 25737,
+   "sha256": "705a694357d1c9eb523821668f9290d5f0fa2ff236de281934328a5d12b8f19a",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "assets",
+     "preloader_fla"
+    ],
+    "loaders": [
+     "assets.Preloader",
+     "preloader_fla.loading_circle_spin_8"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/ben10hack/pt/screens.swf",
+   "size": 931269,
+   "sha256": "f3df9e216274043480979faa55ef4139b7fcfba3f2cacc11e86a6a28e4d497e2",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 294,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "screens_fla",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "flashx.textLayout.events",
+     "fl.text",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/iframes/utils.js",
+   "size": 6287,
+   "sha256": "e1cb7c5d2838a26e2444b2c060c626a3dd1542f8a428d507cab5f057c87be300"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/s_code.js",
+   "size": 28919,
+   "sha256": "756950beba384f605bc17df851486872f9e1735dda11b4c7bce54429265d64cf"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/tracker.js",
+   "size": 6088,
+   "sha256": "736e56e419719490d295fc7ccd30e630f4bcc332cb1935fc5f48c497ac9683d4"
+  }
+ ]
+}

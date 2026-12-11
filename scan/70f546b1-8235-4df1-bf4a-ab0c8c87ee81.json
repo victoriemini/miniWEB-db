@@ -1,0 +1,63 @@
+{
+ "id": "70f546b1-8235-4df1-bf4a-ab0c8c87ee81",
+ "title": "LEGO Ninjago: The Four Paths",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ninjago/the-four-paths/FourPaths.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/the-four-paths/config.xml",
+   "size": 832,
+   "sha256": "a10c3ef1bb7b4e8f659f3b376b64459da45ff0fe9dc92240f82898ee6e000e9b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/the-four-paths/FourPaths.swf",
+   "size": 4581847,
+   "sha256": "a9911835942cd9ea22bde6cb549ceba59c00a87104397404235e566b07209cf1",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 413.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 264,
+    "packages": [
+     "com.blockdot.lego",
+     "com.blockdot.games",
+     "com.greensock.plugins",
+     "fl.motion",
+     "com.blockdot.utils",
+     "FourPaths_fla",
+     "com.blockdot.comm",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.blockdot.audio",
+     "com.oaxoa.fx"
+    ],
+    "loaders": [
+     "McLoaderLogo",
+     "McLoaderProgress",
+     "com.blockdot.lego.ninjago.fourPaths.FpLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/the-four-paths/localization/en-US.xml",
+   "size": 4833,
+   "sha256": "c42d095a429253c071406ff714cc0609ce4e7fb2925ac3599067fc20f399a703"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "1a26f87d-c872-4070-a35d-9604b401a714",
+ "title": "Zit Defence",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/6Teen-ZitDefence.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/6Teen-ZitDefence.swf",
+   "size": 279178,
+   "sha256": "b408b5257ef37fed2ed3d76c618e47a732992bc2c4e85ead0c0413ff213e82ee",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "ZitDefence_fla",
+     "screens",
+     "engines.zitdefence",
+     "minigames"
+    ],
+    "loaders": [
+     "screens.LoadingScreen"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

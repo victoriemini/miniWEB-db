@@ -1,0 +1,166 @@
+{
+ "id": "12f943ec-c133-4fbe-9832-07cb102ba8e0",
+ "title": "Ben 10 Omniverse: Battle for Power",
+ "platform": "Flash",
+ "url": "http://localflash/ben10battleforpower/ben10battleforpower.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/empty.cct",
+   "size": 435,
+   "sha256": "7f50bac57b53e6afe323fedf1942d4c56a0fe78a068f3c6cf7564e164928127d"
+  },
+  {
+   "path": "localflash/ben10battleforpower/ben10battleforpower.swf",
+   "size": 9327790,
+   "sha256": "0ad83888da60120dc35c0f8b9ed7d9f5084925305042854b5f3dd2f3f339a7a6",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 366,
+    "packages": [
+     "com.indigoentertainment.B10EAProto",
+     "ScreensEditedNew_fla",
+     "com.indigoentertainment.epf",
+     "be.boulevart.as3",
+     "cnapi",
+     "com.indigoentertainment.utils",
+     "com.omniture",
+     "com.indigoentertainment",
+     "com.gskinner.motion",
+     "com.indigoentertainment.interfaces",
+     "GTween.as$25",
+     "com.classes.globalClasses"
+    ],
+    "loaders": [
+     "com.indigoentertainment.B10EAProto.graphics.Intro",
+     "com.indigoentertainment.B10EAProto.graphics.LoadingScreen",
+     "com.indigoentertainment.EPPreloader",
+     "com.indigoentertainment.epf.preloader.EPPreloaderBase",
+     "com.indigoentertainment.epf.xmlloader.EPXMLLoader",
+     "com.indigoentertainment.epf.xmlloader.EPXMLLoaderEvent",
+     "com.indigoentertainment.epf.xmlloader.EPXMLObject"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "com_indigoentertainment_EPPreloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/ben10battleforpower/settings.xml",
+   "size": 106,
+   "sha256": "39a1c9c65254d58aca5df522b910f1dfa26b297d48f4d0ce58dff53977fefbe8"
+  },
+  {
+   "path": "localflash/ben10battleforpower/tracker_3_0.swf",
+   "size": 18040,
+   "sha256": "e214f0867a2346fff32c393f1b1c09bf9a2cb46bb65cd11addbb52f9b51f3a18",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "org.phprpc.util",
+     "org.phprpc",
+     "tracker_3_0_fla"
+    ],
+    "loaders": [
+     "org.phprpc.ClassLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/final-clash/za/finalclash-en/transitions.swf",
+   "size": 2687016,
+   "sha256": "36ea14162e543715e4f4ff0a08e9e5ff55234a73fa22494b693479cfd77736c8",
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 310,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "transitions_fla",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LevelLoadingTransitionAsset",
+     "LoaderExternalInfo",
+     "LoadingContinueBtn",
+     "LoadingMc",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

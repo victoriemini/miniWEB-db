@@ -1,0 +1,515 @@
+{
+ "id": "0f5f5859-7e58-47f9-acb8-5c789f90d0f0",
+ "title": "Toonami Big Shot Video Director",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/BigShotDirector/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/character.swf",
+   "size": 24944,
+   "sha256": "a0b459e1f8c34fad9c31f13f98376fcc257755f269fbcf5e3160740dae15c6da",
+   "swf": {
+    "version": 4,
+    "width": 306.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/game.html",
+   "size": 717,
+   "sha256": "3270e35c1ebf9fe6321690ea03e8ec71d07840e1e80aac7c69f820e1d905e082"
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/game.swf",
+   "size": 174438,
+   "sha256": "28fb025651ed18a97f8810f2d3394f74de1f6bd6a829070a75247119eb17013a",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 600.0,
+    "height": 350.0,
+    "fps": 10.0,
+    "frames": 42,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/m1.swf",
+   "size": 120962,
+   "sha256": "2005a6830e1b1c42874ba239d0f384dcaf70e0d5c9155a174aebae6cdb809491",
+   "swf": {
+    "version": 4,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 722,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/m2.swf",
+   "size": 120962,
+   "sha256": "51b0151429b0ba87a0e211a3e52187e7bdb0ab167869d4ea48a8b551be065f91",
+   "swf": {
+    "version": 4,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 722,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/m3.swf",
+   "size": 120962,
+   "sha256": "3c9405a405ce5b3875f60a1ed236878d112d1d6a1a9fb4e0b000820f14d0aa8f",
+   "swf": {
+    "version": 4,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 722,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v1.swf",
+   "size": 148126,
+   "sha256": "17a0ef18aeee12a87b44b33f904200bf9142e47dc42514dd65f990fb243d9a58",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v10.swf",
+   "size": 215505,
+   "sha256": "da352f352dd366ae9c3c47675431ada6f6680774d740b21a98d140df262b9b02",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v11.swf",
+   "size": 193637,
+   "sha256": "92bf0c889f1b9953f8d0d9a43fd8ad03c5c3390574be7c44920e3a0908b91d92",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 22,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v12.swf",
+   "size": 185189,
+   "sha256": "9de85cdafec3dfe77502566ee9667c8bcb1df58faf2ee5d660a4dd96595102da",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v13.swf",
+   "size": 264754,
+   "sha256": "d686d679b6147282306ca437b0cbff5330c693a2f78f9c4c9a99904206569116",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 36,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v14.swf",
+   "size": 165783,
+   "sha256": "fd9991d9001c147c6c22c30834dd1469cbe7aa55f802ad80fdc47c2a17420cef",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v15.swf",
+   "size": 177685,
+   "sha256": "a4ca2f91d71c73704cc20b1a3d3ef8154df43e2cc8c5217630d32f47086e7b21",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v16.swf",
+   "size": 94394,
+   "sha256": "f95938cdf99fcda8b50235e726cdf4a99d01a88e150cafcf062280cde2ec5fd2",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 19,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v17.swf",
+   "size": 209535,
+   "sha256": "d8474c452d9d83be9c092b9bd7043fdf52db2ff3f64895ce269a2109ed06d8c8",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 30,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v18.swf",
+   "size": 17493,
+   "sha256": "9127d6a928a791fb679c5bbc1233e0e2bae6e334362993c9ff4f0ee549b7c91f",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 34,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v19.swf",
+   "size": 110433,
+   "sha256": "5aca42bebdf1802a4c456a26440bebc3e6ad7834d1ea050945c0c11c9de92581",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 26,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v2.swf",
+   "size": 182456,
+   "sha256": "f04fdf393891b6ca3f57723cb86168d9c4c750c096ab3e414f7bf01a6a1b058e",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v20.swf",
+   "size": 127617,
+   "sha256": "1309d4431da34a7ab237482c5db524d6f91a629b3145a08813f19c368e2c984d",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 17,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v3.swf",
+   "size": 101577,
+   "sha256": "edb00a01d0f1d7b8a1cd2bcbe499057217043480d14d2fa30aa0d8bdf5e81a26",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v4.swf",
+   "size": 190854,
+   "sha256": "ed66c5596869d75b34b97e53a9317af0c2b30295f8d93ecf781a51500452f43e",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 28,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v5.swf",
+   "size": 88477,
+   "sha256": "44ce1b24422494ef21ae7b61adcdbeabd4b79968df293a3b605fa4b3af8558b2",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 27,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v6.swf",
+   "size": 69898,
+   "sha256": "fca36deefa2a94db54c048601a3c215673ed8125f0678207e9d0c0d015bfdc50",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 30,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v7.swf",
+   "size": 61851,
+   "sha256": "18316b64a28c3dba83197df2c708f04f41d362a14672a5cd6603b3e0a7ede8a8",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v8.swf",
+   "size": 150544,
+   "sha256": "a8af926bc02e123bcd571510974306e205cf49814ba9bd74a9a4a7234594d1f4",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/BigShotDirector/v9.swf",
+   "size": 152804,
+   "sha256": "4902e1ddedfa1cfdbb1df94adbe47bd20def25f22571acafcf7928426a7479b0",
+   "swf": {
+    "version": 4,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 10.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "b7f6b40a-5607-2c61-b197-d29245f37d5d",
+ "title": "Codename: Kids Next Door - Code Breaker",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/103/game/codebreaker/english/codebreaker/knd.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/103/game/codebreaker/english/codebreaker/knd.swf",
+   "size": 268579,
+   "sha256": "7bf903626c42164fea1b3bf8df05affdb76b71bfe4da41151f2e5ea8021f7477",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 430.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 26,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

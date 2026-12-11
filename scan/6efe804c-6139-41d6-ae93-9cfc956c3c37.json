@@ -1,0 +1,20 @@
+{
+ "id": "6efe804c-6139-41d6-ae93-9cfc956c3c37",
+ "title": "Mealtime Maze!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/games/mealtime/MTM_E.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/mealtime_maze/game.dcr",
+   "size": 545235,
+   "sha256": "56bdd00c6b34ba058913c7bb30893eed69d80d88aedcbd47bd258979084c6a13"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/games/mealtime/MTM_E.dcr",
+   "size": 542636,
+   "sha256": "ea7743294fa3c1638eb34fb246a6d9e8bdb09be163097b176cb8e51b1f95233e",
+   "main": true
+  }
+ ]
+}

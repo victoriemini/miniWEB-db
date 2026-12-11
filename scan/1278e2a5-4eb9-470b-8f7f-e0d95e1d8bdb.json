@@ -1,0 +1,77 @@
+{
+ "id": "1278e2a5-4eb9-470b-8f7f-e0d95e1d8bdb",
+ "title": "Looney Tunes: The Rock Climb",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/looneyRockClimb/loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/looneyRockClimb/loader.swf",
+   "size": 730538,
+   "sha256": "9859407eb42b3110bd5ee8fed880bdea8dc947cf99c57d5d36ae98767032f23e",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 20,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "loader_fla"
+    ],
+    "loaders": [
+     "loader_fla.MainTimeline",
+     "loader_fla.loader_1",
+     "loader_fla.wile_sprite_2"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyRockClimb/MountainClimb.swf",
+   "size": 2225501,
+   "sha256": "c41c53db875cde66c89b79ca11bea9ab4cab9f005246bdc463b5c3afb994226b",
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 120,
+    "packages": [
+     "MountainClimb_fla",
+     "com.greensock.easing",
+     "com.liquidmindcreative",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.coreyoneil.collision",
+     "com.kelvinluck.audio",
+     "com.greensock"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

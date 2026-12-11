@@ -1,0 +1,20 @@
+{
+ "id": "4d1836ae-f158-4c0e-8d56-e94577190058",
+ "title": "The Cramp Twins: Roof Top Drop",
+ "platform": "Shockwave",
+ "url": "http://www.cartoon-network.co.uk/play/content/uk/ct_rooftopdrop/cramptwins_rooftopdrop.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoon-network.co.uk/play/content/uk/ct_rooftopdrop/cramptwins_rooftopdrop.dcr",
+   "size": 116254,
+   "sha256": "3d9f277ee025ca52d0f5ec9a8527afeb3d6df189b4678ae4243c615490876e72",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/rooftopdrop/rooftopdrop.dcr",
+   "size": 117313,
+   "sha256": "058001726c3dcd6db3cffdfff7f9e6278b57ca2f248108f126b55c3f6e792a13"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "id": "97e4d435-465f-416d-9236-93eb505363d5",
+ "title": "Gravity Z",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/powerpuffGravityZero/powerpuff_girls_z_gravity_zero.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/config/config.xml",
+   "size": 32493,
+   "sha256": "b8eaa92c5b2cf315ee04796107ba1b14918173aec39b6fb42afeffb09b79e7cb"
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level1.swf",
+   "size": 2944,
+   "sha256": "36d7a5d7f02be2494135d6e328030749d58f0b930ce90dfec112a745dc65e99b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Level1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level10.swf",
+   "size": 20143,
+   "sha256": "212559acbfe46b14f980ee3b9640c80fdbffd4a043313794813f9822a70fc435",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "Level10_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level11.swf",
+   "size": 7740,
+   "sha256": "85d81edb93a240eb4066b41e58b4342946648b8704e48b52ef29b614d438e940",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Level11_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level2.swf",
+   "size": 12391,
+   "sha256": "fc52569860610e8bc3af91bb068595a89a4125a778f6cc60b954dee665eb2af7",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "Level2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level3.swf",
+   "size": 6142,
+   "sha256": "4b7ca4a8af4bf2ae06388b6d68ec245f3a937e124f548bd4c8fa70f7381b2932",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Level3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level4.swf",
+   "size": 14097,
+   "sha256": "50ca808cc7f8c72bb3658cff4b0afc70ff1e8c1dacff2cb6ffb49d02e8b74504",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "Level4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level5.swf",
+   "size": 16702,
+   "sha256": "f2b0260200b2a776433f6f9fce8091bcff84081d328c5cfad77761d8c8d423d8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "Level5_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level6.swf",
+   "size": 20098,
+   "sha256": "3322fd2b5ab0a07ff923c614d2e76eefe9a2616ce038ea73ce986d460a709851",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "Level6_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level7.swf",
+   "size": 21753,
+   "sha256": "6dd0780947a005f990d842b34fa7a643f46fbca79554b5d9c3a1dea194318445",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "Level7_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level8.swf",
+   "size": 21698,
+   "sha256": "146d64b2b515a7baec1ce7fb043175ff9a9c4434773bcc4a2bb986e80a29fd96",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "Level8_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/Level9.swf",
+   "size": 21788,
+   "sha256": "7f99086055f0e7bc15b6c03821f589cb162619ff52f528a9e42698ccb9d991ac",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "Level9_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/powerpuff_girls_z_gravity_zero.swf",
+   "size": 3180965,
+   "sha256": "954fb587e2273d18b19f38159616842eb7ce1ee66e47127b2ac7d0448e63ed07",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 461,
+    "packages": [
+     "mainApp_fla",
+     "Box2D.Collision",
+     "com.greensock.plugins",
+     "Box2D.Dynamics.Joints",
+     "com.bourre.load",
+     "ui",
+     "powerups",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "platforms",
+     "com.bourre.log",
+     "Box2D.Collision.Shapes"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager",
+     "config.ConfigLoader",
+     "mainApp_fla.Intro_Animada_275",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/sounds.swf",
+   "size": 863096,
+   "sha256": "e4c4b2672e6cfc958b25a9bc2ceb67c1e309dd3b2ef824d848e991f7fd6fc2c6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffGravityZero/texts/texts-eng.xml",
+   "size": 2491,
+   "sha256": "f1f25379b65d0e0266b9f314031df3da2868c6698263562c193be8c6d1b4bde8"
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffSuperMixZ/game.swf",
+   "size": 207139,
+   "sha256": "96e667690a9aeec3f15c5dc3d76d55e6c33ce134cefb266cbe21a9a9b06bbedb",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 122,
+    "packages": [
+     "games.bubbles",
+     "com.mp.assets",
+     "screens.menues",
+     "games.cards",
+     "LevelDefinitions",
+     "org.goasap.utils",
+     "screens.gui",
+     "org.goasap.interfaces",
+     "audio",
+     "structures",
+     "utilities",
+     "utilities.audio"
+    ],
+    "loaders": [
+     "Library_LOADER",
+     "com.mp.assets.IMultiLoader",
+     "com.mp.assets.MultiLoader",
+     "com.mp.assets.MultiLoaderEvent",
+     "com.mp.assets.MultiLoaderParallel",
+     "com.mp.assets.MultiLoaderSerial",
+     "com.mp.assets.MultiLoaderType",
+     "screens.menues.Loader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "SHIFT",
+     "TAB",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

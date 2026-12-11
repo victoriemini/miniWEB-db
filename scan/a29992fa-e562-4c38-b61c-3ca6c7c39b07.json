@@ -1,0 +1,30 @@
+{
+ "id": "a29992fa-e562-4c38-b61c-3ca6c7c39b07",
+ "title": "Pink Donkey and the Fly Episode 2: The Bridle",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/pdep02.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/pdep02.swf",
+   "size": 2446992,
+   "sha256": "2c92d9b6d68e99d44d6e8a034db8bc5b2d94b89ba6c195551e6adb67312bc5e5",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 4467,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

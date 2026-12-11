@@ -1,0 +1,59 @@
+{
+ "id": "6bf7705a-f83a-45fe-8c9c-ff0439c2f64d",
+ "title": "Sky Streaker",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/gumball/sky-streaker/beta3.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/gumball/sky-streaker/beta3.swf",
+   "size": 2324739,
+   "sha256": "08071fa188c0053a7419b49e6d0d57782955ea1e933b65ab266443f9e050a853",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 400.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 30,
+    "as": 3,
+    "classes": 271,
+    "packages": [
+     "game_fla",
+     "com.game",
+     "com.greensock.plugins",
+     "com.fox",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.greensock.events",
+     "fl.motion"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.game.introscreen",
+     "game_fla.CNLoadingProgress_2",
+     "introbg",
+     "introscreen"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

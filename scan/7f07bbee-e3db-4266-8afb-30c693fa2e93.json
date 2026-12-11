@@ -1,0 +1,63 @@
+{
+ "id": "7f07bbee-e3db-4266-8afb-30c693fa2e93",
+ "title": "Gormiti: Dangers of the Deep",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/gormiti/dangersofthedeep/SeaGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/gormiti/dangersofthedeep/SeaGame.swf",
+   "size": 1209464,
+   "sha256": "1db9670a1185cd2730dd017a7f26b0e39d022ca8d5ee3e714a8681e5671b168d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 535.0,
+    "fps": 24.0,
+    "frames": 82,
+    "as": 3,
+    "classes": 75,
+    "packages": [
+     "SeaGame_fla",
+     "sea",
+     "makai",
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "fl.transitions",
+     "com"
+    ],
+    "loaders": [
+     "LoaderModule",
+     "makai.XMLLoader",
+     "sea.LoaderScript"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gormiti/dangersofthedeep/xml/config.xml",
+   "size": 143,
+   "sha256": "1ed4a3f89ec5ca7bc7fe5d95df6814ed51921429b9d55ad4a72d89aeef741400"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gormiti/dangersofthedeep/xml/water.xml",
+   "size": 225,
+   "sha256": "901e8736cd6b76b9506eb29c0aa8d325c5c9fb030074017ba05c682299c85281"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "e7c2d241-5255-66ef-fc18-ee764b2c096d",
+ "title": "Scooby-Doo: Haunts for the Holidays Part 2 - Ghost in the Cellar",
+ "platform": "Flash",
+ "url": "http://en.zxgame9.com/games/7505.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "en.zxgame9.com/games/7505.swf",
+   "size": 3379043,
+   "sha256": "1cdb75b803546cbc831e7a016e5683f35e8048b4afd56b284539a1bc0f5ed20e",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 74,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Loading",
+     "intro",
+     "loading"
+    ]
+   }
+  }
+ ]
+}

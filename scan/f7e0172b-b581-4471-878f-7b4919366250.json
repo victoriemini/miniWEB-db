@@ -1,0 +1,520 @@
+{
+ "id": "f7e0172b-b581-4471-878f-7b4919366250",
+ "title": "Foster's Home for Imaginary Friends",
+ "platform": "Flash",
+ "url": "http://localflash/krazefosters/start.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/krazefosters/bloo.swf",
+   "size": 483584,
+   "sha256": "292868ad5e4269d6e67fb5a1e4c7d88e8397df585dfa63effb368575f357ca0b",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 56,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/coco.swf",
+   "size": 591861,
+   "sha256": "e4840b8b6c9eadd9d0373d85b191b78119b23ed9df52d576ea69fe54270a851b",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 60,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/downloads/paper1024.html",
+   "size": 935,
+   "sha256": "26ae3d04941de4c77d36d0483e45779c6fc997ebb9549c56d76cc361c70dcbcb"
+  },
+  {
+   "path": "localflash/krazefosters/downloads/paper1280.html",
+   "size": 936,
+   "sha256": "e8ddd9d3099e077c11fb26b1dbf20fc2bde387cb6f6eb5b0e69f86ff35ef91e3"
+  },
+  {
+   "path": "localflash/krazefosters/downloads/paper800.html",
+   "size": 934,
+   "sha256": "76d197d0632e78b1f4880b7447849b04d20fc6693b0ec2e909c5fad15bf89ba3"
+  },
+  {
+   "path": "localflash/krazefosters/duchess.swf",
+   "size": 528921,
+   "sha256": "194faac33c8688444d035ff4c05b1f86141ab519d41a2f68974411df63dc14cb",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 55,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/eduardo.swf",
+   "size": 595479,
+   "sha256": "d2bd6738dc4fea277bf70cf1d16b44904277f30c43d09c8bf79e44a89e3548fc",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 47,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/frame.swf",
+   "size": 196470,
+   "sha256": "0e3205e2b0b8fe65adb6b0de758251af48a6df4dc81cf06829381ef372d3280b",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 20.0,
+    "frames": 216,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/frankie.swf",
+   "size": 715043,
+   "sha256": "9027d218e806fefb7608d36a0178f4caefc4f174c346800d015b694e9ac1e577",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 55,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/gamepop.html",
+   "size": 1621,
+   "sha256": "fa5d3800d474b65bab7b65040e9e721fda8a3228744a5de3f8771d497180659c"
+  },
+  {
+   "path": "localflash/krazefosters/intro.swf",
+   "size": 384476,
+   "sha256": "ac86194e836b00a87bec313121da31c3ccd3ce9f560843a7636168b2b808f94a",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 16,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/kitchgame.swf",
+   "size": 551043,
+   "sha256": "d022088a98e656cff09c83e5acb99e62517adfac5c7585fc5b7e1431933f2bba",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 55,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/mac.swf",
+   "size": 587401,
+   "sha256": "b5d58eb4adf1f69ba09e1d56c85967d7ad426e12aa5ca0ac2eb587a97373c53c",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 53,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/mrherman.swf",
+   "size": 648356,
+   "sha256": "5e37e72169f5c0f34c3c7190339657a7fefa2735cbf01071a5d0a57d67d0183c",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 43,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/mrsfoster.swf",
+   "size": 557941,
+   "sha256": "6d885c1fae88898026ecda77ecd5d72a0c21aa1e9d4d9b3b2983ac73cb191ce2",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 46,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/navigation.swf",
+   "size": 66161,
+   "sha256": "d67e47096de0db0ad76222dc7c8c02f4c1e7127c4f7dbe04921ecf7ef5264287",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/profile.swf",
+   "size": 439103,
+   "sha256": "2035cb9e4281010183804bc5760114ebb51328db86f6c176976e23af5d04f083",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/profiletemplate.swf",
+   "size": 469336,
+   "sha256": "2b64871a77691061b74fde2622f8ca4e1c4d6837de7e7defea52d0f7009aa7e8",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 62,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/quit.swf",
+   "size": 1176,
+   "sha256": "94907c35825bd98916c1c335948f66238156ab344efcf87788bef6e1f13f0cb5",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/sound.swf",
+   "size": 653675,
+   "sha256": "77f8b0535b647eed4a09606082d261c9a5d04d7a56c53c761a072ff861f5adf8",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/start.swf",
+   "size": 141,
+   "sha256": "8168769b6a78baf5fa441bb0d5ea20e04d8504825b069472f6821b931292c0c5",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 3,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/story.swf",
+   "size": 695901,
+   "sha256": "dd103f0222fdb018a2d2d1b2199c568bc052370aa916144e7547590478a449f8",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 20.0,
+    "frames": 18,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/terence.swf",
+   "size": 714594,
+   "sha256": "3c69a84cb858deb2a53ed541bab9454e971c9a20b34e53b2cfa9659ba111931f",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 53,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/tvfrankie.swf",
+   "size": 1303353,
+   "sha256": "52254b0c7ddad0e0810dfe792ea1a97649a2cdd49078a24dd10903b6182baea8",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 10,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/tvmac.swf",
+   "size": 2485465,
+   "sha256": "fa454eca3a6992d71a8daa4c1fd355a6dd72b2aa03ec9a677ad032a428232e5e",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/tvroom.swf",
+   "size": 227820,
+   "sha256": "2fcd2779fbc4e773170c23b3b5252e0da6b12414551c59869d3bb4c2c5264343",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 25.0,
+    "frames": 38,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/wallpaper.swf",
+   "size": 638617,
+   "sha256": "f754767adf9b71a28c6411eb23b543a907ad460fd847d37f09d858aaba539a39",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 86,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/krazefosters/wilt.swf",
+   "size": 471383,
+   "sha256": "f18e313ea884495bfcadc6f49ee129b608d21e721bbc54f8cbb432dec9b778c1",
+   "swf": {
+    "version": 6,
+    "width": 850.0,
+    "height": 640.0,
+    "fps": 12.0,
+    "frames": 40,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

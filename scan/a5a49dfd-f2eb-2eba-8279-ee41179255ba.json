@@ -1,0 +1,50 @@
+{
+ "id": "a5a49dfd-f2eb-2eba-8279-ee41179255ba",
+ "title": "Naruto 101",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/naruto/101/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/101/game.swf",
+   "size": 365726,
+   "sha256": "b36893f011635460c9651deca37f0d73792a37f915d4a34415403da5443d05ec",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/naruto_101/game.swf",
+   "size": 369226,
+   "sha256": "6bc4d8c135d154a20a597931a3dffb228574dcc018a306ece8a3878d1525b52c",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

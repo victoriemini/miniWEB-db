@@ -1,0 +1,69 @@
+{
+ "id": "8919b382-82bd-47fa-baf4-90c912211787",
+ "title": "Star Wars: The Clone Wars - Galactic Battle Game",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201007_secretcode/game/clonewars_shell.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201007_secretcode/game/clonewars.swf",
+   "size": 3297295,
+   "sha256": "f2762fbd45881dcb8f3bbd50d9f5902ef6b17f17844f186f04ee889a1203c301",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 86,
+    "packages": [
+     "clonewars_fla",
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "classes.utils",
+     "com.greensock.events",
+     "classes.clonewars"
+    ],
+    "loaders": [
+     "IntroLoop_normal"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201007_secretcode/game/clonewars_shell.swf",
+   "size": 64122,
+   "sha256": "24e48bd6a70799f1bf2e1bd01bb9078fb460144d3c3a5113ad0df90fdbd26053",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.greensock.core",
+     "clonewars_shell_fla",
+     "com.greensock"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

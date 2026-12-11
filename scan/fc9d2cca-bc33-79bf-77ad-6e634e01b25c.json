@@ -1,0 +1,36 @@
+{
+ "id": "fc9d2cca-bc33-79bf-77ad-6e634e01b25c",
+ "title": "Scooby-Doo: Castle Hassle",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-692/scooby-doo-castle-hassle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-692/scooby-doo-castle-hassle.swf",
+   "size": 360741,
+   "sha256": "3fa9c259164430d45515eff43d349f5a2f9510f2d4d4a9f9da4fe2b353a58db5",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 86,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

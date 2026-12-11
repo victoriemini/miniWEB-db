@@ -1,0 +1,52 @@
+{
+ "id": "4fbfea69-5e12-706c-fe1f-e8af6eb6b378",
+ "title": "Flight of the Monarch",
+ "platform": "Flash",
+ "url": "http://i.adultswim.com/adultswim/games2/game-files/flightofthemonarch/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/flightofthemonarch/game.swf",
+   "size": 362698,
+   "sha256": "b113872aedce1f7efe3031d24fcf808d0abe04db8eff2a3007e51e3603bfab10",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 198,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/flightofthemonarch/tracker.swf",
+   "size": 29,
+   "sha256": "78e43a17061a6f74f4e3048213636f387401529147c20572897057980cca287e",
+   "swf": {
+    "version": 6,
+    "width": 10.0,
+    "height": 10.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

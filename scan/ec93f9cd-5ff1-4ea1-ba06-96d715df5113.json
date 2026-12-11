@@ -1,0 +1,59 @@
+{
+ "id": "ec93f9cd-5ff1-4ea1-ba06-96d715df5113",
+ "title": "Dodge Ball",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnapac/content/336/game/gumball-dodge-ball/sa/gumball-dodge-ball/dodge_brawl_as3wrapper.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/336/game/gumball-dodge-ball/sa/gumball-dodge-ball/dodge_brawl.swf",
+   "size": 2463408,
+   "sha256": "dd3aab37df819a365de60101fdff062637d7344b9fc92125175d32b098882170",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 46,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/336/game/gumball-dodge-ball/sa/gumball-dodge-ball/dodge_brawl_as3wrapper.swf",
+   "size": 1482,
+   "sha256": "4e8191a4574ebff3c23c5db09adecd47bbf01a74b6f5b7b95431bdb5e120e073",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "dodge_brawl_as3wrapper_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

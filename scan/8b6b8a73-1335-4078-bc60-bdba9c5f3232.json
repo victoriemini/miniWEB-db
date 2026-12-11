@@ -1,0 +1,110 @@
+{
+ "id": "8b6b8a73-1335-4078-bc60-bdba9c5f3232",
+ "title": "Powerpuff Girls Z: Super Capricious",
+ "platform": "Flash",
+ "url": "http://www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/powerpuff_girls_z_super_capricious.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/config/config.xml",
+   "size": 26882,
+   "sha256": "1db9b06891053522837589586d0c43213450cfbe4786a879614a61d7726b01b7"
+  },
+  {
+   "path": "www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/powerpuff_girls_z_super_capricious.swf",
+   "size": 4021097,
+   "sha256": "5cc1762fbc480673096fba427d142c8d346c29f09e816931d897508527ec7ac5",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 461,
+    "packages": [
+     "PPGZ_fla",
+     "gs.plugins",
+     "com.bourre.load",
+     "actions",
+     "ui",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "utils",
+     "com.luminicbox.log"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/sounds.swf",
+   "size": 946744,
+   "sha256": "46949b589699a62095db22ed69d82bd5e7796cb39dce028a79d5bd07fda8aab1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/texts/texts-eng.xml",
+   "size": 5164,
+   "sha256": "766534326ffefdf24eec2315fe46e28064f98bf8d2ac08b0d321f7e3199f52f5"
+  }
+ ]
+}

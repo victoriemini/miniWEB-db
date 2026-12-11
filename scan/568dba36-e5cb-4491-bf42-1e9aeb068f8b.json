@@ -1,0 +1,228 @@
+{
+ "id": "568dba36-e5cb-4491-bf42-1e9aeb068f8b",
+ "title": "Sound Castle",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventure-time/sound-castle/soundcastle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/adventuretime.swf",
+   "size": 219770,
+   "sha256": "9216bcdd0a53077f1d3cb8123ed52c8279ce13a1f74ccdbf73d62ecab58db4c7",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 193,
+    "packages": [
+     "net.yamago.adventuretime",
+     "net.yamago.gui",
+     "com.greensock.plugins",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "MyPaddle.as$176",
+     "net.yamago.cn",
+     "com.greensock.core"
+    ],
+    "loaders": [
+     "net.yamago.adventuretime.shell.Preload",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/adventuretime_sounds.swf",
+   "size": 309459,
+   "sha256": "0ce070940ee47079d0c742a357c417005cf1e8830669b8729484dfe4255b60d7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 56,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/config.xml",
+   "size": 318,
+   "sha256": "184505965d8db1f1c3b6fa5cb8c5a07af43530d6611fed8b2bbda529263014ae"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/game.swf",
+   "size": 632900,
+   "sha256": "2b80622ff0f2b73971bd3fbe7d8f9ee8a60d0b0c26c4a2ea57cf8c0cfbba9dc0",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 349,
+    "packages": [
+     "net.yamago.adventuretime",
+     "game_fla",
+     "QuitButtono.adventuretime.game",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "HelpButtono.adventuretime.game",
+     "MuteButtono.adventuretime.game",
+     "ResumeButtono.adventuretime.game",
+     "SoundButtono.adventuretime.game"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/leveldesign.swf",
+   "size": 25194,
+   "sha256": "27c99afe0e0a1a62570e024ff12bfe1131e5c509011c20f25ff06aa432825f28",
+   "swf": {
+    "version": 9,
+    "width": 452.0,
+    "height": 1200.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 408,
+    "packages": [
+     "net.yamago.adventuretime"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/sound.xml",
+   "size": 2563,
+   "sha256": "338182d8765672b40d61db27baff9abdbae6706e1794d0dedd7e19291927d3c9"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/soundboard.xml",
+   "size": 4058,
+   "sha256": "685ac2ce19d5613ff41e494c99aefab073ac4f4bc798b4db9c90664739cb559b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/sound-castle/soundcastle.swf",
+   "size": 130896,
+   "sha256": "773c95d9bee39df49f4e39b6a7b36e4595e788d1451e84426536e66c0696f73a",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 83,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.tools",
+     "net.yamago.lang",
+     "net.yamago.loader",
+     "net.yamago.system",
+     "net.yamago.cn",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarInterSAnim",
+     "loadingBarOpen",
+     "net.yamago.adventuretime.shell.Preload",
+     "net.yamago.adventuretime.shell.PreloadAdventureTime",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "preload_fla.LoadingProgress_11"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  }
+ ]
+}

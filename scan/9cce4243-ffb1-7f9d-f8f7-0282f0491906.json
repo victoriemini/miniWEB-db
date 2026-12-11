@@ -1,0 +1,82 @@
+{
+ "id": "9cce4243-ffb1-7f9d-f8f7-0282f0491906",
+ "title": "Cul-de-Sac Smash",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/CDS_Smash.swf",
+   "size": 2698471,
+   "sha256": "5baaec1e68e878e7c401c4c9d3da94b1c5319a60212c3c9857a00983bcc9f465",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ESCAPE",
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/config.xml",
+   "size": 1640,
+   "sha256": "d50e8602fdaa8e3bd9a68a63a8359eb65549f1456e44fb84b6b5c16809b34bdd"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/preloader.swf",
+   "size": 119585,
+   "sha256": "ec69a5726a387344ec3a7d0b2196500be6cf17007aea0b24b50b612287136a26",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

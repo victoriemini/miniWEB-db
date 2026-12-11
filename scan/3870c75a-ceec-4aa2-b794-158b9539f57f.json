@@ -1,0 +1,38 @@
+{
+ "id": "3870c75a-ceec-4aa2-b794-158b9539f57f",
+ "title": "Foster's Home for Imaginary Friends: Jump-n-Grind",
+ "platform": "Flash",
+ "url": "http://www.gamesumo.com/game_files/games/Skill/be7382dec6c850ac33d3d64b80ad19081285004707.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.gamesumo.com/game_files/games/Skill/be7382dec6c850ac33d3d64b80ad19081285004707.swf",
+   "size": 627952,
+   "sha256": "3d17432e8b58a415cd453589d0cd38e0efcef81141bfe4cf39304b0887c40c0f",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 312,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

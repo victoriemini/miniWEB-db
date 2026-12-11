@@ -1,0 +1,19 @@
+{
+ "id": "be4dca03-56e5-391c-bca3-d96ff789360b",
+ "title": "Quick Draw's Old West Shootout",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/sports/quickdraw_oldwestshootout/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/quickdraw.dcr",
+   "size": 412646,
+   "sha256": "b2c9cfe4795506bfd73996aefd652d54649d6b97650fa54ab038dc4534be72a9"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/sports/quickdraw_oldwestshootout/game.dcr",
+   "size": 406043,
+   "sha256": "5381a965ee396fadb39f1a5f8f9f6243fa39823015c34efb3f81b4abd3be0c3d"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "f1692595-e592-48ee-9a21-f3a84406109e",
+ "title": "Freezer Burn!",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/total-drama/freezer-burn/Freezer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/total-drama/freezer-burn/Freezer.swf",
+   "size": 1802640,
+   "sha256": "c1c87add2c7e350ac920d0d96acbed8da6592b865e9a72003c07237f8aaeb4e1",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 660.0,
+    "height": 550.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "com.totaldramaonline.games",
+     "com.greensock.plugins",
+     "com.zincroe.games",
+     "com.zincroe.media",
+     "com.zincroe.utils",
+     "com.greensock.core",
+     "com.greensock",
+     "com.zincroe.display",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "com.greensock.events",
+     "Freezer_fla"
+    ],
+    "loaders": [
+     "IntroAnimation",
+     "IntroMusic",
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "SHIFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "aeca9e7d-6233-410f-894a-e53569f6e7ca",
+ "title": "Codename: Kids Next Door - Operation S.A.V.E.",
+ "platform": "Shockwave",
+ "url": "\"http://www.freegameaccess.com/games/operationsave.dcr\" --do \"member(12).name = '_time control'\" --newScriptName \"time control\" --newScriptType #parent --newScriptText \"property ancestor\" --newScriptText \"on new me, sps\" --newScriptText \"ancestor = new(script('_time control'), sps)\" --newScriptText \"return(me)\" --newScriptText \"on enterFrame me\" --newScriptText \"me.lastMS = min(me.lastMS, the milliseconds - 1)\" --newScriptText \"callAncestor(#enterFrame, me)\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.freegameaccess.com/games/operationsave.dcr",
+   "size": 2936351,
+   "sha256": "06ed1e30e5868b3c1c74d13c83c311d7efb47d902f89f842ebebaf352d926604"
+  }
+ ]
+}

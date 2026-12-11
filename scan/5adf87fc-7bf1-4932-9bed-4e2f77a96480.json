@@ -1,0 +1,218 @@
+{
+ "id": "5adf87fc-7bf1-4932-9bed-4e2f77a96480",
+ "title": "Johnny English: Endurance",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/gameshell.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/assets/application.xml",
+   "size": 115540,
+   "sha256": "171ac2f52da412f690084dc1ae43c3939b55ccce6876833ddc339004dd08477b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/endurance.swf",
+   "size": 5654836,
+   "sha256": "3cd73e27ebe0decc2916b53578574b09c7508f3261f2463779528aa7231d33d7",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 350.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "com.greensock.plugins",
+     "johnny.endurance.sprites",
+     "com.greensock.core",
+     "com.greensock",
+     "johnny.endurance",
+     "johnny.gameshell",
+     "johnny.utils",
+     "com.theppc.utils",
+     "com.theppc.visualtools",
+     "EndArrayPlugin.as$118",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/gameshell.swf",
+   "size": 6955384,
+   "sha256": "31fd4d9abf689eb5e10821bc3a782d2cc42a219d27e8a75681c3b8bdf97bc771",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 202,
+    "packages": [
+     "com.google.analytics",
+     "johnny.gameshell",
+     "com.greensock.plugins",
+     "br.com.stimuli",
+     "org.bytearray.gif",
+     "assets_fla",
+     "com.theppc.cmstools",
+     "johnny.utils",
+     "johnny",
+     "com.theppc.socialnetworks",
+     "com.theppc.utils",
+     "johnny.hub.content"
+    ],
+    "loaders": [
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.loadingtypes.BinaryItem",
+     "br.com.stimuli.loading.loadingtypes.ImageItem",
+     "br.com.stimuli.loading.loadingtypes.LoadingItem",
+     "br.com.stimuli.loading.loadingtypes.SoundItem",
+     "br.com.stimuli.loading.loadingtypes.URLItem",
+     "br.com.stimuli.loading.loadingtypes.VideoItem",
+     "br.com.stimuli.loading.loadingtypes.XMLItem",
+     "br.com.stimuli.loading.utils.SmartURL"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/generic_assets_v4.swf",
+   "size": 153993,
+   "sha256": "aca197222d1bee05fcd5638dedecce23db392b0d278c029d09c8c8ae28c74014",
+   "swf": {
+    "version": 10,
+    "width": 150.0,
+    "height": 100.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 162,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/thehub.swf",
+   "size": 2389444,
+   "sha256": "0efe0d4b6f28e075a789366953172efe26834de463f874cef23994ea989fc930",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 830.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 244,
+    "packages": [
+     "com.google.analytics",
+     "johnny",
+     "com.greensock.plugins",
+     "johnny.hub.content",
+     "assets_fla",
+     "br.com.stimuli",
+     "johnny.hub",
+     "org.bytearray.gif",
+     "com.theppc.cmstools",
+     "com.theppc.uitools",
+     "com.theppc.project",
+     "com.theppc.socialnetworks"
+    ],
+    "loaders": [
+     "IPadIntro",
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.loadingtypes.BinaryItem",
+     "br.com.stimuli.loading.loadingtypes.ImageItem",
+     "br.com.stimuli.loading.loadingtypes.LoadingItem",
+     "br.com.stimuli.loading.loadingtypes.SoundItem",
+     "br.com.stimuli.loading.loadingtypes.URLItem",
+     "br.com.stimuli.loading.loadingtypes.VideoItem",
+     "br.com.stimuli.loading.loadingtypes.XMLItem",
+     "br.com.stimuli.loading.utils.SmartURL",
+     "com.theppc.cmstools.PreviewLoader",
+     "johnny.LoaderMc",
+     "johnny.briefcase_intro",
+     "johnny.buddyicon_mc_preloader",
+     "johnny.intro_fire_bg"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.apphosts.co.uk/crossdomain.xml",
+   "size": 7864,
+   "sha256": "fe4be5852ea3ea830b1d0623ae0905d1a9cf6cbb2c81af4df2d958c007e7b044"
+  },
+  {
+   "path": "www.johnnyenglishreborn.com/crossdomain.xml",
+   "size": 35968,
+   "sha256": "67cf898949618c6ad95bee9200f980a3e0e56a3ed14322e6d5a232af8ab6389a"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "0d06d1a6-8053-4802-a436-593a59b3932a",
+ "title": "Baby Looney Tunes: Paint & Play",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/BabyLooneyTunes-PaintAndPlay.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/BabyLooneyTunes-PaintAndPlay.swf",
+   "size": 525800,
+   "sha256": "325ee2722e1a3e388aa34182e07362ce3824ea6143f3a622afe808bb5164c66d",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 780.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 14,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

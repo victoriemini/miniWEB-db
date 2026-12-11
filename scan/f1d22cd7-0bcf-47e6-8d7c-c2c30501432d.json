@@ -1,0 +1,50 @@
+{
+ "id": "f1d22cd7-0bcf-47e6-8d7c-c2c30501432d",
+ "title": "My Dear Johnny",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnemea/content/510/game/my-dear-johnny/uk/mydearjohnny/mydearjohnny.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/510/game/my-dear-johnny/uk/mydearjohnny/mydearjohnny.swf",
+   "size": 140606,
+   "sha256": "4d20c4719d5254895592de4f6e5fc7c8fdc6ddf6afc3932db625fd7cfa8f2293",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/dearjohnny/JBMydearJohnny_IT.swf",
+   "size": 152425,
+   "sha256": "6e99a57ccdf45f3909d4a7415a7c85975b559e7edff878d0b2aee15455bcb908",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "d368cd9d-1ef1-f979-9fbd-edf4500fb9c6",
+ "title": "Bot Brigade",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/botbrigade/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/botbrigade/BotBrigade_IT.dcr",
+   "size": 914451,
+   "sha256": "023194891ada771e3eed7264c2897393dc228c6478e16d4ddf448427a5572510"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/botbrigade/game.dcr",
+   "size": 529201,
+   "sha256": "5ec49da98aab3bc40c04d1785e3cb9933d0d723af431f18c9c60678dc12bee0c"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bot_brigade/game.dcr",
+   "size": 634360,
+   "sha256": "4c28e231c997f746342bedbf52e190b0c8859443e1309fddfdfd82b11af3666c"
+  }
+ ]
+}

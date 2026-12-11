@@ -1,0 +1,50 @@
+{
+ "id": "83aabd29-6ae2-494c-abed-a552e9c4e938",
+ "title": "The Powerpuff Girls Movie: Mashi-Mojo",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/mashil.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/mashig.swf",
+   "size": 105820,
+   "sha256": "ef978abeb7af2db0613f7f0eaa29c8f864fbd7358a4e43b1845f15587e709c1c",
+   "swf": {
+    "version": 5,
+    "width": 160.0,
+    "height": 160.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/mashil.swf",
+   "size": 13355,
+   "sha256": "d7bc4bf55ba51322bb24e79842f3a07c515a877547fa3438dda0a0f4dc2f934a",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "5c88b4a3-24cb-44a9-a514-359e54691a62",
+ "title": "Apple Jacks Skateboarding",
+ "platform": "Flash",
+ "url": "http://localflash/apple/4.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/apple/4.swf",
+   "size": 384830,
+   "sha256": "2005521ab4786e83cbbca4f0e5ad61c6dc582713e163c72be5627ba1d804932a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "loader",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

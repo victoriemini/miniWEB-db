@@ -1,0 +1,567 @@
+{
+ "id": "dc6424fb-2600-4125-8583-60b37545a9e3",
+ "title": "Cartoon Network 2006 Upfront Microsite",
+ "platform": "Flash",
+ "url": "http://themediakitchen.net/clients/cn/flash.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/airplane.swf",
+   "size": 2380,
+   "sha256": "e47cd88ee1ae79f8b8d8c1faf7ddefcf41e42dc88b893bfff394e4bd5d8ea39e",
+   "swf": {
+    "version": 7,
+    "width": 1050.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 513,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/bees.swf",
+   "size": 7423,
+   "sha256": "18a9bec96948fc9ca3f8bfac7cb370caccd30f71a7c3ead4e697fd08d3bb6632",
+   "swf": {
+    "version": 7,
+    "width": 320.0,
+    "height": 280.0,
+    "fps": 31.0,
+    "frames": 685,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/Ben10.swf",
+   "size": 232559,
+   "sha256": "652838e202ac0ace5f81b127a68f837a3a98f904a61b5f7c77f54d8044807549",
+   "swf": {
+    "version": 7,
+    "width": 1250.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 2103,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/flies.swf",
+   "size": 5713,
+   "sha256": "3d545a3f1c2e4d88ce1b9cfef6029ffa41038ec3726ed9b2706222c4f3dcb78d",
+   "swf": {
+    "version": 7,
+    "width": 270.0,
+    "height": 210.0,
+    "fps": 31.0,
+    "frames": 685,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/main_anims_bus.swf",
+   "size": 5980,
+   "sha256": "8d095f24aca10318eb9775a364682106caa464d19652b1954a18923a5b771d6c",
+   "swf": {
+    "version": 7,
+    "width": 920.0,
+    "height": 740.0,
+    "fps": 31.0,
+    "frames": 411,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/main_anims_car1.swf",
+   "size": 3973,
+   "sha256": "cf002e68b04f5bd13d85ee974f3eceb9777e74062b828de55dc980fc3110f28c",
+   "swf": {
+    "version": 7,
+    "width": 920.0,
+    "height": 740.0,
+    "fps": 31.0,
+    "frames": 610,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/main_anims_hwy.swf",
+   "size": 27623,
+   "sha256": "dab789194014002c9953c847b6fd5581e41d132fa2dc6d9975d8670d1e54956a",
+   "swf": {
+    "version": 7,
+    "width": 920.0,
+    "height": 740.0,
+    "fps": 31.0,
+    "frames": 483,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/smoke.swf",
+   "size": 13943,
+   "sha256": "3622e20c055e7f5234330f83a552a05ae8fae0fb38873db773a7c67b8eb5c287",
+   "swf": {
+    "version": 7,
+    "width": 100.0,
+    "height": 150.0,
+    "fps": 31.0,
+    "frames": 30,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/tv1.swf",
+   "size": 20169,
+   "sha256": "c73087fadf42284814cf4112641512575eadf735ed8fedd7b1fbb1a3147e353e",
+   "swf": {
+    "version": 7,
+    "width": 49.0,
+    "height": 47.0,
+    "fps": 31.0,
+    "frames": 58,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/ambiant/tv2.swf",
+   "size": 21497,
+   "sha256": "349cc1acea48201c2d31f2d235a30e604a2602959393b6e8bb406af926122f2d",
+   "swf": {
+    "version": 7,
+    "width": 30.0,
+    "height": 30.0,
+    "fps": 31.0,
+    "frames": 58,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/bloo_adsales.swf",
+   "size": 218598,
+   "sha256": "a31e6c0babd65fde2063cb084e6334ed428c0843b75f60ad645bc8cc2a4bf9e4",
+   "swf": {
+    "version": 7,
+    "width": 740.0,
+    "height": 450.0,
+    "fps": 24.0,
+    "frames": 354,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/flash.html",
+   "size": 1024,
+   "sha256": "5c96ae6e66656c72a808533f75990340a402a357580b25042ff6290ba2e4b9db",
+   "main": true
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/hasbro.swf",
+   "size": 59065,
+   "sha256": "e0a2fd5b8552b895bc1680acf4696fc14acddde377f3a11b7d5fd7fe448769fd",
+   "swf": {
+    "version": 7,
+    "width": 324.0,
+    "height": 320.0,
+    "fps": 31.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/highlight.swf",
+   "size": 16376,
+   "sha256": "b26205ae21ff4d62ae7cd4e4ce0623b3ad288c1c31246a286fe0ca1188f8b4d8",
+   "swf": {
+    "version": 7,
+    "width": 50.0,
+    "height": 50.0,
+    "fps": 31.0,
+    "frames": 17,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/hotspot.swf",
+   "size": 2337,
+   "sha256": "4f1f3896172790938334cd0d2d07d3f4cda72dc43cfdbe92aa392e5c502df93d",
+   "swf": {
+    "version": 7,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/interface.swf",
+   "size": 656100,
+   "sha256": "1c19c96b551f49e8a613bc7168d18a3b995aa185365dcc6af6690d8b8a727471",
+   "swf": {
+    "version": 6,
+    "width": 920.0,
+    "height": 740.0,
+    "fps": 31.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro_done"
+    ]
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene1.swf",
+   "size": 401735,
+   "sha256": "fa7911d01d0008c4c00fb93c38d4dab098a68385d4b8f1547e352493819a73db",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene13.swf",
+   "size": 565139,
+   "sha256": "ccd6ae4e79292f72e005efca2fe0087289bbcaf252655dcfbcc7a9d31a1bc399",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene2.swf",
+   "size": 499623,
+   "sha256": "ceaf1ea062e2fbde5beb79ab03537f95f74b98d29fed8d563460d24c4cb59db1",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene3.swf",
+   "size": 653972,
+   "sha256": "bea972cd35f9738bbabb697751ea062daa5dfffcfaea12a05405fc2f9dd2b83a",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 38,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene4.swf",
+   "size": 662921,
+   "sha256": "1965ea3a55a299f9fab824c4505a7bd7375ae896ae1f6c5f300d593da002bfdb",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene5.swf",
+   "size": 487855,
+   "sha256": "37a02011a7941e02cc426d5f79acbdae054c8768e519f7f36899a3113fb7116b",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 33,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene8.swf",
+   "size": 501452,
+   "sha256": "d795aa1372bc64d604574c93065f75240f6ad9086a0a0bcfc79f2aa391265e08",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/scene9.swf",
+   "size": 558825,
+   "sha256": "67dddc1b773ba826f5cadf47c8fba55316d1e7ac99e6e0ffdf581da133d79a6d",
+   "swf": {
+    "version": 6,
+    "width": 810.0,
+    "height": 580.0,
+    "fps": 31.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/window_txt.swf",
+   "size": 273610,
+   "sha256": "f8c11809e40183163f0a8255f479410c14de60a786ecf58001f0983ac1b98bbb",
+   "swf": {
+    "version": 6,
+    "width": 391.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 124,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/window_vid.swf",
+   "size": 59066,
+   "sha256": "f401f3f62767313d79b567e63d71dc2112fbd6ededfeab5061529d2db6dd93ff",
+   "swf": {
+    "version": 7,
+    "width": 324.0,
+    "height": 320.0,
+    "fps": 31.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "themediakitchen.net/clients/cn/zooms.swf",
+   "size": 594704,
+   "sha256": "fb28aeb0bb803c324af15a13a1eec7b544dc4afb79b8ff9d96b006fe2e2bdce4",
+   "swf": {
+    "version": 7,
+    "width": 810.0,
+    "height": 570.0,
+    "fps": 31.0,
+    "frames": 280,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

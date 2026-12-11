@@ -1,0 +1,20 @@
+{
+ "id": "702bde38-859b-a3bf-672f-16df428c2a45",
+ "title": "Dastardly and Muttley in Catch the Pigeon",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/dastardly_pigeon/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/dmcpitalian.dcr",
+   "size": 365909,
+   "sha256": "b994d7d8077b8802e2746106e04566d402fb644e37f757c4a74d3f232f5b6802"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/dastardly_pigeon/game.dcr",
+   "size": 272095,
+   "sha256": "813102b9f128e9a25f3921047310139dcfde8b60bc2de1133bc336af2ce517e2",
+   "main": true
+  }
+ ]
+}

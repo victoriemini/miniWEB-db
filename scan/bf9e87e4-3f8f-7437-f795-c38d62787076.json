@@ -1,0 +1,35 @@
+{
+ "id": "bf9e87e4-3f8f-7437-f795-c38d62787076",
+ "title": "Mid-Flight Snack",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/midflight/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/midflight/game.swf",
+   "size": 555999,
+   "sha256": "e4f1739b27cce1a086ee7c2eaf6938e2b243f0102fbe827c794694d7af6ac63a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

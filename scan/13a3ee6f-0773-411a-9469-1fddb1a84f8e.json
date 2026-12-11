@@ -1,0 +1,19 @@
+{
+ "id": "13a3ee6f-0773-411a-9469-1fddb1a84f8e",
+ "title": "The Haunted World of Scooby-Doo! Episode 4: The Haunting of the East",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/scooby-doo-the-haunting-of-the-east.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/scoobydoo/games/hauntedwourld/game4east.dcr",
+   "size": 319379,
+   "sha256": "2883a17a26b29b87f3e382e71abbb1f76fc21d082cafde637d113c13c8a76c89"
+  },
+  {
+   "path": "www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/scooby-doo-the-haunting-of-the-east.dcr",
+   "size": 328391,
+   "sha256": "19ec2f63cff0313131d1fe42c261015a603afe3f94c4126e4dcba8f6d3ffcc6f"
+  }
+ ]
+}

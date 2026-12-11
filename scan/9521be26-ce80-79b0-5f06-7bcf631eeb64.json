@@ -1,0 +1,40 @@
+{
+ "id": "9521be26-ce80-79b0-5f06-7bcf631eeb64",
+ "title": "Toy Twister",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/eds/toytwister/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/toytwister/main.swf",
+   "size": 1145031,
+   "sha256": "44e10ab3231071b3b12c2f9be98e4775d0231005238e33220f032dba79801ba4",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 93,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

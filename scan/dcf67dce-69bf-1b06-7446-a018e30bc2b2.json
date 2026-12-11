@@ -1,0 +1,36 @@
+{
+ "id": "dcf67dce-69bf-1b06-7446-a018e30bc2b2",
+ "title": "Adventure Time: Candy Scramble",
+ "platform": "Flash",
+ "url": "http://localflash/atcandyscramble/candyscramble.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/atcandyscramble/candyscramble.swf",
+   "size": 8853246,
+   "sha256": "ffa6f37eb163c95aec5fb9ca40e5a73f856f2a4ce0fcab7d58cad76f1d792e07",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 142,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "3048cbf6-650f-4956-90fe-7d0e76757c3d",
+ "title": "Megas XLR: Chase Masters V",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/megas_chasemasterv/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/chasemasterv/game.swf",
+   "size": 128557,
+   "sha256": "8f960b8522ebb1a12477435bf92ff74e99b9caf468ea922b37c723ea26b63325",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 393,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/megas_chasemasterv/game.swf",
+   "size": 114894,
+   "sha256": "3e58b2677f142e9849550016dfedf9161c95e8dd2b2535ec03877dc2c0613c0a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 393,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

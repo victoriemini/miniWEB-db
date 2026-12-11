@@ -1,0 +1,30 @@
+{
+ "id": "1a31e36e-6911-49cd-9fbd-25b6175cb24f",
+ "title": "Bugs Bunny Toonamajig",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/boomerang/content/bugs_toonamajig/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/boomerang/content/bugs_toonamajig/game.swf",
+   "size": 111833,
+   "sha256": "344d916eea15d8b8b97e982fb5a6bc13bdaec57df480e80f511b594adde1edaa",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 318.0,
+    "height": 548.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

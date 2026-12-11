@@ -1,0 +1,276 @@
+{
+ "id": "902e8d97-f5b0-4a88-9a95-8538d78afb7d",
+ "title": "Gwen: Lucha Cibernetica",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/folders/201002/bengamecyberattack2eszip19637878273455551/gwen_ES.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/Ben10GameCyberAttackptzip22528530309798933/gwen_Pt.swf",
+   "size": 2124595,
+   "sha256": "06ea511cdc65eaaf66919d4c32cc4c027057b9f6d9e6d31a4c65e852b200a429",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 208,
+    "packages": [
+     "gwen_POR_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "com.bourre.error",
+     "assets",
+     "managers",
+     "com.bourre.events",
+     "com.bourre.commands",
+     "com.luminicbox.log",
+     "com.gamesandweb.game"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderDeserializer",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "gwen_POR_fla.txt_loading_191"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/Ben10GamesCyberAttackeszip23541084391474008/gwen_ES.swf",
+   "size": 2130240,
+   "sha256": "0855e8c25c66020f6a080f35cf5a9a0dcc50b3424180f69c91c678e5d4f4834e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 208,
+    "packages": [
+     "gwen_ESP_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "com.bourre.error",
+     "assets",
+     "managers",
+     "com.bourre.events",
+     "com.bourre.commands",
+     "com.luminicbox.log",
+     "com.gamesandweb.game"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderDeserializer",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "gwen_ESP_fla.txt_loading_191"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/bengamecyberattack2eszip19637878273455551/gwen_ES.swf",
+   "size": 2130300,
+   "sha256": "0014e80f2dc37d9cda592d62752a6b2ce1e4c4d6b6ce2f0f036f72d48d479002",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 208,
+    "packages": [
+     "gwen_ESP_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "com.bourre.error",
+     "assets",
+     "managers",
+     "com.bourre.events",
+     "com.bourre.commands",
+     "com.luminicbox.log",
+     "com.gamesandweb.game"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderDeserializer",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "gwen_ESP_fla.txt_loading_191"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/bengamecyberattack2eszip19637878273455551/resources/config.xml",
+   "size": 3035,
+   "sha256": "30f188088df0769987326302bd2a765d4b06770570da52f10bc41ea0134256fa"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/bengamecyberattack2ptzip18976270912904414/gwen_PT.swf",
+   "size": 2124693,
+   "sha256": "10192fd387bf572f7a80e35bb4278d98cc3c956dd5f0ac6c4e3c4d66054567ba",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 208,
+    "packages": [
+     "gwen_POR_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "com.bourre.error",
+     "assets",
+     "managers",
+     "com.bourre.events",
+     "com.bourre.commands",
+     "com.luminicbox.log",
+     "com.gamesandweb.game"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderDeserializer",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "gwen_POR_fla.txt_loading_191"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/201002/bengamecyberattack2ptzip18976270912904414/resources/config.xml",
+   "size": 3035,
+   "sha256": "30f188088df0769987326302bd2a765d4b06770570da52f10bc41ea0134256fa"
+  }
+ ]
+}

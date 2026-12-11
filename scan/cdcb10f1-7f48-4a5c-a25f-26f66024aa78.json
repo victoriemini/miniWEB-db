@@ -1,0 +1,35 @@
+{
+ "id": "cdcb10f1-7f48-4a5c-a25f-26f66024aa78",
+ "title": "Batman's Ultimate Rescue",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Batman-BatmansUltimateRescue.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Batman-BatmansUltimateRescue.swf",
+   "size": 1572377,
+   "sha256": "dd616a2e8c7977ad36cf48f996836d451f181c738c973a5126e33d8200f27f9a",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

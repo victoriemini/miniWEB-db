@@ -1,0 +1,254 @@
+{
+ "id": "ce5119b3-aed2-4170-94bc-40157afb3c72",
+ "title": "Copa Toon Champions",
+ "platform": "Flash",
+ "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/cards.swf",
+   "size": 445114,
+   "sha256": "a15b05abe488208dcfd05c399af0bf03e78b196d4ea88e66cd0ab27360d734db",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "cards_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/cutscenes.swf",
+   "size": 1122920,
+   "sha256": "38a435819e4948dbb227724f5ff4a321578f293cd5725e6e1f799c9620834c3a",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "cutscenes_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/deck.swf",
+   "size": 512796,
+   "sha256": "ab818a1e9a6226b3551ea6581a81750d72d30b355aa4ba069f351bb837e2ab04",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "deck_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/map.swf",
+   "size": 2746356,
+   "sha256": "8999bd286f09a2ed8d8d7360bf00867206103037abd4b0f82fe57e3f1540eb8d",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 88,
+    "packages": [
+     "map_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/preload.swf",
+   "size": 85887,
+   "sha256": "2851e4300cc493e25b74dd8bd7cc3e32a0b7d5a4409914dbc664b3711ebdb533",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "assets",
+     "preload_fla"
+    ],
+    "loaders": [
+     "assets.Preload",
+     "preload_fla.game_logo_3"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/screens.swf",
+   "size": 4979956,
+   "sha256": "1bbffefb8edd66de0cc69b121337bf62e81a17bd507e1e153b817f42b71aa564",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 50,
+    "packages": [
+     "screens_fla",
+     "assets"
+    ],
+    "loaders": [
+     "screens_fla.intro_2_teams_78"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/stadium.swf",
+   "size": 1316220,
+   "sha256": "c429fb3eebfc76fa9c23b58214b6a698a64cf228886b3fd8a9b212ae464490bb",
+   "swf": {
+    "version": 10,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "stadium_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/tutorials.swf",
+   "size": 95658,
+   "sha256": "1ddcee337608be879ef19f547c133e9cfc50a3d63440ebc47f0584075fd8bc63",
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "tutorials_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/game.swf",
+   "size": 96312,
+   "sha256": "476c0921b61210907b921ddf3533f53589b0db448e5049c6aac1d927848f7ba7",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 202,
+    "packages": [
+     "results",
+     "views",
+     "effects",
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "cb.display",
+     "graph",
+     "map.views",
+     "cb.data",
+     "cb.conditions",
+     "cb.actions"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.CsvLoader",
+     "cb.data.TextLoader",
+     "cb.display.ImageLoader",
+     "cb.display.SwfLoader",
+     "cb.events.SoundLoaderEvent",
+     "cb.media.SoundLoader",
+     "graph.GraphLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

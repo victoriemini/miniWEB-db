@@ -1,0 +1,44 @@
+{
+ "id": "0cab8977-f3db-427b-b223-e4b6a0f2b1df",
+ "title": "The Flintstones: Pebble's Sweet Dreams",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Flintstones-PebblesSweetDreams.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Flintstones-PebblesSweetDreams.swf",
+   "size": 442129,
+   "sha256": "c4e5af881b4c26ca6448f32de4610a7c71c07ce2ceb8399833926660669fbd1b",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "classes.game",
+     "classes",
+     "libs.kjc",
+     "G907_0301_gold_fla"
+    ],
+    "loaders": [
+     "Intro"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

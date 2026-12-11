@@ -1,0 +1,36 @@
+{
+ "id": "4cc641fa-fb0e-b823-5934-5ed778b99be0",
+ "title": "Beaned",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/beaned/english/beaned_noninvaded/beaned_noninvaded.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/beaned/english/beaned_noninvaded/beaned_noninvaded.swf",
+   "size": 1346354,
+   "sha256": "015c48062b36cf0692c86afaab4cf2c8d643920189fc258819e03e5eb5713a0a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 45,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

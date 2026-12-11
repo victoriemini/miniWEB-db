@@ -1,0 +1,90 @@
+{
+ "id": "758fcba6-082c-4a2f-9a74-2240e2a12f05",
+ "title": "Codename: Kids Next Door - Protect and Swerve",
+ "platform": "Shockwave",
+ "url": "http://staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/kndgame.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/dummyLevel2media.cct",
+   "size": 1068,
+   "sha256": "a1df714ff8b83a0a82f3868b4df32d81e92d18c6217aa4b229d5e21e6f2bda6f"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/dummyLevel3media.cct",
+   "size": 1066,
+   "sha256": "7dfebc2fb9169249257a91c6cda73a9875ee85b698d68869565aaa529627386a"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/dummyLevel4media.cct",
+   "size": 1057,
+   "sha256": "88f778633249e19101f2a0667fe7a538299f1f4c69ca9b106d593d6e62b6a464"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/level2media.cct",
+   "size": 177991,
+   "sha256": "e4536ba8318ab1b3bd4dbb4fd9206c65055b020b2a8d8938ecc5bae5136e4514"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/level3media.cct",
+   "size": 144866,
+   "sha256": "d19755ac32a918c838b6a97d016c960245a085e659a67023adedf5951afc1125"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/level4media.cct",
+   "size": 140972,
+   "sha256": "5d85e75b0b544b475c4967e398a1ccf556ca8627a79e4ed66cc5d84bc39b5c96"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/dswMedia/sharedMedia.cct",
+   "size": 34508,
+   "sha256": "2095fdc28b9e78008ad051d07b8bd12715882455f38fc5b1a090fdf8be783ba2"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/codename-knd/protect-and-swerve/kndgame.dcr",
+   "size": 1140940,
+   "sha256": "bdec1fef662bfa0828a9a0ce3b4f240c0abac90c61f3ce44f58d60d59e9eac67",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/dummyLevel2media.cct",
+   "size": 1068,
+   "sha256": "a1df714ff8b83a0a82f3868b4df32d81e92d18c6217aa4b229d5e21e6f2bda6f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/dummyLevel3media.cct",
+   "size": 1066,
+   "sha256": "7dfebc2fb9169249257a91c6cda73a9875ee85b698d68869565aaa529627386a"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/dummyLevel4media.cct",
+   "size": 1057,
+   "sha256": "88f778633249e19101f2a0667fe7a538299f1f4c69ca9b106d593d6e62b6a464"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/level2media.cct",
+   "size": 177991,
+   "sha256": "e4536ba8318ab1b3bd4dbb4fd9206c65055b020b2a8d8938ecc5bae5136e4514"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/level3media.cct",
+   "size": 144866,
+   "sha256": "d19755ac32a918c838b6a97d016c960245a085e659a67023adedf5951afc1125"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/level4media.cct",
+   "size": 140972,
+   "sha256": "5d85e75b0b544b475c4967e398a1ccf556ca8627a79e4ed66cc5d84bc39b5c96"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/dswMedia/sharedMedia.cct",
+   "size": 34508,
+   "sha256": "2095fdc28b9e78008ad051d07b8bd12715882455f38fc5b1a090fdf8be783ba2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_protect/game.dcr",
+   "size": 1651522,
+   "sha256": "f945dbfed15d5ff3a51c307859457686ad5018c4c8f3eeac869d10797e75bfb0"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e47d447d-3dcf-4a14-94e8-4ffa18bd7f31",
+ "title": "Blast Zorak",
+ "platform": "Shockwave",
+ "url": "http://localsw/BlastZorakPC/zorak2.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/BlastZorakPC/zorak2.dcr",
+   "size": 403004,
+   "sha256": "fc4a1cde90bad4f0875164f30163297e6b281fe0351635cdf32cdfce12772399",
+   "main": true
+  }
+ ]
+}

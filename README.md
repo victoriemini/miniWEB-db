@@ -11,6 +11,9 @@ lists the images a game has in [miniWEB-art](https://github.com/victoriemini/min
 ## Files
 - `schema/game.schema.json`: the fields of a game entry and what they mean.
 - `games/<flashpoint id>.json`: one game.
+- `scan/`: automatic scan of every Flashpoint game in miniWEB's catalog (`tools/scan_flashpoint.py`, no AI): game files
+  with sha256 and what the SWFs show (stage, ActionScript, packages, loader classes, keyboard/mouse hints).
+  `scan/summary.json` lists loader files, loader families and files shared between games. Hints, not checked data.
 - `modules/<id>.json`: shared patch modules, fixes miniWEB applies to every game whose file matches a variant (file
   name and sha256), with or without a game pack. The patch files live in miniWEB (`assets/patches/_modules/<id>/`).
 - `tools/build.py`: checks every entry against the schema and compiles `dist/miniweb-db.sqlite`, the file miniWEB

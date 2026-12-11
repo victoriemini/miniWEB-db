@@ -1,0 +1,65 @@
+{
+ "id": "4a0dd22e-c005-4095-b7a8-7ef644956878",
+ "title": "Ben 10 Ultimate Alien: Cricket Challenge",
+ "platform": "Flash",
+ "url": "http://static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket/Ben10_Ultimate_Cricket_Challenge.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 1138877,
+   "sha256": "ded6579861ca1f7dbc941144c302d92a309e2d5279d48e09c0450e90e8ccb48f"
+  },
+  {
+   "path": "static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket/Ben10_Ultimate_Cricket_Challenge.swf",
+   "size": 1582779,
+   "sha256": "dbb1c789e7bcfdaafbde0e95bc6ac93209298b7470c58e7d369678794c49bc13",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 5,
+    "as": 3,
+    "classes": 122,
+    "packages": [
+     "B10_ultimate_cricket_challenge_fla",
+     "code.be.boulevart",
+     "as_classes.view",
+     "org.phprpc.util",
+     "com.omniture",
+     "com.cartoonnetwork.util",
+     "fl.transitions",
+     "org.phprpc",
+     "as_classes.controller",
+     "code",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "B10_ultimate_cricket_challenge_fla.LoadingProgress_2",
+     "B10_ultimate_cricket_challenge_fla.PreLoaderOut_6",
+     "B10_ultimate_cricket_challenge_fla.cn_preloader_1",
+     "Intro",
+     "Intro_old",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 1054,
+   "sha256": "9aff09ec281197631b1825c431b4e34d0a33f7401a1054660854b8588e09f12e"
+  }
+ ]
+}

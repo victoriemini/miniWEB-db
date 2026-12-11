@@ -1,0 +1,30 @@
+{
+ "id": "efb3e0e0-1106-24d8-a2dd-58eb4a6eefdf",
+ "title": "Xmas Problem",
+ "platform": "Flash",
+ "url": "http://localflash/XmasProblem/xmasproblem.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/XmasProblem/xmasproblem.swf",
+   "size": 269882,
+   "sha256": "017ab850db5aba7c84c48507215bc9af4fe38f75eb02fb65048b279915a09463",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 28,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

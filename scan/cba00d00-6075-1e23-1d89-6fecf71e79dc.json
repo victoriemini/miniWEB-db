@@ -1,0 +1,42 @@
+{
+ "id": "cba00d00-6075-1e23-1d89-6fecf71e79dc",
+ "title": "Holiday Design Workshop",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/cc/designworkshop2006/DesignWorkshop.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/designworkshop2006/DesignWorkshop.swf",
+   "size": 1489899,
+   "sha256": "5872d577251d85e34fe358130edf3dd55ff17da65aa1cc61f15100b0995a2fcc",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 107,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

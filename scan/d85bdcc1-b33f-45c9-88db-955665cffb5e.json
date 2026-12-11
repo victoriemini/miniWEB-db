@@ -1,0 +1,80 @@
+{
+ "id": "d85bdcc1-b33f-45c9-88db-955665cffb5e",
+ "title": "Ben 10 Omniverse: Code Red",
+ "platform": "Flash",
+ "url": "http://apac.iframed.cn.dmti.cloud/content/1140/game/code-red/au/ben10omniverse_codered-2019reupload-v2/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1140/game/code-red/au/ben10omniverse_codered-2019reupload-v2/game.swf",
+   "size": 8298117,
+   "sha256": "8092933e02e9722334838b183ddd263c4bb681ff71a85be990dd88ee14970e61",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 554,
+    "packages": [
+     "flixel.util",
+     "flixel.system.frontEnds",
+     "lime.graphics",
+     "flixel.system.debug",
+     "flixel.system.layer",
+     "lime.audio",
+     "motion.actuators",
+     "projectiles",
+     "flixel",
+     "flixel.system",
+     "flixel.util._FlxSignal",
+     "lime.graphics.opengl"
+    ],
+    "loaders": [
+     "CustomPreloader",
+     "NMEPreloader",
+     "__ASSET__sounds_sound_amoeba_splash_mp3",
+     "flixel.system.FlxPreloaderBase",
+     "flixel.system.FlxSplash",
+     "flixel.util.loaders.CachedGraphics",
+     "flixel.util.loaders.TextureAtlasFrame",
+     "flixel.util.loaders.TexturePackerData",
+     "flixel.util.loaders.TextureRegion",
+     "lime.app.Preloader",
+     "openfl.display.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

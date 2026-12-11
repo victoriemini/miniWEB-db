@@ -1,0 +1,56 @@
+{
+ "id": "0f2583f7-c924-4b7a-b4e7-e7e8dd819973",
+ "title": "Air Voltar",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/LeagueOfSuperEvil-AirVoltar.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/LeagueOfSuperEvil-AirVoltar.swf",
+   "size": 1518477,
+   "sha256": "a8f767fa2ef48c135c0f209ed1385cddcb40c7daceca2bea52eaab238b52f32a",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 272,
+    "packages": [
+     "Core.Box2D.Dynamics",
+     "Core.Box2D.Collision",
+     "airvoltar_fla",
+     "Core.Physics",
+     "Core.Box2D.Common",
+     "VoltarBall.Interface",
+     "Core.Utilities",
+     "Core.Graphics",
+     "VoltarBall.Managers",
+     "Core.Interfaces",
+     "fl.transitions.easing",
+     "Core.Utilities.Graph"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

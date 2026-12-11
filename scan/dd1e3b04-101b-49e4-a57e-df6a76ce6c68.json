@@ -1,0 +1,135 @@
+{
+ "id": "dd1e3b04-101b-49e4-a57e-df6a76ce6c68",
+ "title": "The Way of Power",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-541/ben-10-the-way-of-power.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-541/ben-10-the-way-of-power.swf",
+   "size": 2440939,
+   "sha256": "a7d21500dd09d5a33e6dddaaeff10c1b76c0335ef78c51102db6e29544a30937",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 330,
+    "packages": [
+     "mainApp_fla",
+     "model",
+     "org.cove.ape",
+     "com.bourre.load",
+     "assets",
+     "ui",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "com.luminicbox.log"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager",
+     "config.ConfigLoader",
+     "mainApp_fla._mc_intro_353",
+     "mainApp_fla.preloadomnitrix_395"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-541/config/config.xml",
+   "size": 62860,
+   "sha256": "65550d28eee1177275108fd5bd9004034319f5efe3c45693dafca65c71b15fe4"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-541/levels/Levels.swf",
+   "size": 717560,
+   "sha256": "cd6ea916a57e808da577c5639dfeac69c3d39d222e224e4bddf7d7b2d8298141",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "Levels_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-541/sounds.swf",
+   "size": 2230371,
+   "sha256": "033708c6cdfd12be6baac5c811e5a9e845851866b3a6bd80f61302b1e3184cee",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-541/texts/texts-eng.xml",
+   "size": 8337,
+   "sha256": "18f3f21c8bcd3a8f9ad5242cd937a19a3b4fcc1cbede1a40dda11903b2acb8b9"
+  }
+ ]
+}

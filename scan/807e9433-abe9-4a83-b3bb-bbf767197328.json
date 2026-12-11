@@ -1,0 +1,40 @@
+{
+ "id": "807e9433-abe9-4a83-b3bb-bbf767197328",
+ "title": "Cartoon Cartoons: Beach Bungalow",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/adventure/cc_beachbungalow/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/cowchick.dcr",
+   "size": 277766,
+   "sha256": "7600fd2a49c0d11053283b5b13f530dad85faea1a4987f5d86f045c47ae8cb0b"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/dexter.dcr",
+   "size": 249720,
+   "sha256": "35d4bcdeb35913e7d134ea642d4b9291e3dd13febed1defe1512d87ec6f918e7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/ededd.dcr",
+   "size": 275701,
+   "sha256": "29d064163bb9e50ed68593d15f3c2db6fce9804856e7b1dfc3fe8ef1e991a160"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/exterior.dcr",
+   "size": 176033,
+   "sha256": "2c54f3e1ed1d4ce5c4c29edf93e703acdff12f6850a8015f6a873654f83787e5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/game.dcr",
+   "size": 48093,
+   "sha256": "be291f8854298723de1b1630c23a07b63132d4544feabef227b4ba71d7f41679",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/cc_beachbungalow/ppuffs.dcr",
+   "size": 279634,
+   "sha256": "c34cb40c33427e80ccdd48c10370247730edabd73aa002df0a096688e2d5ce87"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "3399b7da-785d-4437-9747-f6f51dff6e09",
+ "title": "Bike Builder",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201404_caprisun/bike.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201404_caprisun/bike.swf",
+   "size": 1950566,
+   "sha256": "c8d006b4cd690a3e62e262e67a0f1573275aaf5478502827f589abc55267429b",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 165,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "com.greensock.plugins",
+     "Box2D.Dynamics",
+     "com.greensock.easing",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Common.Math",
+     "bike_fla",
+     "Box2D.Collision.Shapes",
+     "com.omniture",
+     "com.greensock.core",
+     "Box2D.Common"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

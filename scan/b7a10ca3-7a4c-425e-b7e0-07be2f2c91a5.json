@@ -1,0 +1,20 @@
+{
+ "id": "b7a10ca3-7a4c-425e-b7e0-07be2f2c91a5",
+ "title": "The Jetsons: Longshot Golf",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/sports/jetsons_longshotgolf/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/jetsonsgolfital.dcr",
+   "size": 551934,
+   "sha256": "a3e62e13b2ae7daea9ed7e045767c8aa455f66508b25a5004acd0743c2a1a338"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/sports/jetsons_longshotgolf/game.dcr",
+   "size": 356612,
+   "sha256": "6ea18a5aea3815c03e509c57dd84648ea75a7a7996487efb74cf70ed9bc88599",
+   "main": true
+  }
+ ]
+}

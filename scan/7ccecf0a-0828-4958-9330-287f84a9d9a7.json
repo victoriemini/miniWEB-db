@@ -1,0 +1,51 @@
+{
+ "id": "7ccecf0a-0828-4958-9330-287f84a9d9a7",
+ "title": "Cartoon Network / Panini Microsite",
+ "platform": "Flash",
+ "url": "http://cemece.com.ar/panini/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cemece.com.ar/panini/index.html",
+   "size": 1950,
+   "sha256": "ac69af9e9eb5d17b7aa13ecc815b1ccdfa3671906d02af0b3866aed6567dc943"
+  },
+  {
+   "path": "cemece.com.ar/panini/panini.swf",
+   "size": 555439,
+   "sha256": "46a862186aeb7d2c1a5dfe0d2b6d38b83f0fa58f74760e92939b6b89705ac638",
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "fl.video",
+     "panini_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/panini/Scripts/AC_RunActiveContent.js",
+   "size": 8121,
+   "sha256": "3fe2545ddf123e9b486aff63b49b501ac82b7bfa426b90e52fcba48289de92b0"
+  }
+ ]
+}

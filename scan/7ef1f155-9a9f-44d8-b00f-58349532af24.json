@@ -1,0 +1,43 @@
+{
+ "id": "7ef1f155-9a9f-44d8-b00f-58349532af24",
+ "title": "The Jetsons: Paint A Picture",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/The%20Jetsons%20-%20Paint%20a%20Picture/Jetsons%20-%20Paint-A-Picture.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/The Jetsons - Paint A Picture/Jetsons - Paint-A-Picture.swf",
+   "size": 216568,
+   "sha256": "b1a68fd05ee16bc35ad9a23be6a66d7320dd4c7120d04b09fceca8056fee92c3",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "caurina.transitions",
+     "Romanian_PaintJetsons_fla",
+     "src"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Intro"
+    ]
+   }
+  }
+ ]
+}

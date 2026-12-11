@@ -1,0 +1,157 @@
+{
+ "id": "89b763fc-7951-0210-5d43-5bf8c7a1463f",
+ "title": "Attack of the Puppybots",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/attackofthepuppybots/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/attackofthepuppybots/achieveGame.swf",
+   "size": 59489,
+   "sha256": "1f76c549ce843334d4f289cd23fef00e9df2f60b698ed6bd1bab91fe04f9d9d8",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/attackofthepuppybots/main.swf",
+   "size": 4077547,
+   "sha256": "b77cb6d72649e2df816e3b34f2002f8d305c2abb6d79a4e0257a98103774c070",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 108,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/attackofthepuppybots/stats.xml",
+   "size": 890,
+   "sha256": "366f0c3bb438ae8e39239d128da50cce3f895aab280bb48ff6da30ef88af6a63"
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/1929/main.swf",
+   "size": 1271336,
+   "sha256": "42a13185da8bb8b09ef78f31c99b50d7b282c192bb6247964baf70a76c7fb8d9",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 108,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/1929/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0005/pappy.swf",
+   "size": 3189103,
+   "sha256": "d5084f0952eae7a65f4a8ca2abaae67558f3519256322077f05abe4fe841733d",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 108,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0005/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

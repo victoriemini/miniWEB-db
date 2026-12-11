@@ -1,0 +1,38 @@
+{
+ "id": "3b3495ba-70d3-49e1-9e0d-c2c22b94f224",
+ "title": "Flapjack's Mad Fling",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkasia.com/games/flapjack/mad_fling/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkasia.com/games/flapjack/mad_fling/game.swf",
+   "size": 2196603,
+   "sha256": "b74478bdfcd8642c896b3814414c38d862b5f2a2e39798b43ccec5cbb32249fa",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 19.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

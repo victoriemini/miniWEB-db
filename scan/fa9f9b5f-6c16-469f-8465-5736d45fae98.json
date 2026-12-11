@@ -1,0 +1,32 @@
+{
+ "id": "fa9f9b5f-6c16-469f-8465-5736d45fae98",
+ "title": "Turma da Mônica: Cartoon Network Microsite",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com.br/promos/turma_monica/tools/flash/turma.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/promos/turma_monica/tools/flash/turma.swf",
+   "size": 104202,
+   "sha256": "06b9b22aa16c7e40036a9ed5b4102d4d9560b93130074b772485852bc221ae72",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 540.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

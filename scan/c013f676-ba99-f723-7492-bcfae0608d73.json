@@ -1,0 +1,20 @@
+{
+ "id": "c013f676-ba99-f723-7492-bcfae0608d73",
+ "title": "Powerpuff Girls: Townsville Terror",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/ppg_townsvilleterror/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/ppgterro.dcr",
+   "size": 659231,
+   "sha256": "b9a0a05677b7572f6e7e7fed1dff2a30e8bccf97525e279561a85fb4ed1989e7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/ppg_townsvilleterror/game.dcr",
+   "size": 607553,
+   "sha256": "46a2f441eaf9c170c59ee43fc4649d09d90604482b69338fb93238e354dabf29",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "b7aae396-6cc8-4920-b5ff-c0dc88b1b9fb",
+ "title": "Megas XLR: Final Battle",
+ "platform": "Shockwave",
+ "url": "http://games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/loader.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/bonus1.cct",
+   "size": 553,
+   "sha256": "ab0ba82e30bcf355b07f362c1105f45d73821ab274920aae989448c6106e4155"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/bonus2.cct",
+   "size": 553,
+   "sha256": "aabc3855064bf4798dd44ec4cbf91cc8e66810d382b65ddda967dcf9b740c14c"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/bonus3.cct",
+   "size": 550,
+   "sha256": "033f8932e9659cf253671fb3df390099233e623469d30421aaa6bb14f5b633f8"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/juego.dcr",
+   "size": 5016887,
+   "sha256": "c5e9bde9b146cd10d1ec189b6b2ed9603e8fd7ad13bfc2dc9d88dbbf1ef156ca"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/level1.cct",
+   "size": 614,
+   "sha256": "2c605511dc62865ef850fe8f7460a0d6cdaa830e3c9b5b33d973a4c9a3fd8df9"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/level2.cct",
+   "size": 553,
+   "sha256": "2343a4b5b47ec20c96b9cf732ef87d762aa78ba3adeb91d07225ad1c5efaeae9"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/level3.cct",
+   "size": 553,
+   "sha256": "37cc75662c2e655f94aed0a9339a16b2efbb63d59c7479648d50ac92cde23c0b"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/level4.cct",
+   "size": 585,
+   "sha256": "bcd672edca25452907c204fc42088ef71ee9da0f3c63dfecbf24b25580973f1c"
+  },
+  {
+   "path": "games.cartoonnetworkla.com/folders/200804/meggameenbatalla_final600x400zip2123851640967086/dswmedia/loader.dcr",
+   "size": 28383,
+   "sha256": "6a1ad50e4ae6f7495172657c4fa665b0d4b7f94ccb32db9b2720105d2c7f6c6a",
+   "main": true
+  }
+ ]
+}

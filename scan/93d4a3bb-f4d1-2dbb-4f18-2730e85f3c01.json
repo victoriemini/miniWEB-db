@@ -1,0 +1,50 @@
+{
+ "id": "93d4a3bb-f4d1-2dbb-4f18-2730e85f3c01",
+ "title": "Ed, Edd n Eddy: Spin Stadium",
+ "platform": "Flash",
+ "url": "http://localflash/EEnESpinStadium/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/EEnESpinStadium/game.swf",
+   "size": 266317,
+   "sha256": "7cfc8aab67e6fe64f21477952acc2ea7a88b0114860e66ff5013b162a8f3261f",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/spinstadium/SpinStadiumIT.swf",
+   "size": 250460,
+   "sha256": "5d2265631bf7725d6651c775e0d5256ba8f6ff0a3d21bce888ba49dfb3a58723",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 12,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

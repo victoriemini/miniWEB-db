@@ -1,0 +1,24 @@
+{
+ "id": "f56c7915-0417-fba0-89fe-510c273400b6",
+ "title": "Ed, Edd n Eddy in Kart Attack!",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/games/eds_kart_attack/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/games/eds_kart_attack/game.dcr",
+   "size": 462689,
+   "sha256": "f36334d14af7971bb3398b650dd122f91f5ffa2a5756f5c3e19333694f881173"
+  },
+  {
+   "path": "cartoonnetwork.virgilio.it/events/toonsport/play/EEEKARTI.DCR",
+   "size": 284850,
+   "sha256": "85a6be097e3b601746c760e9e6508f5641260272a454c4e250aff0792df54eb0"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/kart_attack/game.dcr",
+   "size": 461492,
+   "sha256": "bae112e027514eadb69594675d0bbf314c0925546f72553733fad7c36d71ae40"
+  }
+ ]
+}

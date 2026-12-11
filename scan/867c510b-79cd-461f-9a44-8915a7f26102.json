@@ -1,0 +1,114 @@
+{
+ "id": "867c510b-79cd-461f-9a44-8915a7f26102",
+ "title": "BoomCo: iPásala Boom!",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/boomco/swf/Tester.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/boomco/swf/boomco.swf",
+   "size": 2661852,
+   "sha256": "586c6d48429d4a147cc48fd12dd47d980eaeda90d3810bbc68f0cccda995557f",
+   "swf": {
+    "version": 15,
+    "width": 866.0,
+    "height": 510.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 70,
+    "packages": [
+     "com.greensock.plugins",
+     "boomco_fla",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/boomco/swf/promo.swf",
+   "size": 1580900,
+   "sha256": "fa786b1bbe36595fd65439c1673f1165ce8e40df63a9513d32abd4ef7c498b2c",
+   "swf": {
+    "version": 15,
+    "width": 970.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 129,
+    "as": 3,
+    "classes": 98,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "com.chrometaphore.display",
+     "caurina.transitions",
+     "com.greensock.core",
+     "com.greensock",
+     "promo_fla",
+     "caurina.transitions.properties",
+     "com.turner.caf",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "com.chrometaphore.display.preloaders.Twirl"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/boomco/swf/Tester.swf",
+   "size": 20199,
+   "sha256": "5de7f82cfbc404e540d7509f1b50b67d182a4b6ba1cf87429b0ad1c7aff1457c",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "15137fc2-fdec-4813-af79-8e07229bb8f2",
+ "title": "Smash and Bash",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Hero108-SmashAndKash.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Hero108-SmashAndKash.swf",
+   "size": 3712399,
+   "sha256": "85d1b6da3fa5db8636f28c04d51147984da44d6a81bf2b0f707d68c8fcfb1395",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 69,
+    "packages": [
+     "game.play",
+     "base",
+     "smash_and_bash_fla",
+     "game.result",
+     "game.title",
+     "game.help",
+     "game"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

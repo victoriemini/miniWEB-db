@@ -1,0 +1,33 @@
+{
+ "id": "37283283-51b1-4d07-8809-19bb7a5cdc29",
+ "title": "Yoda Battle Slash",
+ "platform": "Flash",
+ "url": "http://www.starwarsgamesonline.com/games/yoda-battle-slash.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.starwarsgamesonline.com/games/yoda-battle-slash.swf",
+   "size": 1120650,
+   "sha256": "efbeda66a752e4355807bdec304cf023e150896256e8d90a7a61a2d8ccffa7bd",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 50,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

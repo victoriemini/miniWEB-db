@@ -1,0 +1,341 @@
+{
+ "id": "72d74972-304e-4ab1-a175-9461e21dc32a",
+ "title": "Looney Tunes Active! Basketball",
+ "platform": "Flash",
+ "url": "http://funkypotato.com/gamez/looney-tunes-active-basketball/LTA_Basketball.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/LTA_Basketball.swf",
+   "size": 109263,
+   "sha256": "e75d44eddbfa0ca22d9ce3092a80ca7fde7bfe90c12595e38553f37322b26cb8",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 110,
+    "packages": [
+     "Minigames.Basket.engine",
+     "Minigames.Basket.game",
+     "Minigames.Basket",
+     "XMLLoader.as$117"
+    ],
+    "loaders": [
+     "Minigames.Basket.engine.core.XMLLoader",
+     "XMLLoader.as$117.SingletonEnforcer"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player.xml",
+   "size": 442,
+   "sha256": "835a7a89cc44e47eb744c7eab8d0d10d3169fce0b3d3409c64f4ddbae8fffe5a"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/bugs.swf",
+   "size": 835312,
+   "sha256": "fc599dcee1f005b1095c07edace0a03cfd1ca016e86a9f7d753baa4a42134090",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 204,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/coyote.swf",
+   "size": 909305,
+   "sha256": "af9c1ab6ddcedc75639b735a50cd0b2dc8938bba3c7ded25ffb18c48c5005123",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 185,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/daffy.swf",
+   "size": 773395,
+   "sha256": "35a50417ae7b6ecdbd27c03fbb2bcd0b028657adb1948e9a489c4d975f5a1003",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 196,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/lola.swf",
+   "size": 805327,
+   "sha256": "61ebce7ba1a5ea1d970bbf8687f259859a80b178b0293da95212ecd7371ef205",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 192,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/sylvester.swf",
+   "size": 952324,
+   "sha256": "887541a30df2aebca6e7c47e5c4239a778b93b53d344755603ae2b2e0da893bc",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 236,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Basket_Player/taz.swf",
+   "size": 888334,
+   "sha256": "cbd151d199153bb70e31807af8d46b0ebf9586364bdec6538570d6ce1726f361",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 217,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Fonts.xml",
+   "size": 116,
+   "sha256": "9e0ebec2e12c7e18e18d750b90a082aa18d32578e7d2f8a4a1708bcc27ec7630"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Fonts/EmbedFonts.swf",
+   "size": 116923,
+   "sha256": "3f50a7c6bad60c454ab5190fb400fc455d3d800b907106f6cfdd6dfdad6c6542",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/LevelMedia.xml",
+   "size": 124,
+   "sha256": "82ef91d6a0144d044cbcdfdf7ffbe88f7bf50c1cce3160d79365c97119f2b41d"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/LevelMedia/LevelMedia.swf",
+   "size": 1001901,
+   "sha256": "3d005cbc20f48eeba3873201f749d69c78e4c7cfd04a2b148495f0288323b7ab",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "Minigames.Basket.engine",
+     "Minigames.Basket"
+    ],
+    "loaders": [
+     "Minigames.Basket.engine.core.XMLLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Media_Screen.xml",
+   "size": 128,
+   "sha256": "773f26a0793b53f71812b5c686030af8ca4772b9bf36430bdef4bd736a33529d"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Media_Screen/Media_Screen.swf",
+   "size": 864074,
+   "sha256": "0220e94a232415a45609cf2c019c7047aaa626627d32b6a65201eba95053a6f4",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "Media_Screen_fla",
+     "Minigames.Basket.engine",
+     "Minigames.Basket"
+    ],
+    "loaders": [
+     "Minigames.Basket.engine.core.XMLLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Preloader.swf",
+   "size": 38974,
+   "sha256": "c8f6de318194db3d96fa99bf6f4e8d48bf89ffabe143203f317d3993d2f00d8e",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "Preloader_fla.MainTimeline",
+     "Preloader_fla.Preloader_1",
+     "Preloader_fla.mordida_01_10",
+     "Preloader_fla.mordida_02_17"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Sound.xml",
+   "size": 111,
+   "sha256": "2d96e4ba2598406af52c410c1ceb1e4a72351e8855e477d348053c4b79f7c804"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Sound/Sound.swf",
+   "size": 617920,
+   "sha256": "fd7dff25f82821b7aa6b75e001f9e45243dc02c089ed6affe95485c651982f70",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "Sound_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Xmls.xml",
+   "size": 330,
+   "sha256": "22ee147c13aea78f7e8b5cd97346dd2068b4700fb29410aa8e96e630e2e8a938"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Xmls/Constants.xml",
+   "size": 299,
+   "sha256": "c68218255539be9d541379e4701c7b9a09f62791333db0a5a3a56b133ad21ada"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Xmls/language/en-us/Strings.xml",
+   "size": 1080,
+   "sha256": "f9ecaf62dc7b829f8eb430e2859999dfeb92c8b502bb62f2a4c90e9dc989d509"
+  },
+  {
+   "path": "funkypotato.com/gamez/looney-tunes-active-basketball/Media/Xmls/Stats.xml",
+   "size": 651,
+   "sha256": "7fb6a6d74fbef1ffaadd742db1ac0d3d13fd6747b45b1afd139195ea140b4eb9"
+  }
+ ]
+}

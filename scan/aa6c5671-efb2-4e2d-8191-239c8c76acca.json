@@ -1,0 +1,15 @@
+{
+ "id": "aa6c5671-efb2-4e2d-8191-239c8c76acca",
+ "title": "Brak's Bean Chomper 2000",
+ "platform": "Shockwave",
+ "url": "http://localsw/brak/Flint8.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/brak/Flint8.dcr",
+   "size": 115014,
+   "sha256": "d6bab37383824b021a91a5b1656b144f513691bbb65ba8170a0bfd8322e95b3f",
+   "main": true
+  }
+ ]
+}

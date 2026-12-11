@@ -1,0 +1,25 @@
+{
+ "id": "1c6e5e27-fbc9-b554-a10e-2aae42dddb00",
+ "title": "Johnny Bravo in the \"Cherub Challenge\"",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/jb_cherubchallenge/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/bubble.dcr",
+   "size": 124100,
+   "sha256": "90d0cac69e8d1f5818eb0fca745438018892b971c7ce09cea981efbae4753e41"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/cherub_challenge/game.dcr",
+   "size": 102065,
+   "sha256": "1fc897b297ef42cf8551397db268cbab077412765d6e31db378eecf6922056a7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/jb_cherubchallenge/game.dcr",
+   "size": 102019,
+   "sha256": "7269f4d3918b09399381ae10874216673c292bf923c4ef6099a7ba627806553f",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "d6a7e782-5bbb-4865-a7e2-374a103b48ab",
+ "title": "Collapse",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/collapse.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/collapse.swf",
+   "size": 60354,
+   "sha256": "344fc44e3340e7c4f036e2cdd43a51975291bcd74a98f25f7bed809409bb221e",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "bonus",
+     "cb.media",
+     "cb.data",
+     "cb.display",
+     "cb.conditions",
+     "cb.actions",
+     "cb.utils",
+     "collapse",
+     "cb.signals"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/collapse/assets.swf",
+   "size": 18610,
+   "sha256": "7887c156127a0922ad9b2fb59e46bc43d1c14ddd35581500bda5bd0a8d61643e",
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "assets",
+     "assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/hud.swf",
+   "size": 278318,
+   "sha256": "bb2456e32cb2dfce36677d24353461f58180ec394d61a98a804693a75c83457c",
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 250,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

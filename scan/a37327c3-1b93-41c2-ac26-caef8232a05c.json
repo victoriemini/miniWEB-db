@@ -1,0 +1,32 @@
+{
+ "id": "a37327c3-1b93-41c2-ac26-caef8232a05c",
+ "title": "Yoko! Jakamoko! Toto! Chase 'N' Trace",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/yoko/game/chasentrace/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/yoko/game/chasentrace/game.swf",
+   "size": 314516,
+   "sha256": "16808084dc373a4aeed6c6bc27c6dbc5ecb4f7048cfe1e89c6375e1efc7a51b7",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 25,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

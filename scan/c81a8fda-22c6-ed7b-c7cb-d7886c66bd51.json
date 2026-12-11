@@ -1,0 +1,25 @@
+{
+ "id": "c81a8fda-22c6-ed7b-c7cb-d7886c66bd51",
+ "title": "Dexter MixMaster",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/mixmaster/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/mixmaster/game.dcr",
+   "size": 1313309,
+   "sha256": "5690012efdd2b445a0305a50866d2ff3eb124806e989c28c8aeb713a6c45eb09",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_mixmaster/game.dcr",
+   "size": 1320448,
+   "sha256": "01dc61a2af6fe595cf1a00c6c91b9049edbce89b7c5815682a622d722b7b2438"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/mixmaster/dextermixmasterit.dcr",
+   "size": 1334277,
+   "sha256": "25060b45e55f0de9076f126dbfc39ff8f0452a8e39fbb00449877cf9c7ff6920"
+  }
+ ]
+}

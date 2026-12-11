@@ -1,0 +1,122 @@
+{
+ "id": "7f2f4060-4c4a-ac41-368b-9bf7afbca158",
+ "title": "Dexter's Laboratory: Warning! Explosives in the Lab",
+ "platform": "Flash",
+ "url": "http://static1.cartoonnetwork.asia/game/en/dexter/explosives_in_the_lab/dexter_lab.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static1.cartoonnetwork.asia/game/en/dexter/explosives_in_the_lab/dexter_lab.swf",
+   "size": 338332,
+   "sha256": "1773be58fb6ef07114a5322863f218d76b8d2b8c4a5f92598b23e6ecea334616",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 149,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static1.cartoonnetwork.asia/game/en/dexter/explosives_in_the_lab/sound-burbujas.swf",
+   "size": 5898,
+   "sha256": "85365ce04f027f363781312e77412b324464bd8712ab10205e68a7d47adb116c",
+   "swf": {
+    "version": 6,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_warning/game.swf",
+   "size": 337571,
+   "sha256": "546a9b8f721e1daf0bb62aed0fce197e969b708e50ac9c15184f228bd7b5ef03",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 149,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_warning/sound-burbujas.swf",
+   "size": 5898,
+   "sha256": "85365ce04f027f363781312e77412b324464bd8712ab10205e68a7d47adb116c",
+   "swf": {
+    "version": 6,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/warning/DexterWarning_IT.swf",
+   "size": 338044,
+   "sha256": "9e3c39c663917ee69e9f10dc93843bc5c8f1b1903e404771e4b0b0f85c6d6b38",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 149,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

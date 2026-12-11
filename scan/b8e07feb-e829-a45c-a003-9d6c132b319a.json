@@ -1,0 +1,33 @@
+{
+ "id": "b8e07feb-e829-a45c-a003-9d6c132b319a",
+ "title": "Xiaolin Showdown: Sua Ping",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/microsites/xiaolin/games/suaping/xiaolinsuaping.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/xiaolin/games/suaping/xiaolinsuaping.swf",
+   "size": 164687,
+   "sha256": "29bba8db3586acc31a4d095d1b8471fead11d248210e7c37c556712e0c25a216",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 44,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

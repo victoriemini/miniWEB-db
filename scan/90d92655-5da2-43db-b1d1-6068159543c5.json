@@ -1,0 +1,836 @@
+{
+ "id": "90d92655-5da2-43db-b1d1-6068159543c5",
+ "title": "School House Rush",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/gumball/school-house-rush/GameContainer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/card1.swf",
+   "size": 292897,
+   "sha256": "b4b546863d615938d19f2aecdc2b96b95b03b902bd54bed8de67383369bc4259",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/card2.swf",
+   "size": 287427,
+   "sha256": "a6c7da467c2d61f4333f92994b7d0ed5aa9647c2fa5380eace75d4a461cfc135",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/card3.swf",
+   "size": 717966,
+   "sha256": "e557d614d34857b84ce7e401fcf50d8590ff54d9131600897acf13a33fbd24d2",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/config.xml",
+   "size": 541,
+   "sha256": "19c879f5bb51e4539672054b30136011d4a17543e6200a4234744ca09eb5013e"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/detect.swf",
+   "size": 8420,
+   "sha256": "a2cb5132150265665dc167728fefdad4fdcd16c6f1149ac7781317add69fbec4",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 20,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/end.swf",
+   "size": 182370,
+   "sha256": "dcb0e2c2327884b972c9b7314b8b4d63c84a0ee09a04f5b8afe51005d9d18950",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/game.swf",
+   "size": 51134,
+   "sha256": "b487ab0ed865241dfb3c49ca91542f4ed610f0166cb82707075543cbbe43537b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/interface.swf",
+   "size": 260109,
+   "sha256": "b344a3efc7a6a65dcb5cc1dc9a2532ea46a7e5341f93e91b17dffb6d83396abf",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/intro.swf",
+   "size": 356691,
+   "sha256": "ecf8563f34c0f053f675fbcaac502acd48417811448a7566599742c14de7c3a2",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro1",
+     "intro2",
+     "intro3"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/level1.swf",
+   "size": 481422,
+   "sha256": "1ec1ad9b3fe2dec0321b8f13fd8b6623a2affe7d80ad33cf80081e342c37497b",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/level2.swf",
+   "size": 387910,
+   "sha256": "dff1dd551167665777d47fc2a7518e597160cd8f1db67440c5530a41b5b7af3d",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/level3.swf",
+   "size": 1667935,
+   "sha256": "496fdfe10642b7d81566e17b01ceb708417ddcfe62cd89d5a0fb05c6e15885b0",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/player.swf",
+   "size": 114641,
+   "sha256": "6d932b266cea2b84b0cd9a9f81326d35b9e3eee61586de10b12dc8238697997e",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/preload.swf",
+   "size": 40055,
+   "sha256": "e701c99f884fa0681bd7417d8ffcd0031655307ead727406895e59fc131ed81e",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "Loader",
+     "introload"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/sound.xml",
+   "size": 2993,
+   "sha256": "f448071e7621b28ee8e665b67adb7346c6a753d3ff193bf39aa2c908388fc58d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/sound1.swf",
+   "size": 356532,
+   "sha256": "8b9f641aaf581c5cd34eb04776093ce574390e21009a6944441e75e4455da079",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/sound2.swf",
+   "size": 293564,
+   "sha256": "4435105c9440807c578896d75423a3a7eed74e8544514218af9761428ff33fb2",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/sound3.swf",
+   "size": 323712,
+   "sha256": "44ab0cb028af5ae6065ebff60b2726a3cf1838482b2a8ccf7bb0fed4e115665d",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/336/game/school-house-rush/uk/shr-badges/soundmain.swf",
+   "size": 263039,
+   "sha256": "aa2aec3c612461ffa1af99e6831220733060a1014f8dce88fa25e9bc7373abe1",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/card1.swf",
+   "size": 291767,
+   "sha256": "bc5a6b19cbd60e46b8e3404fbdd45e5357a1fd648001399709ab513546afcd49",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/card2.swf",
+   "size": 286633,
+   "sha256": "5d2d637ddca19331874bd7d84fa8766c5e66841f66eac3633168500b4ec7c5da",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/card3.swf",
+   "size": 745516,
+   "sha256": "f808498b5a636a959969b49730d67e5bfcf03e9d8c1e78c4c79f26fbe28b8a52",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/config.xml",
+   "size": 541,
+   "sha256": "19c879f5bb51e4539672054b30136011d4a17543e6200a4234744ca09eb5013e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/end.swf",
+   "size": 181277,
+   "sha256": "9e5df3947db8b552db8bd874fc4522d88000d09e297d8be5c8c07adec0c78794",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/game.swf",
+   "size": 53965,
+   "sha256": "74f7b67b6bb11b1b31b14bd9aff4bdc2614a0c1bee0572770bb28112c7b89dc5",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/GameContainer.swf",
+   "size": 8420,
+   "sha256": "a2cb5132150265665dc167728fefdad4fdcd16c6f1149ac7781317add69fbec4",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 20,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/interface.swf",
+   "size": 234214,
+   "sha256": "964cf5931f6279f333369fb79960da365b738d23b698364eb651ff080b349f2f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/intro.swf",
+   "size": 355545,
+   "sha256": "30c12f9edf5b316f00719a0ce78e329d6a01cb85f4ea9e86f42822c0c7a81d67",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro1",
+     "intro2",
+     "intro3"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/level1.swf",
+   "size": 481422,
+   "sha256": "1ec1ad9b3fe2dec0321b8f13fd8b6623a2affe7d80ad33cf80081e342c37497b",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/level2.swf",
+   "size": 387910,
+   "sha256": "dff1dd551167665777d47fc2a7518e597160cd8f1db67440c5530a41b5b7af3d",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/level3.swf",
+   "size": 1667935,
+   "sha256": "496fdfe10642b7d81566e17b01ceb708417ddcfe62cd89d5a0fb05c6e15885b0",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/player.swf",
+   "size": 114641,
+   "sha256": "6d932b266cea2b84b0cd9a9f81326d35b9e3eee61586de10b12dc8238697997e",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/preload.swf",
+   "size": 40055,
+   "sha256": "e701c99f884fa0681bd7417d8ffcd0031655307ead727406895e59fc131ed81e",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "Loader",
+     "introload"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/sound.xml",
+   "size": 2993,
+   "sha256": "f448071e7621b28ee8e665b67adb7346c6a753d3ff193bf39aa2c908388fc58d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/sound1.swf",
+   "size": 356532,
+   "sha256": "8b9f641aaf581c5cd34eb04776093ce574390e21009a6944441e75e4455da079",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/sound2.swf",
+   "size": 293564,
+   "sha256": "4435105c9440807c578896d75423a3a7eed74e8544514218af9761428ff33fb2",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/sound3.swf",
+   "size": 323712,
+   "sha256": "44ab0cb028af5ae6065ebff60b2726a3cf1838482b2a8ccf7bb0fed4e115665d",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gumball/school-house-rush/soundmain.swf",
+   "size": 263039,
+   "sha256": "aa2aec3c612461ffa1af99e6831220733060a1014f8dce88fa25e9bc7373abe1",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

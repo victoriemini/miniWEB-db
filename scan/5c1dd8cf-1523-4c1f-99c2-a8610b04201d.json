@@ -1,0 +1,107 @@
+{
+ "id": "5c1dd8cf-1523-4c1f-99c2-a8610b04201d",
+ "title": "Toonix: Grubby Runaway",
+ "platform": "Flash",
+ "url": "http://files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/AvatarCannon.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/AvatarCannon.swf",
+   "size": 1405103,
+   "sha256": "60df68bf63be71aa1c74cf585326b7cde88d82ab9d768dbbb28360fad2df6123",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 465,
+    "packages": [
+     "AvatarCannon_fla",
+     "assets",
+     "Box2D.Collision",
+     "gs.plugins",
+     "com.bourre.load",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "Box2D.Collision.Shapes"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/config/config.xml",
+   "size": 16148,
+   "sha256": "a3b4c3f239f35760b45d902822b448e9c185f1b3164d653f5f002ec7473e55a3"
+  },
+  {
+   "path": "files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/sounds.swf",
+   "size": 231899,
+   "sha256": "ab18c222966f1e2f68c25e665bd7a4cebd24c9392e94be6abb3898fc0eb8a7dd",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/texts/texts-eng.xml",
+   "size": 1796,
+   "sha256": "e200eee45cbd8ff182d1d73c7c10adc1f0e66d593d0dea872eb06334e2dad870"
+  }
+ ]
+}

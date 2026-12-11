@@ -1,0 +1,24 @@
+{
+ "id": "a040d3f7-d30d-4593-998e-4717f8a6176b",
+ "title": "Batman Beyond: Evolution of Evil",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/play/arcade/batman_evolutionofevil/en/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/play/arcade/batman_evolutionofevil/en/game.dcr",
+   "size": 779249,
+   "sha256": "cd19a1b68d4c209b202cb70e345b96f28c406909044635183231d592c243d218"
+  },
+  {
+   "path": "cartoonnetwork.com/play/arcade/batman_evolutionofevil/sp/game.dcr",
+   "size": 838756,
+   "sha256": "c20abb37882f0130287732588615f926f5b7c5a212bf9868a543d9d9791032d9"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/evolution_of_evil/game.dcr",
+   "size": 857211,
+   "sha256": "831727feea61012c04fca3c9b387c62830d53c7ecdd7bcbb5e96185d6ca723e5"
+  }
+ ]
+}

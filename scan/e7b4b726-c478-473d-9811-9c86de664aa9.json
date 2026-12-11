@@ -1,0 +1,25 @@
+{
+ "id": "e7b4b726-c478-473d-9811-9c86de664aa9",
+ "title": "Bean-Bag-Tag",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/dexter_beanbagtag/various_beanbagtag.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/bean_bag_tag/game.dcr",
+   "size": 710350,
+   "sha256": "fc9e9fcee938fb5dfe6d493fcbcfe278a1db7d5b0f8a203f3fc67f2e8d99842f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/dexter_beanbagtag/various_beanbagtag.dcr",
+   "size": 661913,
+   "sha256": "9503f6615e95b4e0205efbf8f58b49c524bb6d9975d53ed616f0163f9b5d2cd1",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/beanbagtag/BeanBagTag_IT.dcr",
+   "size": 887473,
+   "sha256": "58939b1550e9b1732951de78483aebe695b729a0d43fd7794975c9561653d104"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "3421a170-8008-8f7a-90b9-f52629627b01",
+ "title": "Ed, Edd n Eddy's Candy Machine Deluxe",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/candy-machine-deluxe/english/candymachinedeluxe/jawbreaker2_gold.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/candymachine/game.swf",
+   "size": 739507,
+   "sha256": "8fabc2e1802839f913122264fe80a7d7af6a71e0cc589b91e7474f4184489c00",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 17,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/candy-machine-deluxe/english/candymachinedeluxe/jawbreaker2_gold.swf",
+   "size": 586507,
+   "sha256": "755ac4f23453c535b38c668a372dbaea06fa3d009dab10cf407877552f11c775",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/candy_machine/game.swf",
+   "size": 810379,
+   "sha256": "9385df6176ebaf4741a1a667542737994a2794ce75b3f55f2c3999b1f0ca8d12",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 17,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/candy_machine_deluxe/game.swf",
+   "size": 654510,
+   "sha256": "74e9ef1c5f3042ddb31d7505b434f190f7552a15a88a9d22e7d4d8f38aa09661",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 17,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

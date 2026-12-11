@@ -1,0 +1,76 @@
+{
+ "id": "9e2d737f-8715-77ce-ffc3-24466518b0c7",
+ "title": "Lunchroom Rumble",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/eds/lunchroom/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/global.xml",
+   "size": 843,
+   "sha256": "e8562033cc388dadd4103fcba97489e60d83b0f159cbe0bf4682abbc5ff01ea6"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level1.xml",
+   "size": 28982,
+   "sha256": "25e2b25d33bbe0a7ddc8394726c960213c909b324975fe4ce34e62e2498211ef"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level2.xml",
+   "size": 29026,
+   "sha256": "3db8a1b10123b3b7610d99befd2fc35830c5e506581995c20a1153c1a99f119a"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level3.xml",
+   "size": 56188,
+   "sha256": "ca5c45f3603daed582acc2f5e792b1b5dc92c2495304545a940bc8ec124242bb"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level4.xml",
+   "size": 83772,
+   "sha256": "a37a39f57cc2a06cbf336912b9987aa68cfaac76cf5e5013a313dc2589301ff3"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level5.xml",
+   "size": 83778,
+   "sha256": "90f905a4a4a77e21204504e3c1abc169fc1ca0714a34a7a38b94647391e4fca1"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/level6.xml",
+   "size": 83761,
+   "sha256": "08620df743d0ca8e4b5ace690bb8a1c1975b769d39b0bbf376f0a210c80bf19d"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/game.swf",
+   "size": 1505811,
+   "sha256": "6b7f97ec39d7669dde31fe25ce560897e25b9bb7461717f4f76e144c8748dc3f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "loading",
+     "preload"
+    ]
+   }
+  }
+ ]
+}

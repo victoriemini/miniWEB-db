@@ -1,0 +1,84 @@
+{
+ "id": "73bb9cdd-805d-49f1-894e-b38691960253",
+ "title": "Cake's Tough Break 2",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/cake%27s-tough-break-2/uk/caketoughbreak2-en/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/cake's-tough-break-2/uk/caketoughbreak2-en/CakeToughBreak2.swf",
+   "size": 3602216,
+   "sha256": "2b5f25cbf5593b31ea204a05877d05b90cf72ab448888d51063c3f12bb90f581",
+   "swf": {
+    "version": 18,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 50.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 704,
+    "packages": [
+     "zpp_nape.util",
+     "zpp_nape.geom",
+     "nape.geom",
+     "nape.callbacks",
+     "nape.phys",
+     "nape.dynamics",
+     "zpp_nape.space",
+     "zpp_nape.constraint",
+     "nape.constraint",
+     "nape.shape",
+     "zpp_nape.dynamics",
+     "zpp_nape.callbacks"
+    ],
+    "loaders": [
+     "Preloader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/cake's-tough-break-2/uk/caketoughbreak2-en/Preloader.swf",
+   "size": 25855,
+   "sha256": "5d6d96fd956d336ba22a0221c1386ad358e08bdb0ff35b301b1d0d768c18467e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "Preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

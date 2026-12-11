@@ -1,0 +1,315 @@
+{
+ "id": "1c9d31c4-51c4-77ee-f0c4-7160af6f0786",
+ "title": "Ben to the Rescue",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/preload.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/config.xml",
+   "size": 595,
+   "sha256": "0ec81ec640f9281d3ed025a2656ddf12d64484009e16efc44428399c762a044a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/kernel.swf",
+   "size": 24730,
+   "sha256": "ff5aae1ab0b9ddf13d85c91c82ee9b5f14152cb4cc04d65df8ae789986c2937b",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/kernel_stage1.swf",
+   "size": 34072,
+   "sha256": "abdc13a1ee0af10d9f84424ee03f9480a20562201dec547a5af2fa8c2b18342e",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/kernel_stage2.swf",
+   "size": 26836,
+   "sha256": "6d4a6b2db9f93f39ed30d4509089a8520fc69c4c382796882ce702e481bf4aaf",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/kernel_stage3.swf",
+   "size": 43427,
+   "sha256": "7f0426bac8a1b598fc7aa7e9bc60852e500732515faffb1b554947ffc71f9bdf",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/kernel_stage4.swf",
+   "size": 31024,
+   "sha256": "417e90b0162281e3b0bf1333fe51493b3fcb7e2565037e0bac73deccb9a5a7b8",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/main.swf",
+   "size": 219614,
+   "sha256": "9eda24b753e6e337860916c30792c8c1506a023ee1bd80facfd5189cd7f23ed8",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 70,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/preload.swf",
+   "size": 27687,
+   "sha256": "376d579272b647b3b31a97ae0f481a630cff2ddc08d55b425ffcb7ad99ad15aa",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 43,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/sound.swf",
+   "size": 777917,
+   "sha256": "ba5e1841d1edcb51d66d2e1996268056b3e96e8d928639560537383676cbfbfc",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/sound.xml",
+   "size": 1831,
+   "sha256": "e76bfccb00cc75657f653237a30e7add178d32e643a074d0a84d863b802dd14a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/stage1.swf",
+   "size": 1152464,
+   "sha256": "5f7130a877defca9c4cbdd310d1480e20d2976c014baf865fdafec76d4b9980b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 70,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/stage2.swf",
+   "size": 186192,
+   "sha256": "d1858dc286d009bbb1f9a682697498b131d12972ede1a2729b2693193073e286",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 69,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/stage3.swf",
+   "size": 271162,
+   "sha256": "3ef6826db7efbaa23f80a424194a4a1aeaa42b34f1ee6eb21b9ca21697f1b990",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 71,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/games/ben10/bentotherescue/stage4.swf",
+   "size": 268925,
+   "sha256": "4ba1df67725639b1ca8a54e37a8dfcc073ca456c710c82adbcb77f35394fa26d",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 61,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

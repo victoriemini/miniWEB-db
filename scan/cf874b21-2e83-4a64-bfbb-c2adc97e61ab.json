@@ -1,0 +1,30 @@
+{
+ "id": "cf874b21-2e83-4a64-bfbb-c2adc97e61ab",
+ "title": "Cartoon Network Coloring: Quick Draw McGraw",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/boomerang/color/color_02.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/boomerang/color/color_02.swf",
+   "size": 113831,
+   "sha256": "350d67d3b08f1a723fcfb1c392e5beff8beda39665f1757f63fc1b014279afdd",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

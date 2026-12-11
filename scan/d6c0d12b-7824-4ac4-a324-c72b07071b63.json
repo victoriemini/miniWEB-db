@@ -1,0 +1,58 @@
+{
+ "id": "d6c0d12b-7824-4ac4-a324-c72b07071b63",
+ "title": "Ninjago: Ninja Code",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ninjago/ninja-code/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/ninja-code/game.swf",
+   "size": 18875937,
+   "sha256": "0f7e63b02a9b1c3cbfbbcbf6aed8a1aeff02a585feea8f8fb26d8e82c705b086",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 21,
+    "as": 3,
+    "classes": 494,
+    "packages": [
+     "Ninjago_fla",
+     "game.object.particle",
+     "ui",
+     "game.object.enemy",
+     "game.level",
+     "game.object.player",
+     "utils",
+     "game.object.props",
+     "game.item",
+     "game.object.Projectile",
+     "core",
+     "game.object.vehicle"
+    ],
+    "loaders": [
+     "Ninjago_fla.CNpreloader_2",
+     "game.object.particle.HitSplash",
+     "part_hitSplash"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

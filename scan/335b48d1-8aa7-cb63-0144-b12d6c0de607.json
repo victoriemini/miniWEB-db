@@ -1,0 +1,350 @@
+{
+ "id": "335b48d1-8aa7-cb63-0144-b12d6c0de607",
+ "title": "Hot Wheels Battle Force 5 - Battlekey Wars: Saber Smash",
+ "platform": "Flash",
+ "url": "http://static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/builder.swf",
+   "size": 237250,
+   "sha256": "b4df3187da0d33efa950d98c9cf984b596611ac14682b1d7c1c49862b7a2da9e",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 153,
+    "packages": [
+     "com.advanced.mattel",
+     "gs.plugins",
+     "builder_fla",
+     "fl.controls",
+     "com.adobe.serialization",
+     "fl.managers",
+     "fl.core",
+     "gs.easing",
+     "gs",
+     "gs.utils.tween",
+     "fl.events",
+     "gs.events"
+    ],
+    "loaders": [
+     "com.advanced.mattel.bf5.controls.IntroVideo",
+     "com.advanced.mattel.bf5.events.AssetLoaderEvent",
+     "com.advanced.mattel.bf5.net.AssetLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/commonAudio.swf",
+   "size": 1933567,
+   "sha256": "e743e61e7df2c585473160a2c5e70bdbae1c08a4d2a68308852d2844bff638c1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [],
+    "loaders": [
+     "gameCompleteViewIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/commonItems.swf",
+   "size": 1652048,
+   "sha256": "7d83a4e38be262ffdc431494da50cf746e92471eaf7a80f3c23eaed86079dbc6",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "gs.plugins",
+     "gs",
+     "gs.utils.tween",
+     "com.advanced.mattel",
+     "gs.easing",
+     "gs.events"
+    ],
+    "loaders": [
+     "com.advanced.mattel.bf5.controls.IntroVideo"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/enemies.swf",
+   "size": 168980,
+   "sha256": "38c80423dfe5180c21e31bcfe6cc13e8ff9f132e5776c38a8e7e908addf7ccce",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 600.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "enemies_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/game.swf",
+   "size": 168700,
+   "sha256": "736b2ae9a92e3d4bb31967b09c59a69ad4f2717ed9035d3edeb01101ef89116a",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "com.advanced.mattel",
+     "gs.plugins",
+     "game_fla",
+     "com.adobe.serialization",
+     "gs",
+     "gs.utils.tween",
+     "gs.easing",
+     "gs.events"
+    ],
+    "loaders": [
+     "com.advanced.mattel.bf5.controls.IntroVideo",
+     "com.advanced.mattel.bf5.events.AssetLoaderEvent",
+     "com.advanced.mattel.bf5.net.AssetLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/main.swf",
+   "size": 3248092,
+   "sha256": "1abec3fe3c6289dcfa6479d75e495f21762dd48d56be8bdd10a4c0391e13ae48",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 13,
+    "as": 3,
+    "classes": 151,
+    "packages": [
+     "com.advanced.mattel",
+     "gs.plugins",
+     "main_fla",
+     "com.adobe.serialization",
+     "gs.easing",
+     "gs",
+     "gs.utils.tween",
+     "gs.events"
+    ],
+    "loaders": [
+     "com.advanced.mattel.bf5.controls.IntroVideo",
+     "com.advanced.mattel.bf5.events.AssetLoaderEvent",
+     "com.advanced.mattel.bf5.net.AssetLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber.html",
+   "size": 1313,
+   "sha256": "d5c1db6bf0c2e48be9a327f32feac5735ad5007f4757f7dcfd55f72a672ef067",
+   "main": true
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber/gameAudio.swf",
+   "size": 126967,
+   "sha256": "d55f70897691563bf579913cb4cc973f8c190fef3a019cfbf77b6c9480a5b1a2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber/items.swf",
+   "size": 396061,
+   "sha256": "7ee8a17652f716ee3e8e38456729e6368eff1ccb562f30b577c4b6c16c6e271c",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber/map.swf",
+   "size": 953800,
+   "sha256": "191e410169b7180b85366d8872007b903e70a78e52baf26cb3620b625d04230a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber/player.swf",
+   "size": 252283,
+   "sha256": "f949449d35216146784750482e4c6fa343a76ec6f16354d2f45fb5cf10368946",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "player_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber/siteAssets.swf",
+   "size": 170301,
+   "sha256": "fa68d4fd8aacbb45a9420a65d705ba485c83a8df3a61dbb5aed86e6ff4f5e98f",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 680.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "648157c0-9d34-436f-a959-ae163f402fc1",
+ "title": "IGPX: Immortal Grand Prix T.I.E. Game",
+ "platform": "Shockwave",
+ "url": "\"http://www.cartoonnetwork.com/toonami_games/igpx_english/wrapper_igpx.dcr\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/art.cct",
+   "size": 265278,
+   "sha256": "2e28ee4c47de8fdf4e6e58bf78d631ad7e8d31aee444371cf463f6eaa0b45924"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/game.dcr",
+   "size": 190284,
+   "sha256": "605a93f67336f19644ef367d17db88a173bb0dc378241a073974de34fd8866ed"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/instructions.cct",
+   "size": 214781,
+   "sha256": "4bb442b51c690e959c89f495ab1994469e65234507b6adca6c216bb920f6465f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/mainlevel.cct",
+   "size": 352694,
+   "sha256": "679263fd6147a6fee7b7eafa27b963e58a6a76cc7d0799788ce842e0e821eb92"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/shared.cct",
+   "size": 523949,
+   "sha256": "b95850dbc46f13cb27f1259e60a0c62292de249a2db96dcb75954e4773262af7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/sledgemumma.cct",
+   "size": 59790,
+   "sha256": "236107bbbb7008178ff1ad510b6452eeda6095e6c1a9ea8f0915de854128555f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/sound.cct",
+   "size": 1086789,
+   "sha256": "d4397c49e4c9c164d5c6213b539c692dedbf9f3498b50469c0fb46c6b127e168"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/suzaku.cct",
+   "size": 65410,
+   "sha256": "fb88c4b1f50fa91cf2ae6be506e803167e7b8991481cf78488d5d039e684d2e1"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/training.cct",
+   "size": 72882,
+   "sha256": "544a3f57aa86bd792404830c7c46a704d65d9c66f0c29e35ecc0ce7aa90da34b"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/weaponselect.cct",
+   "size": 218246,
+   "sha256": "5bafd7487a67b7ea12ca8b41bc21a609be7e04b0128a7180b02e902ef1cecd26"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toonami_games/igpx_english/wrapper_igpx.dcr",
+   "size": 4659,
+   "sha256": "d4645feca4dbfc4147210a8293923bd708f81bc2db7b8c1b1142ff60511b92eb"
+  }
+ ]
+}

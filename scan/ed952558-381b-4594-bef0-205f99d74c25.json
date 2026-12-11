@@ -1,0 +1,106 @@
+{
+ "id": "ed952558-381b-4594-bef0-205f99d74c25",
+ "title": "Deltora Quest: Quest for the Seven Gems",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/deltora_quest/seven_gems/Deltora_hack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/deltora_quest/seven_gems/Deltora.swf",
+   "size": 2383137,
+   "sha256": "4d0dc50c5d4403b05de2021968773c19ff095cc5297060c4223aacfc29e4cda1",
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 360.0,
+    "fps": 32.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "com.earl223.managers",
+     "com.greensock.plugins",
+     "com.earl223.ui",
+     "mx.core",
+     "be.boulevart.as3",
+     "com.omniture",
+     "com.earl223.effects",
+     "com.earl223.utils",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.earl223.events"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_mcLoading"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/deltora_quest/seven_gems/Deltora_hack.swf",
+   "size": 2284704,
+   "sha256": "947d740b6d3213ab0c16ebe1e475b673905409dc16ef620efb0e20260bcdb9dc",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 360.0,
+    "fps": 32.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "com.earl223.managers",
+     "com.greensock.plugins",
+     "com.earl223.ui",
+     "mx.core",
+     "be.boulevart.as3",
+     "com.omniture",
+     "com.earl223.effects",
+     "com.earl223.utils",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.earl223.events"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_mcLoading"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

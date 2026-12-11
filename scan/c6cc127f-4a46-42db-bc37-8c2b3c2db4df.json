@@ -1,0 +1,132 @@
+{
+ "id": "c6cc127f-4a46-42db-bc37-8c2b3c2db4df",
+ "title": "Alien Strike",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-536/ben-10-alien-strike.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/ben-10-alien-strike.swf",
+   "size": 8150,
+   "sha256": "2edbbf87b9f70579ad72d0f6e85fd260490fb97769660319329283f639aafba9",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/benTen.swf",
+   "size": 2144422,
+   "sha256": "7e3971d61bcc4222d5fb9c5b0f9b53c12416a2cf5cd5bacafa48c95c8117cce9",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/cave1.xml",
+   "size": 69010,
+   "sha256": "89bef1704936a7fb4eaff06a033b0026ed8b70fc7bc9a0ff039fae301a13e938"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/cave2.xml",
+   "size": 41486,
+   "sha256": "442ff9fc5ad54812f86cb45a4b0aa71848488a8ad978cff47a994bc687b676b7"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/crabb.xml",
+   "size": 16800,
+   "sha256": "495c804508a0bfbadda8eec1feae22d136bcaba36443325b3ed97075711bb41c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/crabbAndSixsix.xml",
+   "size": 19359,
+   "sha256": "e07848c67f958dd365738b300c906a4df37389796b108956f7ab6dd3595e4987"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/desert1.xml",
+   "size": 35798,
+   "sha256": "67ba769764553483cc07c0969baeb561a8219c93fc01e8f9fb62a434d8bcd4ad"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/desert2.xml",
+   "size": 39844,
+   "sha256": "a18533e4479287b4d3a725063a114c40838209bbe10dbd7bfc435ac7ae16ad4c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/fairground1.xml",
+   "size": 43863,
+   "sha256": "45ba558853212b0557ab283c98a374b5a5518682855e1922200428f4952a3e52"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/fairground2.xml",
+   "size": 40194,
+   "sha256": "c7185f0fa0cbfd881b8797bb6c4f081b7cb6592aa32e58a13d610f0cd0a5c513"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/lair1.xml",
+   "size": 39195,
+   "sha256": "82d24f7e37107fad5fefeab22c147ffdd7056733c2866562184cf527e7f2950f"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/lair2.xml",
+   "size": 38884,
+   "sha256": "5cf4d24454df4f493fa4caee987c53ca80e471c773ada2a7729e43a8d9e5c444"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/levels.xml",
+   "size": 2242,
+   "sha256": "76a3de9945db952c7c53acd949eb9b59ab47c0d1cc8feef0774c039276abcb8e"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/sixsix.xml",
+   "size": 12272,
+   "sha256": "2a597c80661678bfcdb2b0828110a91dfbc5ac583e43a3c09078e82be2547a68"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-536/levels/vigilax.xml",
+   "size": 21851,
+   "sha256": "731d5d5aefcf650b053999380f91b307d51c8b4f739b6b8355cad856575f11b2"
+  }
+ ]
+}

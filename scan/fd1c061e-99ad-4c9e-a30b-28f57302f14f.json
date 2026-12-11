@@ -1,0 +1,514 @@
+{
+ "id": "fd1c061e-99ad-4c9e-a30b-28f57302f14f",
+ "title": "Fight-O-Sphere",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/CNAdventureTime4.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/assets.xml",
+   "size": 32417,
+   "sha256": "3ed0554393cd30f2a05f8e1919fe772e9119d25f4dd45579ef1e5e1f87e13858"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/blocks.swf",
+   "size": 57010,
+   "sha256": "0ad91606be5af0826c0e5ef1283524b33da3b5a4ebc30eeff39ea71c849e33b9",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 27.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 97,
+    "packages": [
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/characters.swf",
+   "size": 60327,
+   "sha256": "99ec202d0cd133c9370ef5a45526ea40b2c4573fc2ef34525af74c817a9a9b31",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 1000.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 50,
+    "packages": [
+     "com.cn.CNAdventureTime4",
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/CNAdventureTime4.swf",
+   "size": 315272,
+   "sha256": "37e4a9bb56caf467917e74440675694c9b565aa7932c8c53027f7501901f0035",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 261,
+    "packages": [
+     "com.cn.CNAdventureTime4",
+     "net.yamago.gui",
+     "net.yamago.shell",
+     "net.yamago.assets",
+     "net.yamago.event",
+     "net.yamago.effects",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "MyPaddle.as$222",
+     "net.yamago.loader",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "com.cn.CNAdventureTime4.gui.ScreenIntro",
+     "com.cn.CNAdventureTime4.gui.ScreenIntroInterS",
+     "com.cn.CNAdventureTime4.shell.CNAdventureTime4Preload",
+     "net.yamago.cn.GraphicLoaderCNScreen",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.gui.assets.LevelLoader",
+     "net.yamago.loader.GraphicLoaderScreen",
+     "net.yamago.loader.GraphicLoaderScreenInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/config.xml",
+   "size": 1893,
+   "sha256": "b747b2bea094fee503ad44ea1ae467a56d0515120e7168bb38025e0e22fdd627"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/GUI_assets.xml",
+   "size": 34632,
+   "sha256": "a7881468449448a48c149c4c9f5546a96b174a061d3d54ed23453e76a349c9cf"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/GUI_structure.xml",
+   "size": 63733,
+   "sha256": "c91a91d5cdc90e4288fe31bfca7b89d22525a709c4ad5c5dc748e63c23557ae6"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/hud.swf",
+   "size": 47549,
+   "sha256": "c6b8292ecc6dd15cbf21afefacf7c6239b69b21b985abb33d6ccfff9dd916516",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.text",
+     "deng.fzip",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/level_decoration1.swf",
+   "size": 189164,
+   "sha256": "c3bdf79e14258dbc7f426de3bc71c94796e895ef1edcf9904ccef52d7d492d3e",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "com.cn.CNAdventureTime4"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/level_design1.swf",
+   "size": 63900,
+   "sha256": "df5ce98847bdac9e7ffd77e7b43d2c2456fbf12e08968de4652bddc361796599",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "com.cn.CNAdventureTime4"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/main.swf",
+   "size": 802662,
+   "sha256": "67d1b0a2008272ff6cb69e2b339336e5e352b4400198c9795bba2d2b42f5cdef",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 289,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.text",
+     "deng.fzip",
+     "net.yamago.templates",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "com.cn.CNAdventureTime4",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "ScreenIntro",
+     "ScreenIntroInterSAnim",
+     "ScreenIntroInterSAnim_txt_$STORY$1$0$C$0$0$0$0$0",
+     "ScreenIntro_OpenS_content",
+     "ScreenIntro_close",
+     "ScreenIntro_closeS_content",
+     "ScreenIntro_inter",
+     "ScreenIntro_open",
+     "ScreenTCLevel_inter_levelLoader",
+     "ScreenTCLevel_inter_levelLoader_load",
+     "ScreenTCLevel_inter_levelLoader_play",
+     "ScreenTCLevel_inter_levelLoader_play_down",
+     "ScreenTCLevel_inter_levelLoader_play_over",
+     "ScreenTCLevel_inter_levelLoader_play_txt$PLAY$1$0$C$0$0$undefined$0$0",
+     "ScreenTCLevel_inter_levelLoader_play_up",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/preload.swf",
+   "size": 25863,
+   "sha256": "625cd756f409fb077ed8f5ccb3d229d62c1e6156d410f74426b001e43a3185d5",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen",
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "GraphicLoaderCNScreen_open",
+     "GraphicLoaderCNScreen_open_content",
+     "LoadingProgress",
+     "loadingBarInterS_bg",
+     "preload"
+    ],
+    "families": [
+     "cn-loader-screen-art"
+    ],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/sound.xml",
+   "size": 2473,
+   "sha256": "c1afe7cc6666d755fbfbaf6728b5d20a79b51b062a44acd765cff26879f4a492"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/sounds.swf",
+   "size": 80046,
+   "sha256": "fa2374f880835d913b23ffff3f63397b9a72b21b10bceb3ee7024d53e1267adf",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/sounds_ingame.swf",
+   "size": 515892,
+   "sha256": "d63fd94c5b0d13bac6a1bd511429bf25912ccd20b54182aa56b7892635fd5869",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/sprites.swf",
+   "size": 978114,
+   "sha256": "acfd1cab98fb9711a72809bd946e4af4fcd3db710c5ebb36dbfefa7c0da9ff81",
+   "swf": {
+    "version": 9,
+    "width": 2400.0,
+    "height": 1000.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "com.cn.CNAdventureTime4",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.system",
+     "net.yamago.math",
+     "net.yamago.event"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/strings.xml",
+   "size": 5624,
+   "sha256": "65e81c74294bf91c24a26889f09a2b31dc84ad000caff67143135dbbc032b71f"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/strings/strings.xml",
+   "size": 5624,
+   "sha256": "65e81c74294bf91c24a26889f09a2b31dc84ad000caff67143135dbbc032b71f"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fight-o-sphere/uk/cnadventuretime4/templates.swf",
+   "size": 16068,
+   "sha256": "c9121c00aba3579e58d693b9545a7c341bf105ef3209e7f4ace2022bc2e3154f",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 80,
+    "packages": [
+     "com.cn.CNAdventureTime4",
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.cdn.spilcloud.com/gameapi_flash/GameAPI_AS3_Rem.swf",
+   "size": 17899,
+   "sha256": "5b5eb21bd90bd1b3a60de174f473155de5dcd79cd3dfc84eb4f65629ae9a0945",
+   "swf": {
+    "version": 10,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "com.spilgames.gameapi",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.spilgames.gameapi.remote.components.SplashScreenImpl",
+     "com.spilgames.gameapi.remote.states.as3.config.ConfigLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/game.swf",
+   "size": 129435,
+   "sha256": "6d18c5ff87101e0d28ec5ba85bb9e36de706f7aec9064b542d7d406ce5dcf12f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 120,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiIntroLevel",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

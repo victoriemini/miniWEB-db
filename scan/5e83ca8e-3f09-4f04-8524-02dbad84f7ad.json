@@ -1,0 +1,30 @@
+{
+ "id": "5e83ca8e-3f09-4f04-8524-02dbad84f7ad",
+ "title": "Johnny Bravo: Love Machine",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/johnny_lovemachine/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/johnny_lovemachine/game.swf",
+   "size": 93804,
+   "sha256": "ad7a59de61ef045e0f00186714e896d180d705386fcd63f6f8598554d17cb098",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 535,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "id": "6a713300-ba29-a3be-c190-dc8675d5d986",
+ "title": "Naruto: Star Students",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/naruto/starstudents/intro_screens.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_01.swf",
+   "size": 72913,
+   "sha256": "db3e1c47760fe188b32347a7eafa10c70762265f5703f61ea5638ac694085609",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_02.swf",
+   "size": 59966,
+   "sha256": "57f358789087f501ceb3fe4ad0a3d25b80f4ba325c9f1b8770f77b4560bf5d93",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_03.swf",
+   "size": 107433,
+   "sha256": "ef190c44fa2d2714b857baf9f963d2fef73ed0b3de7309eb831dbe6449750b18",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_04.swf",
+   "size": 195574,
+   "sha256": "3afe5de4843fa65473f209230b6f5b6ddea32a73d294c213ff6955891765a98a",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_05.swf",
+   "size": 176723,
+   "sha256": "3242cb53143916593a1a38fb2cce5adf22c42a1d027f2747ad137613af5c1514",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/bg/bg_06.swf",
+   "size": 198740,
+   "sha256": "b9be18349290bf51ae4a66bd47273c3f9505c9446067dde9ee2a84d22c0cac0c",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/boss_demons.swf",
+   "size": 138635,
+   "sha256": "a0c648ea062c17c7e178a05684203ec386ab540d51331c623c78c1c5204ece1d",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/boss_haku.swf",
+   "size": 109268,
+   "sha256": "b9ec70ff6607059625b27c64d33c94c7e373460ee191d83a6a5a29677e13c1ce",
+   "swf": {
+    "version": 8,
+    "width": 400.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 107,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/boss_zabuza.swf",
+   "size": 261907,
+   "sha256": "3cc63992de5330b74f3ffec5554c4f815d12296915df70f915dae1315a32cbda",
+   "swf": {
+    "version": 8,
+    "width": 400.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 136,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/char_select.swf",
+   "size": 228176,
+   "sha256": "006e03cd9cab5b3ca817438d8946055019d2e63028e809c81b0c11ff467eef76",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 405.0,
+    "fps": 25.0,
+    "frames": 140,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/enemies.swf",
+   "size": 357834,
+   "sha256": "85d5c98f5b678a92519672171ca8c1fb52e38d81f28d727be4ab03175a109f00",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/intro_screens.swf",
+   "size": 592514,
+   "sha256": "9d64a6a525cac2cf79147dddeb556568382738a8e81e7c5251db51af0d58f4e3",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 36.0,
+    "frames": 41,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/level_designs.swf",
+   "size": 1724,
+   "sha256": "3957123a0a8d50bf81bd4d9ba991e6ea98ed7e2cc333acbe2368a83b2a033244",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/Naruto_sfx.swf",
+   "size": 71701,
+   "sha256": "58543cb79e966c57fa3e326c8cdf5dcce8833c5693043e35fdf563b19a0c2f88",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/scroll_messaging.swf",
+   "size": 176433,
+   "sha256": "1c8638c247ea6770dc420954215351d3ce3e1f634f4f32fc1c670fc5e35fbd53",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 4510,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/naruto/starstudents/win.swf",
+   "size": 116130,
+   "sha256": "fdc802acca22bdbb36807a32f987127a3bc903f4e3176fc550b941eb68b33ba0",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

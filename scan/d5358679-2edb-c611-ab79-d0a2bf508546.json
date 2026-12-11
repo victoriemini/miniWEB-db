@@ -1,0 +1,506 @@
+{
+ "id": "d5358679-2edb-c611-ab79-d0a2bf508546",
+ "title": "Code of the Cryptids",
+ "platform": "Flash",
+ "url": "http://files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/game.swf",
+   "size": 6379836,
+   "sha256": "2ea1260fc9919823d7cfd6cb0f5401d4194af3ab739ca585995ae852d35160b4",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 3,
+    "classes": 465,
+    "packages": [
+     "Game.AIStates",
+     "CN_CodeOfCryptids_fla",
+     "org.cove.ape",
+     "Base",
+     "Game",
+     "org.flintparticles.initializers",
+     "org.flintparticles.actions",
+     "org.flintparticles.counters",
+     "org.flintparticles.particles",
+     "UI",
+     "org.flintparticles.renderers",
+     "org.flintparticles.zones"
+    ],
+    "loaders": [
+     "Base.AVM2Loader",
+     "CN_CodeOfCryptids_fla.loaderingbar2copy_2",
+     "CN_CodeOfCryptids_fla.loading_5",
+     "CN_CodeOfCryptids_fla.preloader_1",
+     "scrn_IntroStory"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L1.swf",
+   "size": 54173,
+   "sha256": "7db47c00799a3cbc0aab2f37fb0b06e9608a047b0487cb0fb4436167f0e5ed5b",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L2.swf",
+   "size": 62549,
+   "sha256": "f943eb2942a5dcd4d38bcba6f36954c94d61b7e0354c1491f745b94d36d114fe",
+   "swf": {
+    "version": 9,
+    "width": 6003.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L3.swf",
+   "size": 70476,
+   "sha256": "8f6d81483c15787052e3af60e1bae3b06b500c1d5245ed17d5e2893b5cf1321a",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L4.swf",
+   "size": 60726,
+   "sha256": "e16e5f4c93498dde8fda62f3324ae1786bed1c5a27d2608dee4274a0a1a5008e",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L5.swf",
+   "size": 59013,
+   "sha256": "a1a206d0651e00daf9ef76fc8e01a00374cbf4aee87d5282fa17c1f77f299a75",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L6.swf",
+   "size": 22899,
+   "sha256": "c266a1052eac430b51bd44b57f00ccdf7dd01308699eb8a918bc7e7cc5534edc",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E1_L7.swf",
+   "size": 30538,
+   "sha256": "8c1413991a16013335caddf7f4a820591a6f58f9701359a98ffd54baffc393b6",
+   "swf": {
+    "version": 9,
+    "width": 3000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L1.swf",
+   "size": 78544,
+   "sha256": "063d994a647c95e01fb7c52831f48c109802f5bb406495e47aee042771d52914",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L2.swf",
+   "size": 61519,
+   "sha256": "890bbd20afe8b5f5a217b438343048a8e3026868bb53c94a9688cebcea55453c",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L3.swf",
+   "size": 57930,
+   "sha256": "760441bef56d655991293e9576692053e8d1f69ab13629c30c3cd86500cf0a0f",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L4.swf",
+   "size": 59670,
+   "sha256": "76142ccbd059ac1adc3d21f509403d6010d88fdeeb11a0cf02c86ff54a2b546b",
+   "swf": {
+    "version": 9,
+    "width": 6003.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L5.swf",
+   "size": 68557,
+   "sha256": "f2573fc12f2dbb7bee19b949f3306159085e5ad458090f28802c359ee896800d",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L6.swf",
+   "size": 19644,
+   "sha256": "74ca7855a6224d1af7a46f16c0a80bd238f432f983b124bce06b55b7c11939cb",
+   "swf": {
+    "version": 9,
+    "width": 615.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E2_L7.swf",
+   "size": 31834,
+   "sha256": "3b6243a37f598d60d02fec2858d6afae637d3173dc2feccb70fd844dc32a4cd9",
+   "swf": {
+    "version": 9,
+    "width": 3002.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L1.swf",
+   "size": 80812,
+   "sha256": "5ae16941e9fd7a88fe00a6753d71e1b619e8adfaea42d14f13e56b66e7e7d511",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L2.swf",
+   "size": 68827,
+   "sha256": "6774b08ec1aab08e229c3f68653e7c7e7473c0f1a87e4ab3ac8c1845c80da22b",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L3.swf",
+   "size": 65300,
+   "sha256": "ac2423943b53b4ec116e89b2ff54d0269680aff1673f595baec5192ce480b6bb",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L4.swf",
+   "size": 66805,
+   "sha256": "6d26dc813a261c5fdfcfbcf8947a70ef9e98be3408bb91d85b3e4ccf8b268652",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L5.swf",
+   "size": 67730,
+   "sha256": "c55697e9c21ec3c7188c1b7b84444d29b2b95f291111d29d6686ebe184d28f43",
+   "swf": {
+    "version": 9,
+    "width": 6001.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L6.swf",
+   "size": 16093,
+   "sha256": "910b544acadafac73d24be4900d135cfaed6231d406378ef668f42c7d1479f52",
+   "swf": {
+    "version": 9,
+    "width": 610.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/maps/SSCQ_E3_L7.swf",
+   "size": 41702,
+   "sha256": "89b16138ecf544b5352ce6a12f405cbdf9878dddc42bbecf0d898919da780435",
+   "swf": {
+    "version": 9,
+    "width": 3031.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/33c/315/33c315e0a80faf4c/data/tracker_AS3.swf",
+   "size": 14900,
+   "sha256": "c3433c3426da5881cd85faf758c43ec0493aa412a3e52e4b218f0c9ad804ab84",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

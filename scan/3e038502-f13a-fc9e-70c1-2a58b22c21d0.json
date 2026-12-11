@@ -1,0 +1,483 @@
+{
+ "id": "3e038502-f13a-fc9e-70c1-2a58b22c21d0",
+ "title": "Ben 10 Alien Force: Action Packs",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/actionpacks/CN_ActionPacks_B10.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/CN_ActionPacks_B10.swf",
+   "size": 586296,
+   "sha256": "6a61e6dbb4d0a9dd11b772c632c5566b0e65f077cdcdca9e2e3c83039fc539cf",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 837,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "loading",
+     "showIntro",
+     "unloading"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Ben/B10AF_Ben.swf",
+   "size": 8092,
+   "sha256": "a5b721c225ec85d7648032823157c514dca19818debcf8d1d28c7aed24681480",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_DNA_Alien/B10AF_DNA_Alien.swf",
+   "size": 5689,
+   "sha256": "d79446148011e85c25a6505be0562bf9b78ca0b0ef5a656afe3b50ca848beaa9",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Dragon/B10AF_Dragon.swf",
+   "size": 7950,
+   "sha256": "4ffc16ba87c6cb1cda5d696a021085be367e205e494654ca228d4b89cf3e2743",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_FK_Base/B10AF_FK_Base.swf",
+   "size": 9221,
+   "sha256": "ea1f8ed1e99684f7990521b0e302e0df80509ad8e36794de60468843095061e1",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Forever_Knight/B10AF_Forever_Knight.swf",
+   "size": 7626,
+   "sha256": "13745bd946027335b6e9e5c281829abd9deb950010726b04140c05eb5522d984",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Goo/B10AF_Goo.swf",
+   "size": 8389,
+   "sha256": "7ddddbde929eb6a2fb9801a27c75bf5b160bbb9c8cb6b1318727d0345f502490",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Grandpa_Max/B10AF_Grandpa_Max.swf",
+   "size": 6190,
+   "sha256": "52c134cc25487b0a023b3627d266d9134cfad74d3ec053a522761903647bd356",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Gwen/B10AF_Gwen.swf",
+   "size": 6299,
+   "sha256": "41a914841014ca565c87edc6c6cca243c0c861994b94c966328831595ceb322e",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Highbreed/B10AF_Highbreed.swf",
+   "size": 5569,
+   "sha256": "8522a1e74e8cc5063c5254825d3d6e7a53e5dce57b6853caa9bc96b8a06a8062",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Humungousaur/B10AF_Humungousaur.swf",
+   "size": 7126,
+   "sha256": "853c40f482886d5f9fb736447966edfca767f0edbe8d0a7865c8a3fb6c4b5638",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Jetray/B10AF_Jetray.swf",
+   "size": 4759,
+   "sha256": "dc22890dcfd9c9fa1a945dae1f547a0689dfe876ea241150bfe78ca757740770",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Kevin/B10AF_Kevin.swf",
+   "size": 5622,
+   "sha256": "f980b941050f1bfd8e7c60298c907efc36ec902432e3254f471f44655dad4d16",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Kevin_Car/B10AF_Kevin_Car.swf",
+   "size": 6714,
+   "sha256": "522639178ec6cf36f1e211be70d36a52d42758451bbd366434b5c1995bf3c2ba",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Lance/B10AF_Lance.swf",
+   "size": 9582,
+   "sha256": "fb6e802f84b1a5489f0ff743cf1cc1e614984702fbdf8280261ef5a466eb55e4",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Magister/B10AF_Magister.swf",
+   "size": 6866,
+   "sha256": "1d1685267ebac976935b970891a8dd4f2781773614e766170c20059d6af75117",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Pilot/B10AF_Pilot.swf",
+   "size": 7088,
+   "sha256": "27e6cd4c5edc4b1759de85f5c2bfcdbaefb0d9f7d2b3a1d43d161bf689b5a90a",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Ship/B10AF_Ship.swf",
+   "size": 8713,
+   "sha256": "de7a773bf8a8a3adff8c7fb01c6dd3b416cbf4e2d9a047d407d009fbd81b3658",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Spidermonkey/B10AF_Spidermonkey.swf",
+   "size": 9864,
+   "sha256": "120108ca3ba497174cdeeb1532e67b0e62e2dae7051ad6d2566efb1a5bf6375e",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Swampfire/B10AF_Swampfire.swf",
+   "size": 5106,
+   "sha256": "f71961bfa81dfe5c74e1c441bad03abde913e34b310011de208828a7281098b6",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/cToonMedia/gToons/B10AF/B10AF_Xenocite/B10AF_Xenocite.swf",
+   "size": 6739,
+   "sha256": "f1d9abd0c6238e17c1b20fdb206019d255f95854624d2ede50d48881a9770a88",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/game_files/config.xml",
+   "size": 837,
+   "sha256": "e1181b540a52aa72bda514870f6efa1bd5d61ecb047b56ef66017aa81d0c11d8"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/game_files/Counters.xml",
+   "size": 1730,
+   "sha256": "db108440ee4abc43ce67c1c87b5ecf230f569665dc14415e780732ade2caadd4"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/game_files/CPU_Decks.xml",
+   "size": 83299,
+   "sha256": "2f0652d079b24916a531be731f402c6cd70d075d7ab233b207aed870792c8353"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/game_files/PhaseList.xml",
+   "size": 4221,
+   "sha256": "2f94bda20774331ccdf8fb018d3ef2cbe87d229725dc68fbfdcf854fec39ecb8"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/game_files/Player_Decks.xml",
+   "size": 10313,
+   "sha256": "8f9bb0119daf8b5ae4f9db0c25453f44304be8fe06f3eb2757e12d750e680020"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/actionpacks/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

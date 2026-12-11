@@ -1,0 +1,24 @@
+{
+ "id": "6b151e13-2675-4879-bb2b-b99170777e0c",
+ "title": "Cartoon Cartoon Summer Resort Episode 4: Disco Dilemma",
+ "platform": "Shockwave",
+ "url": "http://i.cartoonnetwork.com/games/cc/summerresort/4.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/italsummerep4.dcr",
+   "size": 648172,
+   "sha256": "bd836d0fd88e7668348d8064f6c6d473894f9822fe894e2544d3aec49c704525"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/cc/summerresort/4.dcr",
+   "size": 464079,
+   "sha256": "842e36b973b7899c330d2ad74cc4efcde8569990eff52f007e395454499b0e21"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/disco_dilema/game.dcr",
+   "size": 648519,
+   "sha256": "db1ea4df4046ae206c42b9b5fdde3dc89f319d0c41958b5e787ce0f0cc4f92e9"
+  }
+ ]
+}

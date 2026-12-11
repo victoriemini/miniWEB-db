@@ -1,0 +1,40 @@
+{
+ "id": "93429b61-ca7e-428b-846a-850628bcf2ca",
+ "title": "KND Ice Creamed",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/coo/games/adventure/knd/icecreamed/en/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/coo/games/adventure/knd/icecreamed/en/game.dcr",
+   "size": 1115082,
+   "sha256": "c30ed6aae7815bdeabfc5d11e1b34a94857d1b586557d91fde92b9d705b79136",
+   "main": true
+  },
+  {
+   "path": "cartoonnetwork.com/coo/games/adventure/knd/icecreamed/sp/game.dcr",
+   "size": 1115583,
+   "sha256": "96ab429dc0d195a98b666d3e438f0e2d210c8228813c0e88b3f1f3a2c9119f6f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ice_cream/game.dcr",
+   "size": 1116189,
+   "sha256": "15f4b69abc49d85bb826422023c49efda12a65d594d26959f02d00bfd0f77da9"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/icecreamed/KidsCanND_IT.dcr",
+   "size": 1539853,
+   "sha256": "d756d1243389724a123ce69dcb09aacb327b708599ad5c3d3401d3ddfdc90040"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0006/KNDgame04.dcr",
+   "size": 1554815,
+   "sha256": "32c24b01bad5a48d9edc7eca893176e1b9ebe0a05947755bf2cce5099c62b9ac"
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/cknd/icecream/KidsND_kr.dcr",
+   "size": 1558567,
+   "sha256": "514541a7824ef5517f2ff78e2327e5bf23db20524d8ec8c63e1fb17757f3d42b"
+  }
+ ]
+}

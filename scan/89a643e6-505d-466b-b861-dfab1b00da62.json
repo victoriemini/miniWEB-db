@@ -1,0 +1,6215 @@
+{
+ "id": "89a643e6-505d-466b-b861-dfab1b00da62",
+ "title": "The Mr. Men Show Microsite",
+ "platform": "Flash",
+ "url": "http://www.mrmenshow.com/us",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/bounce_bg.swf",
+   "size": 74741,
+   "sha256": "d48978c3bd33c41a669329b0816ed4ad8285247c67cbcdadc3469c2a13d5e5cb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/bump_bg.swf",
+   "size": 51673,
+   "sha256": "f50d2734c1aabdb9d05eb56836383cbd4ca03f45b1417d09afcda4e5013c1fdc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/calamity_bg.swf",
+   "size": 107499,
+   "sha256": "3e36276221550982d717419f4bc19598a0e8baeddeac7ec4f605a2204b00ca38",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/chatterbox_bg.swf",
+   "size": 61620,
+   "sha256": "cd859daa3074b1485551c914cfc12fc6b2d6de7d3f7a76db774448270eec65d1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/daredevil_bg.swf",
+   "size": 133003,
+   "sha256": "f023cad868b561159cc104e49ef7062da78bffe225452fa8575a1ae9c4bafd60",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/giggles_bg.swf",
+   "size": 122577,
+   "sha256": "216cab60dfbab04661b5367dc93da043514da2c24a4f28d438fb57b324692f71",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/grumpy_bg.swf",
+   "size": 99899,
+   "sha256": "cc716dc1a6748b4fb4ec5173ee35b2ef9881bd60b09b1bfd3626434cae2579b9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/happy_bg.swf",
+   "size": 56045,
+   "sha256": "bc7fe762a80b236da374c8d2e0659c3b772baf61c4c75935ebb81c5d68eb03f9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/helpful_bg.swf",
+   "size": 96632,
+   "sha256": "47b374f798f17079f869dc4e4d0db04d90572010762fe7472101682d7ebce354",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/lazy_bg.swf",
+   "size": 65439,
+   "sha256": "3766c928d0a24aebb1ec3bad5ae22109647a0e70431d4c3f54f351e725520e1c",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/magic_bg.swf",
+   "size": 86076,
+   "sha256": "4f70ed939cbec29284e8e45cf931c01e5557ae043bc59097a17b9ecc4182e7bd",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/messy_bg.swf",
+   "size": 113027,
+   "sha256": "44867f8b038886fcf882d93d6436e4071358377f527ad4ab3dd9196c8483d4b8",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/naughty_bg.swf",
+   "size": 155787,
+   "sha256": "62536ae5b0b69aeaf10abe380f5f62950f4e91ea32aa0a755f5e0dfbfba620c5",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/nervous_bg.swf",
+   "size": 42960,
+   "sha256": "be105027419a7d6e61d58cc40f744f5148d668ba85e8047d4266147d19cc560a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/noisy_bg.swf",
+   "size": 94269,
+   "sha256": "43cd463d8657076becaba730c753d8dfcb0591fa09d122cd87209069219836f4",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/persnickety_bg.swf",
+   "size": 66543,
+   "sha256": "4748f73de4f6dbf567bfb352268a382609d86fca88eb4e3e3c2df5d74679d1d7",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/quiet_bg.swf",
+   "size": 68032,
+   "sha256": "ccdcf62d7ae90bcd412ec6e7cf13cddbe751943c3f330b24641b6417b27aaccd",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/rude_bg.swf",
+   "size": 90490,
+   "sha256": "4930beb6963d1d9b950695f57811e44e51b85d044a37424738dfb5045aa29ea9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/scary_bg.swf",
+   "size": 84487,
+   "sha256": "f45c1b7893e806833ea43b995a4efe689ac17018b1f7780d7153bc1bae7a5028",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/scatterbrain_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/smallandnosy_bg.swf",
+   "size": 115725,
+   "sha256": "29e71a1fe0f73fd1914b079bc56cfda7a789918bcf1864ef71392365aff5fbfc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/strong_bg.swf",
+   "size": 65228,
+   "sha256": "f43d5d07b30d17f4ade4949eaebba2e071f5c689a5a529533d8f8bfc37e32280",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/stubborn_bg.swf",
+   "size": 85883,
+   "sha256": "09130a46c4412ec6229babfd0469c4ae4de0bfcb2187b38aabf0936adeefa74a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/sunshine_bg.swf",
+   "size": 85925,
+   "sha256": "eaee88b463e13c819519cb5cf5cc51ccd736eec245c23de08850ce04e1e01384",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/tickle_bg.swf",
+   "size": 96221,
+   "sha256": "892c734651e1cb69c933b805b04ee4183fcb5ff9d81e9010643584b0f83a9925",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/global_assets/backgrounds/whoops_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/index.html",
+   "size": 8148,
+   "sha256": "b9adc9f3fe6c2de68f981acd34172b50f0d8be8b5459d023201bfa0eb8b0e130"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/js/executioncode.js",
+   "size": 397,
+   "sha256": "5d396f3e543910c0f78d163f6876c7717c4a8d29f9055b7cfbc250c262685ee2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/js/executioncode_banner_us.js",
+   "size": 201,
+   "sha256": "72dda3ab1d46a1697d4c6a0c2da25f77b459a19b12473867617b8f6f0361ad6c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/js/popupAndTracking.js",
+   "size": 1254,
+   "sha256": "f6125731a13f671ee9bccb50b9628f5b2158e1e33f5b71732ba5d452791e1360"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/js/swfobject.js",
+   "size": 6887,
+   "sha256": "228e7abc6f0b491c177be9ee528856caf19ea3135c014713cc67ad64f2ae50b6"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/main.swf",
+   "size": 1672934,
+   "sha256": "b93922d039b2db31f1b8dda6b8ae110daf54cf99e1f239b37e22b4086ab98819",
+   "swf": {
+    "version": 8,
+    "width": 1280.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers.swf",
+   "size": 560,
+   "sha256": "34e7c68e612f7b39288ef23c8721c01c8fe265b2715351f5f80c4e72f48b8120",
+   "swf": {
+    "version": 6,
+    "width": 770.0,
+    "height": 200.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_1.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_10.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_11.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_12.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_13.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_14.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_15.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_16.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_17.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_18.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_19.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_2.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_20.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_21.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_22.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_23.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_24.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_25.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_26.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_27.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_28.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_29.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_3.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_30.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_31.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_32.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_33.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_34.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_35.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_36.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_37.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_38.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_39.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_4.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_40.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_41.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_42.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_43.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_44.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_45.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_46.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_47.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_48.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_49.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_5.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_50.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_51.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_6.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_7.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_8.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/freestuff/wallpapers/wallpapers_9.html",
+   "size": 1795,
+   "sha256": "0b7314036d08ceb2a6f7d947538e6413f516d5377beb8f6d9a1ce5337167a5ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/images/comingsoon_banner.swf",
+   "size": 37207,
+   "sha256": "8f87561a82c657ae5baf00e8eeb8c786e5eebb554eaf05781be3950eec87e472",
+   "swf": {
+    "version": 8,
+    "width": 488.0,
+    "height": 80.0,
+    "fps": 25.0,
+    "frames": 66,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/images/logo.swf",
+   "size": 1947,
+   "sha256": "60b51121635e8550e8d82cf6127755f1ab9ebd4c9db55e3234b42e959400fb32",
+   "swf": {
+    "version": 9,
+    "width": 507.0,
+    "height": 320.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/images/printtemplate.swf",
+   "size": 7058,
+   "sha256": "0c6f5f335a304307c476e701993acdb37943a26ee86219e6fea4096509af960f",
+   "swf": {
+    "version": 8,
+    "width": 1748.0,
+    "height": 2480.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/images/title.swf",
+   "size": 3877,
+   "sha256": "fa2e118a1691d68c9c95f024f1386271b2b75af44bf6ed1e66a0bb17fc27a801",
+   "swf": {
+    "version": 9,
+    "width": 664.0,
+    "height": 87.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/bounce/main.xml",
+   "size": 1052,
+   "sha256": "812ceeac6e4ee88cc6068d2d6c9de9f9ca94447bbefcf025b8124c00a551bde1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/bump/main.xml",
+   "size": 930,
+   "sha256": "3f5a29222dce1031729bbea86070ab95450028dd5cc099ea8e0fc2396b995151"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/calamity/main.xml",
+   "size": 1312,
+   "sha256": "cafecf31b86cc9aaa1e57c3358b0f99c1f4d235ea315f09d931213656d2fbdbb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/chatterbox/main.xml",
+   "size": 719,
+   "sha256": "8246fcc2eb105d52f46243254cbc7066329c8fade7caaedce53e1dca47835829"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/daredevil/main.xml",
+   "size": 826,
+   "sha256": "e2625dc428206dd6778f4a74d57a3fed33698a44abe701348698c1d94907e2df"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/giggles/main.xml",
+   "size": 507,
+   "sha256": "002c9bb3106fda4b558316cde6c8fafb7d5d70e7ede472c38b991756c8121d7d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/grumpy/main.xml",
+   "size": 849,
+   "sha256": "9c770dfd7007fe59ba1f62894118709092380cf26beae4af3123cab4b958e699"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/happy/main.xml",
+   "size": 899,
+   "sha256": "de3577a3138c4972956010b58070b6ab53c46b6e2ff735b57828a5971a1bb2c7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/helpful/main.xml",
+   "size": 1362,
+   "sha256": "6773cf68bf56b42a2cdab0c0de66bb6e60686caaf8abdaa86a920884a5924b36"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/lazy/main.xml",
+   "size": 946,
+   "sha256": "16e88b403df604b65f50bd12a20e5892905374754e1571c9d416c4791194a55f"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/magic/main.xml",
+   "size": 474,
+   "sha256": "7a4aea56b05bd456c2011cf129c9873d6b33d0318f47ab113c78964cd47e7e98"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/messy/main.xml",
+   "size": 551,
+   "sha256": "5b3f8e3ef3a527fbbc45af76cc20efdbadbad72289c95b9efedd620d9b9284fc"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/naughty/main.xml",
+   "size": 859,
+   "sha256": "3d69d76e525c19eebb036be4c0e6833ba5c2dc1fede670895425ba719b9cb229"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/nervous/main.xml",
+   "size": 1166,
+   "sha256": "d60cd5404d80718237d69d0633cb751f0c002429c7a4665e4c6cc89d1f769e66"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/noisy/main.xml",
+   "size": 664,
+   "sha256": "6dae2e4d5d670e1fbba3b2e76005ebd57747b325418433fea8edb80bea9e5eeb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/persnickety/main.xml",
+   "size": 650,
+   "sha256": "363c638605bb1c65aab5c0a8605108915d6bf1927cd585d330de9f086237aeda"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/quiet/main.xml",
+   "size": 977,
+   "sha256": "698579ffa69982bd13a974d30dd461e034bd0cce7655a55049137ee56abc37a3"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/rude/main.xml",
+   "size": 798,
+   "sha256": "47796ce7264eab39dd969dcd8abc40aea57ae0984145dc7607c728c5b4f8cf9e"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/scary/main.xml",
+   "size": 993,
+   "sha256": "92504a10468348e5ce11223ee59cb7c81bb2cc420cec412a1349cc58f45f9492"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/scatterbrain/main.xml",
+   "size": 2027,
+   "sha256": "bebb971812d3b052c946ed68502e606d4612f38ef21f3d382935158ba2f91eec"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/smallandnosy/main.xml",
+   "size": 1107,
+   "sha256": "21b0c65d3fb62cd5482c55c7b28d424b1592ea44f643abb6d6c53f8fc68c35d1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/strong/main.xml",
+   "size": 1203,
+   "sha256": "cda699d435a05978b61514484b33cab1fdf16d5ed8c4138b2770148aab9c117d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/stubborn/main.xml",
+   "size": 1066,
+   "sha256": "97f123ee3bdcb59bbfd05dd1dd39c97e42be1025af667aae7c10b8b0d87a0cb5"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/sunshine/main.xml",
+   "size": 1123,
+   "sha256": "ed8e31c0fc25d75fbff2a5d13594e4b02604f5c3556d398a55080bd08070df29"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/tickle/main.xml",
+   "size": 757,
+   "sha256": "ae16d611fe7c2dbbf30d91064727c8551440e86acc905f3da1c2be4f5f79f2c1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/games/whoops/main.xml",
+   "size": 1015,
+   "sha256": "99839e5b883b57ad03d77f728ba5cb4b8668ef6fada50a49383d11af8944a951"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/main.xml",
+   "size": 9064,
+   "sha256": "569a7a2e99a0dbba90b427977c42a23447db06ee8820fc2b00431949fb6c6ad7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us/xml/sound.xml",
+   "size": 8510,
+   "sha256": "bd6e6f40f664b2f76526249c1c1c66f787d0afd3036662b7ee45fa9fe69166b8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/pop_ups/pinball/AC_RunActiveContent.js",
+   "size": 8321,
+   "sha256": "dd4af212d2dce74565cb3360308141d23548e15a5a23d9a49c9cab69b55d95de"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/pop_ups/pinball/index.html",
+   "size": 2433,
+   "sha256": "a6109ba672196af74e21024d886a02c54e2ecd53d2630eb0c6a54787044f09c2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/pop_ups/pinball/pinball.swf",
+   "size": 1452795,
+   "sha256": "bb57edcac301c5582e73847b9623a234dce5c3a00d0cee09dad7cff9028ed140",
+   "swf": {
+    "version": 8,
+    "width": 590.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/bounce/game_bounce.swf",
+   "size": 132616,
+   "sha256": "90ff43f01eaddcf1ed2ec3049f182d897eed52947b3fa61845951272f55d8d75",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/bump/game_bump.swf",
+   "size": 300977,
+   "sha256": "8f25947f7d5fa51242d5a0b7b4dc0943a39c17e2bdedd6231adeb620b8934965",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/calamity/game_calamity.swf",
+   "size": 650394,
+   "sha256": "3daf8e7970b55409affacc73bb0613316cba3573346a2568334774fa598b0ceb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/chatterbox/game_chatterbox.swf",
+   "size": 1018097,
+   "sha256": "ac16fd200e7281c073ce1abf25ee1b99db29e49f0b9ad733b46884467cd0f316",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/daredevil/game_daredevil.swf",
+   "size": 786412,
+   "sha256": "a767127834a72f15a145d150b78285b1144ddcc64378bc3f235f92f4c0f72804",
+   "swf": {
+    "version": 8,
+    "width": 1020.0,
+    "height": 638.0,
+    "fps": 25.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/giggles/game_giggles.swf",
+   "size": 2600542,
+   "sha256": "b227b237cf967a88669a07c5cbf0f55369be776051ea887b49f5d1d2dcbc6716",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro",
+     "introLoop"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/grumpy/game_grumpy.swf",
+   "size": 454740,
+   "sha256": "6feab5a855a84abda0db10fc5407fe81f06a0a35e0aeb13c8542116e542a403f",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 542.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/happy/game_happy.swf",
+   "size": 217119,
+   "sha256": "8e2d257f0f6797dcd1b568721bfddfb1dd549b3526ec97ab5265171dd47dbb2c",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/helpful/game_helpful.swf",
+   "size": 949072,
+   "sha256": "0b8b8be22abcf4ea6cc36885425ceadbe21542568d8f1ee21d2f18b403b96c13",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/lazy/game_lazy.swf",
+   "size": 447234,
+   "sha256": "0b219608f13da3e27f52382a75911b6e5486eb2127a4d28f9045ebaace0d9af1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/magic/game_magic.swf",
+   "size": 1476507,
+   "sha256": "9b31cee40facad22105cd763e4e82e99288e7bc8917fe8d90a7d1280a7d98d45",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "intro_appear"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/messy/game_messy.swf",
+   "size": 162912,
+   "sha256": "8710b864941200457bcdfda9b06e339955aa704fa439fd5ba2aef6e19ac344fb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/naughty/game_naughty.swf",
+   "size": 548505,
+   "sha256": "625fa44108fd261363b13c7cb62fdd0fbfece7ae5521beca2f2391e56d4185af",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/nervous/game_nervous.swf",
+   "size": 844125,
+   "sha256": "2b684bd2aad2a032efe3d6d2643bd2102d3dbed60c7ee7bad49e2dd7cf11ecd7",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/noisy/game_noisy.swf",
+   "size": 685296,
+   "sha256": "51e7deb353224f2311c87e1b5079fe588b9369609bdf393bd7e7aea433995f54",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/persnickety/game_persnickety.swf",
+   "size": 305180,
+   "sha256": "6b604c4b57203bab663d93a063679622a514658576666cf7aace4ba40db68872",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/quiet/game_quiet.swf",
+   "size": 401840,
+   "sha256": "b0adce91830e4625725decf4d00f0a418f1f1cc4115fad344384aee01a02ae8a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/rude/game_rude.swf",
+   "size": 315147,
+   "sha256": "d27bfb0ab5b72507cd6d8c1c09c90d94fbaf03d0239a363cf5f8444609d10e28",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/scary/game_scary.swf",
+   "size": 614780,
+   "sha256": "803e2463f8e8fce99ad8421ca766f9ea33cbe176d82922a164dfdaa74b7dc7df",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/scatterbrain/game_scatterbrain.swf",
+   "size": 202356,
+   "sha256": "89a8cf04d6b1f81c3719900b54242f1ead1bda19aefdcac221dbf0f63020f509",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/smallandnosy/game_smallandnosy.swf",
+   "size": 287405,
+   "sha256": "e21f964f78a6e994dc37cbd6e329ec418091d7373bfaf8131aac755f19dc1104",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 20.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/strong/game_strong.swf",
+   "size": 526517,
+   "sha256": "0b1630325c0247b1c748b5c95f8c4002806d4a7754594642140e5be24586d528",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/stubborn/game_stubborn.swf",
+   "size": 805160,
+   "sha256": "0b04dd319b3ce9b179ca4b5ea84cd0f90a9d41461486b7003053fc57180e6c0b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/sunshine/game_sunshine.swf",
+   "size": 848066,
+   "sha256": "a820c2929813b89173afd9ed97c5f3fe24b6f188219d1569641249eaa43405a1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/tickle/game_tickle.swf",
+   "size": 288490,
+   "sha256": "8ebec7f0bc9eb1ffa1afbf5621f724fa46b7c180f5b729b052863f0484019a32",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/games/whoops/game_whoops.swf",
+   "size": 789981,
+   "sha256": "9ac4da0df5b897943732005d550fc0d81fb9023b37f198a4cb3a13832d1fde32",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_introtext",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/homepage.swf",
+   "size": 2028320,
+   "sha256": "cf1c3d789084129315c779425b363150ad5cb040fd8c8ba99bd758e34ac2a278",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 357,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "_intro",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/bounce_intro.swf",
+   "size": 21308,
+   "sha256": "bb643f8cb9924840341808b6fd0b9a46ddb92a8cf3742c895b86e24aae3d65ff",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 143,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/bump_intro.swf",
+   "size": 15096,
+   "sha256": "4896122e6e9970579924ca13614901daad51b006c00c6d728eb44d72f50f3afb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/calamity_intro.swf",
+   "size": 10978,
+   "sha256": "6f235b3e852115f99187f8e51a59578d692f7a9def5431f23fb9c6381519c621",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/chatterbox_intro.swf",
+   "size": 25470,
+   "sha256": "1376aa5b2703b2bb53fa8cdbf0256e0448f01c45ae70f238ca7679283b3797cf",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 103,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/daredevil_intro.swf",
+   "size": 19546,
+   "sha256": "4b4e67d62baf3eb695cbf73ee2d3854dcee4e27515aa00f7185add1b31f6f741",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 78,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/giggles_intro.swf",
+   "size": 13312,
+   "sha256": "d3e1b7f179a6f9621309642d84197afb476187aec1a6184fec5f9e70640e536f",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/grumpy_intro.swf",
+   "size": 13133,
+   "sha256": "cae67b0bc30d6e7a3363a68c461da6bfd0af75ad1ce8ed96552ec6a5e944a14a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/happy_intro.swf",
+   "size": 15229,
+   "sha256": "a46dcc41fb9bdfcb7e465106d980eb1c3220db9be238c72d1481c3737deec20a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 110,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/helpful_intro.swf",
+   "size": 28262,
+   "sha256": "45e2f98df0c68405b70304a76a2a6f3e6d3726d4807e56207a7e090990a1aa82",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 81,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/lazy_intro.swf",
+   "size": 11875,
+   "sha256": "fd0554d57732dc377a57ca51dac73aeeefbc669c22929e73bf2330fe31824bb6",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/magic_intro.swf",
+   "size": 64725,
+   "sha256": "e4081fef104960a2ed070a5eaff6c9c35d51fbf3943206e693678243b81d7c0b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 60,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/messy_intro.swf",
+   "size": 20149,
+   "sha256": "0c16fd34d13d88d013d8078dae5b2efce0497e3d8ed14e8c033846296aaef609",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 80,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/naughty_intro.swf",
+   "size": 14458,
+   "sha256": "89387b67d0bcf594e4e22f1bf1bb1a12a044817630b114a0a26d2b200f05fd9f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/nervous_intro.swf",
+   "size": 13316,
+   "sha256": "5533d261b02f161e547a9e7b4255609c794445ce6b5e481f330cb18941858c5f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 86,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/noisy_intro.swf",
+   "size": 29449,
+   "sha256": "5784a51dd524ac9c5ad983eac8cf63354d841f01e236a32ae8d7a2e889b13413",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 99,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/persnickety_intro.swf",
+   "size": 9631,
+   "sha256": "323eb3eda7ced8c8255671289db68e26c59c8f88fe18e55a1f88c2519a9c7f9d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/quiet_intro.swf",
+   "size": 8439,
+   "sha256": "14c112b9fa1580b23c704bb76dafc2c87a0b58e3c9ef174612c218351e754dda",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/rude_intro.swf",
+   "size": 15827,
+   "sha256": "f9b925b92459d74f9b816c4c091b10740c47a3a8a8e7951ff7d1d928dca17aaa",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 136,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/scary_intro.swf",
+   "size": 9710,
+   "sha256": "433a043e61614713f78413e848e6cd9f7afb372b75bed5662f0d6d8a3317fb2f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/scatterbrain_intro.swf",
+   "size": 13825,
+   "sha256": "b474da078cb60e70e7574ac45bfba161b331ab82a8956cd98203b23d86001b48",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/smallandnosy_intro.swf",
+   "size": 16132,
+   "sha256": "1e39f46d29c4fb3e0756d5928feca08a3e24caf4532e96b15a3d0978f6b85cae",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 111,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/strong_intro.swf",
+   "size": 41674,
+   "sha256": "0d30bb0fd83297cc8e18f321d957b0f9548b3d6f9f919182eb1adb63982d86d4",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 165,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/stubborn_intro.swf",
+   "size": 11939,
+   "sha256": "1c6be8783718553ea2ff9b46f0d5f768c21dc541c80f816fb6a110f418529e33",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 88,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/sunshine_intro.swf",
+   "size": 24969,
+   "sha256": "976d5c53ed275bc8ea416b1fc3deb865f4a4ce0273668452d0d0e3f93552771b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 114,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/tickle_intro.swf",
+   "size": 11595,
+   "sha256": "f4dda32bbc08c7d6446f1b8994e5982058c90c1a257d36f82a20f2deef14b9a2",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/intros/whoops_intro.swf",
+   "size": 8965,
+   "sha256": "1e504386b0efca07764671f10e578c01ea934db9f3535f89e60df6719395f9e0",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 66,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/mrmen/us_assets/swfs/promos/promo_0.swf",
+   "size": 3912,
+   "sha256": "98a0dc79eec6c375a41e1484baba1d70b0b9f2e145a1a824f3a35858a1c9f3b7",
+   "swf": {
+    "version": 8,
+    "width": 860.0,
+    "height": 440.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/bounce_bg.swf",
+   "size": 74741,
+   "sha256": "d48978c3bd33c41a669329b0816ed4ad8285247c67cbcdadc3469c2a13d5e5cb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/bump_bg.swf",
+   "size": 51673,
+   "sha256": "f50d2734c1aabdb9d05eb56836383cbd4ca03f45b1417d09afcda4e5013c1fdc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/calamity_bg.swf",
+   "size": 107499,
+   "sha256": "3e36276221550982d717419f4bc19598a0e8baeddeac7ec4f605a2204b00ca38",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/chatterbox_bg.swf",
+   "size": 61620,
+   "sha256": "cd859daa3074b1485551c914cfc12fc6b2d6de7d3f7a76db774448270eec65d1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/daredevil_bg.swf",
+   "size": 133003,
+   "sha256": "f023cad868b561159cc104e49ef7062da78bffe225452fa8575a1ae9c4bafd60",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/grumpy_bg.swf",
+   "size": 99899,
+   "sha256": "cc716dc1a6748b4fb4ec5173ee35b2ef9881bd60b09b1bfd3626434cae2579b9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/happy_bg.swf",
+   "size": 56045,
+   "sha256": "bc7fe762a80b236da374c8d2e0659c3b772baf61c4c75935ebb81c5d68eb03f9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/helpful_bg.swf",
+   "size": 96632,
+   "sha256": "47b374f798f17079f869dc4e4d0db04d90572010762fe7472101682d7ebce354",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/lazy_bg.swf",
+   "size": 65439,
+   "sha256": "3766c928d0a24aebb1ec3bad5ae22109647a0e70431d4c3f54f351e725520e1c",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/messy_bg.swf",
+   "size": 113027,
+   "sha256": "44867f8b038886fcf882d93d6436e4071358377f527ad4ab3dd9196c8483d4b8",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/naughty_bg.swf",
+   "size": 155787,
+   "sha256": "62536ae5b0b69aeaf10abe380f5f62950f4e91ea32aa0a755f5e0dfbfba620c5",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/nervous_bg.swf",
+   "size": 42960,
+   "sha256": "be105027419a7d6e61d58cc40f744f5148d668ba85e8047d4266147d19cc560a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/noisy_bg.swf",
+   "size": 94269,
+   "sha256": "43cd463d8657076becaba730c753d8dfcb0591fa09d122cd87209069219836f4",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/persnickety_bg.swf",
+   "size": 66543,
+   "sha256": "4748f73de4f6dbf567bfb352268a382609d86fca88eb4e3e3c2df5d74679d1d7",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/quiet_bg.swf",
+   "size": 68032,
+   "sha256": "ccdcf62d7ae90bcd412ec6e7cf13cddbe751943c3f330b24641b6417b27aaccd",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/rude_bg.swf",
+   "size": 90490,
+   "sha256": "4930beb6963d1d9b950695f57811e44e51b85d044a37424738dfb5045aa29ea9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/scary_bg.swf",
+   "size": 84487,
+   "sha256": "f45c1b7893e806833ea43b995a4efe689ac17018b1f7780d7153bc1bae7a5028",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/scatterbrain_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/smallandnosy_bg.swf",
+   "size": 115725,
+   "sha256": "29e71a1fe0f73fd1914b079bc56cfda7a789918bcf1864ef71392365aff5fbfc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/strong_bg.swf",
+   "size": 65228,
+   "sha256": "f43d5d07b30d17f4ade4949eaebba2e071f5c689a5a529533d8f8bfc37e32280",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/stubborn_bg.swf",
+   "size": 85883,
+   "sha256": "09130a46c4412ec6229babfd0469c4ae4de0bfcb2187b38aabf0936adeefa74a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/sunshine_bg.swf",
+   "size": 85925,
+   "sha256": "eaee88b463e13c819519cb5cf5cc51ccd736eec245c23de08850ce04e1e01384",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/tickle_bg.swf",
+   "size": 96221,
+   "sha256": "892c734651e1cb69c933b805b04ee4183fcb5ff9d81e9010643584b0f83a9925",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/global_assets/backgrounds/whoops_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/index.html",
+   "size": 7419,
+   "sha256": "773a1a7a340f9abc22fa096606af31160c97a55fd2c4368cfd33ff748a869875"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/index_1.html",
+   "size": 7447,
+   "sha256": "0947f868f0a51e15161d713637bb8ab37c3a964900e3a10823a9f15d9b089712"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/index_2.html",
+   "size": 7447,
+   "sha256": "8520b199dd141f7cfb9383c330d3983fa1fa21e6802edc168a95faf6297dc9a8"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/js/executioncode.js",
+   "size": 401,
+   "sha256": "8f9a22fbc082a0e406a420af0b5a0db6b1e3ff2de47cc818e686ecbcc97f6c5a"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/js/popupAndTracking.js",
+   "size": 1254,
+   "sha256": "f6125731a13f671ee9bccb50b9628f5b2158e1e33f5b71732ba5d452791e1360"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/js/swfobject.js",
+   "size": 6887,
+   "sha256": "228e7abc6f0b491c177be9ee528856caf19ea3135c014713cc67ad64f2ae50b6"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/main.swf",
+   "size": 770632,
+   "sha256": "1f42a0a41489c8607f434373b6bd49c2ef37f0f3be57e7302f18f8c287e13362",
+   "swf": {
+    "version": 8,
+    "width": 1280.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/Scripts/AC_RunActiveContent.js",
+   "size": 8321,
+   "sha256": "7c70801a45befd1577f0467d26e1c922a96211003be5393a5b100fcd7617f674"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/freestuff/wallpapers/wallpapers.html",
+   "size": 1165,
+   "sha256": "175bbf23be23a459332e6642f7987fd984c60d27670b8a29bc4beb9ceb6c675e"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/freestuff/wallpapers/wallpapers.swf",
+   "size": 568,
+   "sha256": "6d7712949b0bab923b89b12cd961ee2d53909172ce9750ee9382fb8314e1b7d7",
+   "swf": {
+    "version": 6,
+    "width": 770.0,
+    "height": 200.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/images/logo.swf",
+   "size": 1947,
+   "sha256": "60b51121635e8550e8d82cf6127755f1ab9ebd4c9db55e3234b42e959400fb32",
+   "swf": {
+    "version": 9,
+    "width": 507.0,
+    "height": 320.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/images/printtemplate.swf",
+   "size": 7058,
+   "sha256": "0c6f5f335a304307c476e701993acdb37943a26ee86219e6fea4096509af960f",
+   "swf": {
+    "version": 8,
+    "width": 1748.0,
+    "height": 2480.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/images/title.swf",
+   "size": 6701,
+   "sha256": "2c15e54f47f453a831ec19a1d920df56a560bf1bec2e622d89523f603227cd39",
+   "swf": {
+    "version": 8,
+    "width": 664.15,
+    "height": 87.45,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/bounce/main.xml",
+   "size": 1041,
+   "sha256": "5a2ee3519d2beb3fd5a89003b10155856d78c11054e5c9a21c6909455cf47adf"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/bump/main.xml",
+   "size": 881,
+   "sha256": "9ef9d9e8578fec79fff0b30adda4a96a715f669e6b970b73d11babe5ea4bab78"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/calamity/main.xml",
+   "size": 1266,
+   "sha256": "e1e108de072e93118a904791164335c1da9d273b67ac1a9d4cacfd48c3cd7d90"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/chatterbox/main.xml",
+   "size": 738,
+   "sha256": "446d0e255457cc46d330024bd34d269a2447e8d96c0a7fa3d4948783eba574bf"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/daredevil/main.xml",
+   "size": 779,
+   "sha256": "eb32dc7bc48185b73845a5687daafbed7e04781867be4935dd657ac4ae866816"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/grumpy/main.xml",
+   "size": 831,
+   "sha256": "2c878c99b6279abe7eb14aa471f80ea903942a6a9e69de9fd2ebae673e30cfa1"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/happy/main.xml",
+   "size": 843,
+   "sha256": "90855901af3502428d6d07aa74a0e463c6198d99395f3290f659a9da6aa1daf7"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/helpful/main.xml",
+   "size": 1348,
+   "sha256": "fef554dbaeaa58a8401c7b764688adbd5fb889349a6b72576cc3901b3c145a88"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/lazy/main.xml",
+   "size": 901,
+   "sha256": "281c0357d45d29142b39020c2fc25f56ceea4ab226dcadc0c4e691defe5913eb"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/messy/main.xml",
+   "size": 490,
+   "sha256": "74a2e9c37aaf80012e3f7001210cadcbc8b42e221b5851d14a2d22866aa124ac"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/naughty/main.xml",
+   "size": 848,
+   "sha256": "669381a0c01b2b4de06e623df8fa65e9b8ce7139a244ca6aac173faa44e0ba19"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/nervous/main.xml",
+   "size": 1098,
+   "sha256": "de0eebfda3162ea10ddb7615c7d93dc9f945dd8f5d9bc320a9bd258638d0c8ae"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/noisy/main.xml",
+   "size": 642,
+   "sha256": "17b82e16532493f2040bd0321ed125e5d57fae8a4936b73c50fe9e22b7fd077e"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/persnickety/main.xml",
+   "size": 594,
+   "sha256": "fabfef64d630d2231b50ddbd29c9e028658d849de7f1a20f0120b3224975f539"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/quiet/main.xml",
+   "size": 946,
+   "sha256": "699c42f908fa99035dc6093ee3420aa05b474a0c4b491ac3568820b6eeee4ce7"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/rude/main.xml",
+   "size": 768,
+   "sha256": "d75621fb3341d384b0c7c4f70f40408e65836fde4fca9b4e5e2d8c12ec638b5d"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/scary/main.xml",
+   "size": 931,
+   "sha256": "5ca3c61b71e7d7a5338cb7855a6075af180051682eeff312105987523e51f5aa"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/scatterbrain/main.xml",
+   "size": 1999,
+   "sha256": "3424d646ff760e39827ef2fbaa9a374dc289c68b11bc4a7667e5319f2dbd573d"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/smallandnosy/main.xml",
+   "size": 1107,
+   "sha256": "d4aa481438be336a4e46e398153f4cb8ffc3e48baac7ab4b981a4895e6cbf821"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/strong/main.xml",
+   "size": 1178,
+   "sha256": "b7554895777584d6a0af2dc622aa740a22c60a3242a946413b79e8b6fc62eeb8"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/stubborn/main.xml",
+   "size": 990,
+   "sha256": "a201634a34731cfecbddc8f692910d75376a01806ec44cd207212000a6a32efa"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/sunshine/main.xml",
+   "size": 1073,
+   "sha256": "7450ecb1ef96efc051f8044a954a3e66985514c2982af26859886d3b21839897"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/tickle/main.xml",
+   "size": 719,
+   "sha256": "3e4d892fb6e5a0bf05c15591d3b6f5f859f374dded7e128bb9b26a8b729fb967"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/games/whoops/main.xml",
+   "size": 945,
+   "sha256": "9a8b2d1b28939a490baacd6b5e311b8b6a2aaedf23e900410b3d330899204b9c"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/main.xml",
+   "size": 13387,
+   "sha256": "c9977f0b251ca9fe0130c1a2ec35b3aaa6cd7160de00fc1ae061051a935ce6e7"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk/xml/sound.xml",
+   "size": 8440,
+   "sha256": "01ad93576557919efe5efe2c7156aad9a2054f9efcabd3ec746e97d631ad4037"
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/bounce/game_bounce.swf",
+   "size": 195535,
+   "sha256": "7dafff148b124c8bf97e7210d1fd4983244b2191193eb84bc908d9cea5245c89",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/bump/game_bump.swf",
+   "size": 397809,
+   "sha256": "655843226304450770c582ba9abf58e887a91cd9ae8782d3a9d4658cc5dcb86b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/calamity/game_calamity.swf",
+   "size": 710947,
+   "sha256": "7775e6526d5c9bd9a21801a3bd78790274f1ece242ba18e1393ff02544d08491",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/chatterbox/game_chatterbox.swf",
+   "size": 1070412,
+   "sha256": "46025c8a3fe5cdacce979e3cd5d56aadceb02c12cb3b9c9afc908a4bfdc5c842",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/daredevil/game_daredevil.swf",
+   "size": 854326,
+   "sha256": "05027035009747456317b1084378cc5e631541fdc93217dc9b3ce40679a1b689",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/grumpy/game_grumpy.swf",
+   "size": 514813,
+   "sha256": "8c992c2db195a8eac2745b55fafffda6ccb014bb258acd59105fe0aaf5d38a24",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 542.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/happy/game_happy.swf",
+   "size": 277928,
+   "sha256": "2e5704f5e6feea2846bfcc6474238a4e28a94846ff3287cec2fbc46c4e25ae5e",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/helpful/game_helpful.swf",
+   "size": 1044337,
+   "sha256": "e677fc828977ee1083d5f6b30a120658483d47011b377958c3d794388a303b7b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/lazy/game_lazy.swf",
+   "size": 480492,
+   "sha256": "68066bda6f077857f8c3ab11318100a4606bfda00916790584de8298aff0cdf6",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/messy/game_messy.swf",
+   "size": 223148,
+   "sha256": "602a5c0e2840637e8644503a0c8d4fa3ba063a9b9f367ef91b89093fa23c3249",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/naughty/game_naughty.swf",
+   "size": 577534,
+   "sha256": "8d6bff13afb6806e78724788d69e14290d851a036eb5a04283372cfc4c8725c2",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/nervous/game_nervous.swf",
+   "size": 887996,
+   "sha256": "4dd9efd8758027d1e58361ca1c235fc0a58835dd96b5ad5d4b37badc9265f293",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/noisy/game_noisy.swf",
+   "size": 715254,
+   "sha256": "5dfb136420e71a6e95fa2a70ab55affe0bc9c7315579678633e5ffd8cc6d96e1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/persnickety/game_persnickety.swf",
+   "size": 332938,
+   "sha256": "d60066362dc7acd67d204a09e0a1e905c22ac6885b7d6283567c0feb9448d117",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/quiet/game_quiet.swf",
+   "size": 463873,
+   "sha256": "5de42959a4fe0511669335d3c19d82e563242f13048a362c31d021cd8ac42226",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/rude/game_rude.swf",
+   "size": 379457,
+   "sha256": "599c12056301ae741b49b7a183c0bc89f407b13a751bda4d40c804db6e452e57",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/scary/game_scary.swf",
+   "size": 672350,
+   "sha256": "2c0b15528d9153cac01d5b30464513678566f0398913e74c8c873b1c261ae1ca",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/scatterbrain/game_scatterbrain.swf",
+   "size": 298254,
+   "sha256": "7ba40dc0801f292b3ab3d6f5d8d98b43b069adec0c650e0d747121a6537e4dc8",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/smallandnosy/game_smallandnosy.swf",
+   "size": 315473,
+   "sha256": "ef619450d6f94deb39e8d211e41977aee96e28016f364572be997aca917835a6",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 20.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/strong/game_strong.swf",
+   "size": 585448,
+   "sha256": "900086d8e7c065af23b389a0ff26ee464d720424df6fd7871fb3c614a560ac0f",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/stubborn/game_stubborn.swf",
+   "size": 837313,
+   "sha256": "95038830358e4c931dc770380efd0dbd976255416fc411af09b4a6dba4a6172d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/sunshine/game_sunshine.swf",
+   "size": 802049,
+   "sha256": "74a084c77688561628c85b06af31c1992ed52170cce887dae83320490fc4f3e4",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/tickle/game_tickle.swf",
+   "size": 351036,
+   "sha256": "9280c190074bc9136dd34925f2cb577814d6c324f44847e08083ca84c2edfc3e",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/games/whoops/game_whoops.swf",
+   "size": 848098,
+   "sha256": "fac801c6cba2bdc18ee7dbe799d8e32db736fa101a43fc8e96689d2d77d70110",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_introtext",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/homepage.swf",
+   "size": 780288,
+   "sha256": "e569265895f8272a7c8bab5af2f2eb2967895988c03e2da28c99e43472dad893",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 357,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "_intro",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/bounce_intro.swf",
+   "size": 20788,
+   "sha256": "03eaa50047cb6aacd25778d4c0043e403054062fa6806749a69900858f6f2400",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 143,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/bump_intro.swf",
+   "size": 15006,
+   "sha256": "0473e3bc786b2428c5ebbf97e1a9b7bb1724be5df7dd5d6f9c27f1062f78d6d2",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 107,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/calamity_intro.swf",
+   "size": 10957,
+   "sha256": "5714ebd0dd57f941ffc806e6797177ed3acca0aef5efd7ec9dec2041f36dfbf7",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/chatterbox_intro.swf",
+   "size": 25470,
+   "sha256": "1376aa5b2703b2bb53fa8cdbf0256e0448f01c45ae70f238ca7679283b3797cf",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 103,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/daredevil_intro.swf",
+   "size": 19546,
+   "sha256": "4b4e67d62baf3eb695cbf73ee2d3854dcee4e27515aa00f7185add1b31f6f741",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 78,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/grumpy_intro.swf",
+   "size": 13133,
+   "sha256": "cae67b0bc30d6e7a3363a68c461da6bfd0af75ad1ce8ed96552ec6a5e944a14a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/happy_intro.swf",
+   "size": 15984,
+   "sha256": "703e5864f77b553067ae993a9efd6c260ed1ff6bafb1112e3355e63a9de283dc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 110,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/helpful_intro.swf",
+   "size": 27943,
+   "sha256": "d80f1798d105e32cbd8419e3cd711488507e4438a620e352bea3270cd7b6c09d",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 81,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/lazy_intro.swf",
+   "size": 11875,
+   "sha256": "fd0554d57732dc377a57ca51dac73aeeefbc669c22929e73bf2330fe31824bb6",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/messy_intro.swf",
+   "size": 20149,
+   "sha256": "0c16fd34d13d88d013d8078dae5b2efce0497e3d8ed14e8c033846296aaef609",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 80,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/naughty_intro.swf",
+   "size": 14458,
+   "sha256": "89387b67d0bcf594e4e22f1bf1bb1a12a044817630b114a0a26d2b200f05fd9f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/nervous_intro.swf",
+   "size": 13316,
+   "sha256": "5533d261b02f161e547a9e7b4255609c794445ce6b5e481f330cb18941858c5f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 86,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/noisy_intro.swf",
+   "size": 29387,
+   "sha256": "362b234f79fa7e72e3a56c59791335b5bd9b47e885279e7b2e57af82f238664e",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 81,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/persnickety_intro.swf",
+   "size": 9631,
+   "sha256": "323eb3eda7ced8c8255671289db68e26c59c8f88fe18e55a1f88c2519a9c7f9d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/quiet_intro.swf",
+   "size": 8395,
+   "sha256": "6a010bfe41892bd917220d4cb4288aa280f5eca712d2f0f6e0df7fdd49bd07b1",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/rude_intro.swf",
+   "size": 15834,
+   "sha256": "602a815ecaf948a9d9e2a1e6de876c2be7a32df9571997165e1f71d4828899f2",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 136,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/scary_intro.swf",
+   "size": 9710,
+   "sha256": "433a043e61614713f78413e848e6cd9f7afb372b75bed5662f0d6d8a3317fb2f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/scatterbrain_intro.swf",
+   "size": 13825,
+   "sha256": "b474da078cb60e70e7574ac45bfba161b331ab82a8956cd98203b23d86001b48",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/smallandnosy_intro.swf",
+   "size": 16132,
+   "sha256": "1e39f46d29c4fb3e0756d5928feca08a3e24caf4532e96b15a3d0978f6b85cae",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 111,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/strong_intro.swf",
+   "size": 22099,
+   "sha256": "7e86b5f065bd9a3674867da0edf8ee040b4f1907d019980899786d82c365b209",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 165,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/stubborn_intro.swf",
+   "size": 12178,
+   "sha256": "1cf4c54bfaf419ccf839d4ca977d8ffe80b0bee254196f3c8f7082be5cc3a6ac",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 105,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/sunshine_intro.swf",
+   "size": 22052,
+   "sha256": "50fbc930dbce06ae2b46c562c5fb85ae2dda73af32d1e5b249afb2536b94a780",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/tickle_intro.swf",
+   "size": 11730,
+   "sha256": "33cea79542fe2137cd07c3c9b445a30cd8c9b99da9280b1fe223fdcef2664823",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/intros/whoops_intro.swf",
+   "size": 8965,
+   "sha256": "1e504386b0efca07764671f10e578c01ea934db9f3535f89e60df6719395f9e0",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 66,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cula4.com/games/mr-men/html/uk_assets/swfs/promos/promo_0.swf",
+   "size": 10772,
+   "sha256": "cd2397ea8f3b246d3e12c897f65f0c7b020ddf0a0c52413f05b98a65fc777e25",
+   "swf": {
+    "version": 8,
+    "width": 860.0,
+    "height": 440.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/AC_RunActiveContent.js",
+   "size": 8321,
+   "sha256": "dd4af212d2dce74565cb3360308141d23548e15a5a23d9a49c9cab69b55d95de"
+  },
+  {
+   "path": "www.mrmenshow.com/us/banner_shop.swf",
+   "size": 7709,
+   "sha256": "d2ff519a7b151312f0ac7ec332ab3da77ae1f18d8ca1cb68bc4b41f97b655976",
+   "swf": {
+    "version": 8,
+    "width": 263.0,
+    "height": 88.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/bounce_bg.swf",
+   "size": 74741,
+   "sha256": "d48978c3bd33c41a669329b0816ed4ad8285247c67cbcdadc3469c2a13d5e5cb",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/bump_bg.swf",
+   "size": 51673,
+   "sha256": "f50d2734c1aabdb9d05eb56836383cbd4ca03f45b1417d09afcda4e5013c1fdc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/calamity_bg.swf",
+   "size": 107499,
+   "sha256": "3e36276221550982d717419f4bc19598a0e8baeddeac7ec4f605a2204b00ca38",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/chatterbox_bg.swf",
+   "size": 61620,
+   "sha256": "cd859daa3074b1485551c914cfc12fc6b2d6de7d3f7a76db774448270eec65d1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/daredevil_bg.swf",
+   "size": 133003,
+   "sha256": "f023cad868b561159cc104e49ef7062da78bffe225452fa8575a1ae9c4bafd60",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/giggles_bg.swf",
+   "size": 122577,
+   "sha256": "216cab60dfbab04661b5367dc93da043514da2c24a4f28d438fb57b324692f71",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/grumpy_bg.swf",
+   "size": 99899,
+   "sha256": "cc716dc1a6748b4fb4ec5173ee35b2ef9881bd60b09b1bfd3626434cae2579b9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/happy_bg.swf",
+   "size": 56045,
+   "sha256": "bc7fe762a80b236da374c8d2e0659c3b772baf61c4c75935ebb81c5d68eb03f9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/helpful_bg.swf",
+   "size": 96632,
+   "sha256": "47b374f798f17079f869dc4e4d0db04d90572010762fe7472101682d7ebce354",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/lazy_bg.swf",
+   "size": 65439,
+   "sha256": "3766c928d0a24aebb1ec3bad5ae22109647a0e70431d4c3f54f351e725520e1c",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/magic_bg.swf",
+   "size": 86076,
+   "sha256": "4f70ed939cbec29284e8e45cf931c01e5557ae043bc59097a17b9ecc4182e7bd",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/messy_bg.swf",
+   "size": 113027,
+   "sha256": "44867f8b038886fcf882d93d6436e4071358377f527ad4ab3dd9196c8483d4b8",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/naughty_bg.swf",
+   "size": 155787,
+   "sha256": "62536ae5b0b69aeaf10abe380f5f62950f4e91ea32aa0a755f5e0dfbfba620c5",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/nervous_bg.swf",
+   "size": 42960,
+   "sha256": "be105027419a7d6e61d58cc40f744f5148d668ba85e8047d4266147d19cc560a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/noisy_bg.swf",
+   "size": 94269,
+   "sha256": "43cd463d8657076becaba730c753d8dfcb0591fa09d122cd87209069219836f4",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/persnickety_bg.swf",
+   "size": 66543,
+   "sha256": "4748f73de4f6dbf567bfb352268a382609d86fca88eb4e3e3c2df5d74679d1d7",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/quiet_bg.swf",
+   "size": 68032,
+   "sha256": "ccdcf62d7ae90bcd412ec6e7cf13cddbe751943c3f330b24641b6417b27aaccd",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/rude_bg.swf",
+   "size": 90490,
+   "sha256": "4930beb6963d1d9b950695f57811e44e51b85d044a37424738dfb5045aa29ea9",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/scary_bg.swf",
+   "size": 84487,
+   "sha256": "f45c1b7893e806833ea43b995a4efe689ac17018b1f7780d7153bc1bae7a5028",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/scatterbrain_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/smallandnosy_bg.swf",
+   "size": 115725,
+   "sha256": "29e71a1fe0f73fd1914b079bc56cfda7a789918bcf1864ef71392365aff5fbfc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/strong_bg.swf",
+   "size": 65228,
+   "sha256": "f43d5d07b30d17f4ade4949eaebba2e071f5c689a5a529533d8f8bfc37e32280",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/stubborn_bg.swf",
+   "size": 85883,
+   "sha256": "09130a46c4412ec6229babfd0469c4ae4de0bfcb2187b38aabf0936adeefa74a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/sunshine_bg.swf",
+   "size": 85925,
+   "sha256": "eaee88b463e13c819519cb5cf5cc51ccd736eec245c23de08850ce04e1e01384",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/tickle_bg.swf",
+   "size": 96221,
+   "sha256": "892c734651e1cb69c933b805b04ee4183fcb5ff9d81e9010643584b0f83a9925",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/global_assets/backgrounds/whoops_bg.swf",
+   "size": 82736,
+   "sha256": "0fcf7d9f377cccd2fc43579d2084cd932081ffefad3a03540f879e95254d6f1d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/index.html",
+   "size": 9558,
+   "sha256": "0fda7866cf343f13b1505d69497cc91d6cc2f9a6a38fbc0b3bdc10a357317f8d"
+  },
+  {
+   "path": "www.mrmenshow.com/us/js/executioncode.js",
+   "size": 398,
+   "sha256": "ba5aea5532e862e748b501c06a19d0262038160be4a5d716e70956f5a71ad4e1"
+  },
+  {
+   "path": "www.mrmenshow.com/us/js/executioncode_banner_us.js",
+   "size": 201,
+   "sha256": "72dda3ab1d46a1697d4c6a0c2da25f77b459a19b12473867617b8f6f0361ad6c"
+  },
+  {
+   "path": "www.mrmenshow.com/us/js/executioncode_ph4.js",
+   "size": 401,
+   "sha256": "6b9cbcc9d7e10d93109acab55f1dce487310428380d2d0402a8bcd0cc05ed75b"
+  },
+  {
+   "path": "www.mrmenshow.com/us/js/popupAndTracking.js",
+   "size": 1302,
+   "sha256": "6de845a203294ec539cd7971ca230ac8b6754be13b0e10fb81e01fd38be6597a"
+  },
+  {
+   "path": "www.mrmenshow.com/us/js/swfobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "www.mrmenshow.com/us/main_ph4.swf",
+   "size": 776665,
+   "sha256": "f5678cc805aa1b505cef3278385ff635b562a41da03e4e3217763944bfceb7af",
+   "swf": {
+    "version": 8,
+    "width": 1280.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/Scripts/AC_RunActiveContent.js",
+   "size": 8321,
+   "sha256": "7c70801a45befd1577f0467d26e1c922a96211003be5393a5b100fcd7617f674"
+  },
+  {
+   "path": "www.mrmenshow.com/us/survey_banner_v1.swf",
+   "size": 12568,
+   "sha256": "bbe918f0d5ad929072424ebd11ccaa237b17acafb9353b09c53ce3bb653d5ded",
+   "swf": {
+    "version": 8,
+    "width": 263.0,
+    "height": 88.0,
+    "fps": 25.0,
+    "frames": 104,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/freestuff/wallpapers/wallpapers.html",
+   "size": 1165,
+   "sha256": "175bbf23be23a459332e6642f7987fd984c60d27670b8a29bc4beb9ceb6c675e"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/freestuff/wallpapers/wallpapers.swf",
+   "size": 568,
+   "sha256": "6d7712949b0bab923b89b12cd961ee2d53909172ce9750ee9382fb8314e1b7d7",
+   "swf": {
+    "version": 6,
+    "width": 770.0,
+    "height": 200.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/images/comingsoon_banner.swf",
+   "size": 40147,
+   "sha256": "9f3527d4b4d0912df7a812f09b35c5be8dec3c5c1bee7802cd768fcf00f2d956",
+   "swf": {
+    "version": 8,
+    "width": 488.0,
+    "height": 80.0,
+    "fps": 25.0,
+    "frames": 182,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/images/logo.swf",
+   "size": 1947,
+   "sha256": "60b51121635e8550e8d82cf6127755f1ab9ebd4c9db55e3234b42e959400fb32",
+   "swf": {
+    "version": 9,
+    "width": 507.0,
+    "height": 320.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/images/printtemplate.swf",
+   "size": 7058,
+   "sha256": "0c6f5f335a304307c476e701993acdb37943a26ee86219e6fea4096509af960f",
+   "swf": {
+    "version": 8,
+    "width": 1748.0,
+    "height": 2480.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/images/title.swf",
+   "size": 5992,
+   "sha256": "6a91ed1c14942d3717338b8f816eab3d3fcebdc4fd302d969493ba3e1412e4de",
+   "swf": {
+    "version": 8,
+    "width": 664.15,
+    "height": 87.45,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/tandc/index.html",
+   "size": 19047,
+   "sha256": "172618c7c9d976db74fa3032e7bb607ae92453b9869c83dd36098c2a8e411631"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/bounce/main.xml",
+   "size": 1041,
+   "sha256": "5a2ee3519d2beb3fd5a89003b10155856d78c11054e5c9a21c6909455cf47adf"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/bump/main.xml",
+   "size": 881,
+   "sha256": "9ef9d9e8578fec79fff0b30adda4a96a715f669e6b970b73d11babe5ea4bab78"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/calamity/main.xml",
+   "size": 1266,
+   "sha256": "e1e108de072e93118a904791164335c1da9d273b67ac1a9d4cacfd48c3cd7d90"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/chatterbox/main.xml",
+   "size": 738,
+   "sha256": "446d0e255457cc46d330024bd34d269a2447e8d96c0a7fa3d4948783eba574bf"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/daredevil/main.xml",
+   "size": 779,
+   "sha256": "eb32dc7bc48185b73845a5687daafbed7e04781867be4935dd657ac4ae866816"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/giggles/main.xml",
+   "size": 570,
+   "sha256": "57556ec4ab946c8f3b57ec7404a21d0240bf596c5c089bd3e6a9dca94cd75500"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/grumpy/main.xml",
+   "size": 831,
+   "sha256": "2c878c99b6279abe7eb14aa471f80ea903942a6a9e69de9fd2ebae673e30cfa1"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/happy/main.xml",
+   "size": 843,
+   "sha256": "90855901af3502428d6d07aa74a0e463c6198d99395f3290f659a9da6aa1daf7"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/helpful/main.xml",
+   "size": 1348,
+   "sha256": "fef554dbaeaa58a8401c7b764688adbd5fb889349a6b72576cc3901b3c145a88"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/lazy/main.xml",
+   "size": 901,
+   "sha256": "281c0357d45d29142b39020c2fc25f56ceea4ab226dcadc0c4e691defe5913eb"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/magic/main.xml",
+   "size": 474,
+   "sha256": "7a4aea56b05bd456c2011cf129c9873d6b33d0318f47ab113c78964cd47e7e98"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/messy/main.xml",
+   "size": 490,
+   "sha256": "74a2e9c37aaf80012e3f7001210cadcbc8b42e221b5851d14a2d22866aa124ac"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/naughty/main.xml",
+   "size": 848,
+   "sha256": "669381a0c01b2b4de06e623df8fa65e9b8ce7139a244ca6aac173faa44e0ba19"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/nervous/main.xml",
+   "size": 1098,
+   "sha256": "de0eebfda3162ea10ddb7615c7d93dc9f945dd8f5d9bc320a9bd258638d0c8ae"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/noisy/main.xml",
+   "size": 642,
+   "sha256": "17b82e16532493f2040bd0321ed125e5d57fae8a4936b73c50fe9e22b7fd077e"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/persnickety/main.xml",
+   "size": 594,
+   "sha256": "fabfef64d630d2231b50ddbd29c9e028658d849de7f1a20f0120b3224975f539"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/quiet/main.xml",
+   "size": 946,
+   "sha256": "699c42f908fa99035dc6093ee3420aa05b474a0c4b491ac3568820b6eeee4ce7"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/rude/main.xml",
+   "size": 768,
+   "sha256": "d75621fb3341d384b0c7c4f70f40408e65836fde4fca9b4e5e2d8c12ec638b5d"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/scary/main.xml",
+   "size": 931,
+   "sha256": "5ca3c61b71e7d7a5338cb7855a6075af180051682eeff312105987523e51f5aa"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/scatterbrain/main.xml",
+   "size": 1999,
+   "sha256": "3424d646ff760e39827ef2fbaa9a374dc289c68b11bc4a7667e5319f2dbd573d"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/smallandnosy/main.xml",
+   "size": 1107,
+   "sha256": "d4aa481438be336a4e46e398153f4cb8ffc3e48baac7ab4b981a4895e6cbf821"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/strong/main.xml",
+   "size": 1178,
+   "sha256": "b7554895777584d6a0af2dc622aa740a22c60a3242a946413b79e8b6fc62eeb8"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/stubborn/main.xml",
+   "size": 990,
+   "sha256": "a201634a34731cfecbddc8f692910d75376a01806ec44cd207212000a6a32efa"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/sunshine/main.xml",
+   "size": 1073,
+   "sha256": "7450ecb1ef96efc051f8044a954a3e66985514c2982af26859886d3b21839897"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/tickle/main.xml",
+   "size": 719,
+   "sha256": "3e4d892fb6e5a0bf05c15591d3b6f5f859f374dded7e128bb9b26a8b729fb967"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/games/whoops/main.xml",
+   "size": 945,
+   "sha256": "9a8b2d1b28939a490baacd6b5e311b8b6a2aaedf23e900410b3d330899204b9c"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/main.xml",
+   "size": 14232,
+   "sha256": "63805bc866c13d85b623e6e93d05deb8ce51e1620d4d6a768bc041ba9d947697"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us/xml/sound.xml",
+   "size": 8504,
+   "sha256": "7473782a51a8e5236aab8108ddfad3898d13a1f1b174f78802b6d2fcae13fd7c"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/pop_ups/pinball/index.html",
+   "size": 1951,
+   "sha256": "e72259ab357bf661b2fce817132403f35bfdc9a6aa191495c4e75e33b81a5a92"
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/bounce/game_bounce.swf",
+   "size": 195535,
+   "sha256": "7dafff148b124c8bf97e7210d1fd4983244b2191193eb84bc908d9cea5245c89",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/bump/game_bump.swf",
+   "size": 397809,
+   "sha256": "655843226304450770c582ba9abf58e887a91cd9ae8782d3a9d4658cc5dcb86b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/calamity/game_calamity.swf",
+   "size": 710947,
+   "sha256": "7775e6526d5c9bd9a21801a3bd78790274f1ece242ba18e1393ff02544d08491",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/chatterbox/game_chatterbox.swf",
+   "size": 1070412,
+   "sha256": "46025c8a3fe5cdacce979e3cd5d56aadceb02c12cb3b9c9afc908a4bfdc5c842",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/daredevil/game_daredevil.swf",
+   "size": 854326,
+   "sha256": "05027035009747456317b1084378cc5e631541fdc93217dc9b3ce40679a1b689",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/giggles/game_giggles.swf",
+   "size": 950792,
+   "sha256": "07a5072e5141663099e9dc6c00033ef9305cb952f62510986fdbb46fc26a452b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro",
+     "introLoop"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/grumpy/game_grumpy.swf",
+   "size": 514813,
+   "sha256": "8c992c2db195a8eac2745b55fafffda6ccb014bb258acd59105fe0aaf5d38a24",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 542.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/happy/game_happy.swf",
+   "size": 277928,
+   "sha256": "2e5704f5e6feea2846bfcc6474238a4e28a94846ff3287cec2fbc46c4e25ae5e",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/helpful/game_helpful.swf",
+   "size": 1044337,
+   "sha256": "e677fc828977ee1083d5f6b30a120658483d47011b377958c3d794388a303b7b",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/lazy/game_lazy.swf",
+   "size": 480492,
+   "sha256": "68066bda6f077857f8c3ab11318100a4606bfda00916790584de8298aff0cdf6",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/magic/game_magic.swf",
+   "size": 1404933,
+   "sha256": "ef25e57c60afbe3ffee2b5e1c24c5be5c0658932284719ff71b091b707ca5d04",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "intro_appear"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/messy/game_messy.swf",
+   "size": 223148,
+   "sha256": "602a5c0e2840637e8644503a0c8d4fa3ba063a9b9f367ef91b89093fa23c3249",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/naughty/game_naughty.swf",
+   "size": 577534,
+   "sha256": "8d6bff13afb6806e78724788d69e14290d851a036eb5a04283372cfc4c8725c2",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/nervous/game_nervous.swf",
+   "size": 887996,
+   "sha256": "4dd9efd8758027d1e58361ca1c235fc0a58835dd96b5ad5d4b37badc9265f293",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/noisy/game_noisy.swf",
+   "size": 715254,
+   "sha256": "5dfb136420e71a6e95fa2a70ab55affe0bc9c7315579678633e5ffd8cc6d96e1",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/persnickety/game_persnickety.swf",
+   "size": 332938,
+   "sha256": "d60066362dc7acd67d204a09e0a1e905c22ac6885b7d6283567c0feb9448d117",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/quiet/game_quiet.swf",
+   "size": 463873,
+   "sha256": "5de42959a4fe0511669335d3c19d82e563242f13048a362c31d021cd8ac42226",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/rude/game_rude.swf",
+   "size": 379457,
+   "sha256": "599c12056301ae741b49b7a183c0bc89f407b13a751bda4d40c804db6e452e57",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/scary/game_scary.swf",
+   "size": 672350,
+   "sha256": "2c0b15528d9153cac01d5b30464513678566f0398913e74c8c873b1c261ae1ca",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/scatterbrain/game_scatterbrain.swf",
+   "size": 298254,
+   "sha256": "7ba40dc0801f292b3ab3d6f5d8d98b43b069adec0c650e0d747121a6537e4dc8",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/smallandnosy/game_smallandnosy.swf",
+   "size": 315473,
+   "sha256": "ef619450d6f94deb39e8d211e41977aee96e28016f364572be997aca917835a6",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 20.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/strong/game_strong.swf",
+   "size": 585448,
+   "sha256": "900086d8e7c065af23b389a0ff26ee464d720424df6fd7871fb3c614a560ac0f",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/stubborn/game_stubborn.swf",
+   "size": 837313,
+   "sha256": "95038830358e4c931dc770380efd0dbd976255416fc411af09b4a6dba4a6172d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/sunshine/game_sunshine.swf",
+   "size": 802049,
+   "sha256": "74a084c77688561628c85b06af31c1992ed52170cce887dae83320490fc4f3e4",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/tickle/game_tickle.swf",
+   "size": 351036,
+   "sha256": "9280c190074bc9136dd34925f2cb577814d6c324f44847e08083ca84c2edfc3e",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/games/whoops/game_whoops.swf",
+   "size": 848098,
+   "sha256": "fac801c6cba2bdc18ee7dbe799d8e32db736fa101a43fc8e96689d2d77d70110",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 642.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "_introtext",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/homepage.swf",
+   "size": 827507,
+   "sha256": "bc7cc2b7ddebbf272d97b04158bfa949329b7ffb9dd412be2f18f2c1e50f14ff",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 357,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "_intro",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/bounce_intro.swf",
+   "size": 20788,
+   "sha256": "03eaa50047cb6aacd25778d4c0043e403054062fa6806749a69900858f6f2400",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 143,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/bump_intro.swf",
+   "size": 15006,
+   "sha256": "0473e3bc786b2428c5ebbf97e1a9b7bb1724be5df7dd5d6f9c27f1062f78d6d2",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 107,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/calamity_intro.swf",
+   "size": 10957,
+   "sha256": "5714ebd0dd57f941ffc806e6797177ed3acca0aef5efd7ec9dec2041f36dfbf7",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/chatterbox_intro.swf",
+   "size": 25470,
+   "sha256": "1376aa5b2703b2bb53fa8cdbf0256e0448f01c45ae70f238ca7679283b3797cf",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 103,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/daredevil_intro.swf",
+   "size": 19546,
+   "sha256": "4b4e67d62baf3eb695cbf73ee2d3854dcee4e27515aa00f7185add1b31f6f741",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 78,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/giggles_intro.swf",
+   "size": 13312,
+   "sha256": "d3e1b7f179a6f9621309642d84197afb476187aec1a6184fec5f9e70640e536f",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/grumpy_intro.swf",
+   "size": 13133,
+   "sha256": "cae67b0bc30d6e7a3363a68c461da6bfd0af75ad1ce8ed96552ec6a5e944a14a",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/happy_intro.swf",
+   "size": 15984,
+   "sha256": "703e5864f77b553067ae993a9efd6c260ed1ff6bafb1112e3355e63a9de283dc",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 110,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/helpful_intro.swf",
+   "size": 27943,
+   "sha256": "d80f1798d105e32cbd8419e3cd711488507e4438a620e352bea3270cd7b6c09d",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 81,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/lazy_intro.swf",
+   "size": 11875,
+   "sha256": "fd0554d57732dc377a57ca51dac73aeeefbc669c22929e73bf2330fe31824bb6",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/magic_intro.swf",
+   "size": 64869,
+   "sha256": "3906252533793bc1ddf135212c64614135a10d56389d3b2323a6dcf5e80b08d0",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 63,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/messy_intro.swf",
+   "size": 20149,
+   "sha256": "0c16fd34d13d88d013d8078dae5b2efce0497e3d8ed14e8c033846296aaef609",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 80,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/naughty_intro.swf",
+   "size": 14458,
+   "sha256": "89387b67d0bcf594e4e22f1bf1bb1a12a044817630b114a0a26d2b200f05fd9f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/nervous_intro.swf",
+   "size": 13316,
+   "sha256": "5533d261b02f161e547a9e7b4255609c794445ce6b5e481f330cb18941858c5f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 86,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/noisy_intro.swf",
+   "size": 29387,
+   "sha256": "362b234f79fa7e72e3a56c59791335b5bd9b47e885279e7b2e57af82f238664e",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 81,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/persnickety_intro.swf",
+   "size": 9631,
+   "sha256": "323eb3eda7ced8c8255671289db68e26c59c8f88fe18e55a1f88c2519a9c7f9d",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/quiet_intro.swf",
+   "size": 8395,
+   "sha256": "6a010bfe41892bd917220d4cb4288aa280f5eca712d2f0f6e0df7fdd49bd07b1",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/rude_intro.swf",
+   "size": 15834,
+   "sha256": "602a815ecaf948a9d9e2a1e6de876c2be7a32df9571997165e1f71d4828899f2",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 136,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/scary_intro.swf",
+   "size": 9710,
+   "sha256": "433a043e61614713f78413e848e6cd9f7afb372b75bed5662f0d6d8a3317fb2f",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 77,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/scatterbrain_intro.swf",
+   "size": 13825,
+   "sha256": "b474da078cb60e70e7574ac45bfba161b331ab82a8956cd98203b23d86001b48",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/smallandnosy_intro.swf",
+   "size": 16132,
+   "sha256": "1e39f46d29c4fb3e0756d5928feca08a3e24caf4532e96b15a3d0978f6b85cae",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 111,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/strong_intro.swf",
+   "size": 22099,
+   "sha256": "7e86b5f065bd9a3674867da0edf8ee040b4f1907d019980899786d82c365b209",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 165,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/stubborn_intro.swf",
+   "size": 12178,
+   "sha256": "1cf4c54bfaf419ccf839d4ca977d8ffe80b0bee254196f3c8f7082be5cc3a6ac",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 105,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/sunshine_intro.swf",
+   "size": 22052,
+   "sha256": "50fbc930dbce06ae2b46c562c5fb85ae2dda73af32d1e5b249afb2536b94a780",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 140,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/tickle_intro.swf",
+   "size": 11730,
+   "sha256": "33cea79542fe2137cd07c3c9b445a30cd8c9b99da9280b1fe223fdcef2664823",
+   "swf": {
+    "version": 8,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 132,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/intros/whoops_intro.swf",
+   "size": 8965,
+   "sha256": "1e504386b0efca07764671f10e578c01ea934db9f3535f89e60df6719395f9e0",
+   "swf": {
+    "version": 9,
+    "width": 820.0,
+    "height": 532.0,
+    "fps": 20.0,
+    "frames": 66,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.mrmenshow.com/us/us_assets/swfs/promos/promo_0.swf",
+   "size": 4855,
+   "sha256": "8951c840ec49b8906acc6ec6a1a9a07286ac473226dd20ef855955dddab6118b",
+   "swf": {
+    "version": 8,
+    "width": 860.0,
+    "height": 440.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

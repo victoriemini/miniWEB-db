@@ -1,0 +1,32 @@
+{
+ "id": "b804d675-2cda-4bf1-93ca-6b9282a48e88",
+ "title": "Turma da Mônica: Promo Cartoon Network",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com.br/promos/monica/tools/flash/promo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/promos/monica/tools/flash/promo.swf",
+   "size": 89328,
+   "sha256": "9b8e833815fb7a06d1eebbbd5c2cbe25ec51c983412c4539240efdd5b363bb7f",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 584.0,
+    "height": 427.0,
+    "fps": 24.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

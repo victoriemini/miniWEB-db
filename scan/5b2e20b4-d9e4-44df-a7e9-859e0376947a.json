@@ -1,0 +1,25 @@
+{
+ "id": "5b2e20b4-d9e4-44df-a7e9-859e0376947a",
+ "title": "Captain Planet and the Robots of Zarm",
+ "platform": "Shockwave",
+ "url": "http://strangebehavior.com/cp_game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "strangebehavior.com/cp_game.dcr",
+   "size": 960499,
+   "sha256": "4b36a6dc563db882687c6ba053b44b964071e359bd252ac3ff2ed792cafc1692",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/robots_of_zarm/game.dcr",
+   "size": 806404,
+   "sha256": "dd5e5afb7b054beb53d62b6ae85a4a503a4601571ac4caf1f052ae8376bd692c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/captainplanet_zarmsrobots/game.dcr",
+   "size": 749847,
+   "sha256": "65c94ebdb169c0d247d40ae469f136cef38a8ca903ab1215ac054bc4910bc1cd"
+  }
+ ]
+}

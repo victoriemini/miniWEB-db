@@ -1,0 +1,32 @@
+{
+ "id": "d16c8b20-47ae-4f39-a410-a00c4736bb6f",
+ "title": "Cow and Chicken",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/CowChicken-Snapshot.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/CowChicken-Snapshot.swf",
+   "size": 248950,
+   "sha256": "3b5cc283ba2fb56fc2f04ad93fae9a35ff83124bfdd66ff500371b1e374513ec",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "f7595428-496e-413c-bb6e-6944880d903b",
+ "title": "Astro Quiz",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/2112/aquiz.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2112/aquiz.swf",
+   "size": 159335,
+   "sha256": "8fcfd0c83b50c7173ca1fd47049c3e290b5365c3925df192a2a9f98501915d3e",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 430.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 276,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

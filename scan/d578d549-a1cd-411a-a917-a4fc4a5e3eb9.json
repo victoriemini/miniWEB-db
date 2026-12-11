@@ -1,0 +1,88 @@
+{
+ "id": "d578d549-a1cd-411a-a917-a4fc4a5e3eb9",
+ "title": "Disparo A Los Latidos Del Corazon",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/matchingGame/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/matchingGame/CartoonNetworkMatchingGameApp.swf",
+   "size": 518419,
+   "sha256": "acdaaf7c8272a4770ceb6cbd9dafc52ef2fd346896934cf3969006adfb332117",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "mx.core",
+     "com.hitf.engines",
+     "com.cartoonnetwork.tracker",
+     "com.hitf.utils",
+     "MuteManager.as$79",
+     "mx.utils"
+    ],
+    "loaders": [
+     "EmbedManager_IntroScreen",
+     "PreloadManager"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/matchingGame/config.xml",
+   "size": 6119,
+   "sha256": "ef4d93242cdbe0cd095a0c5572153fc283658eef29595e7d62915a22b754c585"
+  },
+  {
+   "path": "localflash/iceboxCN/matchingGame/Preloader.swf",
+   "size": 86380,
+   "sha256": "5aee078fd290058d0cdc261e34b881be96720f9b283c056d6c19b46c51b5dda4",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "mx.core",
+     "MuteManager.as$39",
+     "mx.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader__Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader",
+     "loading_done",
+     "loading_loop"
+    ]
+   }
+  }
+ ]
+}

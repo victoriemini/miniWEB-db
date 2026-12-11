@@ -1,0 +1,155 @@
+{
+ "id": "c0b2efe1-18fb-48f7-b0d4-233b9a5d6141",
+ "title": "B. Happy Episode 4: Click O Rama",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/bhappy/bhep04/bhep04.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhap_ep4_0401.html",
+   "size": 2570,
+   "sha256": "3d7d526bc0a27ac6187144e255970b281229838c3a470e6d979cbfbe20dcb8c8"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhap_ep4_0402.html",
+   "size": 2570,
+   "sha256": "134d47e4bf33fe8bcd83bdddc09a3cc0102c85d8213d1de7cb6e1093774ea17b"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhap_ep4_0403.html",
+   "size": 2570,
+   "sha256": "90c2c4cba0d04fb4852a6cfed7c7007c47e1a495c3af75e2bd16dd6b79828ee2"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhap_ep4_0404.html",
+   "size": 2570,
+   "sha256": "438102b95a012bc0b9195a7efc09838519075f3a57c82a400ce119aa344d6900"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep04.html",
+   "size": 2568,
+   "sha256": "5376e3271241567ed486574b17d050ec8d0f22f752e5afa27360f0110aa17f57",
+   "main": true
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep04.swf",
+   "size": 93005,
+   "sha256": "83ae3ec99fa16337046aa0c5dfa353c886b4bf070143ef0ea8598a46896b79a9",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 500,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0401.swf",
+   "size": 132784,
+   "sha256": "63d56d20feacaa2e854a5136a94aa36b3179eda873c077e625be282675809a96",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 497,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0402.html",
+   "size": 2570,
+   "sha256": "134d47e4bf33fe8bcd83bdddc09a3cc0102c85d8213d1de7cb6e1093774ea17b"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0402.swf",
+   "size": 14551,
+   "sha256": "746053e7107fa26248d627372ee8d0319df59ef7a1a050ea8513a3c92763edce",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0403.html",
+   "size": 2570,
+   "sha256": "90c2c4cba0d04fb4852a6cfed7c7007c47e1a495c3af75e2bd16dd6b79828ee2"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0403.swf",
+   "size": 44174,
+   "sha256": "b9e20534155ad072a2a275268e75889173c536e3c4883773e1100d5eb2bb8b7b",
+   "swf": {
+    "version": 3,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 56,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0404.html",
+   "size": 2570,
+   "sha256": "438102b95a012bc0b9195a7efc09838519075f3a57c82a400ce119aa344d6900"
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/bhep0404.swf",
+   "size": 357362,
+   "sha256": "89ec8d8ef38f41a00cf518174dd0fb2ba1c3822ac7d5b96799d3b1caaa2d1640",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 1174,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/bhappy/bhep04/index.html",
+   "size": 2909,
+   "sha256": "c4fde95060ba7c59288f860d1777e398ca5dfa91fe5eb34f321cd2dcfe6f7279"
+  }
+ ]
+}

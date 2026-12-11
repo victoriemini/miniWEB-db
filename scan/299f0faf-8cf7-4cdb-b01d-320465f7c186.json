@@ -1,0 +1,20 @@
+{
+ "id": "299f0faf-8cf7-4cdb-b01d-320465f7c186",
+ "title": "Tom and Jerry in Cat-a-pult",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/play/games/t&j/t&j.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/tajcatapultital.dcr",
+   "size": 283863,
+   "sha256": "3ba8625bced67e8d3cf202860208cee607c47768bd9c65c2ac4d166749893749"
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/play/games/t&j/t&j.dcr",
+   "size": 250046,
+   "sha256": "6b1502910b0c011fffb63cc697faa7c77b17bb9e28339fbf472a799790f521eb",
+   "main": true
+  }
+ ]
+}

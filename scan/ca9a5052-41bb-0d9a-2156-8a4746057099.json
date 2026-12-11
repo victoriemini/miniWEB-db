@@ -1,0 +1,56 @@
+{
+ "id": "ca9a5052-41bb-0d9a-2156-8a4746057099",
+ "title": "KND Numbuh Generator",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/codename-kids-next-door/numbuh-generator/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/codename-kids-next-door/numbuh-generator/game.swf",
+   "size": 1051643,
+   "sha256": "c096c25719c45f48f4bef93171aa27848555024562f773ac2f2ea540cff1e034",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 104,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/knd_generator/game.swf",
+   "size": 1077251,
+   "sha256": "9cf8d7d869b6eaa87e8a8fb2de77a4b782e8f5c30a9ab285ecef797e39dcf592",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 108,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

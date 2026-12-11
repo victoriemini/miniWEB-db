@@ -1,0 +1,43 @@
+{
+ "id": "f3cbfd17-da6f-470e-846e-c5dc7d25cc98",
+ "title": "Top Cat: Paint a Picture",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Top%20Cat%20-%20Paint%20a%20Picture/Top%20Cat%20-%20Paint%20a%20Picture.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Top Cat - Paint a Picture/Top Cat - Paint a Picture.swf",
+   "size": 221645,
+   "sha256": "3112c998a9a694bc2e6227ab1519676b0c9779633f03fbc53c13dde09814f89c",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "caurina.transitions",
+     "eng_small_PaintTopCatv2_fla",
+     "src"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Intro"
+    ]
+   }
+  }
+ ]
+}

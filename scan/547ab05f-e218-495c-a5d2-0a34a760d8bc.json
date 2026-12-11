@@ -1,0 +1,29 @@
+{
+ "id": "547ab05f-e218-495c-a5d2-0a34a760d8bc",
+ "title": "The Powerpuff Girls: Calculator",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/PowerpuffCalculator/Powerpuff%20Girls%20-%20Calculator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/PowerpuffCalculator/Powerpuff Girls - Calculator.swf",
+   "size": 50286,
+   "sha256": "0dec4ab139b633a7a4edd35e30f914b8ba44d6452529223611a67ebc38b5f340",
+   "swf": {
+    "version": 4,
+    "width": 400.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

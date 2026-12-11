@@ -1,0 +1,32 @@
+{
+ "id": "89dd93fc-d559-4e90-ab6d-a3a8543dcafc",
+ "title": "Gerald McBoing Boing: Chase 'N' Trace",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/gerald/game/connectdots/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/gerald/game/connectdots/game.swf",
+   "size": 375254,
+   "sha256": "3e6e7d590a2a9123140f902a8b955bf164cb36dec122f9a3e8588fd016fd170e",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 25,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

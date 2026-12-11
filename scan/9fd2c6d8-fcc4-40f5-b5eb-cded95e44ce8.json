@@ -1,0 +1,19 @@
+{
+ "id": "9fd2c6d8-fcc4-40f5-b5eb-cded95e44ce8",
+ "title": "Stadium-Matic 3000",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/copa_stadium/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_copa_stadium/game.dcr",
+   "size": 855027,
+   "sha256": "a6ac94d8e0dfa74877d9073b1f84f0892115198566c75a9a3f46f5536bf433e0"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/copa_stadium/game.dcr",
+   "size": 850608,
+   "sha256": "740902c8a824bdc32b12cd79436ad95e91ed525ad7d04b78e50cb1001e50497a"
+  }
+ ]
+}

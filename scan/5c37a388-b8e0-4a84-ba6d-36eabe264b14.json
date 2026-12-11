@@ -1,0 +1,20 @@
+{
+ "id": "5c37a388-b8e0-4a84-ba6d-36eabe264b14",
+ "title": "Mike, Lu & Og: Sea Adventure",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/games/mlo/mlo.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/sea_adventure/game.dcr",
+   "size": 770207,
+   "sha256": "2fe96ffaa87be916fd0fd13d7512705f30b0357e1d9cef5730fbc96a051ac897"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/games/mlo/mlo.dcr",
+   "size": 767262,
+   "sha256": "f100928917d0002f38892b4068b969ae3f7ced8b475d68921b62ee5c2848554c",
+   "main": true
+  }
+ ]
+}

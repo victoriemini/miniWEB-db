@@ -1,0 +1,102 @@
+{
+ "id": "193af68e-cfb4-4381-8660-613fe1d57082",
+ "title": "Hi Hi Puffy AmiYumi: Twisty Text",
+ "platform": "Flash",
+ "url": "http://swf.neopets.com/games/g639_v6_19370.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/gaming_system/np6_include_v1.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images.neopets.com/games/utilities/flash_bios/bios.swf",
+   "size": 6628,
+   "sha256": "e6f32681aec16ac43ee3a4798141f28cf05348e8d03c8280e2be6656984b0dc8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images50.neopets.com/games/utilities/flash_dictionary/flash_dictionary_en_v13.swf",
+   "size": 216119,
+   "sha256": "6cede9c88375d27e730e8b17f176b0e982a4df348906432faab460ee7dd5a897",
+   "swf": {
+    "version": 6,
+    "width": 5.0,
+    "height": 5.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/g639_v6_19370.swf",
+   "size": 262451,
+   "sha256": "20d75a24843ff7e05844eb7d9f87c31393541093695513d87a228106c4818506",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 720.0,
+    "height": 540.0,
+    "fps": 18.0,
+    "frames": 101,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "UP",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "gotointro"
+    ]
+   }
+  }
+ ]
+}

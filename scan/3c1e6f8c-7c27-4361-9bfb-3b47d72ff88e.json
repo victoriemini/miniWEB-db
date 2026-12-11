@@ -1,0 +1,61 @@
+{
+ "id": "3c1e6f8c-7c27-4361-9bfb-3b47d72ff88e",
+ "title": "Chico Bento em Segura Essas Goiabas!",
+ "platform": "Flash",
+ "url": "http://www.jogosdaescola.com.br/wp-content/uploads/games/custom/S/segura_essas_goiabas.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.jogosdaescola.com.br/wp-content/uploads/games/custom/S/segura_essas_goiabas.swf",
+   "size": 1704068,
+   "sha256": "e68bda51c617bdba71a23ad438fa92aa20947b07324d9ef279af04adc2a4d9e0",
+   "main": true,
+   "swf": {
+    "version": 17,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 6,
+    "as": 3,
+    "classes": 92,
+    "packages": [
+     "game.gui",
+     "game.core.minigames",
+     "caurina.transitions",
+     "game.core.enemy",
+     "game.core.player",
+     "game.core.item",
+     "game.scenes.ingame",
+     "game.gui.minigames",
+     "game.core.states",
+     "game.gui.tutorials",
+     "game.scenes.gameover",
+     "game.core.interfaces"
+    ],
+    "loaders": [
+     "IntroMusic",
+     "game.scenes.loading.Loading"
+    ],
+    "families": [],
+    "keys": [
+     "ESCAPE",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "loading",
+     "loading_out"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "c49b5c36-0c94-4470-8f09-006f8cd7e3b7",
+ "title": "Scrub the Surf",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Stoked-ScrubTheSurf.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Stoked-ScrubTheSurf.swf",
+   "size": 379045,
+   "sha256": "8d9e56a715ade36cc637b69e013c1908a3fb58a964ac0c7fbe317a55694c4876",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 470.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "com.zincroe.games",
+     "com.teletoon.games",
+     "scrubTheSurf_fla",
+     "com.zincroe.display",
+     "fl.transitions",
+     "com.zincroe.net",
+     "com.zincroe.media",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader",
+     "com.zincroe.net.URLLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

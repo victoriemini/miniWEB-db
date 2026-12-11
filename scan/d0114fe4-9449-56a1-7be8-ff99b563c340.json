@@ -1,0 +1,38 @@
+{
+ "id": "d0114fe4-9449-56a1-7be8-ff99b563c340",
+ "title": "Scooby-Doo!: Instamatic Monsters 2",
+ "platform": "Flash",
+ "url": "http://www.boomerangtv.co.uk/dynamic/web_game/00000000/168/desktop_game/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000000/168/desktop_game/game.swf",
+   "size": 1822607,
+   "sha256": "6324afbfdf4576043bf12f1719eef50fb58f09d75f72c738bb5e4d5e906bb5c0",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 65,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

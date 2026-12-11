@@ -1,0 +1,71 @@
+{
+ "id": "6b9015b9-2c8a-4598-a362-265e79e12e23",
+ "title": "Ben 10 Ultimate Alien: Ultimate Alien Rescue",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/ultimate-alien-rescue/Platformer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/ultimate-alien-rescue/Platformer.swf",
+   "size": 6655348,
+   "sha256": "49486aec9bac49ed34cbef193b5741326b20576e333c844115e343b9cf0d67ba",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 297,
+    "packages": [
+     "com.platformer.components",
+     "com.greensock.plugins",
+     "com.platformer.ui",
+     "be.boulevart.as3",
+     "com.platformer.config",
+     "com.platformer.effects",
+     "com.platformer.pages",
+     "com.indigoEntertainment.googleDocs",
+     "com.greensock",
+     "com.omniture",
+     "com.cartoonnetwork",
+     "com.platformer.data"
+    ],
+    "loaders": [
+     "Preloader",
+     "bg_intro",
+     "gfx.preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

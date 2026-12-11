@@ -1,0 +1,30 @@
+{
+ "id": "8697f0be-4d2b-488b-adba-619341f53542",
+ "title": "Johnny Bravo in Bravo Goalie",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/JohnnyBravo-BravoGoalie.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/JohnnyBravo-BravoGoalie.swf",
+   "size": 267935,
+   "sha256": "9f03ad1e9998b41add1857008e5b12310873cc5cd73b2638ab8b04c1a61710bb",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 400.0,
+    "height": 300.0,
+    "fps": 10.0,
+    "frames": 11865,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

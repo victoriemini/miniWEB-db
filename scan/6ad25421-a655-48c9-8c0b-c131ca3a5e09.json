@@ -1,0 +1,30 @@
+{
+ "id": "6ad25421-a655-48c9-8c0b-c131ca3a5e09",
+ "title": "Open Season: Amigos salvajes Microsite",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/work/os/open_season_main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/work/os/open_season_main.swf",
+   "size": 668758,
+   "sha256": "537c5efd7e5f92d31e375bd1d247a4e60d78703e381a4e3b0c53191512ac7e68",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 208,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "1056b5bf-3513-4720-9518-6013dfaba4f8",
+ "title": "Ben 10 Alien Force: Omnimatch",
+ "platform": "Flash",
+ "url": "http://swf3.gamegape.com/4c891c2d.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf3.gamegape.com/4c891c2d.swf",
+   "size": 354156,
+   "sha256": "ea2a209a631117fa55b7f9ecd39f48ac02ede041ac4370c5579876d56e73e954",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 466.0,
+    "fps": 20.0,
+    "frames": 44,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

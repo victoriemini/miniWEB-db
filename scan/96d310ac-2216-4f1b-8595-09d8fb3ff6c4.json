@@ -1,0 +1,25 @@
+{
+ "id": "96d310ac-2216-4f1b-8595-09d8fb3ff6c4",
+ "title": "Courage the Dribbling Dog",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/courage_dribbling_dog/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/courage_dribblingd_it.dcr",
+   "size": 618119,
+   "sha256": "893b7559ead4bf75b9651ab84c525d955defca2ab0161c51be03c5f77b40a4d9"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/courage_dribbling_dog/game.dcr",
+   "size": 394051,
+   "sha256": "75e7fc4e67be31e0724c2de2667abb9e01f15adfac1a510ed718a81b782dbf3c"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/courage_dribbling_dog/game.dcr",
+   "size": 388556,
+   "sha256": "39c9d15e472fcdebf23c6113684691a844bb698c4105396480f84d7456ab3305",
+   "main": true
+  }
+ ]
+}

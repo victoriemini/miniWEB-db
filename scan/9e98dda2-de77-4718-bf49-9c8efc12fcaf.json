@@ -1,0 +1,29 @@
+{
+ "id": "9e98dda2-de77-4718-bf49-9c8efc12fcaf",
+ "title": "Dexter's Laboratory: Calculator",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/DexterCalculator/Dexters%20Lab%20-%20Calculator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/DexterCalculator/Dexters Lab - Calculator.swf",
+   "size": 30970,
+   "sha256": "ff1a6914b68b2a0dcd9abec916f5737d4ff99ff5b93e597329deb5c17de9fe24",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 350.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

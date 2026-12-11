@@ -1,0 +1,185 @@
+{
+ "id": "d3ba1dbf-40ef-4bd7-96cc-22992471cb28",
+ "title": "Star Wars Clone Wars: Planetary Forces",
+ "platform": "Shockwave",
+ "url": "http://localsw/iceboxCN/planetaryForces/main.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/iceboxCN/planetaryForces/main.html",
+   "size": 2830,
+   "sha256": "73915bf9567ff234af2bde1f1f50814a10c0591ac7d40cddb1b52e10d91923e1",
+   "main": true
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/CloneWars_Dark.dcr",
+   "size": 451393,
+   "sha256": "f5d3067c4d06548627b0df2277daabc157b5da1537104e50a0f2aa9fbdfa99f6"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/CloneWars_Dark_NoIntro.html",
+   "size": 3403,
+   "sha256": "48283073ea7941a507527ca0519b1870d8781e57e72db44f3251a84217140aeb"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/CloneWars_Jedi.dcr",
+   "size": 451393,
+   "sha256": "f5d3067c4d06548627b0df2277daabc157b5da1537104e50a0f2aa9fbdfa99f6"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/CloneWars_Jedi_NoIntro.html",
+   "size": 3411,
+   "sha256": "f20e58b6a04bc703b884262b968a1ad8cd2704ce24324b29daf7f0642bdbc1b9"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/dark_game.html",
+   "size": 3341,
+   "sha256": "3061d915b87aca255717e6b1fc5f283575cf1e555971f55d8cf5d243c2135039"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/dark_gamecontainer.swf",
+   "size": 9908,
+   "sha256": "891de7438ff6b884cb1f36f2f09f71f740696d567ac31133bab02e4df9d83a38",
+   "swf": {
+    "version": 6,
+    "width": 680.0,
+    "height": 85.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/dark_gamecontainer_top.swf",
+   "size": 20036,
+   "sha256": "649895074508953547ba928d0c2d84e08bfca5e60f1580ca2063cf8fe49f58f5",
+   "swf": {
+    "version": 6,
+    "width": 480.0,
+    "height": 62.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/light_game.html",
+   "size": 3348,
+   "sha256": "fce7022d81c191ea86572419d7c52f2d1ffbdb28515c2f072f4d7ccf176fbb52"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/light_gamecontainer.swf",
+   "size": 8946,
+   "sha256": "01c943531d585e96584a97eacd402a636404e0dbc5327c94e0d9726264968256",
+   "swf": {
+    "version": 6,
+    "width": 680.0,
+    "height": 85.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/light_gamecontainer_top.swf",
+   "size": 21718,
+   "sha256": "75342f6825603680adac7c9a8921a50f553b3e85067cd74048284d53216af89e",
+   "swf": {
+    "version": 6,
+    "width": 480.0,
+    "height": 62.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet1_Dark.dcr",
+   "size": 804677,
+   "sha256": "6f67a34e6f9911a08da4362d5e3af5c3f366ab8b174dff25a2a6f31be4329818"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet1_Dark.html",
+   "size": 3397,
+   "sha256": "40d56d0c69f060618f53802c82ce09f7573f4acddb36db8c9a8fd76b5f0d3665"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet1_Jedi.dcr",
+   "size": 804677,
+   "sha256": "6f67a34e6f9911a08da4362d5e3af5c3f366ab8b174dff25a2a6f31be4329818"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet1_Jedi.html",
+   "size": 3405,
+   "sha256": "04b7a1a413be5e739e35a8bf1782c2008711665dd76fc07c22b04975192daa88"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet2_Dark.dcr",
+   "size": 809413,
+   "sha256": "6418b24302bda9a8255a1f78b3b646a788b55fbc1a36deaaaee3ace2e0d1512b"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet2_Dark.html",
+   "size": 3397,
+   "sha256": "7ae1f9c43117d14a4e32029c645a0e6e5e4f9566639913934a12eace66a94fbd"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet2_Jedi.dcr",
+   "size": 809413,
+   "sha256": "6418b24302bda9a8255a1f78b3b646a788b55fbc1a36deaaaee3ace2e0d1512b"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet2_Jedi.html",
+   "size": 3405,
+   "sha256": "34d0d027a1a7db4adc5c615a1b6b5d0215f0d96f519ed47048814b2de9069016"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet3_Dark.dcr",
+   "size": 1171329,
+   "sha256": "ee21e26ea57a58fd4c278eb3b3314e8b5c33646a78eb630e4c13448774052af8"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet3_Dark.html",
+   "size": 3397,
+   "sha256": "5f67948d8d4a1d9ede893671e6536f765c8e864224c23c2b33077d38b8895df5"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet3_Jedi.dcr",
+   "size": 1171329,
+   "sha256": "ee21e26ea57a58fd4c278eb3b3314e8b5c33646a78eb630e4c13448774052af8"
+  },
+  {
+   "path": "localsw/iceboxCN/planetaryForces/planetary_forces/Planet3_Jedi.html",
+   "size": 3405,
+   "sha256": "0552a7db17ce02e08456a71e4d3b8c4631ab765d4d545a00411ba24dc929bc4d"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "3147c343-f8c7-4d63-9405-cb0a8eaccdef",
+ "title": "Cartoon Network Coloring: Roadrunner",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/color_rr_coyote/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/color_rr_coyote/game.swf",
+   "size": 125056,
+   "sha256": "3621892fdb8a725484ec7355c2f67c5ab9ce447df5d05a85dc51ee4f3fc35104",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

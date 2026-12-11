@@ -1,0 +1,66 @@
+{
+ "id": "eb6b4e80-f00a-4b2b-871f-f71ac2949bfa",
+ "title": "Transformers Prime: Puzzles",
+ "platform": "Flash",
+ "url": "http://www.toongames.com/game_files/nick/transformers-prime-puzzles/PuzzleGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.toongames.com/game_files/nick/transformers-prime-puzzles/assetsuitcase/xml/game.xml",
+   "size": 2428,
+   "sha256": "b0fd41894afdd5d01f7568dfbef1434442c7c0ed4498be4ed17209b252242ada"
+  },
+  {
+   "path": "www.toongames.com/game_files/nick/transformers-prime-puzzles/PuzzleGame.swf",
+   "size": 354978,
+   "sha256": "8e7aa2019f626c1aec8d137d3a09eca174fe4f186261e762cc283763987fb9e0",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 451.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 91,
+    "packages": [
+     "com.greensock.plugins",
+     "PuzzleGame_fla",
+     "com.greensock.loading",
+     "objects",
+     "fl.motion",
+     "com.greensock.core",
+     "com.greensock",
+     "screens",
+     "com.greensock.easing",
+     "com.greensock.events",
+     "gameSystem.clearGame",
+     "gameSystem.spinGame"
+    ],
+    "loaders": [
+     "PuzzleGame_fla.Preloader_1",
+     "PuzzleGame_fla.logoLoaderAnimation_2",
+     "com.greensock.events.LoaderEvent",
+     "com.greensock.loading.ImageLoader",
+     "com.greensock.loading.LoaderMax",
+     "com.greensock.loading.LoaderStatus",
+     "com.greensock.loading.core.DisplayObjectLoader",
+     "com.greensock.loading.core.LoaderCore",
+     "com.greensock.loading.core.LoaderItem",
+     "com.greensock.loading.display.ContentDisplay"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

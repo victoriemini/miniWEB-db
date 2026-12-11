@@ -1,0 +1,100 @@
+{
+ "id": "ebcac62d-32c7-ed39-3320-4ef2e7e7c819",
+ "title": "Grim's Downfall",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/billymandy/grimsdownfall/CN_GrimsDownFall.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/grimsdownfall/CN_GrimsDownFall.swf",
+   "size": 3778554,
+   "sha256": "e588f4f2b99396db24c3f375e3ceb8f42a98bd60d3db8e75ebef04c322689ed2",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 292,
+    "packages": [
+     "Game",
+     "mx.core",
+     "mx.events",
+     "Base",
+     "mx.managers",
+     "mx.effects",
+     "mx.controls",
+     "mx.containers.utilityClasses",
+     "mx.styles",
+     "mx.effects.effectClasses",
+     "mx.utils",
+     "Game.GameStates"
+    ],
+    "loaders": [
+     "CN_GrimsDownFall_PRELOAD",
+     "CN_Preloader",
+     "CN_Preloader_preloadScreen",
+     "mx.core.FlexLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "CN_GrimsDownFall_PRELOAD",
+     "CN_Preloader"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/grimsdownfall/tracker.swf",
+   "size": 20222,
+   "sha256": "10071760cde403783e4d952c5a9537484c98bd34d6731853b4f50b0fe9ffeb59",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "a0ccaa02-a162-8c48-1fc3-8586d623e980",
+ "title": "Zap to It!",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/billymandy/zaptoit/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/zaptoit/game.swf",
+   "size": 322801,
+   "sha256": "6565dfefa673986132562ba9737500871b4a8bdc5ec8057d5a403014d11cfe9c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 27,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/zaptoit/ge_zaptoit_it.swf",
+   "size": 322775,
+   "sha256": "9672a5b98974a44ea1cbd55740470213f6107406474ee63951a98156e5eeeaf0",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 27,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

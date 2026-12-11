@@ -1,0 +1,63 @@
+{
+ "id": "f61ba00a-c856-4df6-b875-7b6d89480a2b",
+ "title": "TJ Smashing",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/tom_jerry/tj_smashing/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tom_jerry/tj_smashing/cn_files/cn_controller.swf",
+   "size": 2368,
+   "sha256": "f3d278648d6dc8e5a7f24eee52621fc197687c186d78f4ad1a5eb72ac10a4897",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tom_jerry/tj_smashing/config.xml",
+   "size": 834,
+   "sha256": "1def8e23dfc0a95b40a3c2147a924c6fdc2bcb13ee776a43f45b77d8948cf103"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tom_jerry/tj_smashing/game.swf",
+   "size": 527223,
+   "sha256": "50308628d28959de70509046eac093a41109a790940b37636e9fd770044d601a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 83,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

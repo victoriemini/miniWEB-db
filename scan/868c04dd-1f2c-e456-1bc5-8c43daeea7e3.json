@@ -1,0 +1,408 @@
+{
+ "id": "868c04dd-1f2c-e456-1bc5-8c43daeea7e3",
+ "title": "Regular Show: Trash N' Dash",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/achieveGame.swf",
+   "size": 51414,
+   "sha256": "7afd58a9f6d0456224ae0e41b66a061748f9b7b09f395cb310d164784fcce0eb",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/config_app.xml",
+   "size": 451,
+   "sha256": "3cb66eca27748441204bc226345203886c8e465222637f4ccf860d63545599fe"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/AssetLibrary.swf",
+   "size": 1251241,
+   "sha256": "758f9b9337bbc5683225fb0f3bed5031995b6eb5af28a5efcdcc090b88b8fc4d",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 124,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/general.xml",
+   "size": 872,
+   "sha256": "44f8c9091962187363aa2a0780edf180d6aadf2201a164fd1763f5c71428ca82"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl01.xml",
+   "size": 1534,
+   "sha256": "fd58547e1b5a0a72084d5fd0a6fa3c250619aa2a4ea43759118c27c616efce2d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl02.xml",
+   "size": 1605,
+   "sha256": "4ee51d283a725819d6554c8697b7666e2f900249c8c03d62150f505bdecaf1dc"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl03.xml",
+   "size": 1603,
+   "sha256": "62802f74661ab276b3623a9ac7c93016bb68dd50cfbb004b13d1527e714e4ffc"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl04.xml",
+   "size": 1594,
+   "sha256": "ff757fbb151b1b59eb6d6ebe45584f966d7d996300c4ff5cfec1390e63e7b17c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl05.xml",
+   "size": 1597,
+   "sha256": "e7c347a8baa775159927d1bbaa4c76b0e81b499c77b34fa9d16345e9b9b89ea4"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl06.xml",
+   "size": 1665,
+   "sha256": "d2efeaebd7cd4bc739d3982151809d0b705c970ed8e582cdf6cbc0d4a86a8a74"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl07.xml",
+   "size": 1723,
+   "sha256": "d2c69368e0628e7c4e8739512e7230d42f62afcac187ae2a1a61a2d71bc93a5c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl08.xml",
+   "size": 1819,
+   "sha256": "a693b8d637427db252af528d35f0000ddcd42c9c0d6d696e3d50fdb7363d53a7"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl09.xml",
+   "size": 1880,
+   "sha256": "d685a9e886d92cee1909cacb35e9e9b367d0f641ca18cf96c8051d3b309e29da"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/game/lvl10.xml",
+   "size": 1818,
+   "sha256": "18ad03b9de019b67946a229960bb19afe0e9615c09afb89f17208c64a86e6c8c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/global/sounds.xml",
+   "size": 1991,
+   "sha256": "3b5ebd0f36b6ef13e75311532c864a7f88c31594f98e66ebe32d0dfc01063a0b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/global/stats.xml",
+   "size": 335,
+   "sha256": "1258daa4866016bf6af37b772e1e4d3667c680a6253067455a66572edaf1a0cd"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/global/urls.xml",
+   "size": 1414,
+   "sha256": "c5296d696372084eae19143fead541149946f2ca4224c4c020146cef95fc8f42"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/Loader.swf",
+   "size": 11781,
+   "sha256": "b20198100e02ef080333c5600f4be2d06b9630eae54949a782ec749e1395c222",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.MainTimeline",
+     "Loader_fla.loaderingbar2copy_2",
+     "Loader_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/localized/en-US/texts.xml",
+   "size": 3046,
+   "sha256": "bc3493e480dfea9925abd8a1e51c4e364e46e0306b41fc60b52740d7cc79c38a"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/root/SoundLibrary.swf",
+   "size": 222247,
+   "sha256": "e634a89f37953c11a39773971d4cf1cf67715969587576037ba303053e9a71ee",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/achieveGame.swf",
+   "size": 75422,
+   "sha256": "00637870a6a706cd862f1c33e87b7df72ce849f47c77d186651369af8188eb85",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/config_app.xml",
+   "size": 451,
+   "sha256": "3cb66eca27748441204bc226345203886c8e465222637f4ccf860d63545599fe"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/AssetLibrary.swf",
+   "size": 1142066,
+   "sha256": "c9fd20d79610a5067829212874ef80ecc7cce2dbb87efd0715f0377b5be731c6",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 124,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/general.xml",
+   "size": 872,
+   "sha256": "44f8c9091962187363aa2a0780edf180d6aadf2201a164fd1763f5c71428ca82"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl01.xml",
+   "size": 1534,
+   "sha256": "fd58547e1b5a0a72084d5fd0a6fa3c250619aa2a4ea43759118c27c616efce2d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl02.xml",
+   "size": 1605,
+   "sha256": "4ee51d283a725819d6554c8697b7666e2f900249c8c03d62150f505bdecaf1dc"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl03.xml",
+   "size": 1603,
+   "sha256": "62802f74661ab276b3623a9ac7c93016bb68dd50cfbb004b13d1527e714e4ffc"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl04.xml",
+   "size": 1594,
+   "sha256": "ff757fbb151b1b59eb6d6ebe45584f966d7d996300c4ff5cfec1390e63e7b17c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl05.xml",
+   "size": 1597,
+   "sha256": "e7c347a8baa775159927d1bbaa4c76b0e81b499c77b34fa9d16345e9b9b89ea4"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl06.xml",
+   "size": 1665,
+   "sha256": "d2efeaebd7cd4bc739d3982151809d0b705c970ed8e582cdf6cbc0d4a86a8a74"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl07.xml",
+   "size": 1723,
+   "sha256": "d2c69368e0628e7c4e8739512e7230d42f62afcac187ae2a1a61a2d71bc93a5c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl08.xml",
+   "size": 1819,
+   "sha256": "a693b8d637427db252af528d35f0000ddcd42c9c0d6d696e3d50fdb7363d53a7"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl09.xml",
+   "size": 1880,
+   "sha256": "d685a9e886d92cee1909cacb35e9e9b367d0f641ca18cf96c8051d3b309e29da"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/game/lvl10.xml",
+   "size": 1818,
+   "sha256": "18ad03b9de019b67946a229960bb19afe0e9615c09afb89f17208c64a86e6c8c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/global/sounds.xml",
+   "size": 1991,
+   "sha256": "3b5ebd0f36b6ef13e75311532c864a7f88c31594f98e66ebe32d0dfc01063a0b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/global/stats.xml",
+   "size": 335,
+   "sha256": "1258daa4866016bf6af37b772e1e4d3667c680a6253067455a66572edaf1a0cd"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/global/urls.xml",
+   "size": 1414,
+   "sha256": "c5296d696372084eae19143fead541149946f2ca4224c4c020146cef95fc8f42"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/Loader.swf",
+   "size": 21434,
+   "sha256": "a91b845646d2aa128fafbaacd510886f59722ccd25d86fca3f2c802b6933674e",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.MainTimeline",
+     "Loader_fla.loaderingbar2copy_2",
+     "Loader_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/localized/en-US/texts.xml",
+   "size": 2876,
+   "sha256": "0990c499b11c649d88e077ba421012aa11f87856223a7e0a288ae92139928fc5"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/root/SoundLibrary.swf",
+   "size": 222247,
+   "sha256": "e634a89f37953c11a39773971d4cf1cf67715969587576037ba303053e9a71ee",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

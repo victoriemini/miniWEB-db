@@ -1,0 +1,33 @@
+{
+ "id": "ebf6dd5a-3f17-be99-bb04-dccd2fc865dd",
+ "title": "Johnny Test: Cavern Flash",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/cavern-flash/english/johnny_test/johnny_test.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/cavern-flash/english/johnny_test/johnny_test.swf",
+   "size": 420407,
+   "sha256": "acb2e5e2486fcc3424758cf1cac3bc8fbb7f5f98ea897f13b769fdc860267372",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 193,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

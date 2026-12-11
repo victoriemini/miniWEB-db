@@ -1,0 +1,40 @@
+{
+ "id": "6117e133-7dcf-4d2f-bba4-7bacb19f0355",
+ "title": "Krypto the Superdog: Full-Time Hero",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/boomerang/fulltimehero/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/boomerang/fulltimehero/game.dcr",
+   "size": 53222,
+   "sha256": "932acb4a4ff549cd29f77ab901974160a33e3ec0f2b4b9b077d2e393d6ce4f2a",
+   "main": true
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/boomerang/fulltimehero/Gfx.cct",
+   "size": 1724993,
+   "sha256": "b28f0e442728e20049746d69acb1a4943a856a6c747229d14c4a85133c72fc4c"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/boomerang/fulltimehero/Sound.cct",
+   "size": 240055,
+   "sha256": "0fa48039c2b4bcaa5c5f75f50e63bea7cb160888d77a863158d3d2f5876910ca"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200912/krygameheroetiempocompletoeszip20863598306747484/game.dcr",
+   "size": 51883,
+   "sha256": "b2df3ef061e0e2f70efa40812608ca20624440a48c92d91fa7e93769a7ffa228"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200912/krygameheroetiempocompletoeszip20863598306747484/Gfx.cct",
+   "size": 1732137,
+   "sha256": "e0ced5c082304bf638f7d90ff60b404c369ecb83faa84d56ecfc56e4365339bf"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200912/krygameheroetiempocompletoeszip20863598306747484/Sound.cct",
+   "size": 357050,
+   "sha256": "6d2b7201d12037a3668a2d8411f421dcac5b3277d8813bfd97dbd6b997ac67ab"
+  }
+ ]
+}

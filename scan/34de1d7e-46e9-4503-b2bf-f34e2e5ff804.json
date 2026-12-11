@@ -1,0 +1,29 @@
+{
+ "id": "34de1d7e-46e9-4503-b2bf-f34e2e5ff804",
+ "title": "Cow and Chicken: Calculator",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/CowChickenCalculator/Cow%20&%20Chicken%20-%20Calculator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/CowChickenCalculator/Cow & Chicken - Calculator.swf",
+   "size": 74739,
+   "sha256": "6886d052b759d12bfd9f4357274cae249b18129a010e9081153b6949da098f97",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 350.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

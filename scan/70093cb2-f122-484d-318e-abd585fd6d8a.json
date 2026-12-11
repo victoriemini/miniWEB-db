@@ -1,0 +1,62 @@
+{
+ "id": "70093cb2-f122-484d-318e-abd585fd6d8a",
+ "title": "Minoriteam: Racist Checkers",
+ "platform": "Flash",
+ "url": "http://i.adultswim.com/adultswim/games2/game-files/racistcheckers/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/racistcheckers/game.swf",
+   "size": 1613653,
+   "sha256": "8ab743edc6bb0c09512be7de233bb90e1fab27f40f40fc33d7283841e240978f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 31,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/racistcheckers/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.adultswim.com/crossdomain.xml",
+   "size": 683,
+   "sha256": "479294c09d78bd79c5225f057b025c953514fdc46208170bab07e8a4b1ad9308"
+  }
+ ]
+}

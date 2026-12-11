@@ -1,0 +1,129 @@
+{
+ "id": "b356973e-c9c8-4692-ad30-dd52313e7e26",
+ "title": "Looney Tunes Active! Javelin",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/looneyActiveJavelin/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/game.swf",
+   "size": 6209,
+   "sha256": "9aadf16e19e76c0184e71979d2bda28f46c8e250121562c5b23061fc82ff0f8d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Minigames.TandF.ShotPut",
+     "com.KidsWB",
+     "GameHandshake3.as$46"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/game_config.xml",
+   "size": 455,
+   "sha256": "a13f1a9390e5019c00701ada24b97363668dfef73b8903d2e14d0d9d04bd1f58"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/Media/Fonts/EmbedFonts.swf",
+   "size": 26552,
+   "sha256": "896b79cfaa8b16490a9960e7f4cecf7c77bcf3c6c1f8137f5c5ebd72d005b846",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/Media/LevelMedia/LevelMedia_mts_en.swf",
+   "size": 1340434,
+   "sha256": "1dd91341d4aeae166b5692df7a81d925b7b4c45fe546ed85b74a0c2d965545fe",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "LevelMedia_mts_fla",
+     "Minigames.TandF.ShotPut"
+    ],
+    "loaders": [
+     "Minigames.TandF.ShotPut.engine.core.XMLLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/Media/Preloader.swf",
+   "size": 66052,
+   "sha256": "a5e67287a639d650b05e97a8a54034b54ec2a50e71b410791983120fa18d31af",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "Minigames.TandF.HurdleRelay",
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "Minigames.TandF.HurdleRelay.Preload_HurdleRelay",
+     "Minigames.TandF.HurdleRelay.engine.core.XMLLoader",
+     "Preloader_fla.M_ProgressBar_5",
+     "Preloader_fla.mordida_01_9",
+     "Preloader_fla.mordida_02_16"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveJavelin/Media/Xmls/language/en-uk/Strings.xml",
+   "size": 585,
+   "sha256": "311455ddce2490a7d2dc26e2623bd78f7c742b894e8e3cf3ce867dccf0be31b9"
+  }
+ ]
+}

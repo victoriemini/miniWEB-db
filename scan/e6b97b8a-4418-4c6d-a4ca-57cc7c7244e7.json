@@ -1,0 +1,37 @@
+{
+ "id": "e6b97b8a-4418-4c6d-a4ca-57cc7c7244e7",
+ "title": "Bunk Up, Campers",
+ "platform": "Flash",
+ "url": "http://www.jeuxclic.com/jeux/game-1254520959.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.jeuxclic.com/jeux/game-1254520959.swf",
+   "size": 649972,
+   "sha256": "620243ed101dda8815f55b5dc4d65a20c65d3e8a7bee4f7e166d254351ee64dd",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

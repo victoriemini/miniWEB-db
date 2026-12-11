@@ -1,0 +1,588 @@
+{
+ "id": "ce3bd888-c320-4af7-842d-1d64d80ce3d8",
+ "title": "Upgrade Space Battle",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/ben10ut.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/ben.swf",
+   "size": 552707,
+   "sha256": "ab547aa6de76c81f45afd1be285c8de479cb4d12aa6e2044490c06ec601e372a",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "ben_fla",
+     "editor"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/ben10ut.swf",
+   "size": 109929,
+   "sha256": "e9e457744bf42e6112256e55d21126c965bcf57bd213ecebab0f7129cdeb1317",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 180,
+    "packages": [
+     "com.bourre.load",
+     "ui",
+     "editor",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "com.luminicbox.log",
+     "utils",
+     "gs",
+     "com.touchmypixel.utils"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/config/config.xml",
+   "size": 20621,
+   "sha256": "f61902e0cea7d8fd5b46acff24a0ec3a15844242e388fd39a500d7a09fde3c3c"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/enemies.swf",
+   "size": 1362758,
+   "sha256": "164cd3fffdd2293e43e519e2a263669db4307eaed584dd3b9ab0cd4852f30b85",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 110,
+    "packages": [
+     "com.bourre.load",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "enemies_fla",
+     "com.luminicbox.log",
+     "com.bourre.plugin",
+     "com.bourre.core",
+     "com.bourre.view",
+     "com.bourre.model"
+    ],
+    "loaders": [
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/formations.swf",
+   "size": 398001,
+   "sha256": "9c514212373d9b3cf3d72a2b546b41a654a59ab0962a4bdfad035bc0919eb0aa",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 278,
+    "packages": [
+     "com.bourre.load",
+     "ui",
+     "editor",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "com.luminicbox.log",
+     "utils",
+     "gs",
+     "com.touchmypixel.utils"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/fx.swf",
+   "size": 74843,
+   "sha256": "496b2e2d74c20d2b6ce9cfc88d3aee1c8bcf34ef61ce416fda862c10bd07b5a6",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "fx_fla",
+     "utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/scenery1.swf",
+   "size": 250732,
+   "sha256": "ec2bca39a27bc534eed52b969bf7a89e8e848e13bf979ebe27dd1f59e775ac8c",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/scenery2.swf",
+   "size": 260040,
+   "sha256": "cc87a214e8fc3b051165a6983d1de0f5fc674392a083926adda96d2a21c783ed",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/scenery3.swf",
+   "size": 331246,
+   "sha256": "3c1d861946ee14a3de94a7446e85fa8f4085edecef2da0ee3247454118c0e063",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/scenery4.swf",
+   "size": 271959,
+   "sha256": "900512b939d92a7a2102a293b4b801fa4901308a6181ef635c73b76aff09f15b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/scenery5.swf",
+   "size": 125053,
+   "sha256": "a5994ba28ecd088f5e3b64964409be27c5b14244c0a34f428ca02a2afdbc2788",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/sounds.swf",
+   "size": 1198889,
+   "sha256": "533c3413071cb45af0cf5dcc1064b3e601256f6af7b2b8c7a9fefd92c6ce6a38",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [],
+    "loaders": [
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/texts/texts-eng.xml",
+   "size": 8454,
+   "sha256": "2dfcbc363ad66e12d41ac184dc075658e12f8a425ac9e42e37d352b0fa1fa60c"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/video1.swf",
+   "size": 1288764,
+   "sha256": "7d358886186d079cec43df4bf16e2a8c5e484c5cfc4bbffbade99708b77b5e25",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "com.bourre.load",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "com.luminicbox.log",
+     "com.bourre.plugin",
+     "com.bourre.core",
+     "com.bourre.view",
+     "com.bourre.model",
+     "utils"
+    ],
+    "loaders": [
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/video2.swf",
+   "size": 197607,
+   "sha256": "3577439b5827d704cfd0a93aa872bd00cda8e969bbe2fcceab1796edf7a8d928",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/video3.swf",
+   "size": 488809,
+   "sha256": "0db6e4b8e7f463e49c5f136ac0e5e91d00767faaf79432ef0ed19ff291dfae79",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/video4.swf",
+   "size": 237015,
+   "sha256": "d11d2b4a46bf522cce7df7d232e6264ae9f6a4be0a9908260da07768fec83986",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/video5.swf",
+   "size": 395300,
+   "sha256": "85a4e9168ab42d2928dfcc43b2935631397dd51b6457a541616987abfceb50cf",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/upgrade-space-battle/widgets.swf",
+   "size": 1392990,
+   "sha256": "9f6eabfb1df0181189191f8aff69e32ad36c87588b7fc139b9b737644c68145b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 246,
+    "packages": [
+     "widgets_fla",
+     "com.bourre.load",
+     "fl.motion",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "com.luminicbox.log",
+     "com.reintroducing.sound",
+     "com.bourre.plugin",
+     "utils"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderCircle",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

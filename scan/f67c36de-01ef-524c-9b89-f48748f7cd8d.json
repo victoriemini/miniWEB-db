@@ -1,0 +1,25 @@
+{
+ "id": "f67c36de-01ef-524c-9b89-f48748f7cd8d",
+ "title": "Powerpuff Girls: Danger Grid",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/ppg_dangergrid/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/ppg_dangergrid.dcr",
+   "size": 378250,
+   "sha256": "931045fd7046029ae7a716c315ba8e74fc35c8fbf3b40e648b9e28fd128d2d49"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/ppg_dangergrid/game.dcr",
+   "size": 290143,
+   "sha256": "0a58133e2490a7d75293d0566b643e21303762dcec461c4a05249f06f6dffee7",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.nl/play/games/ppgdangergrid_nl.dcr",
+   "size": 369853,
+   "sha256": "3b192aee87ba80e69f082dcca9fbd60988874fd7e68a12310c5e4042cddd9f41"
+  }
+ ]
+}

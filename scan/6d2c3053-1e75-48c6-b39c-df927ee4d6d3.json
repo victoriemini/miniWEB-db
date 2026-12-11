@@ -1,0 +1,32 @@
+{
+ "id": "6d2c3053-1e75-48c6-b39c-df927ee4d6d3",
+ "title": "Toonami: Slide Puzzler",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/toonami_slide_puzzler/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/toonami_slide_puzzler/game.swf",
+   "size": 196482,
+   "sha256": "2f4b1d391e65b3d40dbe976b3cc2322d49c6ba11886ae7aefa36a05fb2530034",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

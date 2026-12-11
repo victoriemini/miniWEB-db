@@ -1,0 +1,160 @@
+{
+ "id": "56f64993-f027-439f-a470-d5965a33f3e7",
+ "title": "The Powerpuff Girls: Powerpuff Rain",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/folders/200809/ppggameenicecometszip14471580313422192/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200809/ppggameenicecometszip14471580313422192/game.swf",
+   "size": 2297172,
+   "sha256": "f06507cc503bd22965f047de4dff830e27dc6cada5ae616ee3b49c3646af70ea",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 297,
+    "packages": [
+     "lib_ENG_fla",
+     "assets",
+     "assets.ui",
+     "ui",
+     "model",
+     "assets.PowerUp",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "view",
+     "manager",
+     "com.bourre.events",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "IntroMusic",
+     "Preloader",
+     "lib_ENG_fla.barradeenergiaLoading_10",
+     "lib_ENG_fla.porcentajeloading_17"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200809/ppggameesicecometszip2155336037465062/game.swf",
+   "size": 2295503,
+   "sha256": "569fff0483800379dddf475e6dd7f8e48f580d57c183594f6373ffc0b3560021",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 298,
+    "packages": [
+     "lib_ESP_fla",
+     "assets",
+     "assets.ui",
+     "ui",
+     "model",
+     "assets.PowerUp",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "manager",
+     "view",
+     "com.bourre.events",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "IntroMusic",
+     "Preloader",
+     "lib_ESP_fla.barradeenergiaLoading_9",
+     "lib_ESP_fla.porcentajeloading_16"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200809/ppggamepticecometszip21903316981702914/game.swf",
+   "size": 2289213,
+   "sha256": "d91c9100c74a26f86a99d16048c8344188bbe3bcec1394031ead17e55af065c1",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 297,
+    "packages": [
+     "lib_PORT_fla",
+     "assets",
+     "assets.ui",
+     "ui",
+     "model",
+     "assets.PowerUp",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "manager",
+     "view",
+     "com.bourre.events",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "IntroMusic",
+     "Preloader",
+     "lib_PORT_fla.barradeenergiaLoading_9",
+     "lib_PORT_fla.porcentajeloading_16"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "60d2adae-695d-1234-e731-213c40b88fe3",
+ "title": "Meteor Mayhem!",
+ "platform": "Shockwave",
+ "url": "http://i.cnn.net/toonla/english/game_sources/meteor_mayhem.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cnn.net/toonla/english/game_sources/meteor_mayhem.dcr",
+   "size": 392544,
+   "sha256": "c9f7f26eede92a779cf300cc106506085ebeb320c45caf0adca4e755accbdd31",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/meteormayhem/dextermeteormayhemital.dcr",
+   "size": 509798,
+   "sha256": "34a1c58b5a3101417a5330490c911fcd4c386dc22605a687beeeee1db4773387"
+  }
+ ]
+}

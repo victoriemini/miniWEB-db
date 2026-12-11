@@ -1,0 +1,330 @@
+{
+ "id": "3f397508-84fe-f301-ea73-820bf157b4b4",
+ "title": "Rescue from Townsville Zoo!",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/rescuefromzoo/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/rescuefromzoo/game.swf",
+   "size": 1037437,
+   "sha256": "cb70ab811a50f2be995a4f11c4d43b4ca5f495e4d97e52085ce4b8c24d4c63d0",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 154,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "no.cartoonnetwork.nu/microsites/ppg/games/rescuefromtownsvillezoo/ZooRecuesp.swf",
+   "size": 1818535,
+   "sha256": "f02384758f54873f784343ca7e6c3c4beb6f65a14693571669a6b2312e8dbab3",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ppg_rescue/game.swf",
+   "size": 1028529,
+   "sha256": "7065bc96195cec14381eed20357748d63e8e8815534791c21a9cc44a544fd4cc",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.de/games/content/townsvillezoo/ZooRecuesp.swf",
+   "size": 1406249,
+   "sha256": "3af2d3dce3e436d7d492b17c7587bce7fd2041e4379f025a8c8f3166cca95865",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.dk/games/content/townsvillezoo/zoorescuedk.swf",
+   "size": 1818029,
+   "sha256": "952f6ab64663a3f63b8cc33a6029c59a70c8265a622f8729405291be92068c69",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.es/games/content/townsvillezoo/ZooRecuesp.swf",
+   "size": 1475506,
+   "sha256": "23b7dda79138827896789dbd7cde040569915521422f04c43457710da9d4d2b2",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.fr/games/content/townsvillezoo/zoorescuefr.swf",
+   "size": 1397756,
+   "sha256": "49312949c802c5af586da28a0cfcb878dd5826490e07a8efb332f4163d922f6e",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/rescuefromtownsvillezoo/ZooRecuesp.swf",
+   "size": 1816644,
+   "sha256": "900c400b579c06ac8c7d86c2b6e04ffc6a72e864a490aed20d93ba380f1f08eb",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0021/Zoo_Rescue_flash6/Zoo_Rescue_flash6.swf",
+   "size": 1051934,
+   "sha256": "2dc752b5ee768c15a1202f651df4c07735bffc9b34fe7f4f343a6d1729859196",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.nl/games/content/townsvillezoo/zoorescuedut.swf",
+   "size": 1822871,
+   "sha256": "a9a235de33b0447fd93e469a5d69f5bc7fed06ff7b59588982ebff9fb87cf7e8",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.pl/games/content/townsvillezoo/ZooRecuesp.swf",
+   "size": 1822114,
+   "sha256": "610bcf11eeb3a5ec63177956d9ab41af0b1efbc36d3376c8fbcf06335303a08f",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/ppg/zoo/game.swf",
+   "size": 1603978,
+   "sha256": "6c740adc7fe90d2966ba29e1254948144543eb61535e145253be97f86ef3cbe5",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/ppg_rescue/game.swf",
+   "size": 1028860,
+   "sha256": "ff8472edd553d2075cccbcdf66d2271ae5526b5784591084e600061e863039d0",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkla.com/spanish/play/ppg_rescue/game.swf",
+   "size": 1027114,
+   "sha256": "35bd537f60a3fa2599ef38e65d853e805a4274f96ce69edd19a676550a5f7fc4",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkya.com/games/action/ppg/rescuefromzoo/game.swf",
+   "size": 1024084,
+   "sha256": "f9597686673dab6b46facab2d9550df1e8845581d39cc49123db6a17313a61c1",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.i-gamer.net/gamd85/flash5/1.3253_ThePowerpuffGirlsRescueFromTownsvilleZoo/game.swf",
+   "size": 1017959,
+   "sha256": "6a1337827d7c439878ad7c14f50947c10ea92a4f67a85cc1f619f713ca3cff97",
+   "swf": {
+    "version": 7,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 151,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

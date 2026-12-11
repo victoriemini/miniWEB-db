@@ -1,0 +1,36 @@
+{
+ "id": "ac97bcdc-55ae-468a-8779-fcb5447601c5",
+ "title": "Ice Cold Getaway",
+ "platform": "Flash",
+ "url": "http://localflash/batman_-_ice_cold_getaway.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/batman_-_ice_cold_getaway.swf",
+   "size": 2275088,
+   "sha256": "0a46a5925ebc9446a3345c4156f0f3807abd82b967bf86a7882603adbfc87f35",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 429,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro",
+     "toIntro"
+    ]
+   }
+  }
+ ]
+}

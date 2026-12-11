@@ -1,0 +1,54 @@
+{
+ "id": "20b7e145-8ef2-4e23-b1f6-36a581381da6",
+ "title": "Gift Time",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/cc_giftime/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_giftime/game.swf",
+   "size": 749934,
+   "sha256": "ab2884e542553326ba92c08a9090978cdd32ffabcdc767c98e61765a49e1e4c7",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/cc_giftime/game.swf",
+   "size": 765657,
+   "sha256": "751cbf370f4f7748fbeec1ade4184fddd15a3d7e9c54e4c76891908198e3f225",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

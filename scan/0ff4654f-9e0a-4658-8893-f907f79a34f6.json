@@ -1,0 +1,595 @@
+{
+ "id": "0ff4654f-9e0a-4658-8893-f907f79a34f6",
+ "title": "Blind Fooled",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/gumball/blind-fooled/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/332/ciuciubabka/game/pl/gumballgame_full_0.61d9c9a0/GumballGame_full.swf",
+   "size": 3719816,
+   "sha256": "0eed16815a4d801ec68c6df8cb2db4ca6276efc29ebcdb9b53092d2b5dcc29fc",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/gumball/blind-fooled/game.swf",
+   "size": 3749630,
+   "sha256": "6cc0ae4aec25f4332720de9aff02db28036b04e63999fb3a42ac608bb7ebaedd",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/10/game/perdidos-y-a-ciegas/spanish/Blind_fooled ES/game.swf",
+   "size": 3720941,
+   "sha256": "1da9c7f385bd6ff5f46d03724f25b4739c47ea86efa70ed85f9301b8b1736ff9",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "game_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.ussgames.sound",
+     "com.cartoonnetwork",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader",
+     "game_fla.LoadingProgress_3",
+     "game_fla.PreLoaderOut_7"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/334/game/a-ciegas/es/gumballgame_full_0/GumballGame_full.swf",
+   "size": 3712095,
+   "sha256": "9af8defae52584493279db6180e499b1d86bddf514e2e6fe48daf8f185e42bc5",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0126/GumballGame_full_japanese_2.swf",
+   "size": 3742575,
+   "sha256": "f3ebd0f1d7ac525d13be9930d6cf2cd2296f3594bf04ed08cbb77a86da76e358",
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 168,
+    "packages": [
+     "GumballGame_full_japanese_2_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_japanese_2_fla.LoadingProgress_3",
+     "GumballGame_full_japanese_2_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.ru/sites/www.cartoonnetwork.ru/files/games/6251/GumballGame_full.swf",
+   "size": 3729954,
+   "sha256": "d9ddcf1138d5cbdc6286c381089683959d3cfd47d73359bbefc2ad371de30cd9",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.ussgames.sound",
+     "com.cartoonnetwork",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetworkarabic.com/sites/www.cartoonnetworkarabic.com/files/games/5347/GumballGame_full.swf",
+   "size": 3804073,
+   "sha256": "9873524903d8eb92581cb827bb5f1ce0b5717b4add4c4085ca70d6ff56d3893f",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "www.gameslol.net/data/852_fr.swf",
+   "size": 3714649,
+   "sha256": "f48c5c2eebdeb8a173049f97504727d5235ee3b420a69784694e4321f8c75f47",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "GumballGame_full_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.cartoonnetwork",
+     "com.ussgames.sound",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "GumballGame_full_fla.LoadingProgress_3",
+     "GumballGame_full_fla.PreLoaderOut_7",
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "www.jogosbr.net/arq/jogos/5892/incrivel-mundo-de-gumball.swf",
+   "size": 3726905,
+   "sha256": "53a979cccd630206a3bd4b9e44f7a3949eb4a46314f10a653a8cfaf04849480a",
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 104,
+    "as": 3,
+    "classes": 170,
+    "packages": [
+     "game_fla",
+     "com.ussgames.gumballGame",
+     "com.ussgames.buttons",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "com.ussgames.preRenderer",
+     "com.ussgames.particles",
+     "com.ussgames.general",
+     "com.ussgames.sound",
+     "com.cartoonnetwork",
+     "com.cartoonnetwork.AchievementSystem",
+     "mochi.as3"
+    ],
+    "loaders": [
+     "LoaderClip",
+     "com.ussgames.preLoader.PreLoader",
+     "game_fla.LoadingProgress_3",
+     "game_fla.PreLoaderOut_7"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

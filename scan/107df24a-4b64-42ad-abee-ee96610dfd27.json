@@ -1,0 +1,20 @@
+{
+ "id": "107df24a-4b64-42ad-abee-ee96610dfd27",
+ "title": "Cow and Chicken in....... Spot the Rock",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/cowchicken_spottherock/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/mystery/moomay/cc.dcr",
+   "size": 133522,
+   "sha256": "d0ded6c35e767582e1f5ed66f710085181c0be9e6109014d7995e0a736f88730"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/cowchicken_spottherock/game.dcr",
+   "size": 156973,
+   "sha256": "8337f68546c2931e854eef7248e56a64f3d50ad9599f7ae7c66fcfd28dc1b9b7",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "id": "ae6ba419-9f5a-77e2-583f-40eb8182a853",
+ "title": "Ben 10: Omnitrix Unleashed",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level0.xml",
+   "size": 5258,
+   "sha256": "59964f2ace64e66112f940773c5c0e1c98a7b1e56ea1abb882dd7f9db4bfb036"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level1.xml",
+   "size": 4308,
+   "sha256": "881a7bb2947159a36e44e2d5978efef75f44b0a981bf465cc2e3814a163ce5b6"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level2.xml",
+   "size": 4685,
+   "sha256": "ee7f7299a099880301916d2ee2c895f84ffda009f710b322879dee6ecff9fc79"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level3.xml",
+   "size": 3726,
+   "sha256": "17dcef8717024a50cb73695cbdea6730a5f6f1a3d297225f54e152aeb761d499"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level4.xml",
+   "size": 3422,
+   "sha256": "933797158d65c576cabca70b0af88f73634885a6058060dac1e384a2b28dec26"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level5.xml",
+   "size": 6485,
+   "sha256": "75954b975000e796385e54654f68ed5664c10da790bfd32fd554d12ce1055c98"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level6.xml",
+   "size": 3422,
+   "sha256": "790800d21fd831898933454beec0166c1eefb101068310bf53409043a7453af4"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level7.xml",
+   "size": 2233,
+   "sha256": "c10751a261b4e10697ca2e95443847213f8fb173e2764c679bd1ac45fbb35590"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/main.swf",
+   "size": 2276874,
+   "sha256": "d37769992723847e7a45c552c418280a40182f82e78eeefb743a5d8fe3eba2a5",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 33.0,
+    "frames": 106,
+    "as": 3,
+    "classes": 528,
+    "packages": [
+     "main_fla",
+     "com.game.creation",
+     "fl.video",
+     "com.game",
+     "com.game.ui",
+     "com.utils",
+     "com.tileengine",
+     "com.game.objects",
+     "com.game.gui"
+    ],
+    "loaders": [
+     "Snd_Bringiton_alien_sp_intro",
+     "com.game.clsGameIntro",
+     "com.utils.xmlLoader",
+     "main_fla.LOADER_2",
+     "main_fla.loaderingbar2copy_3",
+     "main_fla.loading_6",
+     "mcFxSplash",
+     "mcFxSplashRed"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "STAND_INTRO"
+    ]
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/settings.xml",
+   "size": 7397,
+   "sha256": "64d968e8a8c0aa27d0339a5c165508c3085428e184a6b01c28af30202800d2ee"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/achieveGame.swf",
+   "size": 2309278,
+   "sha256": "d786562c532c36e92636aaa0ee02644b198660b3c2edd295f5804a14d72f7b7c",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 33.0,
+    "frames": 106,
+    "as": 3,
+    "classes": 532,
+    "packages": [
+     "achieveGame_fla",
+     "com.game.creation",
+     "fl.video",
+     "com.game",
+     "com.game.ui",
+     "com.utils",
+     "com.tileengine",
+     "com.game.objects",
+     "com.game.gui",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "Snd_Bringiton_alien_sp_intro",
+     "achieveGame_fla.LOADER_2",
+     "achieveGame_fla.loaderingbar2copy_3",
+     "achieveGame_fla.loading_6",
+     "com.game.clsGameIntro",
+     "com.utils.FileLoader",
+     "com.utils.xmlLoader",
+     "mcFxSplash",
+     "mcFxSplashRed"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "STAND_INTRO"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level0.xml",
+   "size": 5258,
+   "sha256": "59964f2ace64e66112f940773c5c0e1c98a7b1e56ea1abb882dd7f9db4bfb036"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level1.xml",
+   "size": 4308,
+   "sha256": "881a7bb2947159a36e44e2d5978efef75f44b0a981bf465cc2e3814a163ce5b6"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level2.xml",
+   "size": 4685,
+   "sha256": "ee7f7299a099880301916d2ee2c895f84ffda009f710b322879dee6ecff9fc79"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level3.xml",
+   "size": 3726,
+   "sha256": "17dcef8717024a50cb73695cbdea6730a5f6f1a3d297225f54e152aeb761d499"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level4.xml",
+   "size": 3422,
+   "sha256": "933797158d65c576cabca70b0af88f73634885a6058060dac1e384a2b28dec26"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level5.xml",
+   "size": 6485,
+   "sha256": "75954b975000e796385e54654f68ed5664c10da790bfd32fd554d12ce1055c98"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level6.xml",
+   "size": 3422,
+   "sha256": "790800d21fd831898933454beec0166c1eefb101068310bf53409043a7453af4"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/levels/level7.xml",
+   "size": 2233,
+   "sha256": "c10751a261b4e10697ca2e95443847213f8fb173e2764c679bd1ac45fbb35590"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/settings.xml",
+   "size": 7397,
+   "sha256": "64d968e8a8c0aa27d0339a5c165508c3085428e184a6b01c28af30202800d2ee"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/stats.xml",
+   "size": 1106,
+   "sha256": "ddd92f649268ebd713c3398187290950683d5ea3cd84d280ae91eb977aac074b"
+  }
+ ]
+}

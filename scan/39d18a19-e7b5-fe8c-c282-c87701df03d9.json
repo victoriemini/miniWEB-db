@@ -1,0 +1,20 @@
+{
+ "id": "39d18a19-e7b5-fe8c-c282-c87701df03d9",
+ "title": "Dexter's Laboratory: Robo-Raid",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/roboraid/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/roboraid/game.dcr",
+   "size": 325351,
+   "sha256": "e0dcfeb3ee21a2fe83ea3a836a36bfb882dd00b94daae371140d036703a645ce",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/roboraid/DEXTERROBRAIITALIAN.DCR",
+   "size": 547535,
+   "sha256": "b80703f99bf08405eed249671a8a808a13306c91696c819e77dc63bab02f8fd3"
+  }
+ ]
+}

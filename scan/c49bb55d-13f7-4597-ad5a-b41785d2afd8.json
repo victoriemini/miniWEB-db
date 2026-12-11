@@ -1,0 +1,1927 @@
+{
+ "id": "c49bb55d-13f7-4597-ad5a-b41785d2afd8",
+ "title": "Hero: 108 - Hidden Kingdom Showdown",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-2385/hero-108-games-hidden-kingdom-showdown.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/AlphaGirl.swf",
+   "size": 155482,
+   "sha256": "aeff9f7f2701f931dd3bc592e2ba1f1771a574bacdafd160e985d8082e83247b",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "AlphaGirl_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charAlphaGirlIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/AlphaGirl_twin.swf",
+   "size": 156191,
+   "sha256": "db877101284cb3a5b41251c762722ac2babcb763664c4c488d3a69a34fa296be",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "com.cn.CNHero108",
+     "AlphaGirl_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charAlphaGirl_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaBambooForest.swf",
+   "size": 18508,
+   "sha256": "e99bc93b0a32eb1b132184bc355f11d5be73933f00c38f8b8d96dbfa259d7d26",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaBigGreenBeach.swf",
+   "size": 23071,
+   "sha256": "c2f2cf6a82dfcacd514349802444c482ddf5d8b07e22191d2209d9d1bfd8c50c",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaCrocodileCastle.swf",
+   "size": 308876,
+   "sha256": "f7b1c651082a656dc45e2ba707647726f57c7e2e79890993523522d987a82efb",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaEagleCastle.swf",
+   "size": 20532,
+   "sha256": "e2e64d3dc6b0a16c4fb2d866d1665ef2fe975420c1762b75f246a9809ea43476",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaEastCitadelArena.swf",
+   "size": 154842,
+   "sha256": "c3f84ac3f875be9777f1139631c450952822e24c03e8132a1ce88b471a5c11f9",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaRabbitCastle.swf",
+   "size": 36406,
+   "sha256": "042625b74caabdbc3d9af144bb5539c0d528a0278561a73d4367d7192273d4c4",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaRhinoCastle.swf",
+   "size": 19670,
+   "sha256": "5c9da021c5489c9b01104854a1e625fae2536b7dd22720c691ce66cd6f9a3d65",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaScorpionCastle.swf",
+   "size": 60614,
+   "sha256": "fb861c38dec54d797d397a35b35fc827563a658dd048d47a4f2dbfa704f99889",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaSnakeCastle.swf",
+   "size": 210958,
+   "sha256": "7abf36cf35298f9627c55b4e36bddd95ae7ae9bf11e0d34483930d477127ec4e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/arenaTurtleCanon.swf",
+   "size": 63488,
+   "sha256": "1297d093a85c503d2a1a6a37bdec7bead8c5776b8c4c8419b80809e86504bd2f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/assets.xml",
+   "size": 14769,
+   "sha256": "aed7f2728d0e9e805797c423a25cd1a9bd8f30484a55302da34d13e1a036ab7b"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/AlphaGirl_Stance.swf",
+   "size": 32153,
+   "sha256": "0fa267cd8f79eaa6a898b444a740d0d4c8de29eff81f48efe206fad2bda85a73",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "AlphaGirl_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/AlphaGirl_Stance_twin.swf",
+   "size": 32270,
+   "sha256": "07590c37d96dd5bede4f3ae330d97ccc8e5d4ed0b69376a01b11b7292c25b6ec",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "com.cn.CNHero108",
+     "AlphaGirl_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/EagleKing_Stance.swf",
+   "size": 23774,
+   "sha256": "25c94fbf87d146a5615e3f1c144105b529d4601958d710f4c23fdcd06ab65953",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "EagleKing_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/EagleKing_Stance_twin.swf",
+   "size": 23831,
+   "sha256": "1cd7daca60be56937cfca9ffabacbed574141506bdfa2206e08a3132aa5ba1c9",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "EagleKing_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/HighRoller_Stance.swf",
+   "size": 38778,
+   "sha256": "6bd47509a42ea51674fe28da37f049b911116fd4eab26f1abbaa0c5b7bef45ed",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "HighRoller_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/HighRoller_Stance_twin.swf",
+   "size": 38967,
+   "sha256": "091fcfae29939cde660ac570f07df3bc98ef527552b4a252c8c129dbbfdd5a5a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "com.cn.CNHero108",
+     "HighRoller_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/JumpyGhostface_Stance.swf",
+   "size": 15632,
+   "sha256": "48358a71b8d533ecd5217f496a47ab9cd9713a806223f86ac93920238f9d117c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "JumpyGhostface_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/JumpyGhostface_Stance_twin.swf",
+   "size": 15558,
+   "sha256": "965ec09aa47031e21ed6b98644714197a20c7f1a77ff929f946a56baf8510fae",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "JumpyGhostface_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/KowLoon_Stance.swf",
+   "size": 8790,
+   "sha256": "55f89b2c062af17c13fafdcad4bf03dbec39d0e3b55d5a79f26c16c5df4626b7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "KowLoon_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/KowLoon_Stance_twin.swf",
+   "size": 8758,
+   "sha256": "c9e08c8da0fb11ab1655197364b26ba5462bcd3648cfa99f5dda21bea52804c4",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "KowLoon_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/LinChung_Stance.swf",
+   "size": 39682,
+   "sha256": "428cd9afae6f8055cb221015f1b2eb97a6343fdfa20de3df6dc834403bc9a807",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "LinChung_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/LinChung_Stance_twin.swf",
+   "size": 43117,
+   "sha256": "0b4bf465ec8842c6ff62b044a7a531a088bc0c0b1ec0ce6bb169e63e6c1d32ca",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "LinChung_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MightyRay_Stance.swf",
+   "size": 11722,
+   "sha256": "b8ce008b70217d4f54733a4bd308120f8e76746eae91d1d7628c27bd480dcd08",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MightyRay_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MightyRay_Stance_twin.swf",
+   "size": 11549,
+   "sha256": "4152308a412a9fd8a96dd57357a789a98ee38509bad66609aee7f04a15a767f4",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MightyRay_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MrNoHands_Stance.swf",
+   "size": 15798,
+   "sha256": "d5e1345e4c43200ca81a5022bd67af63104cf24c0443b8b4720f95b847d6fec7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MrNoHands_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MrNoHands_Stance_twin.swf",
+   "size": 14920,
+   "sha256": "f817bb59bf96ccf0ca42b3fba08df9357d48094fef13aeca4345c32bdc52fc48",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MrNoHands_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MystiqueSonia_Stance.swf",
+   "size": 24056,
+   "sha256": "c933d2d4dca73acb0e32b59342dacdf8d314f2bd199630a9060a5694b48758aa",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MystiqueSonia_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/MystiqueSonia_Stance_twin.swf",
+   "size": 24475,
+   "sha256": "ee6c5497baa28ba85589238c4e47908e52cee4c42349077a0a3766b6c2cef189",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "MystiqueSonia_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/ZebraBros_Stance.swf",
+   "size": 63786,
+   "sha256": "e33c401aa2fe2da0e936fdbe28d6cbdc1360c30a26922f85463aa8327d5fc855",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "ZebraBros_Stance_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/Char_Stances/ZebraBros_Stance_twin.swf",
+   "size": 64231,
+   "sha256": "a776a4b7a16eb5455df8ca9fb842eb6431806d103c26cbd8423ddd9ace67d595",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.cn.CNHero108",
+     "ZebraBros_Stance_twin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/config.xml",
+   "size": 5326,
+   "sha256": "70b605ad102f1615d549c7cdf98d3c17fababf8fd9593f54518f4c2be2900089"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/EagleKing.swf",
+   "size": 162275,
+   "sha256": "63c47b1fad6915c47372ea585199b1205a7b474494f27f63ec8ad47f8a99b4d5",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "EagleKing_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charEagleKingIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/EagleKing_twin.swf",
+   "size": 160021,
+   "sha256": "c16d8178467c57787a848797914ab48d71a0716d214951efae2260e026fdc3ea",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "EagleKing_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charEagleKing_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/FX.swf",
+   "size": 5031,
+   "sha256": "9a21c4701e06da38e58f58a25cfca681fd145f7bb27af4f654bbeb401dbe0d9b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.cn.CNHero108"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/GUI_assets.xml",
+   "size": 56102,
+   "sha256": "a611bf1592fd9e32847d70c96e8c512643368b89b2e20bae48bea535e9b57c81"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/GUI_structure.xml",
+   "size": 133521,
+   "sha256": "6aa8c95db3a231ab6d76246be747ed41abbd0e3485b8e19135a2a26280c2d178"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/hero-108-games-hidden-kingdom-showdown.swf",
+   "size": 272382,
+   "sha256": "c188fba88d5a6c31040b058fe50874c70768a2816627476b9678ed5d55d17b13",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 388,
+    "packages": [
+     "com.cn.CNHero108",
+     "flashx.textLayout.elements",
+     "net.yamago.gui",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.shell",
+     "net.yamago.assets",
+     "flashx.textLayout.events",
+     "net.yamago.event",
+     "net.yamago.effects",
+     "net.yamago.tools"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.shell.CNHero108Preload",
+     "net.yamago.cn.GraphicLoaderCNScreen",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.gui.assets.LevelLoader",
+     "net.yamago.loader.GraphicLoaderScreen",
+     "net.yamago.loader.GraphicLoaderScreenInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-loader-screen-art"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/HighRoller.swf",
+   "size": 555361,
+   "sha256": "8ec1aecf843df37034f1134c30886513835b83beef08e5a3776d6c48a347339f",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "HighRoller_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charHighRollerIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/HighRoller_twin.swf",
+   "size": 545417,
+   "sha256": "faba0e07ddbda82a33df7dbf784f3f30a97727a4bff309177f8fa7d3b5db0c71",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "HighRoller_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charHighRoller_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/hud.swf",
+   "size": 835388,
+   "sha256": "b1eba401f831af7bb3c43dcf62069ed441d709be400be4f13aca2e2a6e053d09",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 115,
+    "packages": [
+     "com.cn.CNHero108",
+     "net.yamago.event",
+     "net.yamago.text",
+     "deng.fzip",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/JumpyGhostface.swf",
+   "size": 71772,
+   "sha256": "94742be0566b388beca72985d2a1244f0d0cc7fe20792b8a409dd7f6b35378b9",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "JumpyGhostface_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charJumpyGhostfaceIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/JumpyGhostface_twin.swf",
+   "size": 75459,
+   "sha256": "2fd131130bccbbe3ab4c651d272a4985e50618aa80c1f0e5a08dbbcb31393637",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "JumpyGhostface_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charJumpyGhostface_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/KowLoon.swf",
+   "size": 145342,
+   "sha256": "fd8547341894e2c80dc5c530c5ba6050850e2dca19652cc2e529eddabda5b45c",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "KowLoon_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charKowLoonIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/KowLoon_twin.swf",
+   "size": 147650,
+   "sha256": "bccddc5602bffe1df22b350643bee3f05becf404f70f1239509d6a5c832d85ed",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "KowLoon_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charKowLoon_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/lang/en/main_en.xml",
+   "size": 10109,
+   "sha256": "2896d8c04c7258567afbaa1f6b762797983db7aeb5961701b4cd469bdca70112"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/LinChung.swf",
+   "size": 265171,
+   "sha256": "2637ee7cc711016b73f059fffa7ea576167f39d07fbb433755666ca9e79363ce",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "LinChung_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charLinChungIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/LinChung_twin.swf",
+   "size": 275407,
+   "sha256": "6927f4cf2003a72240e6e132edf56ef7bd27b313b698c1ac804a3803a44e4607",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "LinChung_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charLinChung_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/main.swf",
+   "size": 1953311,
+   "sha256": "fe2fdb60e33e55e4c97dcdee7b4e7c9ddb2fd02df6ee2d095d066e7272cfe3c1",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 620,
+    "packages": [
+     "com.cn.CNHero108",
+     "net.yamago.gui",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.event",
+     "net.yamago.text",
+     "deng.fzip",
+     "net.yamago.templates",
+     "net.yamago.lang",
+     "net.yamago.math",
+     "main_fla",
+     "net.yamago.tools"
+    ],
+    "loaders": [
+     "ScreenVS_inter_LevelLoader",
+     "ScreenVS_inter_LevelLoader_play",
+     "ScreenVS_inter_levelLoader_load",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MightyRay.swf",
+   "size": 98615,
+   "sha256": "0340e613c10a35165baecb5037c6302ddd4b34c910d0e1886489ced47be7d91a",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MightyRay_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMightyRayIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MightyRay_twin.swf",
+   "size": 98185,
+   "sha256": "8395b72636440555ead75667d93169c2ebcc13fb7fa6b1fb0f312d74b1c252ee",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MightyRay_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMightyRay_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MrNoHands.swf",
+   "size": 88355,
+   "sha256": "a8e967a3c948c3f63fe8dd004cd56144e7fd6187647db9afac358dd6a73c5898",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MrNoHands_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMrNoHandsIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MrNoHands_twin.swf",
+   "size": 87256,
+   "sha256": "7ee31a47f8f9ffe16bedf5643ed6a77d6b20bbaeaa5d4388422d746ee6a246d5",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MrNoHands_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMrNoHands_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MystiqueSonia.swf",
+   "size": 196292,
+   "sha256": "2834e00dca896bdfc93ad470dd4a1d49c94fe82b13fcf34aa9f31b70f4699c8f",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MystiqueSonia_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMystiqueSoniaIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/MystiqueSonia_twin.swf",
+   "size": 193075,
+   "sha256": "fabe633ab0d2381855c9e67b29597c69db4ddf60b85763e11d97e7d07644856e",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "com.cn.CNHero108",
+     "MystiqueSonia_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charMystiqueSonia_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/preload.swf",
+   "size": 25875,
+   "sha256": "0d3212e0d6e608fe4e8e26ae4d8bfff7ece4425dd94815f6ea7a10c1dd6b02b0",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen",
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "GraphicLoaderCNScreen_open",
+     "GraphicLoaderCNScreen_open_content",
+     "LoadingProgress",
+     "loadingBarInterS_bg",
+     "preload"
+    ],
+    "families": [
+     "cn-loader-screen-art"
+    ],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound.swf",
+   "size": 166856,
+   "sha256": "984bcfcb1deee328fd4b0ddd123426f2fb3e3e4ab6ffe2631bc6df5287028765",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound.xml",
+   "size": 11198,
+   "sha256": "fae43cb00f9947390628c477d1087f07e6b7c5a0ff2228a85b537ec9a6d214b6"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_BambooForest.swf",
+   "size": 137179,
+   "sha256": "79528f87a30837fd4bdec85e17702b11d38530b59430d70c8a434b1d9c5d027b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_BigGreenBeach.swf",
+   "size": 171127,
+   "sha256": "a379a641ec9c0f6f6b338494f6f78927c21c4285f6da634ae657a7ad02bb25c4",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_CrocodileCastle.swf",
+   "size": 218345,
+   "sha256": "cff12b8a72c824d0c054aaeca28b644b01766bf323acbc8ad331ffd4f8ab8818",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_EagleCastle.swf",
+   "size": 51594,
+   "sha256": "d6ad047d510964c5fb1d932258e20b059cee6c6506b87097ec7a058350d5d51a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_EastCitadelArena.swf",
+   "size": 101135,
+   "sha256": "5d46964e0706eefc1b78723e2e86bce866eb59266914fcaf00363d5495212fd0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameAlphaGirl.swf",
+   "size": 78220,
+   "sha256": "1f1387684c9f355ec5ec0cbb522177dd4d722eac4418a9760082df0328c57930",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_AlphaGirl_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameEagleKing.swf",
+   "size": 99618,
+   "sha256": "f833299f277634c8ca4f3032e689f8909d7f3d7ce68f998c552e67835fd05321",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_EagleKing_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameGeneric.swf",
+   "size": 33430,
+   "sha256": "253ca6d1dc909bdb30a61f6762693959beef350bd8c42408ce54ec40aecd5dc8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameHighRoller.swf",
+   "size": 97327,
+   "sha256": "f10661fdf721381aad3bca4e968aee977c0e2559f0e580a3f1db5c4031e91b42",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_HighRoller_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameJumpyGhostface.swf",
+   "size": 81223,
+   "sha256": "c380985e13273b5f3e78b6ee91e14452551abd0e6fe13081f3cc3813873de4f0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_JumpyGhostface_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameKowLoon.swf",
+   "size": 74445,
+   "sha256": "b3997f051ffa7def08fcf7c792c0cde09434655e53f08fc298bac61a91f4cffb",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_KowLoon_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameLinChung.swf",
+   "size": 98640,
+   "sha256": "e992ad4cb9f4fce9c444ddd735b4123f6c93c0046a28245c778f250119999290",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_LinChung_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameMightyRay.swf",
+   "size": 105701,
+   "sha256": "9d6279cd8091e2a415bbe0c4f159fb9b474acd9ad1ddeba9a9e48e5cf0b11fd2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_MightyRay_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameMrNoHands.swf",
+   "size": 95379,
+   "sha256": "461b49af94a425b5cd805675aaa115554207c06cbb4534edc5fda7eda7cd829d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_MrNoHands_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameMystiqueSonia.swf",
+   "size": 104332,
+   "sha256": "c91d496428dd737550b4fb8603abf84654275e67af25a489b365c60b3ef91b74",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_MystiqueSonia_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_inGameZebraBros.swf",
+   "size": 92314,
+   "sha256": "6550f0552982ac3e485eed8047482b3d3922d1292f98a77163a7de0d536477e2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [
+     "Sound_ZebraBros_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_RabbitCastle.swf",
+   "size": 219541,
+   "sha256": "62a319a27fd8aa108b9fd5f089c180d17fd60e02641fee4b9aaf8df1dde1b848",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_RhinoCastle.swf",
+   "size": 164489,
+   "sha256": "4a9874b793c965aa6eb4f7a428f8bf42c81d9f5099dd8706fd75c2f64c6836a6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_ScorpionCastle.swf",
+   "size": 164476,
+   "sha256": "f57a32592c0af8c65e5a886cc2688748cc1e3f45d968a5362ab0a7fac286873e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_SnakeCastle.swf",
+   "size": 164835,
+   "sha256": "d1cc9c3ed8333728ae954f1781284f480f8860f9d60ec2be74d0f9df7e957d23",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/sound_TurtleCanon.swf",
+   "size": 219100,
+   "sha256": "8aa32e818fe2d161b17e16853853af5b4e54702085796f748d66fd011fa56e28",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/templates.swf",
+   "size": 60863,
+   "sha256": "1f41c8de44e3e2111911a1beb6a725a4efe29112b8b7e20913278a3b903489d3",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 565,
+    "packages": [
+     "com.cn.CNHero108",
+     "templates_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.template.char1Intro",
+     "com.cn.CNHero108.template.char2Intro",
+     "com.cn.CNHero108.template.char3Intro",
+     "com.cn.CNHero108.template.char4Intro",
+     "com.cn.CNHero108.template.char5Intro",
+     "com.cn.CNHero108.template.charAlphaGirlIntro",
+     "com.cn.CNHero108.template.charEagleKingIntro",
+     "com.cn.CNHero108.template.charHighRollerIntro",
+     "com.cn.CNHero108.template.charJumpyGhostfaceIntro",
+     "com.cn.CNHero108.template.charKowLoonIntro",
+     "com.cn.CNHero108.template.charLinChungIntro",
+     "com.cn.CNHero108.template.charMightyRayIntro",
+     "com.cn.CNHero108.template.charMrNoHandsIntro",
+     "com.cn.CNHero108.template.charMystiqueSoniaIntro",
+     "com.cn.CNHero108.template.charZebraBrosIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/ZebraBros.swf",
+   "size": 319531,
+   "sha256": "7cc5d7704156561c8fa160ed4a24b70324bd6d31f025a2aa30df79df685eeec7",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "com.cn.CNHero108",
+     "ZebraBros_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charZebraBrosIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2385/ZebraBros_twin.swf",
+   "size": 343863,
+   "sha256": "6ea113ad3812f3610cfd37f3ac49d2632168f6eccf22efdb6dd70f96519221a1",
+   "swf": {
+    "version": 9,
+    "width": 1280.0,
+    "height": 1024.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "com.cn.CNHero108",
+     "ZebraBros_twin_fla"
+    ],
+    "loaders": [
+     "com.cn.CNHero108.charZebraBros_twinIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

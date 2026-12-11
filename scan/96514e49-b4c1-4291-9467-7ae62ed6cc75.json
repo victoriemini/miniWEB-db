@@ -1,0 +1,36 @@
+{
+ "id": "96514e49-b4c1-4291-9467-7ae62ed6cc75",
+ "title": "Cannonball Follies 3: Cold Front",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/2477/original/cannonball_follies_3_cold_front.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/2477/original/cannonball_follies_3_cold_front.swf",
+   "size": 1150232,
+   "sha256": "30244f2e3b04b1e463e0f3405bb80858ebc6fa83d2c5dea30bfee9295113a3ef",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loading",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

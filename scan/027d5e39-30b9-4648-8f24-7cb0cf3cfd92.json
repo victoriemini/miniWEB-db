@@ -1,0 +1,71 @@
+{
+ "id": "027d5e39-30b9-4648-8f24-7cb0cf3cfd92",
+ "title": "Adventure Time: Jake the Snake",
+ "platform": "Flash",
+ "url": "http://static2.cartoonnetwork.asia/game/en/adventure_time/jake-the-snake/snakeclassics_e.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static2.cartoonnetwork.asia/game/en/adventure_time/jake-the-snake/settings.xml",
+   "size": 110,
+   "sha256": "95fd018774d1349b5627aa79bab19d3c54c35bd1d8efd7094ce9ffde18ae88b5"
+  },
+  {
+   "path": "static2.cartoonnetwork.asia/game/en/adventure_time/jake-the-snake/snakeclassics_e.swf",
+   "size": 437527,
+   "sha256": "e2c4bb59c96fbe48d71d4db8e0838312f3b8f1067f094acab15da272c2b36c5a",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 30,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "com.novelgames.flashgames",
+     "be.boulevart.as3",
+     "fl.managers",
+     "com.cartoonnetwork.util",
+     "com.omniture",
+     "fl.controls",
+     "fl.core",
+     "fl.events",
+     "snakeclassics_e_fla"
+    ],
+    "loaders": [
+     "com.novelgames.flashgames.preloader.Logo",
+     "com.novelgames.flashgames.preloader.Preloader",
+     "snakeclassics_e_fla.PreLoaderOut_7"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loading",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

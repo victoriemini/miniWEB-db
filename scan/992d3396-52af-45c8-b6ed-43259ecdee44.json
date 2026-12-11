@@ -1,0 +1,32 @@
+{
+ "id": "992d3396-52af-45c8-b6ed-43259ecdee44",
+ "title": "Chowder: Web Safety Soufflé",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com.au/game/chowder/websafe/chowder_websafe.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.au/game/chowder/websafe/chowder_websafe.swf",
+   "size": 2729157,
+   "sha256": "fbc10bef411477fe3e31a809a62f2879c9a9c6001b59dda29cbc81a713b59f1a",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 780.0,
+    "height": 560.0,
+    "fps": 15.0,
+    "frames": 119,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "0285b518-7625-41ff-809d-91045de71ef1",
+ "title": "Xiaolin Showdown Trading Card Game: Xiaolin Showdown Matching Game",
+ "platform": "Flash",
+ "url": "http://www.wizards.com/xs/images/XS_MatchingGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.wizards.com/xs/images/XS_MatchingGame.swf",
+   "size": 299176,
+   "sha256": "81eab4f45be6c3a7fc4ed1af278638028ac8dcc9e3d932112696c80ddb216527",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 550.0,
+    "height": 320.0,
+    "fps": 25.0,
+    "frames": 13,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

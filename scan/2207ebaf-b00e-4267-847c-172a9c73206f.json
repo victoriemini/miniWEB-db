@@ -1,0 +1,279 @@
+{
+ "id": "2207ebaf-b00e-4267-847c-172a9c73206f",
+ "title": "Level Up: Pickle Farmer",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-581/level-up-games-pickle-farmer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "fpdownload.adobe.com/crossdomain.xml",
+   "size": 81,
+   "sha256": "8bae74d89dffdf433b0ee9b3a3bc12267d3e5ee39df6cfd51655665c05320879"
+  },
+  {
+   "path": "fpdownload.adobe.com/pub/swz/crossdomain.xml",
+   "size": 209,
+   "sha256": "864f23024bb6ad57c1a423c69832e12b7beeb6863be3c7dacad9279c14e6d2f4"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/assets.swf",
+   "size": 24472,
+   "sha256": "a0d6874d5cf9b4e4e23e7505d694fe83ff8caecc9d6672a72dc88fa21c0a48b3",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "assets_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/backgrounds.swf",
+   "size": 425514,
+   "sha256": "8cf1e668832b5c4a569635a971ffaa7cb8e825772edab70e6d666e4e3f511e9d",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "backgrounds_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/characters.swf",
+   "size": 735559,
+   "sha256": "b2db02220e71d18e99a639aa574ced7a3c0a522e13971e7b30cf634cfc5bc470",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "characters_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/hud.swf",
+   "size": 207347,
+   "sha256": "2cfa9f8f95978db7febe60fa8cf22fa0760a83984292916a6eff295eca8fd31c",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "hud_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/level-up-games-pickle-farmer.swf",
+   "size": 44237,
+   "sha256": "21877d749dd74e9e7257b0500cd50881fd6ad6b4e22fc5af3beca0b16a86afb3",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 129,
+    "packages": [
+     "components",
+     "bonus.states",
+     "screens",
+     "bonus.errors",
+     "views",
+     "cb.actions",
+     "cb.conditions",
+     "cb.display",
+     "bonus",
+     "cb.media",
+     "cb.data",
+     "cb.utils"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "screens.Intro"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/PreloaderCN.swf",
+   "size": 25094,
+   "sha256": "a86fe57859ce86593a1f78ac3885d00e0448f94c440500320748be5a86a399b8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Preloader_fla",
+     "assets"
+    ],
+    "loaders": [
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "assets.PreloaderCN"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/screens.swf",
+   "size": 2311141,
+   "sha256": "fa8d36dba76deb3e1e4e45a3a0fa6293d25cc29dfb642594706445e5829bdd2b",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "screens_fla",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "assets",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "assets.Intro",
+     "screens_fla.intro_container_23"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-581/tutorials.swf",
+   "size": 489530,
+   "sha256": "b480e879240f5a16dd38dffc2ec532c44fa625ebb9d85a3095c968913bbd2bf0",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "tutorials_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "tutorials_fla.MainTimeline__LoadingAnimation__",
+     "tutorials_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

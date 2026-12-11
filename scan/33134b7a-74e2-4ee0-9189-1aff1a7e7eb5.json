@@ -1,0 +1,133 @@
+{
+ "id": "33134b7a-74e2-4ee0-9189-1aff1a7e7eb5",
+ "title": "Star Wars: The Clone Wars - Droids Over Iego",
+ "platform": "Flash",
+ "url": "http://ext.minijuegosgratis.com/clonewarsdroidiego/preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ext.minijuegosgratis.com/clonewarsdroidiego/dogFight.swf",
+   "size": 5111776,
+   "sha256": "3be0b7948e3ae6636e2eda2bfd0ef2a6e22f6633511c5ebd64b5d6c9d03010c5",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 23.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 112,
+    "packages": [
+     "dogFight_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ext.minijuegosgratis.com/clonewarsdroidiego/gameShell.swf",
+   "size": 11132619,
+   "sha256": "a86795b7d1128938adc52355f22295b3c647137e01fc48235ebacec20e7c2275",
+   "swf": {
+    "version": 9,
+    "width": 969.0,
+    "height": 533.0,
+    "fps": 23.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "gameShellNoLeaderboard_fla"
+    ],
+    "loaders": [
+     "Preloader",
+     "SplashSeq"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ext.minijuegosgratis.com/clonewarsdroidiego/hotZone.swf",
+   "size": 7373935,
+   "sha256": "53bc4ef68d4c6f2a97afda7a5f0a202d3a9968e01c6812b73fc38a7183156796",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 23.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "hotZone_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ext.minijuegosgratis.com/clonewarsdroidiego/preloader.swf",
+   "size": 15022,
+   "sha256": "9bfe8959dfc57ef251548ae492a2ccf4e5c705bbb3c611581a3035414afc2aac",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 969.0,
+    "height": 533.0,
+    "fps": 23.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "preloader_fla.MainTimeline",
+     "preloader_fla.preloader_2"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ext.minijuegosgratis.com/clonewarsdroidiego/xml/dogFight.xml",
+   "size": 6474,
+   "sha256": "54aafa3a5bbf67bbb47c501f83b0b33a5005f33579658f0a839804617995dc58"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "6223bf62-f156-412d-bf77-f7489ced1b20",
+ "title": "Firehouse Tales: Coloring Book",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/firehouse/game/coloringbook/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/firehouse/game/coloringbook/game.swf",
+   "size": 129558,
+   "sha256": "5fee5fd5b5bd233f2a25b26bacaab02bbedcc81013d4bd7763d3bc4c855feb10",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

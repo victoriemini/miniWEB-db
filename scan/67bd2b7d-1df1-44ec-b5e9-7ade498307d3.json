@@ -1,0 +1,103 @@
+{
+ "id": "67bd2b7d-1df1-44ec-b5e9-7ade498307d3",
+ "title": "ThunderCats: Tree of the Ancients",
+ "platform": "Flash",
+ "url": "http://files.gamezhero.com/game/fcb/a03/fcba03aa315515e2/data/embed.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/game/fcb/a03/fcba03aa315515e2/data/data.xml",
+   "size": 2808,
+   "sha256": "c24e195c979f534e100d8b2dc8824dbc8ac712c9b62e92cbbe4a961d6b65c2cb"
+  },
+  {
+   "path": "files.gamezhero.com/game/fcb/a03/fcba03aa315515e2/data/embed.html",
+   "size": 453,
+   "sha256": "9b55c27c9d8193dc6efaf58738924e63c566b907007c979f620e043cb60bb084",
+   "main": true
+  },
+  {
+   "path": "files.gamezhero.com/game/fcb/a03/fcba03aa315515e2/data/preloader.swf",
+   "size": 87260,
+   "sha256": "a9ed0a4289ce8d79a5c80cdd0c4b68ff049522b76492bac5ca05d680ea76b677",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.dulldude.loaders",
+     "thundercats"
+    ],
+    "loaders": [
+     "PreloaderSkin",
+     "com.dulldude.loaders.BasePreloader",
+     "thundercats.Preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gamezhero.com/game/fcb/a03/fcba03aa315515e2/data/Thundercats.swf",
+   "size": 6346485,
+   "sha256": "877e6ecc22df4365e06b15c906d23ca9bde177f4d147798aa06746c59c7ee74c",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 446,
+    "packages": [
+     "thundercats",
+     "com.greensock.plugins",
+     "org.osflash.signals",
+     "com.dulldude.physics",
+     "com.dulldude",
+     "com.dulldude.flashview",
+     "com.dulldude.helpers",
+     "com.greensock",
+     "com.greensock.core",
+     "com.iainlobb.gamepad",
+     "com.dulldude.radarview",
+     "com.dulldude.weapon"
+    ],
+    "loaders": [
+     "com.dulldude.loaders.XMLLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

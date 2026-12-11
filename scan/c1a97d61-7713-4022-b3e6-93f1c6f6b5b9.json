@@ -1,0 +1,175 @@
+{
+ "id": "c1a97d61-7713-4022-b3e6-93f1c6f6b5b9",
+ "title": "Teen Titans: One-on-One",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/teentitans/oneonone/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/beastboy.swf",
+   "size": 482646,
+   "sha256": "fd11619fd223d4196f81e55039e97b39afa24c5921391b2e9dd8068a6a7d753c",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/cyborg.swf",
+   "size": 312339,
+   "sha256": "be420d16e51eaf2396918b850a144a5003c180f329d6f81c3e8e407ead725ce4",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 24,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/game.swf",
+   "size": 261552,
+   "sha256": "f841a70736612845c3fa12838928565c147b5f7b6a3ad00f0312ce8dc17867ad",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 70,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/raven.swf",
+   "size": 524760,
+   "sha256": "9284733227a94ac16066b40144b0de386241408243b0493e6f30dfea1544ece4",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 24,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/robin.swf",
+   "size": 594134,
+   "sha256": "f7817bb6e4a3b5ea76411b92006c4ce913e95644f062701148b5c697cb46d0d2",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 24,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/star.swf",
+   "size": 494635,
+   "sha256": "8c115a975eb7eaa5c55e421d23cd31d3334e338bc9b315a4eeacc95aafd18f67",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 26,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teentitans/oneonone/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

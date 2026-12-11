@@ -1,0 +1,24 @@
+{
+ "id": "73bc062b-b63a-46da-8be3-98761b82920f",
+ "title": "Dragon Ball Z Tournament",
+ "platform": "Shockwave",
+ "url": "http://gcdn.gamesxl.com/329.dcr --setTheRunMode \"Plugin\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "gamefilez.mofunzone.com/gamefilez/dragonballztournament.dcr",
+   "size": 512068,
+   "sha256": "8ed8c78f1e330c84cf4aa34a62cf2b266a3c1399b3b716f1757a2e98b3a31d24"
+  },
+  {
+   "path": "gcdn.gamesxl.com/329.dcr",
+   "size": 1029721,
+   "sha256": "3c5a967d7926d0be852d093d487c862bf44d9eefc97299e5af908ec6150f4b3d"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dbz_tournament/dragonballz.dcr",
+   "size": 1033359,
+   "sha256": "cc0473a8b677f08d5940a3730b5889a45736a709c024c75c9b4c54bd8cb9ce0b"
+  }
+ ]
+}

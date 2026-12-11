@@ -1,0 +1,25 @@
+{
+ "id": "fc488dd8-7e1a-4be3-9ccc-15aaebf33ac5",
+ "title": "Hallway of Horrors",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/courage_hallwayofhorrors/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/CCHALLWAYHITAL.dcr",
+   "size": 528467,
+   "sha256": "32045131e018206c0d324451eaa21d0e91c2655d3f587bbc6c9fd1b0030aba2e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/courage_hallway/game.dcr",
+   "size": 472404,
+   "sha256": "0e7b425ae98eb855929f9f654db2ee0ff379f5c50acf1a185f5d2f4153b0f3c4"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/courage_hallwayofhorrors/game.dcr",
+   "size": 463450,
+   "sha256": "076c6f3fd608fc2fc86454a9d34fe98348d6a5f47992a398aad01d200922d67c",
+   "main": true
+  }
+ ]
+}

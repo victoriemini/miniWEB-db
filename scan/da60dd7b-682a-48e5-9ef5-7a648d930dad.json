@@ -1,0 +1,33 @@
+{
+ "id": "da60dd7b-682a-48e5-9ef5-7a648d930dad",
+ "title": "Pokémon: Towering Legends",
+ "platform": "Flash",
+ "url": "http://localflash/pokemontoweringlegends.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/pokemontoweringlegends.swf",
+   "size": 818043,
+   "sha256": "1e86090908f90bc8ce8417cb2a85970250db0faaa15743d8aeba85e22e5b6480",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 57,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

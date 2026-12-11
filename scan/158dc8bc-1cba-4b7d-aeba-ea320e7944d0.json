@@ -1,0 +1,30 @@
+{
+ "id": "158dc8bc-1cba-4b7d-aeba-ea320e7944d0",
+ "title": "Soaker Game",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/copa_soaker/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/copa_soaker/game.swf",
+   "size": 258917,
+   "sha256": "2235c82ade98c39dae5ec9b54e3796daeb0f4af5fe2db582a075f5ce6a029c83",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 45,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

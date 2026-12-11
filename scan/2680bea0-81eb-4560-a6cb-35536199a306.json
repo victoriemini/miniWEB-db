@@ -1,0 +1,74 @@
+{
+ "id": "2680bea0-81eb-4560-a6cb-35536199a306",
+ "title": "Ninjago: Legendary Ninja Battles",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ninjago/legendary-ninja-battles/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/legendary-ninja-battles/game.swf",
+   "size": 16956510,
+   "sha256": "934c61fcbcbe7b3e4c49d0bf6f3b08866536c1ec01d1f3b0c5d6149f9b23e3e8",
+   "main": true,
+   "swf": {
+    "version": 20,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 15,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1BOSSBLAST_FINAL_fla",
+     "gs.plugins",
+     "misc",
+     "gs.easing",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "gs",
+     "com.greensock.easing",
+     "fl.motion"
+    ],
+    "loaders": [
+     "A1BOSSBLAST_FINAL_fla.LoadingProgress_115",
+     "A1BOSSBLAST_FINAL_fla.SPLASH_SCREEN_156",
+     "A1BOSSBLAST_FINAL_fla.continueIntroBT_hide_107",
+     "A1BOSSBLAST_FINAL_fla.introContinue_BT_159",
+     "A1BOSSBLAST_FINAL_fla.preloader_114",
+     "A1BOSSBLAST_FINAL_fla.storyScreenIntro_TEXT_106",
+     "dragonIntro_Death",
+     "splashSnd1",
+     "splashSnd2",
+     "splashSnd3",
+     "splashSnd4",
+     "splashSnd5",
+     "splashSnd6",
+     "splashSnd7",
+     "splashSnd8",
+     "splashSnd9"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "58d67a77-6842-3af1-f4d9-d893fa646ef9",
+ "title": "What's Your Ed's Name?",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/eds/namegenerator/eds_6.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/namegenerator/eds_6.swf",
+   "size": 437950,
+   "sha256": "da991be72445d854583a7a0fc25f6ed86fb639898696987fee7825e27cd0cdca",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

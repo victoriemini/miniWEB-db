@@ -1,0 +1,130 @@
+{
+ "id": "75fdc6cc-8a76-51f9-9e46-8159ac569fc1",
+ "title": "Ben 10 Sliders",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g782_v4_37721.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g782_v4_37721.swf",
+   "size": 329531,
+   "sha256": "4755fbd1cb8ecfea90397df75e05c457dd5fac206034e055da9b71aef135cdb9",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 450.0,
+    "fps": 18.0,
+    "frames": 13,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "gotoIntroFrame"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/gaming_system/np6_include_v1.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images.neopets.com/sponsors/trailers/comingSoon_high_v1.swf",
+   "size": 58201,
+   "sha256": "01bf36c986a38ea55d829b50c447434561984cda977f88dc87a930e19561310a",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 29.97,
+    "frames": 300,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images.neopets.com/sponsors/trailers/comingSoon_low_v1.swf",
+   "size": 50126,
+   "sha256": "7d282f3067209f9a7b81fedab426a002bf5f0420c2c2ba8b41212e54a4bc15b2",
+   "swf": {
+    "version": 6,
+    "width": 240.0,
+    "height": 180.0,
+    "fps": 29.97,
+    "frames": 300,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/utilities/flash_bios/bios.swf",
+   "size": 6628,
+   "sha256": "e6f32681aec16ac43ee3a4798141f28cf05348e8d03c8280e2be6656984b0dc8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.neopets.com/crossdomain.xml",
+   "size": 225,
+   "sha256": "9fbc94cb54459d6325efe81a2b2f477867785bbd0d8e111633541a354d0e190a"
+  },
+  {
+   "path": "www.neopets.com/transcontent/4/651/EN.xml",
+   "size": 25262,
+   "sha256": "e7483f60f5646d2072b803dae2f11a6cb350b9ce79d73a07aca1b5373462a4a4"
+  }
+ ]
+}

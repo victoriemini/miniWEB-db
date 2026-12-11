@@ -1,0 +1,64 @@
+{
+ "id": "ae3ba407-b44e-752a-46d9-ae5324225ebb",
+ "title": "Snowbrawl Fight!",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/snowbrawl_fight/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/snowbrawl_fight/game.swf",
+   "size": 7157044,
+   "sha256": "4f45bef7f538259612a0744271b9403f808703276ff77f4f4f7addda5d1222bc",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 35.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 249,
+    "packages": [
+     "ChristmasDodge2_fla",
+     "com",
+     "com.greensock.plugins",
+     "com.gameScreen",
+     "be.boulevart.as3",
+     "com.greensock",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock.easing",
+     "com.classes.globalClasses",
+     "com.cartoonnetwork.util",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "Introduction",
+     "myPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

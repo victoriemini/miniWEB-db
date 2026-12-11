@@ -1,0 +1,79 @@
+{
+ "id": "ce3731ad-aea7-44a2-b553-3d7ee21fc51c",
+ "title": "The Grim Adventures of Billy & Mandy: Evil Switch",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/microsites/billymandy/games/evilswich/evil_switchWeb.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/billymandy/games/evilswich/evil_switchWeb.swf",
+   "size": 133899,
+   "sha256": "5b1f8ab235c5acdbd96bfaf60ea3be4a672dcd84317b078d4661c399bdce4e00",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 44,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/evilswitch/evil_switch.swf",
+   "size": 112933,
+   "sha256": "18fdd17a25d3538bd9a807ff208e10db29878bf2a7b1eadacd0f982d125a9709",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 44,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/billy_mandy/puzzle/game.swf",
+   "size": 127560,
+   "sha256": "129f4bd805f81139ea2edb35b517bfbdb200f9e73d4fcdb33c61a6cb7a7a4106",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 44,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

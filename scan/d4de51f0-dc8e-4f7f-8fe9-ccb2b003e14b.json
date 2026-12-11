@@ -1,0 +1,76 @@
+{
+ "id": "d4de51f0-dc8e-4f7f-8fe9-ccb2b003e14b",
+ "title": "Wild Wreck Wheels of Wrath",
+ "platform": "Flash",
+ "url": "http://apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/config.xml",
+   "size": 1622,
+   "sha256": "b16208e9afc70c5c309e3f1c552630b03ad528f4828f6df280aeaa7eed4904ca"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/preloader.swf",
+   "size": 65042,
+   "sha256": "3590c6e4c90707ca7adc0bcd770a7eed8937f74c82dd669d06d7ce16ea8f0d42",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/wheelsOfWrath.swf",
+   "size": 3352062,
+   "sha256": "e5fbd067e5bf2c508ec33c7a5301255dc7bbc165b0e64249f53c0d76b780dc46",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

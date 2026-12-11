@@ -1,0 +1,80 @@
+{
+ "id": "44c68187-2877-4fb2-ba92-2376c854792f",
+ "title": "Cartoon Network / Hasbro Transformers Construct-bots",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201311_transformers_construct-bots/mainLoader.swf?rand=1234",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201311_transformers_construct-bots/mainLoader.swf",
+   "size": 6844,
+   "sha256": "c722f27bbe83f9ac6c9eda5df086348fa6a2ffd6f0869f2946deebd8df826b46",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 22,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.toolbox9.components",
+     "com.cartoonnetwork.transformers"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.transformers.mainloader.MainLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/promos/201311_transformers_construct-bots/tranformers.swf",
+   "size": 707286,
+   "sha256": "f030068f8e315f0ef10796bde0c116aa9de560a452bcbde7b64002a7bb7812e8",
+   "swf": {
+    "version": 14,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 38,
+    "as": 3,
+    "classes": 172,
+    "packages": [
+     "com.cartoonnetwork.transformers",
+     "com.toolbox9.components",
+     "com.omniture",
+     "fl.transitions.easing",
+     "com.greensock.core",
+     "com.toolbox9.events",
+     "com.toolbox9.sound",
+     "fl.transitions",
+     "tranformers_fla",
+     "com.greensock",
+     "com.toolbox9.utils",
+     "SWFProfiler.as$228"
+    ],
+    "loaders": [
+     "sound_intro",
+     "tranformers_fla.preloadCircle_62"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

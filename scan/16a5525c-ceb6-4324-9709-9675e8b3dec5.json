@@ -1,0 +1,30 @@
+{
+ "id": "16a5525c-ceb6-4324-9709-9675e8b3dec5",
+ "title": "Atomic Betty and the Space Invaders",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/AtomicBetty-SpaceInvaders.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/AtomicBetty-SpaceInvaders.swf",
+   "size": 426042,
+   "sha256": "dea77c8cdc84dca1c998fb1d8abdee08b45b6ebc56b77b5e6cb6677a05e5417a",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 500.0,
+    "height": 560.0,
+    "fps": 15.0,
+    "frames": 163,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

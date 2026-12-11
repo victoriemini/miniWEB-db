@@ -1,0 +1,30 @@
+{
+ "id": "96780da7-84c3-4731-8dd2-b50888f457c7",
+ "title": "Megas XLR: Odyssey of the Sword: Jester's Advance",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/microsites/megasxlr/games/jestersadvance/jestersAdvance.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/megasxlr/games/jestersadvance/jestersAdvance.swf",
+   "size": 143005,
+   "sha256": "2b24f07a5ce8639b44220b8636e1273cc955eeb38ab40175763bbbeca6b9c176",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 390,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

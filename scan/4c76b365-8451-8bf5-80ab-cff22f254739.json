@@ -1,0 +1,115 @@
+{
+ "id": "4c76b365-8451-8bf5-80ab-cff22f254739",
+ "title": "Wilt's Wash N' Swoosh",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/washnswoosh/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/washnswoosh/game.swf",
+   "size": 359958,
+   "sha256": "7655ce61e10c37ac2c86620737427dabd8574b60f5a34cef599fa5ea57f67c6b",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_washnswoosh/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_washnswoosh/cn_files/config.xml",
+   "size": 867,
+   "sha256": "8d492de8625ebc60495cca283c4ebb09b68b982ef379d4549f2bf7ff5c4a9dd5"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_washnswoosh/game.swf",
+   "size": 394545,
+   "sha256": "ba13fe2830949d443ac2fab65ca31412271abea578eaaacef89cd075f73df4d6",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 46,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/wiltswashnswoosh/game.swf",
+   "size": 301919,
+   "sha256": "7a02f9b0611d82fb0abee392b38e83e576b0b1e701a4de38938b798c090c77e0",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 49,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

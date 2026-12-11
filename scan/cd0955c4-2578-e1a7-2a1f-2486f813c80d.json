@@ -1,0 +1,33 @@
+{
+ "id": "cd0955c4-2578-e1a7-2a1f-2486f813c80d",
+ "title": "Johnny Test: Johnny's Deep Sea Snapshots",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/deep-sea-snapshot/english/deepseasnapshot/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/deep-sea-snapshot/english/deepseasnapshot/game.swf",
+   "size": 873297,
+   "sha256": "fd0e16994f937445be22e9e4201a4035e86f2aa7c70c80e0a7f17236e6a5ae48",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

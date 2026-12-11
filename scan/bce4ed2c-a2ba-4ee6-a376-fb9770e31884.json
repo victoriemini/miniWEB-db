@@ -1,0 +1,34 @@
+{
+ "id": "bce4ed2c-a2ba-4ee6-a376-fb9770e31884",
+ "title": "Jet Ray In Too Deep",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-1020/ben-10-alien-force-jetray-in-too-deep.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-1020/ben-10-alien-force-jetray-in-too-deep.swf",
+   "size": 449261,
+   "sha256": "dc53b76c686dcd11b52a8e2115836a2dc8a477d130108081086bdddf1076d449",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 88,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "c2af79af-8890-4a4a-a9b2-6756ddef9ee4",
+ "title": "Reyes De Las Olas Microsite",
+ "platform": "Flash",
+ "url": "http://cemece.com.ar/work/surfsup/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cemece.com.ar/work/surfsup/index.html",
+   "size": 2366,
+   "sha256": "fbfd76bb519273e2ed9b64fb63d3eff3ea68cdfc4066e79a58a0a1f49083e917"
+  },
+  {
+   "path": "cemece.com.ar/work/surfsup/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "7c8a959eb0a1e8625040565fa7907ba1131b210b87b85d357b0b9b5a534111aa"
+  },
+  {
+   "path": "cemece.com.ar/work/surfsup/tools/media/cover.swf",
+   "size": 286,
+   "sha256": "e6352b6c2f01f3e3db86ecad448969e18a88e04509ef07a7660f14043963363a",
+   "swf": {
+    "version": 8,
+    "width": 750.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/work/surfsup/tools/media/loop.swf",
+   "size": 97234,
+   "sha256": "b1e83346538795021bfdf0373c7d7891f57211c9531d2853f785efa41a229490",
+   "swf": {
+    "version": 8,
+    "width": 750.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/work/surfsup/tools/media/main.swf",
+   "size": 684931,
+   "sha256": "fbe84a2d3e9d685f922ec243b3a3fbb3bab8d03f6d24f0deaae4f2d2feb621b6",
+   "swf": {
+    "version": 8,
+    "width": 750.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "440bb5f1-52f6-4826-9ef7-9476656c7570",
+ "title": "Cartoon Network Coloring: Magikarp",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/pokemon/swf/2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/2.swf",
+   "size": 103084,
+   "sha256": "29fd130c72512ca44139a712b8639a36077a5a92c55e6076c6e785bc6f1a9f44",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

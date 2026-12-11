@@ -1,0 +1,124 @@
+{
+ "id": "9a05ebca-23c0-43c2-a07a-412471f3db3d",
+ "title": "Transformers: Prime Beast Hunters - Hunt of Autobots",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/cntester/tf/tf/Tester.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/cntester/tf/tf/game.swf",
+   "size": 5217716,
+   "sha256": "0dfaa2bb2a0b24cd536b87bd3c2d0d379deb7fe2fd26aef76285e56782623f88",
+   "swf": {
+    "version": 10,
+    "width": 980.0,
+    "height": 470.0,
+    "fps": 18.0,
+    "frames": 289,
+    "as": 3,
+    "classes": 124,
+    "packages": [
+     "game_fla",
+     "fl.video",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload",
+     "game_fla.preload_1"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/cntester/tf/tf/promo.swf",
+   "size": 2561935,
+   "sha256": "9e9ed9b12acefd3cb52c53126f4b55ee0b2d5d107d9b95fec2cdc5414286ea6e",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 252,
+    "as": 3,
+    "classes": 60,
+    "packages": [
+     "fl.video",
+     "promo_fla",
+     "com.turner.caf"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/cntester/tf/tf/Tester.swf",
+   "size": 20345,
+   "sha256": "70bd47d4b00bdaeb7e82be0fe2eb849aadb75ac50a4a5e51662a286be7819598",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

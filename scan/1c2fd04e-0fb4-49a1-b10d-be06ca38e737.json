@@ -1,0 +1,861 @@
+{
+ "id": "1c2fd04e-0fb4-49a1-b10d-be06ca38e737",
+ "title": "Foster's Home for Imaginary Friends Microsite (Japanese)",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.jp/fosters/fosters.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/bloo.swf",
+   "size": 34262,
+   "sha256": "0b66e441eecf72dd667d31bf9e342f373ee9708c823f412a674e1a704c931b7b",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/cheese.swf",
+   "size": 13930,
+   "sha256": "9b39b58a9d1229ae16f81e36e9ccdd0b4ee8bfe798f916884fffd90fa552afe5",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/coco.swf",
+   "size": 159869,
+   "sha256": "3a5a12b1024673d149ae0c68dbb723a178d8ef0a04e98a619b09eb6acee72ed1",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/duchess.swf",
+   "size": 35708,
+   "sha256": "5d68122bc7f881115477e4bb7d47686b24596ff3e632a2752fb3152845b85585",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/eduardo.swf",
+   "size": 165825,
+   "sha256": "c9d2fd65d64c3afa42e1892f5446809f9c25718a7a34842c88a3be2deee8ee76",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/frankie.swf",
+   "size": 38925,
+   "sha256": "e31588e22c7754eebfe371c56a33389f24149cdbf8b7642cf164244fdb0f82aa",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/goo.swf",
+   "size": 188398,
+   "sha256": "a3c2641226acc35ed84d83ffa089b2d195a06fd39a1922ac7c9f6ae0d1cc2c02",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/herriman.swf",
+   "size": 295649,
+   "sha256": "411317a41e98499ede4874949be72695f62b745de5959bdd17942b06cdb6591b",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/mac.swf",
+   "size": 186768,
+   "sha256": "20ef423985587ea8983132be181ee9b2848ec5a74957cdfa6e7cc1c8dfd59ddf",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/madame.swf",
+   "size": 29621,
+   "sha256": "4e9fb3f10fc11fb3e57990a94761fa0b729b019d0955d1ed75636e1c1f0865f7",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/terrence.swf",
+   "size": 43210,
+   "sha256": "ca41cc32dd17173efbe715617f87f603b45c6a286cb389ecb0063427ecea5d7d",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/chars/wilt.swf",
+   "size": 150175,
+   "sha256": "2b13102970a2c2c0f40f60519afeb873e5827edb7ae2d9cb1223ff6cbdbee154",
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/config.xml",
+   "size": 3809,
+   "sha256": "5f794765f8b14239f46551fc227795d1638a0ff7e1ca3162fa00f9da1704d695"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode001.xml",
+   "size": 869,
+   "sha256": "120d26110fc65b689c8b4725204ab62787e35e4bb528aa16f52e6cad94403d77"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode002.xml",
+   "size": 890,
+   "sha256": "9f0005d7a4c7373b947a57caacc16601fc7f1c48b89a1a090727acab3605fbce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode003.xml",
+   "size": 814,
+   "sha256": "de51fe9c694e7dc217ec3650655a49aa482ae3019eef3e5eba4c21433cca9e87"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode004.xml",
+   "size": 854,
+   "sha256": "c080181503195882e09acb5a8cf9a0c38159212ef643a731ebea0679a57486a1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode005.xml",
+   "size": 837,
+   "sha256": "d8365de2445c570ded2da2093cca9db69ecf3e00a28b103d8403b660774cd3c8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode006.xml",
+   "size": 812,
+   "sha256": "4d6237a75c94f1eb0bf8f28fa0a1801825c16067aeecb41b4e4767b65175028f"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode007.xml",
+   "size": 874,
+   "sha256": "ec72c5632ce040c3f1dcacbfe8d04cad4cc82d96c28f50975ea0662cc453ff0c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode008.xml",
+   "size": 799,
+   "sha256": "d3007b4c58ea351d8a150a7d678405ba983e273d0be2b6c52954fa810c47eab4"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode009.xml",
+   "size": 849,
+   "sha256": "201b7e8f4a5435db5f9d393d06cc6b104bbd859d4318ebf1e611495a051f2054"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode010.xml",
+   "size": 810,
+   "sha256": "b2e9f3bd3a1d0a073692f83b3a58ff3fd7489e5a048b504d525a48ee4a606074"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode011.xml",
+   "size": 886,
+   "sha256": "bc4ac25ce1899db01eb272c2838ce11b9d686742953755c398a36f4571c896c2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode012.xml",
+   "size": 809,
+   "sha256": "77fc4c8630b88ced4dc1cf59be1092de330c9aa6d16c12714627602be39e906c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode013.xml",
+   "size": 868,
+   "sha256": "74f7b3708e0a9e1b59e505da60ed56402e037da817f201941fc84503094d41b1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode014.xml",
+   "size": 861,
+   "sha256": "324e40607b310dcc7382305b29bb8f1290c18a9f9c3c55b8727f60065da3338a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode015.xml",
+   "size": 772,
+   "sha256": "dbf7cfc4466b8df2fdb062c52d647cc51b016e2020b668c15790c3b62763236b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode016.xml",
+   "size": 839,
+   "sha256": "2399f43c718998544aedb11df428eeb1cc2cefed9bac80dfe47f920ae5ab871c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode017.xml",
+   "size": 760,
+   "sha256": "9eb8c9dd855521e4aea6faf5385c6be1b0173880e7262023cc3808b409b5e5ca"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode018.xml",
+   "size": 868,
+   "sha256": "a34a04c51452b488ea6157e91635b3db1a351f2af6669c34c7a354b1d8ff4036"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode019.xml",
+   "size": 872,
+   "sha256": "128317cc9bc3aae268f15f93d07d9ad8aff020cab52e0523c313da4ad5bf40cb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode020.xml",
+   "size": 867,
+   "sha256": "067b7ff4dcc38e0a2f59be792b77a599ea771fe536b32c17f42c1cf6523246bf"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode021.xml",
+   "size": 870,
+   "sha256": "bbe87b43cafb65f93e265bb2ae395d0b39fc6b6247bc45a2e903a33c68b9e23a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode022.xml",
+   "size": 860,
+   "sha256": "851d88dcbb811bddae06914d1dff9fc88b5ab11c6f15b8cbfd51de1e6036e0ef"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode023.xml",
+   "size": 862,
+   "sha256": "432987087d10e6c8e3727da6a86c8f1a37397261b7982de7985da72da19b7993"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode024.xml",
+   "size": 869,
+   "sha256": "354dbe6b8a0806b8a0ea49bb1d3ce4b6007b68e6e27ca94bc300e27982e7706e"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode025.xml",
+   "size": 854,
+   "sha256": "b0d7fe668f53cf03977541f9c0d439f3e7823c9560b4934c6449ba5551bc4f5f"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode026.xml",
+   "size": 833,
+   "sha256": "5271e7fcb4751f5ca4e8ce835bdb7e9a4649193ea71f1539bc935bf55934c11d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode027.xml",
+   "size": 884,
+   "sha256": "2f6d933066c8fcf956042582608adab3760470dfc5dd2d545f772f36e354b0f4"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode028.xml",
+   "size": 873,
+   "sha256": "0f436802a2bf836059e18a34ed1beb888f9c774b053ead9c0f1ab89ffd41de52"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode029.xml",
+   "size": 832,
+   "sha256": "2d74dedd9ae67ca90d05948120e25089a9b38e6a7fbb640ecf0d3596abbb7d57"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode030.xml",
+   "size": 589,
+   "sha256": "da71acfc42936a822ad47754895dcf94f035f134d2674b20b64445614af609ce"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode031.xml",
+   "size": 810,
+   "sha256": "f6e70c90cca0940f0fb08785f784f84c36dc7326be35eaaaa91ddc457519e31b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode032.xml",
+   "size": 874,
+   "sha256": "3ff736a0e4e1a0fa2e475479677ae5899a4ab077b0ad11c01f7c05e03af00911"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode033.xml",
+   "size": 899,
+   "sha256": "5eb7bc6eb51db4e2b358bafc5fd13d8c32d77994c045fc600fd29de5779dbb92"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode034.xml",
+   "size": 846,
+   "sha256": "0eaa7662e7796c6d850c2c084e980d557bd1686b96c7e6a27616026af71e3f93"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode035.xml",
+   "size": 743,
+   "sha256": "3b8c3a2721457d5e0d65227e956046b3f32e88fe7f027e75682a7ef00a02cde9"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode036.xml",
+   "size": 838,
+   "sha256": "36c63efcee6956fbe04437ab4b444dea01a67b1c34caf871611803978c4d6ec0"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode037.xml",
+   "size": 829,
+   "sha256": "1ee5c06704146fab89946e485e02ff6401b8ed9cfbe7db31193c4ed1d0c61973"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode038.xml",
+   "size": 901,
+   "sha256": "694926752f2155839c282f9ce611fc7e4fd6df95debc2627d2ac781cdbb0e8de"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode039.xml",
+   "size": 788,
+   "sha256": "3c97cae12bd5af761993deca96484ec3c6a56f41b4079849217bba154f18d096"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode040.xml",
+   "size": 819,
+   "sha256": "6b318c90b444934e3a65c10e6708c4bdb2d02b36a27c351153127a1723d4449c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode041.xml",
+   "size": 635,
+   "sha256": "c12c55d02ce111ca8b3bd245eac6abcece2a77c81f9227bdffd2c1e85f78168f"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode042.xml",
+   "size": 875,
+   "sha256": "4cf67e08b09510264135b40bce899085d733d2092c2f3c8a343e43295ab54243"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode043.xml",
+   "size": 775,
+   "sha256": "6eed2c95e3c33b502719c07d3e0a6a478bdf316691a1d2d70e1c21866d75cf07"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode044.xml",
+   "size": 835,
+   "sha256": "6c26c39e6ef6d27b108f0a14cbb1231a672fb57023fc4f21edab3e34935b3630"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode045.xml",
+   "size": 695,
+   "sha256": "ba0bc9b7f024203f5ce2b8065b31f2eadf0e30b6cc4c3f25e3b411425db8d9e9"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode046.xml",
+   "size": 788,
+   "sha256": "cee0246389277174b8d91f03a96e49f8d4bdf384742f3dcb428454f409e4d68a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode047.xml",
+   "size": 868,
+   "sha256": "35b7db575d720921f60838ee1b6e386a9febdb7d3c5102fd5778e9c9ec8c5f5a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode048.xml",
+   "size": 820,
+   "sha256": "3c9c09364dc27aef600b4c18a8e00226fe2836ca874251b92099d7348d1ea807"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode049.xml",
+   "size": 884,
+   "sha256": "0895a2845b80b620ae42dbb633adf9ff20b9e340273cd107729692cb709fa9dc"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode050.xml",
+   "size": 882,
+   "sha256": "e0c7dade854cf8c1afcb0469a857b0ad77c89d2af9f13d6e14eafa0b3ab4f57a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode051.xml",
+   "size": 915,
+   "sha256": "3b934e8fcaf1008cc3661c5ccb0177b247e0ce72b59e7ec2863050ea1ddb220b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode052.xml",
+   "size": 871,
+   "sha256": "1f9fc3a29cfdee471da3c1b71fd7256783d15ad09b3aee66fdee7d8b5cc8a817"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode053.xml",
+   "size": 869,
+   "sha256": "139c75ff058b254c7764054c6b7a3ec042783479ff980cbcd1b8b8e22752973c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode054.xml",
+   "size": 868,
+   "sha256": "545c610485ce91f3f26452e9e497115111abb96bc2ccf5e3699632ec5e86a12c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode055.xml",
+   "size": 923,
+   "sha256": "b3f207b18ed11c34ded49d7dae28735489ce5d167e849e89a78971b63a26e9d1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode056.xml",
+   "size": 845,
+   "sha256": "b80514de79adac55c5ed21c3fc148d4d5ca472fc1d2b10dc80290915ac1af262"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode057.xml",
+   "size": 971,
+   "sha256": "678fa96f6f335decaf9f6110d674a4ae6b1cc6dcf8991ac6b4943e225d3b7fb4"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode058.xml",
+   "size": 908,
+   "sha256": "01d68b662eef3e448d48752e4165bcb11fa804529b919e10253bbe9bd48a4d25"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode059.xml",
+   "size": 912,
+   "sha256": "72c2499c9b1af0e935d15d0e50970ff97cd7ccb2f41408f3f18171b251a2620c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode060.xml",
+   "size": 800,
+   "sha256": "08d505515403cfd767bb4752a5e533a6b572d68fa3550265a80ffd920d573d99"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode061.xml",
+   "size": 866,
+   "sha256": "59a35e68743105d6ebe805abb1b4c9e7198b932d2a02d35cb182cd4d6191743d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode062.xml",
+   "size": 928,
+   "sha256": "a795fb08b726dec2215efbdaa32a1628345c7b318ef82cfa871929d6d9f5a2e7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode063.xml",
+   "size": 832,
+   "sha256": "328ca045bbd5a1a366cf8a99fc4373352b61e5b9e9451ca11f9568d6d9b87c04"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode064.xml",
+   "size": 770,
+   "sha256": "5c4d569df55727063e3f68cde082fe2af2340a6846598d0bfb010cc25005267b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode065.xml",
+   "size": 946,
+   "sha256": "09170c7c18152bf51709f86c81f0d117305054479d22f5bbd31ab1d45c3fcc75"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode066.xml",
+   "size": 545,
+   "sha256": "0ee152264315f570a69d4c86fba100c2b05260b6bd6e36fde57a3a0bb0cd54b7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode067.xml",
+   "size": 503,
+   "sha256": "681db8c02211b487b7a09651207693e04c9a1ba64408b5cc5697e5543256071c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode068.xml",
+   "size": 566,
+   "sha256": "c22bbd9c1570ac7a8573fc0c9a1ad8db292ad4c769871b03f70243f8ff5f7cda"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode069.xml",
+   "size": 584,
+   "sha256": "9d0fa048e7936723edf159939548e435984c53f7d9fa3dd161b0123efde19f90"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode070.xml",
+   "size": 561,
+   "sha256": "0c9039ff40c305c10e16555c88975ffef4a19461434e243020f2cc831bacb722"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode071.xml",
+   "size": 599,
+   "sha256": "3f71816cac50770b28cf4b1c68e3fbbb626057cbfd3468b3a41daa14416b931a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode072.xml",
+   "size": 575,
+   "sha256": "2d915800cf8883d6b67a8f019355a2cefc4862a65f6c27cb1ac45baafcb7a834"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode073.xml",
+   "size": 505,
+   "sha256": "d707fa6d172ab5d1a7c5a07cab10db87bbc57a89f95a30f2dcfe8d54794ecf06"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode074.xml",
+   "size": 461,
+   "sha256": "df2215380590fb749e986d1bf56238a0f0a708d01cbede3c7954fc717e0b884d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/eg/episode075.xml",
+   "size": 419,
+   "sha256": "ddddb154541159d38a409e903ef8f5050667234072db6c0c5decda4c1a9be8b8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/fosters.swf",
+   "size": 426187,
+   "sha256": "fd14db57132818f57f14596262ab94959e119f8bcb12c2a7aed7e6c53096b148",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 132,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/intro.swf",
+   "size": 514425,
+   "sha256": "ced45f28993acf99e85685141074ad38d25481c8f7d491800c5b188bd4d02d3b",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 24.0,
+    "frames": 332,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_bird.swf",
+   "size": 47042,
+   "sha256": "1d4cf251b834c6f0f19f4dfcc2b708fb7454f2175b123e64a7460091cee62741",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_chair.swf",
+   "size": 85437,
+   "sha256": "989f208146c693f6f0c2208183605992df7222cfeaf25eb984e8f18d72ab8d7f",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_cop.swf",
+   "size": 33416,
+   "sha256": "323400910defceaccb40a9b04bc1ff81605fe27621597958e76a59e57f41cbb1",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_rainbowpede.swf",
+   "size": 71062,
+   "sha256": "0718812b3d22887af9b858aa3c36a69150dbe02e41f0dcdcf72bae63c78dfb07",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_readers.swf",
+   "size": 14021,
+   "sha256": "b66944ccf88bc0d98a81539a2a5a8b74be18e7b03165bedfd4e16ad55deebba8",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_scissors.swf",
+   "size": 18463,
+   "sha256": "0a6a54aff1fb16ad10d0fe22e9ca353eef9ff5fb9776feaef567ae0539940ba5",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_spider.swf",
+   "size": 31992,
+   "sha256": "f33770a65ac9258be5d316f516c8ea9440d2223b71bdf94e4fb6f294a50568f1",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_squirrel.swf",
+   "size": 42754,
+   "sha256": "5e3ded20b5278568d8f925ecff67ee14a393ba3cca6174f4644577bfc1700817",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/lobby_ug.swf",
+   "size": 65657,
+   "sha256": "43e40342cc5c341a206705e66b700b565d81d8ab378207516cfa7db9d77f0d48",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 430.0,
+    "fps": 21.0,
+    "frames": 2,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/fosters/schedule.xml",
+   "size": 1650,
+   "sha256": "2b4910e5fa79424443a73ad0d724a46c1002ee5dfc4b96cf3573c6ab860070bb"
+  }
+ ]
+}

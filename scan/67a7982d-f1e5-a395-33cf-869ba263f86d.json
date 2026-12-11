@@ -1,0 +1,419 @@
+{
+ "id": "67a7982d-f1e5-a395-33cf-869ba263f86d",
+ "title": "Hall of the Wild",
+ "platform": "Flash",
+ "url": "http://syd.gamib.com/x/halYHS/halYHS.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "syd.gamib.com/x/halYHS/card1.swf",
+   "size": 56745,
+   "sha256": "7fa6fb73604f4dbba8206b4512392abcce6f5a65b4c02e32b032148f06d8e00f",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/card2.swf",
+   "size": 71579,
+   "sha256": "dcfb8cbd674fd89a97ef2799376f30eda357f2671cc701e319f8d8143ba1449c",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/card3.swf",
+   "size": 58326,
+   "sha256": "b63b512318e0275627ef67871e539c3b88c023a9d53f2fa3322d22e0afc42192",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/card4.swf",
+   "size": 60559,
+   "sha256": "ed1bb358fb66f59c9a60f170d9d2ba17e22dcf5e4e5e73d05a9b1cbe4127cb96",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/config.xml",
+   "size": 293,
+   "sha256": "5f4104910903e4e6b85fb991852b707230ab286ae3175679d178079a7de1b3fb"
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/end.swf",
+   "size": 80382,
+   "sha256": "e59b393bddddf2abc632a3f7d7b120c804dd287f71461f46fea209f0e682af12",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 20,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/game.swf",
+   "size": 35985,
+   "sha256": "3a0c21435b026d231710514d532754b2efec0145268f4ba774f32bcd453900ec",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/halYHS.swf",
+   "size": 23143,
+   "sha256": "2671d2bf3ea6040b35839994aea7597201580115d23b8e3ab568ad9d3cf577eb",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 74,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": [
+     "Loader",
+     "introload"
+    ]
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/interface.swf",
+   "size": 95456,
+   "sha256": "387fbe4333ba28051b6e51f29fc2df0fb2a8115f7bea9b5a18348c1319b5f0da",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 107,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/intro.swf",
+   "size": 158211,
+   "sha256": "5cc1b2a3ee6377ccdff180f1b6a758c435bb9553d21f126b8b5d2cdbeada812a",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro1",
+     "intro2",
+     "intro3"
+    ]
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/level1.swf",
+   "size": 249037,
+   "sha256": "780e6c8e4bb621d15d49cb5659948bd4e21a1955cecdf5a94bcf63204db8e2f3",
+   "swf": {
+    "version": 7,
+    "width": 2800.0,
+    "height": 1200.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/level2.swf",
+   "size": 268268,
+   "sha256": "10c8ff009ffdc36a79ae2a950e5d977c400de6d85b6bc6f83ed8dcd9054bfd6f",
+   "swf": {
+    "version": 7,
+    "width": 2800.0,
+    "height": 1200.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/level3.swf",
+   "size": 302002,
+   "sha256": "6db9accbee12087bfb83e59a23396e0c1434b7d657af4d5db9d4651ecae83d3b",
+   "swf": {
+    "version": 7,
+    "width": 1500.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/level4.swf",
+   "size": 119667,
+   "sha256": "c700dc4cc69ab4b720baaa0031c689d41f2a4620595beaa01ef3dc28779c984b",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/player.swf",
+   "size": 118776,
+   "sha256": "42814be68d6799323da6db469cba88a6f786548f24a50cfaab99dc65b7642338",
+   "swf": {
+    "version": 7,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/soundgame.swf",
+   "size": 404531,
+   "sha256": "23a1269d4f8658dbea3fb3ed1ef40e51bf0be80c1a182954d8d722411e78b632",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/soundmain.swf",
+   "size": 53342,
+   "sha256": "4da9fb3419652e1ad3c8d2c7746dfad8328b4be9c8b47378c31bb036af2589e8",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halYHS/yamzsound.xml",
+   "size": 1841,
+   "sha256": "e43334b58f96294f82df12133d3195a3a7aba37b74271027e54f024d3db0caff"
+  }
+ ]
+}

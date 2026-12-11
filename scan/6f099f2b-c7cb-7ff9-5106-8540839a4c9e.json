@@ -1,0 +1,25 @@
+{
+ "id": "6f099f2b-c7cb-7ff9-5106-8540839a4c9e",
+ "title": "Dexter's Bubble Juggle",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/dexter_bubble/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/dexter-ita.dcr",
+   "size": 188914,
+   "sha256": "aeffa6ee8b1d011f04fd7ac8ed9fd0d3c41aec7b79a8b6bf6b42b41e0dff2fa9"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_bubble/game.dcr",
+   "size": 256789,
+   "sha256": "bf6849033bc4e536b52430eb6943e0b6b963c879c2b310964d220f185550e264"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/dexter_bubble/game.dcr",
+   "size": 158222,
+   "sha256": "288e3ac97a9b6b4058a4b8b3f84ef69e7f976b2bf11e28ea775cf2ebbd6d20dd",
+   "main": true
+  }
+ ]
+}

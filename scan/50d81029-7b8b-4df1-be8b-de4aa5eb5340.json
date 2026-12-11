@@ -1,0 +1,1045 @@
+{
+ "id": "50d81029-7b8b-4df1-be8b-de4aa5eb5340",
+ "title": "Ben 10 Ultimate Alien: Galactic Challenge",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/galactic-challenge/GameCreatorBen10.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/config.xml",
+   "size": 508,
+   "sha256": "eb5bbd54675065523395dea3dabd14ab6b588cc060e8c29dc971a74bf34f9870"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/config_player_ben10.xml",
+   "size": 737,
+   "sha256": "6ea9af714cd8b0547e44173a500ee612dd6542fb25b8e06734e9474288f76182"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/config_uc_ben10.xml",
+   "size": 761,
+   "sha256": "f94e7ac797ccfc8db8cace3e64d0ff5f9e815ec6c61d3486c7efe2309ce990e4"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/GameCreatorBen10.swf",
+   "size": 215322,
+   "sha256": "ad9c7a4fe08beed2798d358cfe66391bb5b8d13ff1a55a80aaeae4b2621c6996",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 172,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "net.yamago.gui",
+     "com.greensock.plugins",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "com.cn.gmaker",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.loader",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.Preload"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/index.html",
+   "size": 327,
+   "sha256": "d98755f4a0899dbfe1a07fbc194423ae48450242f93317931c4e8e3d7984035e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/lang/us/main_us.xml",
+   "size": 5207,
+   "sha256": "aeffa2ce130922173831e6a1aad2e07e8e0f6b7f692518ad50aeb4a9d414ed9e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/player_main_ben10.swf",
+   "size": 199579,
+   "sha256": "a13ce27746648f58acb0e4e551e5e1b1c10a47d36117c8221f6350aef144987c",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 242,
+    "packages": [
+     "com.cn.gmaker",
+     "player_main_ben10_fla",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "bt",
+     "help.bt",
+     "com.greensock.core"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/player_preload_ben10.swf",
+   "size": 43004,
+   "sha256": "2ca707a08d3e6540fd5ef1c5c485fe0169eac89f472967991f1988cbe832e618",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.shell",
+     "com.cartoonnetwork.apps",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "player_preload_ben10_fla"
+    ],
+    "loaders": [
+     "bmc_preload_bg",
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "player_preload_ben10_fla.fpsbg_6"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/player_sound_ben10.swf",
+   "size": 1555726,
+   "sha256": "0de2884776278cd059a7d6a5fde627cd116830299c7f98708844fdaa128af726",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/preload.swf",
+   "size": 108849,
+   "sha256": "4d97889e6b15146e6c017220eff9a5ed5503bb4345d736f28b57df264b9844b3",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 96,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.lang",
+     "net.yamago.loader",
+     "net.yamago.text",
+     "net.yamago.ultimatecollection",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarInterSAnim",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.Preload",
+     "net.yamago.ultimatecollection.shell.PreloadAdventureTime",
+     "preload_fla.LoadingProgress_12",
+     "preload_fla.PreLoaderOut_7"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/bigchill_easy.xml",
+   "size": 34730,
+   "sha256": "66705df3ac020d859e6c896d62c738264697179d6d2116001e7bd232c6f5e5a7"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/bigchill_hard.xml",
+   "size": 16030,
+   "sha256": "294916d03df71ce5b2923af52bc243a239172c2e5148ad4b9f6d07028b42836b"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/brainstorm_easy.xml",
+   "size": 28503,
+   "sha256": "ef6de79284e7b2f66ded074402269d91d8ec3851ec06356a703180119e80e5ec"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/brainstorm_hard.xml",
+   "size": 27203,
+   "sha256": "54177896b20e6d09f26fe9e7765635f55604b2c59efea318c5821593ce7361db"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/cannonbolt_easy.xml",
+   "size": 31662,
+   "sha256": "98371b3db18f451fd368d58166c4f0c1b19a6f8f627951fbac3c08def0d365c5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/cannonbolt_hard.xml",
+   "size": 22943,
+   "sha256": "e336aa7bec04b6b5d3488ab5c71090fb5cd58732d40d5a4bb848a6f449d7bbb5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/echoecho_easy.xml",
+   "size": 24513,
+   "sha256": "b3b38a7fd063cad6ff2be0808b875a10059341daf055daf3952c45eebbf600ab"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/echoecho_hard.xml",
+   "size": 30386,
+   "sha256": "6a9ac43cc28851d32d752b32360f5c1279e31fede4bc94388e448b15e5d49eb8"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/humongousaur_easy.xml",
+   "size": 42750,
+   "sha256": "2e49a012ad5f54df4f3d06193f4cd16ad966180c26ad4198166f51b3167ebcd1"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/humongousaur_hard.xml",
+   "size": 30160,
+   "sha256": "a59693cdc9fecc1391c9f1592772b28d7a6f57c5f4e526605d737db31178b800"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/jetray_easy.xml",
+   "size": 32724,
+   "sha256": "3f5845ded377e8530d71d71217a43e2ee9b4e96022dcef72c301fb845cbe9b2d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/jetray_hard.xml",
+   "size": 27087,
+   "sha256": "1dabd9b2aabfb3e602a6d65f8dea23b7f4c8b4721396102d61f570b25ced79c7"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/spidermonkey_easy.xml",
+   "size": 30679,
+   "sha256": "3747e13a0bff762c67bd990f60c14482d6baf108acb2693cfa115645ed5f7e9c"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/spidermonkey_hard.xml",
+   "size": 29399,
+   "sha256": "8d0b15b15dbee52aa2ddc7afa7ed0143650f9bee6d45f81561180679b9887c4a"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/swampfire_easy.xml",
+   "size": 35155,
+   "sha256": "c8edfe3c975d1ceddc51ff605a30a5a66e96ff388c2c92128cf476c0ddbb0d6a"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/swampfire_hard.xml",
+   "size": 29595,
+   "sha256": "9274da5c0ff77f915afb3afec9c80673cce83f36e0aa25bcb9feaf9b6c90d8a8"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/terraspin_easy.xml",
+   "size": 20996,
+   "sha256": "40656a9053482aca059e60949e418c440da2e02d3d02c2685a93c84515e3faa1"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/terraspin_hard.xml",
+   "size": 25590,
+   "sha256": "5b5fbceae62307f8dfd613dd5d6f28aa249d5eb98e66679b7d455608ecbf51c2"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/waterhazard_easy.xml",
+   "size": 25942,
+   "sha256": "afa9a8e1eb57d960ec159ff1afdb983ab81d8840fffae874ea93bbd9a4fb2cd5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/save/waterhazard_hard.xml",
+   "size": 26608,
+   "sha256": "4ca01622799afaf85d0a7d3f57a815f00b5a5ba54343cd9bf0d839ed8af84393"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/shellUC.swf",
+   "size": 2010546,
+   "sha256": "fc0aaa2b467dd423c5d02fcf3494c0e8825830bc6bb9dae86f676ece6b0c6757",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 535,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "com.cn.gmaker",
+     "net.yamago.gui",
+     "com.greensock.plugins",
+     "shellUC_fla",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "bt"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/sound_ben10.xml",
+   "size": 4040,
+   "sha256": "07d988861de40f09695452214b20f21e207f803bc3c3aaa650bae90bf72fe0ba"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/sprites_ben10.swf",
+   "size": 2350972,
+   "sha256": "5847b317736dd2e8dc59417fe8f8435883092ed386b4e3d0b16be8a9e5d3e3af",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 950,
+    "packages": [
+     "sprites_ben10_fla",
+     "com.cn.gmaker",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "bmc_goal",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "bmc_Generator.counter",
+     "bmc_Bonus_phantom.content"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/galactic-challenge/ucshell_sound_ben10.swf",
+   "size": 191421,
+   "sha256": "0a1ddb9f66d2903d632aa2d4f9632572f1ba366062df983ab648c4b098cce2ca",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/config.xml",
+   "size": 389,
+   "sha256": "79455c15d6931948ee9c2cdc0257f1601117ec4a0c62779ea6ad895b0ff4c93f"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/config_player_ben10.xml",
+   "size": 737,
+   "sha256": "6ea9af714cd8b0547e44173a500ee612dd6542fb25b8e06734e9474288f76182"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/config_uc_ben10.xml",
+   "size": 771,
+   "sha256": "7c8c455d5e40373e03c076de38edf92ab994d764af7a0e6a62ec46f03c024f21"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/GameCreatorBen10.swf",
+   "size": 65417,
+   "sha256": "46154d42c8baec4e4baab3f2f950e5bb86be7e5f7b1f4dd7922795c2312827a2",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 123,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "com.cn.gmaker",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.lang",
+     "net.yamago.loader",
+     "net.yamago.cn"
+    ],
+    "loaders": [
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.ultimatecollection.shell.Preload"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/lang/en/main_en.xml",
+   "size": 5391,
+   "sha256": "ea41e68959786f031b76fca38c517f011db7fb39de276a2189907567fbd4e75f"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/player_main_ben10.swf",
+   "size": 167194,
+   "sha256": "c2817c0686d01ffd83e4f3d4bc3336e6ad654ac27930b413d5687bcde300020f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 186,
+    "packages": [
+     "com.cn.gmaker",
+     "player_main_ben10_fla",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "bt",
+     "net.yamago.effects",
+     "help.bt",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "bidon.box",
+     "win.player"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/player_preload_ben10.swf",
+   "size": 43004,
+   "sha256": "2ca707a08d3e6540fd5ef1c5c485fe0169eac89f472967991f1988cbe832e618",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.shell",
+     "com.cartoonnetwork.apps",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "player_preload_ben10_fla"
+    ],
+    "loaders": [
+     "bmc_preload_bg",
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "player_preload_ben10_fla.fpsbg_6"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/player_sound_ben10.swf",
+   "size": 1555726,
+   "sha256": "0de2884776278cd059a7d6a5fde627cd116830299c7f98708844fdaa128af726",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/preload.swf",
+   "size": 82598,
+   "sha256": "83322baae30d6d5a4f3f94dc03cc3867107e9ee2e3cd32d1de9d575f44841734",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 86,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.shell",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.loader",
+     "net.yamago.ultimatecollection",
+     "net.yamago.system",
+     "net.yamago.cn"
+    ],
+    "loaders": [
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarInterSAnim",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.Preload",
+     "net.yamago.ultimatecollection.shell.PreloadAdventureTime",
+     "preload_fla.loading_7"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/bigchill_easy.xml",
+   "size": 34730,
+   "sha256": "66705df3ac020d859e6c896d62c738264697179d6d2116001e7bd232c6f5e5a7"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/bigchill_hard.xml",
+   "size": 16030,
+   "sha256": "294916d03df71ce5b2923af52bc243a239172c2e5148ad4b9f6d07028b42836b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/brainstorm_easy.xml",
+   "size": 28503,
+   "sha256": "ef6de79284e7b2f66ded074402269d91d8ec3851ec06356a703180119e80e5ec"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/brainstorm_hard.xml",
+   "size": 27203,
+   "sha256": "54177896b20e6d09f26fe9e7765635f55604b2c59efea318c5821593ce7361db"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/cannonbolt_easy.xml",
+   "size": 31662,
+   "sha256": "98371b3db18f451fd368d58166c4f0c1b19a6f8f627951fbac3c08def0d365c5"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/cannonbolt_hard.xml",
+   "size": 22943,
+   "sha256": "e336aa7bec04b6b5d3488ab5c71090fb5cd58732d40d5a4bb848a6f449d7bbb5"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/echoecho_easy.xml",
+   "size": 24513,
+   "sha256": "b3b38a7fd063cad6ff2be0808b875a10059341daf055daf3952c45eebbf600ab"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/echoecho_hard.xml",
+   "size": 30386,
+   "sha256": "6a9ac43cc28851d32d752b32360f5c1279e31fede4bc94388e448b15e5d49eb8"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/humongousaur_easy.xml",
+   "size": 42750,
+   "sha256": "2e49a012ad5f54df4f3d06193f4cd16ad966180c26ad4198166f51b3167ebcd1"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/humongousaur_hard.xml",
+   "size": 30160,
+   "sha256": "a59693cdc9fecc1391c9f1592772b28d7a6f57c5f4e526605d737db31178b800"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/jetray_easy.xml",
+   "size": 32724,
+   "sha256": "3f5845ded377e8530d71d71217a43e2ee9b4e96022dcef72c301fb845cbe9b2d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/jetray_hard.xml",
+   "size": 27087,
+   "sha256": "1dabd9b2aabfb3e602a6d65f8dea23b7f4c8b4721396102d61f570b25ced79c7"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/spidermonkey_easy.xml",
+   "size": 30679,
+   "sha256": "3747e13a0bff762c67bd990f60c14482d6baf108acb2693cfa115645ed5f7e9c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/spidermonkey_hard.xml",
+   "size": 29399,
+   "sha256": "8d0b15b15dbee52aa2ddc7afa7ed0143650f9bee6d45f81561180679b9887c4a"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/swampfire_easy.xml",
+   "size": 35155,
+   "sha256": "c8edfe3c975d1ceddc51ff605a30a5a66e96ff388c2c92128cf476c0ddbb0d6a"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/swampfire_hard.xml",
+   "size": 29595,
+   "sha256": "9274da5c0ff77f915afb3afec9c80673cce83f36e0aa25bcb9feaf9b6c90d8a8"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/terraspin_easy.xml",
+   "size": 20996,
+   "sha256": "40656a9053482aca059e60949e418c440da2e02d3d02c2685a93c84515e3faa1"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/terraspin_hard.xml",
+   "size": 25590,
+   "sha256": "5b5fbceae62307f8dfd613dd5d6f28aa249d5eb98e66679b7d455608ecbf51c2"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/waterhazard_easy.xml",
+   "size": 25942,
+   "sha256": "afa9a8e1eb57d960ec159ff1afdb983ab81d8840fffae874ea93bbd9a4fb2cd5"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/save/waterhazard_hard.xml",
+   "size": 26608,
+   "sha256": "4ca01622799afaf85d0a7d3f57a815f00b5a5ba54343cd9bf0d839ed8af84393"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/shellUC.swf",
+   "size": 1765336,
+   "sha256": "0f260cdd48c7db78d76d8d21025939ffd518f85283cc85dae3c734c71a89d09b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 465,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "com.cn.gmaker",
+     "net.yamago.gui",
+     "shellUC_fla",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "bt",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/sound_ben10.xml",
+   "size": 4040,
+   "sha256": "07d988861de40f09695452214b20f21e207f803bc3c3aaa650bae90bf72fe0ba"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/sprites_ben10.swf",
+   "size": 2322236,
+   "sha256": "746496a0c9eba29e7a854b6d92d41b7748bec7a2e23a0ae19269a164b94f5349",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 909,
+    "packages": [
+     "sprites_ben10_fla",
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "bmc_goal",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "bmc_Generator.counter",
+     "bmc_Bonus_phantom.content",
+     "bmc_Generator.content",
+     "bmc_PF_0100.content",
+     "bmc_PF_0101.content"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/14/game/ultimate-collection/za/ben10ua-ultimate_collection-en/ucshell_sound_ben10.swf",
+   "size": 191421,
+   "sha256": "0a1ddb9f66d2903d632aa2d4f9632572f1ba366062df983ab648c4b098cce2ca",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

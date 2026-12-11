@@ -1,0 +1,19 @@
+{
+ "id": "732ee737-5f46-a3b9-50e3-50ee33fbc0b1",
+ "title": "Bus Stop Blitz",
+ "platform": "Shockwave",
+ "url": "http://cdn.wowsomegames.com/swf/cc_busstopblitz.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/cc_busstop_blitz_it.dcr",
+   "size": 409052,
+   "sha256": "27b4038d5d9bdef14a493732056aa0a9daf1b0c9d95dec8126b583fe4d62d823"
+  },
+  {
+   "path": "cdn.wowsomegames.com/swf/cc_busstopblitz.dcr",
+   "size": 392256,
+   "sha256": "30d55743ad0515bf68c7a55d3b12794620360165973be44be84dc2e3525747c3"
+  }
+ ]
+}

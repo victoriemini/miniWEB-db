@@ -1,0 +1,1046 @@
+{
+ "id": "903f46fe-de76-4d8d-b481-d30714b7aa1e",
+ "title": "Ben 10 Invasión Alienigena Promoción",
+ "platform": "Flash",
+ "url": "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_downloads.html",
+   "size": 8437,
+   "sha256": "8ea3a043b304e699103cdc2953f501b0bd07e69cad5e5351f7f7b08e94da1233"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_games.html",
+   "size": 4656,
+   "sha256": "391192c1bf97a83e471976eb32eec5a7e2d5765d6e5cedb15e5d0ea6c468ef1c"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_video.html",
+   "size": 5879,
+   "sha256": "7afacf874d575b0328ad6210cda9dc6efd765fc8ad277d98f41ab9c6e830ff91"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
+   "size": 5942,
+   "sha256": "83462bf2f7db7574130888c8c6c906f8405756084fb3b06ee56eb024bcd9406f",
+   "main": true
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "c10a5edd40ac49a8ab7c1c485da5b7c29eda00772e7ed4849d094d56201ef2e4"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/tools/js/ac_fl.js",
+   "size": 8021,
+   "sha256": "7a4244c0164467c1624a823c2d707d69b697462f75eaa9f9abd3abedd3e2ab49"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.ar/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_downloads.html",
+   "size": 7394,
+   "sha256": "a81ea5c1542308d86fdef5546be9b7500a74d4511bdd68961dffc0dc98b72b2d"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_games.html",
+   "size": 4609,
+   "sha256": "a707a21f1573b771fd7a37d991676b29c2f34632a668b85fc57d7924fc8617f3"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_video.html",
+   "size": 5764,
+   "sha256": "aab28c9618d35f62d43f1e1bde3d5717e6918e886a27bb67cd5997dba1e6ef96"
+  },
+  {
+   "path": "cn3.cartoonnetwork.com.br/invasaoalienigena/index.html",
+   "size": 5881,
+   "sha256": "9993b2967d8a3234f3867d66d5686b07b74f131adacb41b0417427f04e794f63"
+  },
+  {
+   "path": "eng.cartoonnetworkla.com/alienswarm/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+   "size": 7452,
+   "sha256": "0cb08661bbc916ee2e450ca88aebf20cf9bf4ef0ed1433adf40a2a5d6e13a3d7"
+  },
+  {
+   "path": "eng.cartoonnetworkla.com/alienswarm/ben10_games.html",
+   "size": 5596,
+   "sha256": "3c2d51b25d480e42a607fa7b44d96c70a5df600bf7e877702cad9c9ef63792ba"
+  },
+  {
+   "path": "eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+   "size": 6782,
+   "sha256": "dd7d1f99d763a3ed3e49938dad4fb4f180e13c036d32c5b1e3f60a71cf33fc51"
+  },
+  {
+   "path": "eng.cartoonnetworkla.com/alienswarm/index.html",
+   "size": 5510,
+   "sha256": "85f38b99ae174bbeffe32901f4b07b917abd63dff56d47df7c87c9e0a90fd7f5"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/ben10_nav.swf",
+   "size": 21839,
+   "sha256": "00913d1a27aabeda6f98863ad4683cbae83caba6cc9143e25777467bd5e5b505",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 65.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/schedule.xml",
+   "size": 307,
+   "sha256": "c6dc2bd76c108f9c59761249dadcc9dfbb8f36f77c4e64cc50f4539c9b6b4c63"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "c10a5edd40ac49a8ab7c1c485da5b7c29eda00772e7ed4849d094d56201ef2e4"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/shell.swf",
+   "size": 67591,
+   "sha256": "36d86b8431bcbdb389711b7c76152a76bf590ff5fc5e41f8dc842cd1995fe101",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 600.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "shell_fla",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/ben10_content.swf",
+   "size": 254247,
+   "sha256": "7c89d14d9f598847770f49940182a8fff694ac742e0fa88b69410c1f9a8af524",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "ben10_content_fla",
+     "com.ben10"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_ben.swf",
+   "size": 257307,
+   "sha256": "f5f5194cb35d8acb258dcd4c0993adbd324102dd849f9972c75c7873cdf9be1b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_ben_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_elena.swf",
+   "size": 238432,
+   "sha256": "2f6d296f4d12d91e2bf444b31202ae8c0dcba0fb20c674cdfa2ba5cda2a8f1e8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_elena_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_gwen.swf",
+   "size": 243920,
+   "sha256": "219313fa7adce1e30bc663fe21fc71b8d273f87e8d52c498eaac9cd348cc578b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_gwen_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_kevin.swf",
+   "size": 232943,
+   "sha256": "8b9b633d8fc384e9c969f90ae132bbd9f4abda52a16eb6cfde2bece6f7d0fdd1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_kevin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/main.swf",
+   "size": 236012,
+   "sha256": "13da82ef9a05824dc6aa2ee60914ef1c2e982d4405d22f5fae96c2bffb94ae08",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "main_fla"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni",
+     "main_fla.loadingVid_12"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/video_es.swf",
+   "size": 11110,
+   "sha256": "5a913efceaa160f3445743a7e7c73825a04aaa05293c9b129a88fa4503d26378",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "video_es_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/touts.xml",
+   "size": 59,
+   "sha256": "94916786d1fb34353cc39c2dc89b693a98227fe847db2bb7d7b9bf0e1daa5053"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/ben10_nav.swf",
+   "size": 22026,
+   "sha256": "d996bae0c5dda9f807377c9dc441eadf0e03173e321aea568652da617e5cff7c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 65.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/schedule.xml",
+   "size": 308,
+   "sha256": "a3ef45e708cb29f873fbf0280debf9884be64c2a43ccb0a6e16671e777e5d500"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "c10a5edd40ac49a8ab7c1c485da5b7c29eda00772e7ed4849d094d56201ef2e4"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/shell.swf",
+   "size": 67440,
+   "sha256": "de79e901a6c6e022c8b663bcaa967cc7c857cbe85b94c90fea863962e460ef71",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 600.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "shell_fla",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/ben10_content.swf",
+   "size": 254357,
+   "sha256": "71b247fa199817bb378f9b7ae2bb747b6d55581c00dfdf33d2fac98ec6b4b01e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "ben10_content_fla",
+     "com.ben10"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_ben.swf",
+   "size": 257723,
+   "sha256": "e8affbb6e143967595289e5fa90676b139111888fa67d806611ecc534c3809b5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_ben_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_elena.swf",
+   "size": 239159,
+   "sha256": "f768bb7d4bd05549ade5a266eca99c53e64b178594bcf9c62f4b54fb793b0a5a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_elena_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_gwen.swf",
+   "size": 244325,
+   "sha256": "5417216fa5681be150c0e75f5bea55569ffdb8739ffd225b3df14c4f93a910af",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_gwen_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_kevin.swf",
+   "size": 233442,
+   "sha256": "7aeaa66c87b10c2338de8a62d0ae8d74b4d5387d438ae37ad6f889587e113678",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_kevin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/main.swf",
+   "size": 235878,
+   "sha256": "b0af6cd530723b1f5c9478c930e94b4a136e655786019ac0faf54a08b8dc82d2",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "main_fla"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni",
+     "main_fla.loadingVid_12"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/video_br.swf",
+   "size": 11141,
+   "sha256": "51887b1829e4360f6ec9bed2da462403e3c7b11b4c350c42d9e3ac3b4e8d02c7",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "video_br_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-br/touts.xml",
+   "size": 59,
+   "sha256": "94916786d1fb34353cc39c2dc89b693a98227fe847db2bb7d7b9bf0e1daa5053"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/ben10_nav.swf",
+   "size": 22017,
+   "sha256": "23e0a16585f3b295fdaf4b9e8c9941ae1913d8647c7b73054960f9889071ca32",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 65.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/schedule.xml",
+   "size": 298,
+   "sha256": "a2539a2f44cd8b25dde708cc6892341438ac548261221b3bf66616edcead0923"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "c10a5edd40ac49a8ab7c1c485da5b7c29eda00772e7ed4849d094d56201ef2e4"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/shell.swf",
+   "size": 67540,
+   "sha256": "9a43c925e2faeadc1672325fc035bd354da04f92ffce557623c833b1762ba319",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 600.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "com.ben10",
+     "fl.transitions",
+     "shell_fla",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/ben10_content.swf",
+   "size": 254111,
+   "sha256": "99cd46e3500872fc8c2b21a032cad405f91d2e67958cb7c01494e8cbf4a0a13b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "ben10_content_fla",
+     "com.ben10"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_ben.swf",
+   "size": 257061,
+   "sha256": "ed23b50c30bb2b626a66a0f369b6f587f79bebccf63372ac99b6a5ae04d32780",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_ben_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_elena.swf",
+   "size": 238492,
+   "sha256": "e65cdb7a7183b09e50f455738545909f7e56e857e882e5fd3692b9d3e745a07c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_elena_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_gwen.swf",
+   "size": 243191,
+   "sha256": "87fbfe143919d4deaf608432f717b7d934667a8e4984d6a59b9d2f944354f32e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_gwen_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_kevin.swf",
+   "size": 233063,
+   "sha256": "0bd482db86bb521b492d7dd52e96d0a23ed35224e82969dfea9e681e3ea27e66",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 28,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "fl.transitions",
+     "fl.transitions.easing",
+     "bio_kevin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/main.swf",
+   "size": 236013,
+   "sha256": "f022b9740830ef3476149675514fd35240e2b34566b5ac46188be70a71ee7b82",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 700.0,
+    "fps": 20.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "fl.video",
+     "com.ben10",
+     "main_fla"
+    ],
+    "loaders": [
+     "com.ben10.ContentLoader",
+     "com.ben10.Preloader",
+     "loaderAni",
+     "main_fla.loadingVid_12"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/video_en.swf",
+   "size": 11041,
+   "sha256": "7dc4cdb811042b585908cfd9cb176d7e3d8036db558bb39bbe8d211a9e3a7135",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "video_en_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/touts.xml",
+   "size": 59,
+   "sha256": "94916786d1fb34353cc39c2dc89b693a98227fe847db2bb7d7b9bf0e1daa5053"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/s_code.js",
+   "size": 28919,
+   "sha256": "756950beba384f605bc17df851486872f9e1735dda11b4c7bce54429265d64cf"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/tracker.js",
+   "size": 6088,
+   "sha256": "736e56e419719490d295fc7ccd30e630f4bcc332cb1935fc5f48c497ac9683d4"
+  },
+  {
+   "path": "www.cartonnetwork.com/tools/js/ac_fl.js",
+   "size": 8021,
+   "sha256": "7a4244c0164467c1624a823c2d707d69b697462f75eaa9f9abd3abedd3e2ab49"
+  },
+  {
+   "path": "www.cartonnetwork.com/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  }
+ ]
+}

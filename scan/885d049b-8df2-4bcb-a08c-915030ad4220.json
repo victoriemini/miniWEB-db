@@ -1,0 +1,387 @@
+{
+ "id": "885d049b-8df2-4bcb-a08c-915030ad4220",
+ "title": "The Search for Candied Island",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/flapjack/candied_island/FlapJack.swf?cdn=static0.cartoonnetwork.asia/&siteURL=static0.cartoonnetwork.asia&lang=eng",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  },
+  {
+   "path": "api.cartoonnetworkasia.com/tracking/2.0/tracker_3_0.swf",
+   "size": 1236,
+   "sha256": "449b69c26829d2f49d10505354d2d0c5275c73e4e1c965f80e1394872a751723",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "tracker"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/config/config.xml",
+   "size": 20017,
+   "sha256": "92d7a8e10c2cc831e4d8dc8a772788c8c456b0e1cf6f6e8b5cd800a64391308c"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/FlapJack.swf",
+   "size": 4621067,
+   "sha256": "598a3750f2007360dc8de95401666fcf45bc8ddc6782680df64f4ca63f490a3e",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 389,
+    "packages": [
+     "FlapJack_fla",
+     "assets",
+     "ui",
+     "com.bourre.load",
+     "model",
+     "be.boulevart.as3",
+     "collision",
+     "com.bourre.log",
+     "gs.plugins",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events"
+    ],
+    "loaders": [
+     "FlapJack_fla.Preloadermc_617",
+     "FlapJack_fla.loadingentrenivel_461",
+     "LoaderLevelAsset",
+     "assets.PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/FlapJack_og.swf",
+   "size": 4619816,
+   "sha256": "e8c4a9f376b762ea5952451e4c7172dac0969bb2df782247b5d00634cd0d33f9",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 389,
+    "packages": [
+     "FlapJack_fla",
+     "assets",
+     "ui",
+     "com.bourre.load",
+     "model",
+     "be.boulevart.as3",
+     "collision",
+     "com.bourre.log",
+     "gs.plugins",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events"
+    ],
+    "loaders": [
+     "FlapJack_fla.Preloadermc_617",
+     "FlapJack_fla.loadingentrenivel_461",
+     "LoaderLevelAsset",
+     "assets.PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level1-1.swf",
+   "size": 43181,
+   "sha256": "32ff6ff166c5d4e70c8808f6c0a47c2c995614c7f0106b87f13a2eb874fb0d14",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "Level1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level2-1.swf",
+   "size": 57488,
+   "sha256": "5089499fcdd126972433d7464aab15e329b3e6901cb9d7dfae518a0e89148579",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "Level2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level2-2.swf",
+   "size": 52647,
+   "sha256": "a3afc3ff5a56cd21029b90cd6b8d140f2a73490e1c7289b4f1635aded8d6944f",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "Level2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level3-1.swf",
+   "size": 89100,
+   "sha256": "1a062192b42e361db1f952931ffa8642e4a679d2e02b24a9ded871b72cd5c5ce",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "assets",
+     "Level3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level3-2.swf",
+   "size": 410763,
+   "sha256": "176df4ec63558bb6dfa3e808dc26a81c28c559b0c3399db08848692b6c47a295",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "assets",
+     "Level3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level4-1.swf",
+   "size": 88184,
+   "sha256": "94be7eb27d0296866113a225b60705cde32e03801a7cf00623d7e2794c4e6b0c",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "assets",
+     "Level4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/levels/Level4-2.swf",
+   "size": 437269,
+   "sha256": "25b62a3a8be58bb185e9c3f795b8c5a6f447bfc5d9e239c6202a3e3500bf8e03",
+   "swf": {
+    "version": 9,
+    "width": 6000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "assets",
+     "Level4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/settings.xml",
+   "size": 109,
+   "sha256": "51e4777a901a9c44bef260d48d60ba438a77f187b4bbb500d6e6167f0b86a526"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/sounds.swf",
+   "size": 181401,
+   "sha256": "96be260922f1bcf17f20e2ab85c18d847e25fc9d57ade6508a08b591d28a7f17",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/texts/texts-eng.xml",
+   "size": 2365,
+   "sha256": "2f13eca5ec1462ecb1d623a17546857ae5df21e63d74312d0683284752595684"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/texts/texts-esp.xml",
+   "size": 2492,
+   "sha256": "c345232790bd484a79c68ec31c3cfc4c22709e92f13a3654077f70fabd394b8a"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/flapjack/candied_island/texts/texts-por.xml",
+   "size": 2416,
+   "sha256": "59e58c0850a3b248ca5a06aadc44e9f1cdc094580409f4dc4a0dd21ace0210d6"
+  },
+  {
+   "path": "www.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  }
+ ]
+}

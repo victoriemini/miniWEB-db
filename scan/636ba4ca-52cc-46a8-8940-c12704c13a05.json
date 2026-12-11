@@ -1,0 +1,35 @@
+{
+ "id": "636ba4ca-52cc-46a8-8940-c12704c13a05",
+ "title": "6teen: Skate Challenge",
+ "platform": "Flash",
+ "url": "http://www.toongames.com/game_files/games/6teen/bd80f5b517c946b99320216ded8a9d5c1285004667.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.toongames.com/game_files/games/6teen/bd80f5b517c946b99320216ded8a9d5c1285004667.swf",
+   "size": 876173,
+   "sha256": "9bc9a5ce60f8f33680492a16229eceffa45a554feb4b77a6afa64d9f2b987b95",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 700.0,
+    "height": 470.0,
+    "fps": 32.0,
+    "frames": 51,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

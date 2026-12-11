@@ -1,0 +1,15 @@
+{
+ "id": "5036b668-e532-4703-ad75-fd73775f89a7",
+ "title": "BIONICLE: Colgate",
+ "platform": "Shockwave",
+ "url": "http://localsw/bioniclecolgate/colgate.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/bioniclecolgate/colgate.dcr",
+   "size": 847165,
+   "sha256": "4ba4ad84b58323f6b4c27e962d9191c50d1c65193d2059d284973b459ad634f3",
+   "main": true
+  }
+ ]
+}

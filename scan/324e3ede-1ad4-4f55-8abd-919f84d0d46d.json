@@ -1,0 +1,91 @@
+{
+ "id": "324e3ede-1ad4-4f55-8abd-919f84d0d46d",
+ "title": "Cartoon Network Puzzles: Transformers Prime",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/yay_we_win.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/globalsettings.xml",
+   "size": 805,
+   "sha256": "91cc4918900df4f57905d3073b224ab0c69276a37134b2f387905b76b82fae17"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings1.xml",
+   "size": 191,
+   "sha256": "f75ea38d8a0c0ded1c602568b9f50590cca70e23a015bdf788eb171ea9f77f7d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings2.xml",
+   "size": 191,
+   "sha256": "dc6cd229a17cda51e361beaca17acc30058bfd73b980090fcaf39b99a2386b26"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings3.xml",
+   "size": 191,
+   "sha256": "704a7a7eb34a6d09f1dd493a7571a1f73548e9364ceb2c353161da8939436aeb"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings4.xml",
+   "size": 191,
+   "sha256": "ebac6026d9974978209f80497d513381568dc4157b961a832e57082157c7dd7a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings5.xml",
+   "size": 191,
+   "sha256": "2cc6840289c40877831ced46a7bfdf5fab716d624db1dcf1e52f58b729402b79"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/settings6.xml",
+   "size": 191,
+   "sha256": "e057838abcd0cb811b049970c6d9fc0f38ad6e703e5bad5138a5af1c0b188347"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-jigsaw/uk/transformers-jigsaw-en/yay_we_win.swf",
+   "size": 164354,
+   "sha256": "3ae285c097b6b811cfdf714c4424bca2f25ee988ef954c9a041dda846ff27e57",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 670.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "yay_we_win_fla",
+     "fl.managers",
+     "fl.controls",
+     "fl.core",
+     "com.kodemonki",
+     "com.puzzle",
+     "fl.events",
+     "fl.containers"
+    ],
+    "loaders": [
+     "fl.containers.UILoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "b0ebe360-1ed8-4c30-bd61-610c39890755",
+ "title": "Bobobo-bo Bo-bobo: Nose Hairs of Fury",
+ "platform": "Flash",
+ "url": "http://localflash/bo7/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img2.gamegape.com/fws3/3091996a.swf",
+   "size": 1929067,
+   "sha256": "c6206425d7e206621ef15c37fbbca3892130f9bb35d3b748e3e6dcb649aecdba",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 109,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "Loading"
+    ]
+   }
+  },
+  {
+   "path": "localflash/bo7/game.swf",
+   "size": 1286861,
+   "sha256": "dde23ba0e99984ce8dcaa2fcc85173e111110333835e72040e416fb3c1d67dfa",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 109,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "Loading"
+    ]
+   }
+  }
+ ]
+}

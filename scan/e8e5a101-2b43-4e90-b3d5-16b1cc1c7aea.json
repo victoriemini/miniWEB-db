@@ -1,0 +1,29 @@
+{
+ "id": "e8e5a101-2b43-4e90-b3d5-16b1cc1c7aea",
+ "title": "Toonami Sketchbook",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/ToonamiSketchBook/Toonami%20-%20SketchBook.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/ToonamiSketchBook/Toonami - SketchBook.swf",
+   "size": 114041,
+   "sha256": "ddecdfd6746f52b7d3e15180a780cae0d09d02fdd5de3003521bacdef03e2e29",
+   "swf": {
+    "version": 5,
+    "width": 456.0,
+    "height": 245.0,
+    "fps": 12.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

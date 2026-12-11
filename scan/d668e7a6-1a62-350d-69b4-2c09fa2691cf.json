@@ -1,0 +1,38 @@
+{
+ "id": "d668e7a6-1a62-350d-69b4-2c09fa2691cf",
+ "title": "Snowball Crush",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/tools/media/games_play_incrementor.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkla.com/english/play/tools/media/games_play_incrementor.swf",
+   "size": 1213226,
+   "sha256": "3250c26634d0ef1ba40f39de0e8e43fb65d11660e7f0d44a94a25a2b30b76521",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 13,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  }
+ ]
+}

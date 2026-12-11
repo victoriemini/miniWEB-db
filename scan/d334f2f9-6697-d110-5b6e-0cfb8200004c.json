@@ -1,0 +1,36 @@
+{
+ "id": "d334f2f9-6697-d110-5b6e-0cfb8200004c",
+ "title": "Jumping Jelly Beans",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/jumping-jelly-beans/english/jumpingjellybeans/laz.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/jumping-jelly-beans/english/jumpingjellybeans/laz.swf",
+   "size": 678071,
+   "sha256": "8ec138d1a98925d12f7a14aff6e13dbeb3d8461f4c0c9030820b8c5e348268a3",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 27.0,
+    "frames": 47,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

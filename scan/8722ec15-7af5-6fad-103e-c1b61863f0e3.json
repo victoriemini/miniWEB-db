@@ -1,0 +1,102 @@
+{
+ "id": "8722ec15-7af5-6fad-103e-c1b61863f0e3",
+ "title": "Power Surf",
+ "platform": "Flash",
+ "url": "http://friv-games.com/files/swf/powerpuff-girls-power-surf-1458136896_1481311999.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/ppg_surf/game.swf",
+   "size": 606070,
+   "sha256": "6c6a05ee329b0d77c167ea17f899be59bf458e29e9cebd01e4c3464b32f93950",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "friv-games.com/files/swf/powerpuff-girls-power-surf-1458136896_1481311999.swf",
+   "size": 605137,
+   "sha256": "3b6d9ec1ba58967cc529bbf5883d71f971933859833969150bcf2d44685cc2b4",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ppg/all_is_swell/ppg.swf",
+   "size": 603838,
+   "sha256": "3722ae11ab0aab14b732a7e4fb295b8a95c4712d1c75ada5b8ebe91061b70f18",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/supersurf/ppg_Surf_IT.swf",
+   "size": 589886,
+   "sha256": "3b3f015b1232a27cec86d6377fd80f86f14a643717dc41ef0c4a036740c2b9fa",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

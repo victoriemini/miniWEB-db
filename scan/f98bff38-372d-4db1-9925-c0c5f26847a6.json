@@ -1,0 +1,127 @@
+{
+ "id": "f98bff38-372d-4db1-9925-c0c5f26847a6",
+ "title": "Dodge Brawl",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/as3_preloader.swf?swf_filename=includes/media/games/as2/tdi_dodge_brawl.swf&omniture_country=fp",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/as3_preloader.swf",
+   "size": 13564,
+   "sha256": "cf3318e0d101121013f19a099826a00c18c1a264728782e90d9e9a5bd28bff01",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.classes.globalClasses"
+    ],
+    "loaders": [
+     "graphicLoader",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/includes/media/games/as2/game_dodge_brawl.swf",
+   "size": 2839990,
+   "sha256": "4aa7668ed48e0062bbe1ae073c5721de21854668c255e951ebaedb05de77b041",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 46,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/includes/media/games/as2/tdi_dodge_brawl.swf",
+   "size": 33326,
+   "sha256": "9a9edbb7617305bef4c28347dfd9b84e6f1437f57a811d1aac5f04d203b3a61d",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "be.boulevart.as3",
+     "com.omniture",
+     "com.cartoonnetwork.util",
+     "com.classes.globalClasses",
+     "tdi_dodge_brawl_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/includes/media/games/domainSettings.xml",
+   "size": 73,
+   "sha256": "2a511517d99f52315b8d2ca0acf9d5827f4ccd002d287a72ce8f3a8d3f17fe54"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/settings.xml",
+   "size": 66,
+   "sha256": "3e4bea4a301fc90dc27fd7124054738548758b7a1ada12a96a8385727ea42b79"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnapac/content/1961/game/dodge-brawl/au/dodge_brawl/tracker_3_0.swf",
+   "size": 15964,
+   "sha256": "b349b84abfc0226d27036f1c72be23aae5a4fe1a90425d22d01ffa7ae6b76bcd",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "org.phprpc.util",
+     "org.phprpc",
+     "tracker_3_0_fla"
+    ],
+    "loaders": [
+     "org.phprpc.ClassLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

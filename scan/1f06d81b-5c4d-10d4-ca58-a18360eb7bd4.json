@@ -1,0 +1,33 @@
+{
+ "id": "1f06d81b-5c4d-10d4-ca58-a18360eb7bd4",
+ "title": "Fierce Twilight",
+ "platform": "Flash",
+ "url": "http://localflash/SW_TCW_FT/SW_TCW_FT.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/SW_TCW_FT/SW_TCW_FT.swf",
+   "size": 1498928,
+   "sha256": "f480f3dab2ca1a9d8102545af42a86574b3cae9f865f038a5cb52dadc3ec174e",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 28.0,
+    "frames": 58,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

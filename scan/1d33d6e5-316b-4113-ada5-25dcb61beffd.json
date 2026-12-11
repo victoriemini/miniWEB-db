@@ -1,0 +1,32 @@
+{
+ "id": "1d33d6e5-316b-4113-ada5-25dcb61beffd",
+ "title": "Pokémon Snapshot",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/pokemon_snapshot/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_snapshot/game.swf",
+   "size": 359560,
+   "sha256": "d205dbb0e3e70ea6224c89ac2de9231674c482c8bd4b553e71d93bc9dfeda36d",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

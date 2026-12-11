@@ -1,0 +1,475 @@
+{
+ "id": "f6e7bdac-843d-81a5-a881-206b1d8d59f4",
+ "title": "Battle for Leaf Village",
+ "platform": "Flash",
+ "url": "http://www.thisispop.com/archive/naruto3/naruto3.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.thisispop.com/archive/naruto3/characters.xml",
+   "size": 13346,
+   "sha256": "41bbe136a01d12de2b2056c77c5b0f016761222153e3cf5a7c1a4dcf4d01e06c"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/naruto3.swf",
+   "size": 2816196,
+   "sha256": "61778e99911b784f636b8bafba2a95070408e272e50e7d70ce81082edd220097",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 38.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "getCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/tracker.swf",
+   "size": 7672,
+   "sha256": "7c379cb55d3a0d8e21ff6d66a962b450c670f2678e51a438df55d9f9d38fe006",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/1-1.xml",
+   "size": 7618,
+   "sha256": "2e481d16e6f6ab3405a4490887b5724c2e417a5dad6613eb068ed4fe6b808846"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/1-2.xml",
+   "size": 5471,
+   "sha256": "d15319ff1c9f9b7e6ed1263150cd413b3db541200a0bdc7df5d3e0222225e5b6"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-1.xml",
+   "size": 4410,
+   "sha256": "c1a711c0b3e1e3fef40ed6eb51b2e1fcf4092027eb42ad91bf3e571965c91d17"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-2.xml",
+   "size": 5626,
+   "sha256": "528e5bc0876bc5ad28810d07b64fe85fbef8d06a7ac0ad1e2294f8ce2dc6e36e"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-3.xml",
+   "size": 5452,
+   "sha256": "30337f02de86908de210031c3bc9c2750ffac6a0fb3e4ccb7eef8d1a265d78d8"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-4.xml",
+   "size": 5394,
+   "sha256": "cce9f9f35d2cde2aa85fd0bba29eef7a1178d6f8f847406e7b51cab66efc8472"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-5.xml",
+   "size": 4010,
+   "sha256": "d65b0526a371b2b6294a50c5dd73ac3fe16920936a110e29229bda7cfde08a6d"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-6.xml",
+   "size": 6178,
+   "sha256": "54a15d0a397d88d53f8b9ef712cf0ae6a49c0d8a4da2f27a0d574f71b2db4f1f"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/2-7.xml",
+   "size": 5306,
+   "sha256": "81d283e0059dea0fe224aedb8572d085921da96cd9df2137ef31fd10391d0455"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-1.xml",
+   "size": 3261,
+   "sha256": "9b729cff6a2ce55ffdd39062df71db899024d412242fffaec6be1fe1a4a18df2"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-2.xml",
+   "size": 6122,
+   "sha256": "41f29a3a4288efa4e530120412878cbb9f72d1c28aab3c48303013865597fb20"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-3.xml",
+   "size": 7058,
+   "sha256": "c601e269ef4636bf084726e18ba7e09531f9f16e2a9b3fe17fd2be688006100d"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-4.xml",
+   "size": 6801,
+   "sha256": "75844f404048cd48f52a9c7147a78543d2aa9216c64409ad5ab497a122e90c76"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-5.xml",
+   "size": 5072,
+   "sha256": "b651db2a2a5784a53ffc097fbe0fc42286a75d1e9b21fc41995eac05071acd3c"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-6.xml",
+   "size": 5972,
+   "sha256": "a0fc87f0462b2487bc36a5d842399c06ae0ed60bb37f07c7743f7bfe62406109"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-7.xml",
+   "size": 6599,
+   "sha256": "ed12736aae304d6452160465114e4f9fe2e7781028dff03c8998ecb44f272e6f"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/3-8.xml",
+   "size": 4775,
+   "sha256": "d8c36067f77096169be276cf37d686e17c4f5efc3ee4ad7870808e67013e41ef"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-1.xml",
+   "size": 6926,
+   "sha256": "4ee269db2627ca70e9a959ad4fcb6b3611b86a3af95e0e67a17180ecebf929b0"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-2.xml",
+   "size": 5475,
+   "sha256": "12a7bbd94c3f2680088c39bfdabe2401b8b4f55bf8e9e56ff70fb44dac9185c0"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-3.xml",
+   "size": 10844,
+   "sha256": "f1b2f4faacf4f0e6aa3a5e5d84a9cedf0174d4dc472ac321c607e8e24897d8f8"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-4.xml",
+   "size": 7262,
+   "sha256": "548695701053450afa65969f758c0722088f806baea25cfd0d0b257e2d342351"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-5.xml",
+   "size": 4932,
+   "sha256": "0f1a745b98263a49889c99c55e3a39d5540341128c95fd1024855b2cb458df10"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-6.xml",
+   "size": 7371,
+   "sha256": "48564c9b9b48906a5711bfa41dc9e09025f6833dc778d00e22627ffa8cfc5fc1"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/4-7.xml",
+   "size": 10445,
+   "sha256": "b9184699014e5ed12ad067d8482d15a050e7f5f99399d6315f8c39f52aa1c762"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-1.xml",
+   "size": 4609,
+   "sha256": "879be4f57cf46727a0db4041a9cfb49206a8afbed754e10e5e7fce2002ef4a99"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-2.xml",
+   "size": 9286,
+   "sha256": "6c709040e82d32f8f0d8015c32035f2878431d691562dadf381fae97d061bc42"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-3.xml",
+   "size": 7097,
+   "sha256": "60c7d2ff94d98a010ca88172d4e46c021b4518b1369906b808596362364c872e"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-4.xml",
+   "size": 5327,
+   "sha256": "597b1cfb23a945c37d0e22c040a31c1f3bc53a990429ebe6db1e9e4cfe2b80b5"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-5.xml",
+   "size": 6478,
+   "sha256": "7a27430f6b19e776c486731a03757a98f0a9b094c197ec623937e3e9ead07a17"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-6.xml",
+   "size": 5271,
+   "sha256": "5cbca231b10b53e6af43bf098e6595b6e686a23c3e27255493fd371dfa8a7060"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-7.xml",
+   "size": 5378,
+   "sha256": "98a4ce23d0a2b94609ae56b5bebdb3b727bcb015e9ec20f9aea0d52e19fa83f5"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-8.xml",
+   "size": 9302,
+   "sha256": "a22e34537ae3b935f75f9180c5ac11f0788e2f7ccd93393dc071fe998b82f564"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/5-9.xml",
+   "size": 7926,
+   "sha256": "b39daaa887f334044aa29abb50b41b583888e6d2656a035781a95681b89a99b2"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-1.xml",
+   "size": 4931,
+   "sha256": "1b82aa8ced3ff7978e83423722600523a93a545814d565a8fd4ddeb215b07869"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-2.xml",
+   "size": 7785,
+   "sha256": "0ba485de94159c683c7721cbc3096f7ec4e5f56e59d46a71b4d3eccae9d8d44e"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-3.xml",
+   "size": 5602,
+   "sha256": "a295c256beab04e7f5d8f9814199fc2f59b679cb37bdcc709ec947d54efc603d"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-4.xml",
+   "size": 6942,
+   "sha256": "accc04937a6893ba6459bbf26aabadc3260f30821bc2b9845f0684a9d607189f"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-5.xml",
+   "size": 5298,
+   "sha256": "0b9edcf99176054b62d12c4ef29d77ebbfa6a718e2a0d0f5e69e8b1c5c978465"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-6.xml",
+   "size": 10678,
+   "sha256": "24b1472af0441ba42b277d75ea84a474e8f4849cdcaebe49e19ab198e90a50be"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-7.xml",
+   "size": 6605,
+   "sha256": "4dc256df9372f98ae0e60d6fab434308edab0c35eb38795f95956e03d838f0e9"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-8.xml",
+   "size": 5124,
+   "sha256": "f131a0b4396f1283d470d2cca7354eb852b817bd9daeec7c92ec667e086e375f"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/6-9.xml",
+   "size": 9550,
+   "sha256": "d314576d3e0f893cdc34dc7a0f9d5792ddfdd72cbb9432d64fa6df62ca351dc9"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-1.xml",
+   "size": 3462,
+   "sha256": "60ae1083e5439b71a43163c4560d885a3d7895cbd00e720bc0215eb42ced5895"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-10.xml",
+   "size": 5419,
+   "sha256": "237647ecf3d2473dce192d79f1f89cc0499dc64fef7eed50b44142b7a5e72811"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-11.xml",
+   "size": 5436,
+   "sha256": "696ff5c1eb0a3e1b24f34f4921dd36410dbea683770a152520332f06aa87061b"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-12.xml",
+   "size": 5067,
+   "sha256": "2b6a75fe0122dc878cbabc107f148ad85a2c6fad15eee9d5847e39a1d0bd1935"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-2.xml",
+   "size": 2513,
+   "sha256": "4569a6a43413f5dab6a574451fb48b5307781295ca81e98d6f3ac5ae7b42094d"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-3.xml",
+   "size": 6919,
+   "sha256": "d975bf10286013712a9186ecb188bde44097746cc087530aa11bd248e11dfecc"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-4.xml",
+   "size": 2587,
+   "sha256": "fb6e8103f7413f2a91ebc1e003a6fc6353277f2f2873f852746bd927365930cb"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-5.xml",
+   "size": 6863,
+   "sha256": "ecb74459807b4784dd7b7f389f35789a2043612f3bbbee798330fc4e8a942cca"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-6.xml",
+   "size": 3407,
+   "sha256": "e9d9de2474e4a1fb12213d001355d0f754dcc65c51e28c3bf2dce5cd6687e575"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-7.xml",
+   "size": 3594,
+   "sha256": "b998599b9835ae4ffdbaf179b820bc85b22af876caaa5775bda299a6246aecad"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-8.xml",
+   "size": 4759,
+   "sha256": "c710e56cf36409322a36abb78800fa1ce58c1b5f01490f85a106f4bcd7ed6f0d"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/7-9.xml",
+   "size": 1856,
+   "sha256": "5944d01a900212a08eebcd4e7a2907ae14cc91d34404667397d213d51984ab70"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-1.xml",
+   "size": 4091,
+   "sha256": "3620663cb51f1d28cbb3c6723138e6ab5cf3d97d47c8536a27189daed9e8b463"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-10.xml",
+   "size": 4554,
+   "sha256": "084d114d2e7f14420a5446860c52416d35f1fc8d5bb3127c1eea7467cdba2a39"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-11.xml",
+   "size": 4121,
+   "sha256": "fc1f450ec31a460fa3fddfe3308b0e1d23e1ed4677b164578c5df1ddcd4cbd15"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-12.xml",
+   "size": 4090,
+   "sha256": "9c86399e0d60f3c814dc608b49304c70ba4fc12b55ba60337be5ae5843d8efc8"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-13.xml",
+   "size": 1464,
+   "sha256": "2049e9f9985c1baa28e8c0ac7dab53af78990c8946b7dd5988e02d2b449226df"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-2.xml",
+   "size": 5009,
+   "sha256": "280b6e8900ca2d024096ab710460c7ac9fb5635a2cc52133e3410fc6515e597c"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-3.xml",
+   "size": 4394,
+   "sha256": "7df17234acb30b8e007246aec3857ae3ea8182f763c73a908d02e6c3c9eae497"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-4.xml",
+   "size": 4780,
+   "sha256": "02de054b6e3c3f106fa9e24c09485db501f13dcb5e9353c84432fda2b33541af"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-5.xml",
+   "size": 2879,
+   "sha256": "b800c1182689e1906047c75adf061c4d129c7da325a802d6b1f0f71dbb99d313"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-6.xml",
+   "size": 5100,
+   "sha256": "8a62ee7ecca4d3110a2440beed6dd9f3429b326e033ddd4bca9130b985f921c5"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-7.xml",
+   "size": 4741,
+   "sha256": "0c5d13e7b455fe36fc9b73605846cb8ea6bce05be1e53d180b2e2cadae1b49b2"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-8.xml",
+   "size": 3243,
+   "sha256": "6dc2f90768ae6bce9855331a1156a242caca7eeba1cdff6591fa487f199e2841"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/8-9.xml",
+   "size": 2628,
+   "sha256": "65bf9e71526ff0a8c7a878f79d568354488dce84dc5ba29a432de4180c1bd2c5"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/9-1.xml",
+   "size": 3071,
+   "sha256": "4664438cc4677d8e73ac3582af22599ee9eb87a3629b2408f430a61c0f5a820b"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/9-2.xml",
+   "size": 5525,
+   "sha256": "7e9ff3ab3ed3f01fd6e06c0a6c8196ee6bc88c21eb57f66f6d929ee88729bc58"
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/forest.swf",
+   "size": 728844,
+   "sha256": "4372d02832c59df99283e56731af58e1bf347436de3efd8cbbbda19113a42416",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/river.swf",
+   "size": 866094,
+   "sha256": "eef0f901ff4b594d38f03ad29371578ae0b50e9b3e02f53360f3d1bb66584781",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.thisispop.com/archive/naruto3/zones/stadium.swf",
+   "size": 1525487,
+   "sha256": "b771e9d429897f0cd8b5e7c8a2aa78503d6de45f1cd2503e37aa797b5ab10243",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "410f8991-7c8b-45fb-82b7-fff0a47c1a41",
+ "title": "Samurai Jack: Aku's Ruins",
+ "platform": "Shockwave",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/loader.dcr --forceTheExitLock 0 --setTheRunMode \"Plugin\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/game.dcr",
+   "size": 896291,
+   "sha256": "51f7b626ccd2a8beadc45699431578447d5a4dd5418ba18282500ae7ad80f2b1"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/loader.dcr",
+   "size": 19256,
+   "sha256": "75229bb7dfbd5e8db70bc16dabba4a9bd6e65941b288ca0f633c2be3d5fdd9a4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/111.cct",
+   "size": 116585,
+   "sha256": "ec06b87479f7b435e084f475fce307a83046a3c53ee3ecc6b46bf1eb14f1f47a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/112.cct",
+   "size": 137641,
+   "sha256": "3b12c731bb924f8693e977e6bc3e2c525fd265f9003a4296668a1fa95440cd60"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/121.cct",
+   "size": 126055,
+   "sha256": "05038031b35362c1677b04167f99f49e882530b51c65e2dcf1aa5792d93771ac"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/122.cct",
+   "size": 166665,
+   "sha256": "53f8036edc4a3eedc69b9577fa7563c25f3b7aa003f2df8c1272be1dc0ef8426"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/131.cct",
+   "size": 136174,
+   "sha256": "1bd7de532bef061702dd79940f467040040628a95d5ef4da91398b04e249bb81"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/132.cct",
+   "size": 144298,
+   "sha256": "9ada7a921d5257f575b582a68e2e82154766fff0f2a990f553b2a23390af87d6"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/211.cct",
+   "size": 134311,
+   "sha256": "33c9c8ac445c30be74d5f9724b98383062f26743dc33b381727006af28751abe"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/212.cct",
+   "size": 138900,
+   "sha256": "59dd1a9d79cf0fb7526826926621e994e687b82c1214f2bc4ff736d902fc4fe5"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/221.cct",
+   "size": 144536,
+   "sha256": "826b69ec0eaceb2a086ca85d79183abb5bb46e153b86dd0f4a5bd79f85739c07"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/222.cct",
+   "size": 145081,
+   "sha256": "502d61c5c9b1d91ff89fc1ae550b289d8622dd92a5bc1942a3c77c6b10aefe14"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/231.cct",
+   "size": 158706,
+   "sha256": "0077cef6be4d7ad0353370c826376ef3df7af4853303cf9ecbfd861d5064214f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/232.cct",
+   "size": 156476,
+   "sha256": "32d87b51824ffba3535238ff9d16bda2f6e7609ed1909c23cd29314383f1ab31"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/311.cct",
+   "size": 168175,
+   "sha256": "624b30ac0e542c13592e6c65737945f4129764e9d62ddbdabc96749d12c95213"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/312.cct",
+   "size": 175955,
+   "sha256": "da2069666b3d387b335407dad828a30503f16365000f3f32585c04beb0aac5d2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/321.cct",
+   "size": 173487,
+   "sha256": "c89090eb3c2d6747ee952c53cf8043ce693a78ed67b743e8b0dbbf6f65c1f024"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/322.cct",
+   "size": 192954,
+   "sha256": "27caf73754c60202536d609169b95bbff0d7fe02ab7ed679be0507125958f601"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/331.cct",
+   "size": 146559,
+   "sha256": "980699d363b6196663defafbe94db18421036f5a7fa7c24972950f4bd7720793"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/332.cct",
+   "size": 163372,
+   "sha256": "2010416ef14d287b67c3bc952c6c25ed515abf389dfad2691bed7305c11ba134"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/mapas/mapaLayers.cct",
+   "size": 802,
+   "sha256": "fcc4bb819980c5e00bc62756c62a053d1ac9da1bfd3accc1213f7bbb346f24a3"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/game.dcr",
+   "size": 899514,
+   "sha256": "cdd08fd5df0124c6e2d31f7f2946637c69d137a7c27acfcefe212035da474ea9"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/loader.dcr",
+   "size": 19437,
+   "sha256": "88ff658962149882accfdf29ebf4e018eb454e611272dad531a8ecf67ceaa700"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/111.cct",
+   "size": 116585,
+   "sha256": "ec06b87479f7b435e084f475fce307a83046a3c53ee3ecc6b46bf1eb14f1f47a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/112.cct",
+   "size": 137641,
+   "sha256": "3b12c731bb924f8693e977e6bc3e2c525fd265f9003a4296668a1fa95440cd60"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/121.cct",
+   "size": 126055,
+   "sha256": "05038031b35362c1677b04167f99f49e882530b51c65e2dcf1aa5792d93771ac"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/122.cct",
+   "size": 166665,
+   "sha256": "53f8036edc4a3eedc69b9577fa7563c25f3b7aa003f2df8c1272be1dc0ef8426"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/131.cct",
+   "size": 136174,
+   "sha256": "1bd7de532bef061702dd79940f467040040628a95d5ef4da91398b04e249bb81"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/132.cct",
+   "size": 144298,
+   "sha256": "9ada7a921d5257f575b582a68e2e82154766fff0f2a990f553b2a23390af87d6"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/211.cct",
+   "size": 134311,
+   "sha256": "33c9c8ac445c30be74d5f9724b98383062f26743dc33b381727006af28751abe"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/212.cct",
+   "size": 138900,
+   "sha256": "59dd1a9d79cf0fb7526826926621e994e687b82c1214f2bc4ff736d902fc4fe5"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/221.cct",
+   "size": 144536,
+   "sha256": "826b69ec0eaceb2a086ca85d79183abb5bb46e153b86dd0f4a5bd79f85739c07"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/222.cct",
+   "size": 145081,
+   "sha256": "502d61c5c9b1d91ff89fc1ae550b289d8622dd92a5bc1942a3c77c6b10aefe14"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/231.cct",
+   "size": 158706,
+   "sha256": "0077cef6be4d7ad0353370c826376ef3df7af4853303cf9ecbfd861d5064214f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/232.cct",
+   "size": 156476,
+   "sha256": "32d87b51824ffba3535238ff9d16bda2f6e7609ed1909c23cd29314383f1ab31"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/311.cct",
+   "size": 168175,
+   "sha256": "624b30ac0e542c13592e6c65737945f4129764e9d62ddbdabc96749d12c95213"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/312.cct",
+   "size": 175955,
+   "sha256": "da2069666b3d387b335407dad828a30503f16365000f3f32585c04beb0aac5d2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/321.cct",
+   "size": 173487,
+   "sha256": "c89090eb3c2d6747ee952c53cf8043ce693a78ed67b743e8b0dbbf6f65c1f024"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/322.cct",
+   "size": 192954,
+   "sha256": "27caf73754c60202536d609169b95bbff0d7fe02ab7ed679be0507125958f601"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/331.cct",
+   "size": 146559,
+   "sha256": "980699d363b6196663defafbe94db18421036f5a7fa7c24972950f4bd7720793"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/332.cct",
+   "size": 163372,
+   "sha256": "2010416ef14d287b67c3bc952c6c25ed515abf389dfad2691bed7305c11ba134"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/samurai_aku_ruins/mapas/mapaLayers.cct",
+   "size": 802,
+   "sha256": "fcc4bb819980c5e00bc62756c62a053d1ac9da1bfd3accc1213f7bbb346f24a3"
+  }
+ ]
+}

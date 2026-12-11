@@ -1,0 +1,112 @@
+{
+ "id": "2ddf65a9-65cc-4713-96e3-7dc99ad1d479",
+ "title": "Invisible Chasers",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/687/game/invisible-chasers/stem/invisiblechasers-en/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/687/game/invisible-chasers/stem/invisiblechasers-en/assets.swf",
+   "size": 3640500,
+   "sha256": "0e26aac50e09f599c90a4af1136bab46f88bd6677588fa1a825f3469bed6e410",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 85,
+    "packages": [
+     "assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/687/game/invisible-chasers/stem/invisiblechasers-en/main.swf",
+   "size": 49879,
+   "sha256": "9b83f63cdd8d66f931faef0c8dac1a4f73fe44d39e5902a5f02cb2b37f4d1d55",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 75,
+    "packages": [
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "cb.media",
+     "bonus",
+     "cb.data",
+     "cb.utils",
+     "cb.display",
+     "cb.signals",
+     "bonus.events",
+     "jh",
+     "cb.gameloop"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/687/game/invisible-chasers/stem/invisiblechasers-en/preloader.swf",
+   "size": 23038,
+   "sha256": "d3be10c400f4c55f0782950ba9751c0fce9623d5a5238fa396a43e37e41d0fa6",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "preloader_fla.CNGamesAnimation_6",
+     "preloader_fla.LoadingProgress_2",
+     "preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

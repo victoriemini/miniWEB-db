@@ -1,0 +1,29 @@
+{
+ "id": "88c2c929-6203-4c2b-b949-dabcef751dec",
+ "title": "Battle Forts",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/coo/games/arcade/grimandevilbattleforts/en/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/coo/games/arcade/grimandevilbattleforts/en/game.dcr",
+   "size": 874486,
+   "sha256": "0bc7ebadd36eb515f80be9baf0d46f7a6ff4a8be39c73de051491c1e948079f2"
+  },
+  {
+   "path": "cartoonnetwork.com/coo/games/arcade/grimandevilbattleforts/sp/game.dcr",
+   "size": 1067040,
+   "sha256": "bbed70be117ddf893a58ebe256c8aa03ceecc2b4267ba1e6438d3e5bf046f47b"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_forts/game.dcr",
+   "size": 1067712,
+   "sha256": "6cbc9b4a17fd48f20cc28d771af6fa502103143ce1060e7f0182f3f19a576c41"
+  },
+  {
+   "path": "www.cartoonnetwork.virgilio.it/play/content/it/ge_battleforts/GEBattleForts_IT.dcr",
+   "size": 1389460,
+   "sha256": "c87cb923cb8dc61c146815d6576646e4d64334379903388ebaeeca529188c431"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "0eb936c0-4a39-4387-9890-48d0ebed383f",
+ "title": "Are You a Golden Gamer?",
+ "platform": "Flash",
+ "url": "http://www.chuckecheese.com/chuck-e-games/games/golden-gamer/loader600by400.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.chuckecheese.com/chuck-e-games/games/golden-gamer/loader600by400.swf",
+   "size": 1862,
+   "sha256": "fe5421a7d05d45bcd5bfb72ae2dedaae8568a94e8cbd8972603f1f4b7e7a6b3b",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

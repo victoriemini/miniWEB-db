@@ -1,0 +1,33 @@
+{
+ "id": "1f398ace-bf38-4be6-992f-3a09afd44fd1",
+ "title": "Little Robots: Picture Pairs",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/littlerobots/game/picturepairs/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/littlerobots/game/picturepairs/game.swf",
+   "size": 913459,
+   "sha256": "8029d37f330b7eba0c8882c919d7c660d204bed4dc5b59aebfb879036b2480e0",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 111,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

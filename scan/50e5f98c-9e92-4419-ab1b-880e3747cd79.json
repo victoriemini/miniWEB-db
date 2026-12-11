@@ -1,0 +1,30 @@
+{
+ "id": "50e5f98c-9e92-4419-ab1b-880e3747cd79",
+ "title": "Codename: Kids Next Door - Escape Mission",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/coo/games/adventure/knd/escapemission/en/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/coo/games/adventure/knd/escapemission/en/game.dcr",
+   "size": 774137,
+   "sha256": "5a30b0f40d37b8ed2cf695584cd8b3a61b7031df518e28e1068d4a7a52edb39d",
+   "main": true
+  },
+  {
+   "path": "cartoonnetwork.com/coo/games/adventure/knd/escapemission/sp/game.dcr",
+   "size": 707104,
+   "sha256": "923ac9adba04f428a54ce2bdbeabeeb8b37422ec23307b6ad3c2f4bf7ce2642e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/escape_mission/game.dcr",
+   "size": 706434,
+   "sha256": "bd9678a759572018adb1a69213f4858bc15e51d9b51b42655879b59df57fe625"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/escapemission/EscapeMission_it.dcr",
+   "size": 750881,
+   "sha256": "34fb79f93b2c51e1842fad1e3fc20efa67a9eab7adaa18dfbb42213cad9e37d4"
+  }
+ ]
+}

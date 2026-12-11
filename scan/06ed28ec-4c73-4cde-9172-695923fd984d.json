@@ -1,0 +1,90 @@
+{
+ "id": "06ed28ec-4c73-4cde-9172-695923fd984d",
+ "title": "Tom's Trap-O-Matic",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/tj/trapomatic/tj_trapomatic.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/cc_toms_trap_o_matic/game.swf",
+   "size": 6872,
+   "sha256": "cd17e265243f69208a22621116736e02fd77b3ca4b4f2adb109f3d342acf81ae",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/cc_toms_trap_o_matic/trapomatic_pt.swf",
+   "size": 1484558,
+   "sha256": "cff091f5124552c2dae9f718a8d445a2a8cc73073a7ec6f836d150fbd21d6208",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 214,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "intro_out",
+     "loading",
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/tj/trapomatic/tj_trapomatic.swf",
+   "size": 1499215,
+   "sha256": "9263cb52940be39a3f7317c518e22cb2d9163d3bb4b4ba12be5baa951b054583",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 214,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "intro_out",
+     "loading",
+     "preload"
+    ]
+   }
+  }
+ ]
+}

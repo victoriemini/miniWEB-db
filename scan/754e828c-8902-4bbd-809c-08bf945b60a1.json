@@ -1,0 +1,153 @@
+{
+ "id": "754e828c-8902-4bbd-809c-08bf945b60a1",
+ "title": "Beywheelz Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201208_beywheelz/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201208_beywheelz/index.html",
+   "size": 5093,
+   "sha256": "ea53d336b90b634795183a7bc73092418155cb8183c591df39f90209f740a735",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201208_beywheelz/index.swf",
+   "size": 1118101,
+   "sha256": "71fd5e3b5556f6c1d70803755a9f52bff5153a6e7edf7a0494abf62f94936798",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 900.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 73,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "index_fla",
+     "com.omniture",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201208_beywheelz/rules.html",
+   "size": 15010,
+   "sha256": "3a9ab2c280c03ec9d862a58481c00859c638360cc64a28fa57fcfe48f075c45f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/metatags/total_games.html",
+   "size": 88,
+   "sha256": "fa2a24d24da5bbb3323404ffb7d3e5a4a01aff24010082273910af98cfdc9e07"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/navigation.xml",
+   "size": 8349,
+   "sha256": "a7dafe9074bcadc368229d90d92f5d52b575372d6c277e78354fbefcdd7778a2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/clickmap/ClickMapTracking_globalnav.js",
+   "size": 3351,
+   "sha256": "1d69f54880e04f1bfc748b98989fb86ee57f69865b8cd0df29c8dbec7f3aff4f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/CartoonMSIB.js",
+   "size": 9866,
+   "sha256": "1fb746762c8350738d43cbd6c818688d6f6ad9369a75c9c01410c0053d606569"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/data.js",
+   "size": 80917,
+   "sha256": "29b85fe08d4117eb7565c75302dd08d426382f372c78f6cbd7036569039a6548"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/globalnav.js",
+   "size": 10546,
+   "sha256": "ef525af634e65a481308d09dae22f4208f36aae3d29f67e0f676f4ca60a71a49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/login_module.js",
+   "size": 26,
+   "sha256": "0d515ba9fae1f44d28c2edf21bfef91a1dff8aaf1d318b0c50ef54d115bffe1c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jq.js",
+   "size": 69989,
+   "sha256": "9bb7215ec64011fa295930f1103687765f225f99230018ff046772306f196476"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.cookie.js",
+   "size": 4246,
+   "sha256": "4f6a9c99d36c51fabdd3e290c6a7fafb8252e6f34627d37d133ee9381a7880e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.jcarousel.min.js",
+   "size": 15956,
+   "sha256": "5703c36189c512be91e612a8deb81a5d46fba2029e1bf98ea8d67801ab252c61"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/parseTime.js",
+   "size": 1611,
+   "sha256": "d27a7491eab2590cbe2fa325aba528c780d5f4e3fcdf581db94722cf585445dd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  }
+ ]
+}

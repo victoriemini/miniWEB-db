@@ -1,0 +1,300 @@
+{
+ "id": "01e17439-52ee-3093-f2df-0b47112c2080",
+ "title": "Chaos Tag",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/gympartner/chaostag/ctn010.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_adam.swf",
+   "size": 49366,
+   "sha256": "514cab29b20d8392c2bac58c3d2715ce77f3732afc9fcc5307a7ce9830aa8436",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 145,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_elephant.swf",
+   "size": 44241,
+   "sha256": "f37981d04f44c12653369189cb9cf944e1a76cd0a3f0fe2808859ddbd1f76e03",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 121,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_jake.swf",
+   "size": 59786,
+   "sha256": "b5ffb098eda9b1edec0df3ea325a2af13e318ff21934f52fa6b2c7e608a06c85",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 145,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_lupe.swf",
+   "size": 37848,
+   "sha256": "ae76f50511a6306872edc6a6ef5aaadd9693d2fc0ce6ff9cd2a316221795a783",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 145,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_shark.swf",
+   "size": 39599,
+   "sha256": "6ca5ba923ec1442ebfbffa060c0d67adec8163534ca95ae0550232c7c48f8e8a",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 145,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/char_snake.swf",
+   "size": 61934,
+   "sha256": "01e29e75ed4b8d5c9417c1e9c82ab1118e1223ddb559932d86f5388b5e4d5e92",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 121,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/config.xml",
+   "size": 4207,
+   "sha256": "40c643c32df0031ab6ea7a05d02c2a0cb6952a615cbe10582afd7a101c8f4792"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/CT-loader.swf",
+   "size": 11918,
+   "sha256": "a91add65ced18656978fcafedfb2ecf2e66685e15262f2f9c5551477a6799242",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/ctn010.swf",
+   "size": 995276,
+   "sha256": "10ece9e7423491387d0aac0e0f655002f7a715507bf94da71151785abad9d482",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/gym_help.swf",
+   "size": 72157,
+   "sha256": "4ca8a7937de4efe9464f3d36f8d0fa4b3678ddf1ed61a273a90a6fb144c67d33",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 28,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/gym_introscreens.swf",
+   "size": 160594,
+   "sha256": "814dec04762f6867c04b6c9e21267b7dc14f235a5c9ac967c0a81b80d36cb546",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 197,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/gym_winscreen.swf",
+   "size": 247704,
+   "sha256": "0dd44de8d0f6bdbdf22b1dba4f5478e815b14797567df5291cba1778a52440b0",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 113,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/chaostag/hud.swf",
+   "size": 26976,
+   "sha256": "e80d5e27f30f8e9bde5a5b9571b6055f1c33a77462c20c9ff0d9ba44cb37d8a6",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/gympartner/chaostag/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,699 @@
+{
+ "id": "8d54fd83-bda3-4506-8628-472b7da41352",
+ "title": "Rhythm Heroes",
+ "platform": "Flash",
+ "url": "http://swf4.gamegape.com/11886f7f/11886f7f.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf4.gamegape.com/11886f7f/11886f7f.swf",
+   "size": 164807,
+   "sha256": "ef7649cda2aed61fbb83ce18f368f01353a1d34c71e7aa227f10080de17a256b",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 83,
+    "packages": [
+     "levels",
+     "ui",
+     "com.luminicbox.log",
+     "game_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "gs",
+     "txt",
+     "buttons",
+     "view"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ContinueTxtPreloader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "PreloaderContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/assetsLevel1.swf",
+   "size": 945533,
+   "sha256": "3e9a96f69f2de9b1cd6714272e2d13d21c07b636af670c93e119404f257e62db",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "assetsLevel1_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/assetsLevel2.swf",
+   "size": 902973,
+   "sha256": "b237f41b847b26a50dd43f775997b33a1df84f79104988a79031ae39399d7498",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "assetsLevel2_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/assetsLevel3.swf",
+   "size": 1143628,
+   "sha256": "6492e6de624596aa346acec4aee6d9bfdc31212327bd2e363db8a579367bc97f",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "assetsLevel3_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/assetsLevel4.swf",
+   "size": 568391,
+   "sha256": "0a304e78a0a51a7d014f708f00b28c4c0f00dc395d385d5a7df762374113d386",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 70,
+    "packages": [
+     "assetsLevel4_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/config/config.xml",
+   "size": 9149,
+   "sha256": "a7fe4d60d75b18c6fba0aa8aaa3b14c9283a4e78fef200942b6ef875d851b292"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/configLevel1.xml",
+   "size": 11313,
+   "sha256": "eecf81af041e959916ac99e4aa6b3c5802e1eb5e4c3cfca5a1c2920f96e7eb58"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/configLevel2.xml",
+   "size": 13049,
+   "sha256": "851305471598902f91f5468bb343a40c638336adb3d3c3fc9c913e9f008dc260"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/configLevel3.xml",
+   "size": 14939,
+   "sha256": "02d88694eb4660a98e451d3c067640b5ef4de2bc50f32e3dd5cb98ce1b4c29b1"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/configLevel4.xml",
+   "size": 5473,
+   "sha256": "7e1c881abd5f8045b769802839c25d804b2936943b4069628394b636d554db6a"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/sounds.swf",
+   "size": 619250,
+   "sha256": "3e90a68d500760600fed0c07ab1dfbb5cd83a8f234de0973fcc792596612d56e",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [],
+    "loaders": [
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/texts/texts-eng.xml",
+   "size": 5923,
+   "sha256": "f79763a7ac9dfa06663261af5f26103407b74e735440e32bf6f3fc6688fbfd12"
+  },
+  {
+   "path": "swf4.gamegape.com/11886f7f/widgets.swf",
+   "size": 1301143,
+   "sha256": "69b01b8f4e5c3689a18d6c2f33f79eae7092a3293746f0132283c654e51c5e33",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 152,
+    "packages": [
+     "widgets_fla",
+     "com.luminicbox.log",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LevelLoadingTransitionAsset",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/11886f7f.swf",
+   "size": 164807,
+   "sha256": "ef7649cda2aed61fbb83ce18f368f01353a1d34c71e7aa227f10080de17a256b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 83,
+    "packages": [
+     "levels",
+     "ui",
+     "com.luminicbox.log",
+     "game_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "gs",
+     "txt",
+     "buttons",
+     "view"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ContinueTxtPreloader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "PreloaderContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/assetsLevel1.swf",
+   "size": 945533,
+   "sha256": "3e9a96f69f2de9b1cd6714272e2d13d21c07b636af670c93e119404f257e62db",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "assetsLevel1_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/assetsLevel2.swf",
+   "size": 902973,
+   "sha256": "b237f41b847b26a50dd43f775997b33a1df84f79104988a79031ae39399d7498",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "assetsLevel2_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/assetsLevel3.swf",
+   "size": 1143628,
+   "sha256": "6492e6de624596aa346acec4aee6d9bfdc31212327bd2e363db8a579367bc97f",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "assetsLevel3_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/assetsLevel4.swf",
+   "size": 568391,
+   "sha256": "0a304e78a0a51a7d014f708f00b28c4c0f00dc395d385d5a7df762374113d386",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 70,
+    "packages": [
+     "assetsLevel4_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/config/config.xml",
+   "size": 9149,
+   "sha256": "67c6bbf2adb4b6c42052d313c373172fce40b252e23c8dcf1550126430070019"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/configLevel1.xml",
+   "size": 11313,
+   "sha256": "eecf81af041e959916ac99e4aa6b3c5802e1eb5e4c3cfca5a1c2920f96e7eb58"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/configLevel2.xml",
+   "size": 13049,
+   "sha256": "851305471598902f91f5468bb343a40c638336adb3d3c3fc9c913e9f008dc260"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/configLevel3.xml",
+   "size": 14939,
+   "sha256": "02d88694eb4660a98e451d3c067640b5ef4de2bc50f32e3dd5cb98ce1b4c29b1"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/configLevel4.xml",
+   "size": 5473,
+   "sha256": "7e1c881abd5f8045b769802839c25d804b2936943b4069628394b636d554db6a"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/game_1399139656.swf",
+   "size": 165262,
+   "sha256": "68b8954fb913ba5a9e798e29ae1119c6ef22a4ef3afcf38e9a26d456af5a5c5f",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 84,
+    "packages": [
+     "levels",
+     "ui",
+     "com.luminicbox.log",
+     "game_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.turner.cnla",
+     "gs",
+     "txt",
+     "buttons",
+     "view"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ContinueTxtPreloader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "PreloaderContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/sounds.swf",
+   "size": 619250,
+   "sha256": "3e90a68d500760600fed0c07ab1dfbb5cd83a8f234de0973fcc792596612d56e",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [],
+    "loaders": [
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/texts/texts-esp.xml",
+   "size": 5321,
+   "sha256": "e010654001508a89005e2aeba621fdeefcfa8f1a90d4a901f85c66de0fc70477"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/heroes-del-ritmo/es/at-rhythmheroes-es/widgets.swf",
+   "size": 1301143,
+   "sha256": "69b01b8f4e5c3689a18d6c2f33f79eae7092a3293746f0132283c654e51c5e33",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 152,
+    "packages": [
+     "widgets_fla",
+     "com.luminicbox.log",
+     "com.reintroducing.sound",
+     "utils",
+     "gs",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LevelLoadingTransitionAsset",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

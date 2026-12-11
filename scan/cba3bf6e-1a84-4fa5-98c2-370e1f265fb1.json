@@ -1,0 +1,30 @@
+{
+ "id": "cba3bf6e-1a84-4fa5-98c2-370e1f265fb1",
+ "title": "Cartoon Network Coloring: Scooby-Doo!",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/color_scooby/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/color_scooby/game.swf",
+   "size": 107557,
+   "sha256": "c14528379b7020f4ba0cd9e61edc2308d032b841a255782deb8c836bb014ae04",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "5726e836-ab99-4833-a532-5d57ab2e5ecb",
+ "title": "Big Shot Video Director",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/powerpuffVideoDirector/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/powerpuffVideoDirector/game.swf",
+   "size": 179857,
+   "sha256": "c63b2e9420bbe7de81fd9cbcd1a2b12ae274142e7ca18b55ee99254697d856a4",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 600.0,
+    "height": 350.0,
+    "fps": 10.0,
+    "frames": 42,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

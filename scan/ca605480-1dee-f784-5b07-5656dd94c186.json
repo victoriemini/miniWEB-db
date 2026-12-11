@@ -1,0 +1,30 @@
+{
+ "id": "ca605480-1dee-f784-5b07-5656dd94c186",
+ "title": "Justice League Super Cubes",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/justicel.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/justicel.swf",
+   "size": 15285,
+   "sha256": "79b8403ad9797eab35c60d458e00866ef0d4255cf1234da9dacd3d863663bf68",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "c522ba45-ede3-4239-b00e-83c3a5f96eed",
+ "title": "Cricket Open Championship",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/ppg/cricket_open_championship/tennis.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/ppg/cricket_open_championship/tennis.swf",
+   "size": 2525130,
+   "sha256": "ec59fbd8c13a5b749f3daa4015f9364f47c5da6e1cc7f0732d854cf5477d7c6c",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 25.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "mx.core",
+     "Tennis",
+     "gameCommon.screens",
+     "gameCommon",
+     "mx.utils",
+     "gameCommon.manager"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_PreloaderClip"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

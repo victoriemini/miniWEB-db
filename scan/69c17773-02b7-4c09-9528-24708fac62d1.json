@@ -1,0 +1,989 @@
+{
+ "id": "69c17773-02b7-4c09-9528-24708fac62d1",
+ "title": "Spot the Block Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/200804_fda/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/1serving4U_lyrics.html",
+   "size": 933,
+   "sha256": "0fde03dc6575b7d0153c32f6157a48eaa17ad3d943538b250a881ac810970fb0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics.html",
+   "size": 2557,
+   "sha256": "95a9c068a811005bfbd81668ecf44f3303bcd8e4da9c106c4be01cf0a07838a8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics10.html",
+   "size": 2568,
+   "sha256": "274fccf427b81e758c758f32b6a72f35c32fa42fbcc89870473ed4569d38a498"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics2.html",
+   "size": 2696,
+   "sha256": "8d54a0e93db2b1ddcc3666d7a3cd5c398714cd8ed55c3cbdd999a6236a5f3885"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics3.html",
+   "size": 2560,
+   "sha256": "1e448d15023c3890f142eba6b9996600f856cd0b927202d2975cd692e827cc50"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics4.html",
+   "size": 2554,
+   "sha256": "c384f316b636facbdd4f6f9a514238f71e9f15ffc4f7d965e56b11df9298840c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics5.html",
+   "size": 2552,
+   "sha256": "6c1c0aef4efa0ca7a16c146f758a5d407751a34feb3a9491e9c8042832648337"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics6.html",
+   "size": 2560,
+   "sha256": "6eaa63987601a4ed9517483f4f055f91092e99283f0ee521078cec436236b606"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics7.html",
+   "size": 2561,
+   "sha256": "73f983d4e8cde2311a5acd2830f3477d7e07d32dad4124ecf46f80e814261ea9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics8.html",
+   "size": 2561,
+   "sha256": "310229c72a96ef0686000cec9f5c1e0b258e036af6c493278151c46711cea109"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/basics9.html",
+   "size": 2562,
+   "sha256": "f061b96df35127c45a3e4cd18006912c1434350a7de5fe974ae31253a5b2a671"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/ClearOverPlaySeekMute.swf",
+   "size": 3497,
+   "sha256": "175c08b3575edbd119cc04ed831c9a0e9e16556580bf4485de4ad12a07ccfbe7",
+   "swf": {
+    "version": 8,
+    "width": 720.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/downloadmusic.html",
+   "size": 2270,
+   "sha256": "d27a0ebc902265a9d1114cf117c05c756f3cb48b9e1f96b77095a52edcd56fa2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/downloads.html",
+   "size": 2584,
+   "sha256": "55e6f74fd84692997e1db0e63d553094453c6cc115bd1a04e2036c65913ad722"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/flashpage.html",
+   "size": 12173,
+   "sha256": "80385e1d85f8c643ba181ae11eb2922edb095c4bf79939f2c9ca910eb0918026"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/guide.html",
+   "size": 1276,
+   "sha256": "497da9125adcbc686a996da9903386828b8e689cc8dc1778586727d10e9d3589"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_bad.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_badsplit.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_calories.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_DV.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_good.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_servings.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/block_servingsper.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics1.html",
+   "size": 2660,
+   "sha256": "64469c92b11cc0f12f3ba7d16e6e1c2be460dc9fb1132d2b679bfb369d9b04f4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics10.html",
+   "size": 2880,
+   "sha256": "c05175400a621ea585129868205ec8e41831ad421dc50c66763e9ec3624d3131"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics11false.html",
+   "size": 2891,
+   "sha256": "4c6500490f6db2d87926d55215cbb7076aecabc00132ba6ac2b76dff2c7abed0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics11true.html",
+   "size": 2937,
+   "sha256": "b095c82baa31fcdf8ab7ebdde0ef64991a28ceb9445c5915706ccce9bc93e44a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics12.html",
+   "size": 2806,
+   "sha256": "3b31cc29c69d6b3ac2a1543d7224f26af8f9703bbe4f60cd5aa51ab4951b6626"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics13.html",
+   "size": 2651,
+   "sha256": "0be2aea198e9be494e4dfb4a9b39b5be932d0baabc3a3e322aad723a6cc80ec9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics2.html",
+   "size": 2990,
+   "sha256": "f029916bcaa6e9cc9e8a35ca2fe4f097a3d83868a69f7b9deab806da61339cdd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics3.html",
+   "size": 3019,
+   "sha256": "7bfb4ba601b35abca2855ec45aaa3add2f9578f8db509bebb7fca06ccca52b04"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics4.html",
+   "size": 3037,
+   "sha256": "6bd047572c29f6a1b28fb143013cd101b08684a4fdc88ed9c2409a00e6aa7248"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics5.html",
+   "size": 2947,
+   "sha256": "80702e4a8f04cb9bf549e84985f97ee7ea30a24aa06cf424736264c144e201e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics6.html",
+   "size": 2953,
+   "sha256": "62c5cfa39d9de976a212da1762305b6741aab54e07e84d847b5503f1c59d67ba"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics7.html",
+   "size": 3129,
+   "sha256": "3912497a579668e2594db00bde7764732d39e857fb11a4be50d3715837a1036b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics8.html",
+   "size": 3025,
+   "sha256": "151e106af655e7df089e145d9669302f0eadfd341e84af3336e10d2e3b20dc94"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics9less.html",
+   "size": 2995,
+   "sha256": "08d548f36452bc7fd2837914410d8d70e58b15078bf19fdcb4611522e78591f6"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockbasics9more.html",
+   "size": 3039,
+   "sha256": "e0607789c591d062d5fd2fbac10600da84d4d907847b47a90e1a7f34ab5f22b7"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz1.html",
+   "size": 2651,
+   "sha256": "3b4a26f1aadcbd7fca445f280d47554d25d235f10577a05a9f7289ba1ab96aab"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz10a.html",
+   "size": 3725,
+   "sha256": "592d96deea91a04ac680d415d10016bd6bd40d7ec63f4238c9f21320aee0c5f9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz10b.html",
+   "size": 3723,
+   "sha256": "8fc4799b3e3aa7ac1167366a57602aabf908742578749c7026305e89455aee13"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz11.html",
+   "size": 3025,
+   "sha256": "8323ef8e8ca607adfe4ddf5c9ffcf0d2d4ef0ce8fa70d48b09b41e6f154e1270"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz12a.html",
+   "size": 3659,
+   "sha256": "d4be215741245c80d541a4f439a16d229663111c1448b7381c405a71817fcfa3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz12b.html",
+   "size": 3577,
+   "sha256": "b00161d3438e98d357f5688ab974b31371852b58dd15b7d2b16e79ca09fcda2e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz13.html",
+   "size": 2692,
+   "sha256": "3df4eb2467754402c48a68c476f961c1c09122eb6a2c3ee33f6edd44c63514a8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz14a.html",
+   "size": 3015,
+   "sha256": "a0639b677346adef67a48c3962bacda777944fe4d3d317d12e8179fb1a46d4ec"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz14b.html",
+   "size": 3068,
+   "sha256": "7b258b4ba30ee3b9234ace607beae1be81dbf149ea0d09da5fb6b0bc1ccc49ab"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz15.html",
+   "size": 3054,
+   "sha256": "16b66c8daf5efcd5dc133d09a2e268e377d3656b69038743bdca75e52fff8c35"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz16a.html",
+   "size": 3690,
+   "sha256": "95d469b1d60a813d32798d2015ffd16f0d60b20e56e8be4160a8ae9cc0b81868"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz16b.html",
+   "size": 3688,
+   "sha256": "683d56e69909092a15cdeda8cd2f43640ce8e7e706a30d5691533b0beb4da00e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz17.html",
+   "size": 2999,
+   "sha256": "38fb54f292ceaa0cd032656d669b35583d965e522bf314d3e011a9970ee43101"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz18a.html",
+   "size": 3592,
+   "sha256": "9e2883fd03b266ef9b0cb2f62207979bb91eb903f9090701726bb45ae34df678"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz19.html",
+   "size": 2763,
+   "sha256": "aaf18d79af4986bdf8158e6449b9a6c358a90be8559d9c235de03316c2764c25"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz20a.html",
+   "size": 3192,
+   "sha256": "33c1c35dba11bc65df1fe7216b62a2dd09f71b51db61aec64980b2271ff7e8d0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz20b.html",
+   "size": 3372,
+   "sha256": "273bb47442d735cb0c4e5db5fc4958ef94ad925c507c9053f6ff708a68f12e86"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz2a.html",
+   "size": 3253,
+   "sha256": "19a90d9744a2a2607fe11a314b0ccd61362b0122a5262f0959dde3bea8967873"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz2b.html",
+   "size": 3217,
+   "sha256": "07836107e873b9deeee9c8d27c3a90a24ed9fa41e289ae79e3fdd1d6e7c3a135"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz3.html",
+   "size": 3078,
+   "sha256": "18af6b478282c38de160d6b7646d2ecbd5ef5cca4b43ce55b2e23929f8139883"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz4a.html",
+   "size": 3590,
+   "sha256": "9ba62dcff6965d739b881346fca5a0ad1d46102d044d06c30fb2f50d30ccd63f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz4b.html",
+   "size": 3631,
+   "sha256": "b5ea4311ce2bec79f05167a7d7ecb65f7c3926d888daf78f3dd9a3b33925cbf1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz5.html",
+   "size": 3025,
+   "sha256": "d462b6524c7c54b3e011a75259f0ea75c7d59b4f39c5ee62a2ed5dfa8fdf979d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz6a.html",
+   "size": 3656,
+   "sha256": "a158c8bfe5a09ff9a2fc81b92d96612be5617a27fa7e1305697b8389a95bff0e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz6b.html",
+   "size": 3600,
+   "sha256": "d00964a3fcbb272e8320382f76bfe5cdba9ad9603d89d52e50dd52244819e8eb"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz7.html",
+   "size": 2610,
+   "sha256": "0afd2e432d291e2a6c64f4cb378b9ab254fa1ffaf8062045440b9941a99ffcee"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz8a.html",
+   "size": 3154,
+   "sha256": "c0e5b11dc73087489a259ab11842de1c9904c69ab912a4327b0af8c12ac0c72c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz8b.html",
+   "size": 3122,
+   "sha256": "c4b02a6dcea1e582df16c7ecfdcc493b52d131eeeea64d0bd4cb41e7457b161b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/blockquiz9.html",
+   "size": 3037,
+   "sha256": "2bd11e355d6529e37a2c29134d5672234b061feb6e941e49f28c67a14357cc6d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/downloads.html",
+   "size": 6306,
+   "sha256": "792170955b06663911e628782ec636b0d4c4a0074690732dfe8b2eabe890c0b5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/fullblock.html",
+   "size": 956,
+   "sha256": "1f611ac2823591a15194da9f5767d940db65463e6c5b6ec4aafa155173b2fb01"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/fullblock_dv.html",
+   "size": 955,
+   "sha256": "8ba3a42b99af71f6e48c88dea9f19e5c184c7e18c68e9db3ad34dc90a2ae2ee0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/fullblock_fiber.html",
+   "size": 955,
+   "sha256": "8ba3a42b99af71f6e48c88dea9f19e5c184c7e18c68e9db3ad34dc90a2ae2ee0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/fullblock_sodium.html",
+   "size": 963,
+   "sha256": "aaab3b2a3feff47b345a3464b932c95c4bda1afa316142b591d1f0bba1a89fb9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/index.html",
+   "size": 6189,
+   "sha256": "36edf5d7c3ad780ee9635bfff3b2ddba8b142510f36227935bb67c38452d360e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/index_caption.html",
+   "size": 6208,
+   "sha256": "c2da38acf64cfdd8aa89a06b29373791ca74d2368c33e4f1b79d1c08b033c5ae"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music.html",
+   "size": 7853,
+   "sha256": "f5112a5170bd1323cb7e71b7e5d8c777f12930d66ba66af384ef0d57a0959d0c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music_caption.html",
+   "size": 7884,
+   "sha256": "95eb0e85466437d332faee2f71b9022f88332ed58b5832facf8e8fcb6506e786"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music_nutrients.html",
+   "size": 728,
+   "sha256": "2e9e60459668c02f1cb2e1beae2f9e8bbfa114e306c3d244c2ae1d50f6db2245"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music_rap.html",
+   "size": 769,
+   "sha256": "d84dc2a916976ad78487feccbd92b3c56b706fe3a1f79041fe6b3f5279f01505"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music_rock.html",
+   "size": 733,
+   "sha256": "f7b3b23356800c82962560e676f842972d3732651b3fd1afb3d8e9a1156555ab"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/music_serving.html",
+   "size": 714,
+   "sha256": "cc5fd01e34950c3b21cb725c16ad01ad59f21ab096d85692107637d648f51727"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz3blockicecream.html",
+   "size": 988,
+   "sha256": "60faaec210e5a5cf2e169e1097c2ba37d53a02734220cefa73da1b5feffe12dd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz3blockicecreamcalories.html",
+   "size": 988,
+   "sha256": "d8bef52a450aaf9d07198cc16a57c2ab68dc436f81494d2072a5059804890dd3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz3blockicecreamsugar.html",
+   "size": 988,
+   "sha256": "d8bef52a450aaf9d07198cc16a57c2ab68dc436f81494d2072a5059804890dd3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz3blockjuice.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz3blockjuicecalories.html",
+   "size": 950,
+   "sha256": "4ee00debae05887ad2bf20c856a01ffb72de603f839beb53d327b5a73a8c46e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz7block.html",
+   "size": 980,
+   "sha256": "49e108144d2a1d49f8a0dd0a415b72388ec4eb6e158e436f33de2a9f6e1e74b8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz9cookiesblock.html",
+   "size": 981,
+   "sha256": "e80d3351e837e8e3016fa0d40dece7009ebd40795237473d6c7331c5ce2bbc9b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quiz9grahamsblock.html",
+   "size": 978,
+   "sha256": "9da6e32f750c575f09288c0cfd3fbc137af46b254ebf3f2c825efdb98a32782b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizpopcornblock.html",
+   "size": 984,
+   "sha256": "22b3a5084116970b21b1a6062974a7ff6e76d188a7081a7dcfb4f61b55d6b78a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizpretzelsblock.html",
+   "size": 995,
+   "sha256": "f0b8f7d11444f17776172d6a07381b44bf9fd1f4d00c53856d022aa8047927f7"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizpuddingblock.html",
+   "size": 995,
+   "sha256": "c081fceb6a3fa15bad04639211911ee66168d20f21d01c57a55bce672c217d56"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizpuddingblock_cal.html",
+   "size": 995,
+   "sha256": "c081fceb6a3fa15bad04639211911ee66168d20f21d01c57a55bce672c217d56"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizyogurtblock.html",
+   "size": 980,
+   "sha256": "49e108144d2a1d49f8a0dd0a415b72388ec4eb6e158e436f33de2a9f6e1e74b8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/quizyogurtblock_cal.html",
+   "size": 980,
+   "sha256": "49e108144d2a1d49f8a0dd0a415b72388ec4eb6e158e436f33de2a9f6e1e74b8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/Scripts/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "00b6f744514ded93a0091d981ad290b87b69ae8f52050af90acef666da12ada8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/videoserving.swf",
+   "size": 8837,
+   "sha256": "d41312bcbf912593ee1427d3ca2ef41634c7b3c7724b27af03992207579acbc3",
+   "swf": {
+    "version": 8,
+    "width": 260.0,
+    "height": 230.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/htmlsite/videoserving_cap.swf",
+   "size": 8846,
+   "sha256": "097583093328ccdfa4f65a0fb58c38831f83760f589aeac9542c0a6d7e9e7c16",
+   "swf": {
+    "version": 8,
+    "width": 350.0,
+    "height": 280.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/index.html",
+   "size": 2138,
+   "sha256": "481e8d98694ff604e2038a178a1f05b424a2bab4770b61395db041a243c2dec5",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/lyrics.html",
+   "size": 4548,
+   "sha256": "8896a407bf4d6c221efffaeef8a50ba2b600d2d2f8f8ab97db413eda90f5d8b3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/music.html",
+   "size": 2563,
+   "sha256": "3f982535cc95e37f3efbbcbe0323507ba69a86db096f57fa265bf0ea6a5de062"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/nutrients_lyrics.html",
+   "size": 1172,
+   "sha256": "805a48d47febfac894d930b2c4e85fa569f83546174ab8bb3c6bad1f5548d178"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/rap_lyrics.html",
+   "size": 3147,
+   "sha256": "677103cbd443eb7c40e85901a42de9f7df6a2037173889c527cba6d21609bb0e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/rock_lyrics.html",
+   "size": 985,
+   "sha256": "21280ada07560d850ab9796698cc1f86fc12dae56307143c85619f14d84a0b25"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics.swf",
+   "size": 98905,
+   "sha256": "85b1880cfc1be32439f83009f1802ec163c44f6bf9bdc4c6c43f4ee2a63f6cb3",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics10.swf",
+   "size": 107206,
+   "sha256": "7e36a84ad827673d06ddde0b373518cb43a960905b342007937d791e5d0d47ea",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics2.swf",
+   "size": 106356,
+   "sha256": "d3f677cc8d81304c06109e094b05f074d4ed070e82b341db7b6ff0a902bc9040",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics3.swf",
+   "size": 107607,
+   "sha256": "141b6125ae14d2dee1a5fa7655263526fedcde31bab8b58dfbd90896d5d00c2f",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics4.swf",
+   "size": 109479,
+   "sha256": "95aa96cf60ebebec6d3278ecab780ff122c68582369a91bab9d1d1c195f9102c",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics5.swf",
+   "size": 108816,
+   "sha256": "12d90c7b4e3344e42678b806b75e2a7853e4a08dbb2925c38f0baa01b69f12bc",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics6.swf",
+   "size": 109887,
+   "sha256": "d4520856b2a86772e2a5c0434962091eb96b5945ada46871d3afc090e7968eac",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics7.swf",
+   "size": 108315,
+   "sha256": "da4dc08b1a7864cd2f22dcf85ca5a70e84500ba67619e12f6803ca56291d48ba",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics8.swf",
+   "size": 105419,
+   "sha256": "d404342e1874f70e6e376879261912a3069b63e4c5e727177a2b186ac0202c47",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/basics9.swf",
+   "size": 109829,
+   "sha256": "b00bba49d8d5d3ffc14af4724ad9a768f01ece186cf0583426208d92bffdcd73",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/downloads.swf",
+   "size": 103169,
+   "sha256": "746ab0b1b6c5392982c1a41fe7fca4fec711d8704bb1cc8e9bee96c25eeebc76",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/index.swf",
+   "size": 803009,
+   "sha256": "b4c1e96d93defd300b47d34a7a01f5b50e523d8cb14a11293997d4cf3e69a01e",
+   "swf": {
+    "version": 8,
+    "width": 1000.0,
+    "height": 800.0,
+    "fps": 30.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/music.swf",
+   "size": 70055,
+   "sha256": "9ad60395430d889dc8ff9aabaa81aa93a6cad1e362861cfb3f3446381f89ed5c",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tools/swf/videos.swf",
+   "size": 77193,
+   "sha256": "e89c6d9708cf173b2e8bf57f6b26152b1e9f41e7f448a43868e6aa520669ec93",
+   "swf": {
+    "version": 8,
+    "width": 790.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/tracking.swf",
+   "size": 16620,
+   "sha256": "5aa41194cfb53743202314cebff3dfeec4a5a0cbb37976c227faddbd9817d934",
+   "swf": {
+    "version": 9,
+    "width": 1.0,
+    "height": 1.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.omniture",
+     "com.gskinner.utils",
+     "tracking_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/videolyrics.html",
+   "size": 2231,
+   "sha256": "a18c7914bb67e3662de8de433caafe8bd04c73a07e3749dc2b6ded7a6d892570"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/videos.html",
+   "size": 2558,
+   "sha256": "2b1a39e6de9eb2c6beb378163b58dac549a78a30e3cd92cdf375cf19dc7c0d1e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/ac_fl.js",
+   "size": 8021,
+   "sha256": "7a4244c0164467c1624a823c2d707d69b697462f75eaa9f9abd3abedd3e2ab49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  }
+ ]
+}

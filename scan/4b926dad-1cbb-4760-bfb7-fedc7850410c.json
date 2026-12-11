@@ -1,0 +1,30 @@
+{
+ "id": "4b926dad-1cbb-4760-bfb7-fedc7850410c",
+ "title": "I Am Weasel: Block That Baboon!",
+ "platform": "Flash",
+ "url": "http://i.cnn.net/toonla/english/game_sources/block_that.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cnn.net/toonla/english/game_sources/block_that.swf",
+   "size": 181902,
+   "sha256": "8d1c2fcfa0f7350b924a4f270fd9c79cd1ef2d9d586aa5339a05d8dc072bf2e4",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 400.0,
+    "height": 300.0,
+    "fps": 12.0,
+    "frames": 118,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "3c31f3c3-53f7-6e7f-d4d0-a1b939d5b4da",
+ "title": "Ed Over Heels",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/eds/edoverheels/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/ed_over_heels/game.dcr",
+   "size": 1060272,
+   "sha256": "b52ee31484b49fee7b12e8c4a06a004d8a6a0f59b8f7cec7ca2dcefeffdfd73f"
+  },
+  {
+   "path": "cartoonnetwork.virgilio.it/play/content/it/eee_edoverheels/EdOverHeelsIT.dcr",
+   "size": 1246734,
+   "sha256": "3663e7fb95b1542453ec6c72f35fb025f10d3e8628813c327ee8f48576d2e499"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/edoverheels/game.dcr",
+   "size": 949059,
+   "sha256": "25d3522a7d3fe892ddbdf3c37e1b931e14b48047a431c827787de06b9aa1abf5"
+  }
+ ]
+}

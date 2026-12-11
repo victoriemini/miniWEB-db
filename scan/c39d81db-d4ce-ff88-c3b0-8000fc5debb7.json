@@ -1,0 +1,38 @@
+{
+ "id": "c39d81db-d4ce-ff88-c3b0-8000fc5debb7",
+ "title": "Power Splash",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/powersplash/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/powersplash/achieveGame.swf",
+   "size": 1401960,
+   "sha256": "f01952c1e3d24a4ad268e853721cb1619ed37f50cbd7060ade06beee36e7cf48",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 243,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "loader"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "3b9a5345-8c1b-47ac-9697-947138299d26",
+ "title": "Toon Shift",
+ "platform": "Flash",
+ "url": "http://www.andkon.com/arcade/puzzle/toonshift/toonshift.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.andkon.com/arcade/puzzle/toonshift/toonshift.swf",
+   "size": 611603,
+   "sha256": "5ad882fe6fe69b8cdf08dfebd2ef3eb7ee42c9e3058866f28606af45a9306aaa",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "levelintro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

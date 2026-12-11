@@ -1,0 +1,496 @@
+{
+ "id": "7fd990be-f6bf-4d1d-9339-35baad72b153",
+ "title": "Nightmare in Elmore",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/336/game/nightmare-in-elmore/uk/nightmare-en/A1_SOURCE%20-%20Gumball%20and%20the%20Cursor%20-%20CS4.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/329/game/le-incroyable-reve-de-gumball/fr/nightmare-fr/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16724536,
+   "sha256": "7af8d4b1f75729f20eb57d95cc1397ff9c009e39c30855827a9596323013e959",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/330/game/albtraum-in-elmore/de/nightmare-de/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16716418,
+   "sha256": "c333447c5e4066310765cb82fbae6eb46ef7f6dfc800cbad492a39eca1f07320",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/331/game/incubo-a-elmore/it/nightmare-it/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16706964,
+   "sha256": "7b029527d784062cf7d847a84ef9376309c7dffa0378cdcc8415b7757b33f21c",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/332/game/koszmar-w-elmore/pl/nightmare-pl/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16709608,
+   "sha256": "3437e0a8ce6d381c2b3d9f7f5a816cb3dbd014ca120034b98f8da815d6ba9dc7",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/333/game/koshmar-v-elmore/ru/nightmare-ru/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16707592,
+   "sha256": "fb14cab9365d8a1eea113bba1578fc966995a06a29d27863dc4d2e311e9e4308",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/334/game/pesadilla-en-elmore/es/nightmare-es/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16714804,
+   "sha256": "97b341e0bf34e2b1f5f82aa97c2a0f2fb7feabf26e7e7097b07d970eb8e29a73",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/335/game/elmore'da-kabus/tr/nightmare-tr/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16709765,
+   "sha256": "fa9f2654fb6948147f7bb0e7d117c270d3816bbe4449b7ccb3183f18335678fb",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 467,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "FGL.GameTracker",
+     "fl.transitions",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/336/game/nightmare-in-elmore/uk/nightmare-en/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16610771,
+   "sha256": "9b7c8b38daa21a6a958324d4ce6e32aed8619c7f4dd81a83f9f36527c43eb8a9",
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 469,
+    "packages": [
+     "A1_SOURCE_fla",
+     "gs.plugins",
+     "gs.easing",
+     "com.greensock.core",
+     "misc",
+     "com.greensock.plugins",
+     "gs.utils.tween",
+     "fl.transitions",
+     "FGL.GameTracker",
+     "com.cartoonnetwork.AchievementSystem",
+     "gs",
+     "fl.transitions.easing"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.CONTINUEBT_INTRO_TEXT_111",
+     "A1_SOURCE_fla.INTRO_END_ANIM_112",
+     "A1_SOURCE_fla.INTRO_SCREEN_110",
+     "A1_SOURCE_fla.LoadingProgress_116",
+     "A1_SOURCE_fla.PreLoaderOut_120",
+     "A1_SOURCE_fla.SPLASH_SCREEN_132",
+     "A1_SOURCE_fla._A1_CN_PRELOADER_TEXT_115",
+     "A1_SOURCE_fla.introContinue_BT_137"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/577/game/mashaakl-fee-almour/ab/nightmare-ar/A1_SOURCE - Gumball and the Cursor - CS4.swf",
+   "size": 16766490,
+   "sha256": "c00efd7607236af6dfd705e4e7491bc77f17f6306b1a597f520945f6170d484c",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "A1_SOURCE_fla"
+    ],
+    "loaders": [
+     "A1_SOURCE_fla.MainTimeline__LoadingAnimation__",
+     "A1_SOURCE_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

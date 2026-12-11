@@ -1,0 +1,35 @@
+{
+ "id": "8ae71ebb-6efd-4c42-87ea-e98135bb05ea",
+ "title": "Storm Hawks: Crystal Flight",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/StormHawks-CrystalFlight.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/StormHawks-CrystalFlight.swf",
+   "size": 918666,
+   "sha256": "8988bda2822061b95424a85543eb838f0e80ed0cec69abf170b0b30271cf6be3",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 183,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

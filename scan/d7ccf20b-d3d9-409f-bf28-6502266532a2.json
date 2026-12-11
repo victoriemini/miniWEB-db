@@ -1,0 +1,79 @@
+{
+ "id": "d7ccf20b-d3d9-409f-bf28-6502266532a2",
+ "title": "NEPTR out of CTRL",
+ "platform": "Flash",
+ "url": "http://kdata1.com/2016/06/neptr-out-of-ctrl/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "fpdownload2.macromedia.com/get/flashplayer/update/current/xml/version_en_win_pl.xml",
+   "size": 2248,
+   "sha256": "2061baa02807609e14a14592bfcc3544314f0ca991f2e4bfeeb5a5197a0add0a"
+  },
+  {
+   "path": "kdata1.com/2016/06/neptr-out-of-ctrl/ATSlash.swf",
+   "size": 8947114,
+   "sha256": "f19575fb6428f8ce66e3b04d1e6f7c1e2b701c4844ec4d983b84fdacba887ee6",
+   "swf": {
+    "version": 31,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 251,
+    "packages": [
+     "TemporaryItems_AssetIngame_fla_fla",
+     "com.atslash.screens",
+     "com.atslash.engine",
+     "com.atslash.data",
+     "com.piefk.screens",
+     "com.piefk.utils",
+     "fl.motion",
+     "AssetPreloader_fla_fla",
+     "com",
+     "com.piefk.clips",
+     "com.piefk",
+     "com.piefk.sounds"
+    ],
+    "loaders": [
+     "AssetPreloader_fla_fla.CNLoadingProgress_2",
+     "AssetPreloader_fla_fla.CNPreLoaderOut_6",
+     "Preloader",
+     "mcLoader",
+     "sfx_splash"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "kdata1.com/2016/06/neptr-out-of-ctrl/index.html",
+   "size": 584,
+   "sha256": "baf3607188cd712689f30e89b4a4a01ec331ca42506a093ec1b68a2183748ad9",
+   "main": true
+  },
+  {
+   "path": "kdata1.com/2016/06/neptr-out-of-ctrl/xml/gameConfig.xml",
+   "size": 205596,
+   "sha256": "d246acd1d53db069ace65c8b01f54122c7be71501be3d150ffac3522749020a6"
+  }
+ ]
+}

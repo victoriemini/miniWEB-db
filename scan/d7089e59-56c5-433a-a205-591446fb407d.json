@@ -1,0 +1,42 @@
+{
+ "id": "d7089e59-56c5-433a-a205-591446fb407d",
+ "title": "Barista Star",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/6Teen-BaristaStar.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/6Teen-BaristaStar.swf",
+   "size": 332325,
+   "sha256": "1665ffc3e3b5ed7bc31b2d50af716b9c7c6101700dc6c2e736e7ca80334a7391",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 61,
+    "packages": [
+     "BaristaStar_fla",
+     "screens",
+     "engines.baristastar",
+     "utils",
+     "minigames"
+    ],
+    "loaders": [
+     "screens.LoadingScreen"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

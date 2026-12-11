@@ -1,0 +1,30 @@
+{
+ "id": "8c28f0a9-ca8f-40db-a1bf-15234de95d43",
+ "title": "Boomerang Memory Tooner",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/boomerang/content/memory_tuner/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/boomerang/content/memory_tuner/game.swf",
+   "size": 766922,
+   "sha256": "418dac663e6ca75df4e815aeae14fda45a13114e3a25c8070e6bdd2b64fb460b",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 608,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

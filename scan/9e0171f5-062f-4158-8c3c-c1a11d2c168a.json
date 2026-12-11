@@ -1,0 +1,30 @@
+{
+ "id": "9e0171f5-062f-4158-8c3c-c1a11d2c168a",
+ "title": "Big Worm",
+ "platform": "Flash",
+ "url": "http://swf2.gamegape.com/feb16c4e/feb16c4e.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf2.gamegape.com/feb16c4e/feb16c4e.swf",
+   "size": 155158,
+   "sha256": "a9653821fa1afe00ff2cc8a923435713bb51bf8dfbc9e7736b52e024c9d0ac9e",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "a34c989c-2d64-46dc-885d-4fd96b657d2b",
+ "title": "Sym-Bionic Titan: Teenage Warriors",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/AchieveDisplay.swf",
+   "size": 15367,
+   "sha256": "ebe240da5e1a8c98550995dea47d2771a3ee20eecfefb71aefd1de2ed04d427e",
+   "swf": {
+    "version": 10,
+    "width": 230.0,
+    "height": 70.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/achieveGame.swf",
+   "size": 114249,
+   "sha256": "960daf66ea4e42ec32dad096372ca3e8cd5b14507cec4a8e9ac97a2fe60348f9",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 160,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [
+     "com.framework.minigames.symbionic.bamtang.swit.core.LoaderManager",
+     "com.framework.minigames.symbionic.bamtang.swit.modules.AssetLoader",
+     "com.framework.minigames.symbionic.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/demo.swf",
+   "size": 111751,
+   "sha256": "2c485c356f0795add0fd0787a635fc4a020d7202c2b6e25c1b01f0031d0b5b20",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 157,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [
+     "com.framework.minigames.symbionic.bamtang.swit.core.LoaderManager",
+     "com.framework.minigames.symbionic.bamtang.swit.modules.AssetLoader",
+     "com.framework.minigames.symbionic.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/demo_content.swf",
+   "size": 2767469,
+   "sha256": "52ca9f402954d040a06d9f426f69320ab7f3511582c3028a31243a17b827dec5",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 783,
+    "packages": [
+     "demo_content_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/bossStates.xml",
+   "size": 5323,
+   "sha256": "e925a903dfab736ba10f36eb697cd246bf9135a112bd92e5536b8c931a04e326"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/general.xml",
+   "size": 3960,
+   "sha256": "5053907953257d628a595a33a717c714727f97d9a3d00e48211225d63a3eb40b"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/general01.xml",
+   "size": 7382,
+   "sha256": "0b642b9d5f5daefcd90aada6c9de4cf21027c0dcd7a44de1691db7329d3bab6a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/general02.xml",
+   "size": 4424,
+   "sha256": "d3e7fd9bb3a5ecfe2dfae5ef5481265732f6ccb44721e7e9ab8aa6771c45baf5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/general03.xml",
+   "size": 3205,
+   "sha256": "3d9e5ad64b8643360415559e80dbea37539705219f4b1839fa9e961490be5c91"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/lvl00.xml",
+   "size": 23082,
+   "sha256": "88af5d42f07fa37b31f27f76ba0a0fa5a26327b3b1e9c88c4dea15774c3c1bfa"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/lvl01.xml",
+   "size": 40495,
+   "sha256": "9a62ee1366696866b64ec0418881d9f7092866fe412d84bd2b425429994fa95a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/lvl02.xml",
+   "size": 40017,
+   "sha256": "9be4961322fa4d432ca2dc688ebaf6ac9de12582def6c21cfae2eb34db41fb96"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/games/symbionic/lvl03.xml",
+   "size": 3021,
+   "sha256": "ca62d3afa9d29c6639b09d2f0e8417c161836fb28ff08765867b89dd0b57be24"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/global_config.xml",
+   "size": 336,
+   "sha256": "4432becf0494d0b6005dfd016ce52b036effe44f8540cc87918aeaf30b6cf216"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/loader.swf",
+   "size": 21310,
+   "sha256": "4e9a8dead8f38464c652f7910c929bdc9c937834a1e09c14febf3af1fecdb554",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "loader_fla"
+    ],
+    "loaders": [
+     "loader_fla.MainTimeline",
+     "loader_fla.loaderingbar2copy_2",
+     "loader_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/sounds.xml",
+   "size": 4520,
+   "sha256": "4adba4d1c106d3000068d70cd45a05033bd94e42ca4392c5b1dc0871bb495549"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/stats.xml",
+   "size": 351,
+   "sha256": "97a610a8f62602e0487a2157208bbeca6f95039b030d0086c7bb789e5982f04a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/strings/strings.xml",
+   "size": 7600,
+   "sha256": "88f871a01e4a7d921b373f4c0599f33aa21354d8a81e9d5d43d0f513414bb8ff"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/urls.xml",
+   "size": 943,
+   "sha256": "c66dbdbe312228e703129dea88080cbbde5aff3ab12e5ab68dc6c7d371bac799"
+  }
+ ]
+}

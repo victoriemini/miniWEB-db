@@ -1,0 +1,100 @@
+{
+ "id": "72521668-a82d-4f48-b326-be2c55d260a0",
+ "title": "Demon Fight",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/Krishna.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/config.xml",
+   "size": 4536,
+   "sha256": "9c2e0607ab9e34a473386f3d4800709a8f7f9e80385b5054a46a11ba50be17b5"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/Krishna.swf",
+   "size": 3037540,
+   "sha256": "75c29344dd35fcb8f2e2a077a0c16324bb3887155dd5dabffb8fbd0bd575d5c7",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 231,
+    "packages": [
+     "com.apargames",
+     "com.greensock.plugins",
+     "it.gotoandplay.smartfoxserver",
+     "be.boulevart.as3",
+     "UI_fla",
+     "com.adobe.serialization",
+     "fl.controls",
+     "fl.managers",
+     "MGameUI_fla",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock"
+    ],
+    "loaders": [
+     "LoadingClip",
+     "SplashGFX",
+     "SplashSound",
+     "UI_fla.splashscreen_2",
+     "com.apargames.SplashScreen",
+     "com.apargames.dataManager.GraphicsLoadingQueue",
+     "com.apargames.dataManager.XMLLoadingQueue",
+     "fl.display.ProLoader",
+     "fl.display.ProLoaderInfo",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "it.gotoandplay.smartfoxserver.http.LoaderFactory"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/objectionable_words_v03_final.xml",
+   "size": 12684,
+   "sha256": "c5c98956ad1a0c856c87b89ce8e5b7c0bfae7a4a5881c8af83dd27b346d16224"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/opponentinfo.xml",
+   "size": 2637,
+   "sha256": "7a565407d706823e6d9438f00d6a1fdd962d8a5c224f4957a3e0bb257b17467a"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/powerinfo.xml",
+   "size": 5033,
+   "sha256": "fb2ba3896bc41e5990441593e32b46d1e5b9ed723e1b45c74212b97492a27dea"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/smartfox.xml",
+   "size": 124,
+   "sha256": "08e919b2bdee65eeadb2c9b08b7283f850f47d18efa42c9f1b81ef4745b0f5e1"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "0c95c199-5a04-f7f9-591d-5916b4f5291e",
+ "title": "Krakken Attack",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/krakkenattack/krakken_attack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/krakkenattack/krakken_attack.swf",
+   "size": 389386,
+   "sha256": "e3d463d034f34de690d66495ab0c1635876303513f87ec910328845a65b3246b",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 34,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

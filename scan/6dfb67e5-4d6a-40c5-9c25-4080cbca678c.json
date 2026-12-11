@@ -1,0 +1,44 @@
+{
+ "id": "6dfb67e5-4d6a-40c5-9c25-4080cbca678c",
+ "title": "Courage the Cowardly Dog: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.com.ph/ecard/shows/courage/ecard_courage.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.ph/ecard/shows/courage/ecard_courage.swf",
+   "size": 1240162,
+   "sha256": "66b6e5b0bcd934a410408827189879929a2739baca4862bf81ce32263fe02fab",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

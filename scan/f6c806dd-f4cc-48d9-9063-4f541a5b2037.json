@@ -1,0 +1,37 @@
+{
+ "id": "f6c806dd-f4cc-48d9-9063-4f541a5b2037",
+ "title": "LEGO Mixels: The Infernites Game",
+ "platform": "Flash",
+ "url": "http://ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels%20Games%20international/English/Infernites.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels Games international/English/Infernites.swf",
+   "size": 3447741,
+   "sha256": "e73077fefba2563c14682af0052b1fb34f37dbd16258bf8f3d2353fcdc52bdf0",
+   "swf": {
+    "version": 15,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "f1288d52-ab6a-d625-9977-5ea90155a93b",
+ "title": "Chez Bugs",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/bugs_chezbugs/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/chezbugs/CHEZBUGSITAL.DCR",
+   "size": 486876,
+   "sha256": "593f5b843e7a32f07c05b67a938f47b4b828878095e2d9cb7c40f3f18502a11f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/chez_bugs/game.dcr",
+   "size": 294576,
+   "sha256": "190d91966bf58c0f542c783eb90de43e78b9a1764555f6ba320b37984918e391"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/bugs_chezbugs/game.dcr",
+   "size": 348358,
+   "sha256": "79979244abe51eb55f95ac702d63c5d6b5358e87a5b62a5c90132e20dfcfa180"
+  }
+ ]
+}

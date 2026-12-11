@@ -1,0 +1,542 @@
+{
+ "id": "a43746c7-fcfa-42bc-9067-72018f6dbf33",
+ "title": "Capri Sun Roarin' Waters: Bend the End Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/bike.html",
+   "size": 14798,
+   "sha256": "d63233ee43bac0bdff6ba99403e9cfc2492eff73561c4f3a88cff8055987df0e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/bike.swf",
+   "size": 1950566,
+   "sha256": "c8d006b4cd690a3e62e262e67a0f1573275aaf5478502827f589abc55267429b",
+   "swf": {
+    "version": 21,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 165,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "com.greensock.plugins",
+     "Box2D.Dynamics",
+     "com.greensock.easing",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Common.Math",
+     "bike_fla",
+     "Box2D.Collision.Shapes",
+     "com.omniture",
+     "com.greensock.core",
+     "Box2D.Common"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/bike_singlegame.js",
+   "size": 99,
+   "sha256": "9084deef41549dec949a00bdae933d2845c4dd67628cd1758e4cab9a6a25e84d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/cat.html",
+   "size": 14794,
+   "sha256": "40b3605fba77a2e5d669a0d0439ee5052fd10d2bb7b8354f7376f0b8c31ebb80"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/cat.swf",
+   "size": 1075588,
+   "sha256": "b813c5d577c0837e4a46f8679cefe336acbdd4be33dba3a2e8268050735f7527",
+   "swf": {
+    "version": 12,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 89,
+    "packages": [
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.kircode.PlatformJump",
+     "cat_fla",
+     "com.kircode.AssetManager",
+     "com.omniture",
+     "com.greensock.core",
+     "mx.core",
+     "com.greensock",
+     "com.kircode.Physics",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.kircode.Sounds"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/cat_singlegame.js",
+   "size": 99,
+   "sha256": "f305c371ef7f86f3f001baad412a20524afcaaa941870ac40cef67bfe6c22fe5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/crew.html",
+   "size": 5902,
+   "sha256": "11d2b7353c5f1311f8080b3ddcf3e6b35cf741b08f0411326ff71545912d1578"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/crew.swf",
+   "size": 575848,
+   "sha256": "694654af05f178316fba7af437fce1d61962a24b1db92e6ecc1ce392fcec0512",
+   "swf": {
+    "version": 20,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "crew_fla",
+     "com.greensock.easing",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "crew_fla.intro_2"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/desert.html",
+   "size": 14811,
+   "sha256": "9fc8669ed41f3f6bcac4a58e9627b91680e94c1ce43b7a3250e0763d3d5f32ff"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/desert.swf",
+   "size": 1754039,
+   "sha256": "c37ba598ea041465ec43d3a2ee091fe6ebc50a1a1c15e8c3a3b6acbedd683456",
+   "swf": {
+    "version": 21,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 167,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "com.greensock.plugins",
+     "Box2D.Dynamics",
+     "com.greensock.easing",
+     "Box2D.Dynamics.Contacts",
+     "desert_fla",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "com.omniture",
+     "com.greensock.core",
+     "Box2D.Dynamics.Controllers"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/desert_singlegame.js",
+   "size": 99,
+   "sha256": "80b32cbfee658f734767365c45bdfd0582aa1387c3054451062c52cd8c7c9124"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/games.html",
+   "size": 9622,
+   "sha256": "7f6eaefd536fc8858de23d2aa9cae7d11afd37336f4da2b2db223ca93fe219f0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/games.swf",
+   "size": 717018,
+   "sha256": "040c69b0699796a916c5a0de80f2716047b2ce8bacfd272e536afd648d3d6308",
+   "swf": {
+    "version": 20,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 94,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "games_fla",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/gif.html",
+   "size": 6082,
+   "sha256": "cbca9fce9f7beb3eafac5e28d7a2c16c151d96b1be2c82ddd39eff47c0726502"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/gif.swf",
+   "size": 1433338,
+   "sha256": "0decb02828a83ed4117a2e60cc4df10a366c15ec663ca37511cde7972d8a5114",
+   "swf": {
+    "version": 20,
+    "width": 1300.0,
+    "height": 610.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 47,
+    "packages": [
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/index.html",
+   "size": 9621,
+   "sha256": "aed1117c140e8a116c6b39a4c8a9d180c73f61da24b37b9ebc378b78ffa5948f",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/index.swf",
+   "size": 804169,
+   "sha256": "9639bec2d8fe55aafdee7419330b4aecf6b6b9f11e9df1e3a9595b601e4b1881",
+   "swf": {
+    "version": 20,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 94,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "index_fla",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/SkinOverPlaySeekMute.swf",
+   "size": 5871,
+   "sha256": "64bff630558c674cc1265d67ecc4ba9bf13275e7d469eb41be8843772be2844b",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "fl.video.skin",
+     "SkinOverPlaySeekMute_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/metatags/total_games.html",
+   "size": 88,
+   "sha256": "fa2a24d24da5bbb3323404ffb7d3e5a4a01aff24010082273910af98cfdc9e07"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/CNPlayerWindow.js",
+   "size": 2027,
+   "sha256": "d772fb0e48c069453b004eb6ae787161909c821d22025b3a40953552495cd5fd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/CartoonMSIB.js",
+   "size": 9866,
+   "sha256": "1fb746762c8350738d43cbd6c818688d6f6ad9369a75c9c01410c0053d606569"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/data.js",
+   "size": 80917,
+   "sha256": "29b85fe08d4117eb7565c75302dd08d426382f372c78f6cbd7036569039a6548"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/login_module.js",
+   "size": 26,
+   "sha256": "0d515ba9fae1f44d28c2edf21bfef91a1dff8aaf1d318b0c50ef54d115bffe1c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.cookie.js",
+   "size": 4246,
+   "sha256": "4f6a9c99d36c51fabdd3e290c6a7fafb8252e6f34627d37d133ee9381a7880e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.jcarousel.min.js",
+   "size": 15956,
+   "sha256": "5703c36189c512be91e612a8deb81a5d46fba2029e1bf98ea8d67801ab252c61"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.raty.min.js",
+   "size": 5100,
+   "sha256": "c085f86c81972c23bf19ff24dae43e2f4359ef05d530ac374aae4aa3907091e1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/json/json.js",
+   "size": 17893,
+   "sha256": "810dea2e83e0b2968f1af8cf6d40ee8223a218c197fc6a0484653b47d5a603e3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/LoginWindow.js",
+   "size": 1949,
+   "sha256": "0994e6f8e3b754460fb73e0601a3412fed0fea585affdb0de0b22884041446fc"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/Math.uuid.js",
+   "size": 2706,
+   "sha256": "9e74073fca9a1001ca2157b2cf4d4ada5d1274562354366ed967518334974255"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/PaperWindow.js",
+   "size": 1999,
+   "sha256": "f057b2d1972b2c785a7d69cbe8fa08f4bb6216c9e4f5154e034a65e1b2fdc307"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/parseTime.js",
+   "size": 1611,
+   "sha256": "d27a7491eab2590cbe2fa325aba528c780d5f4e3fcdf581db94722cf585445dd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/PlayWindow.js",
+   "size": 1971,
+   "sha256": "d7a6fe8cc4436d28375315117040808ee33dcb3c4df00eac9b9607ef804d9cb1"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/profiles/js-api-lib/toon.lib.js",
+   "size": 88208,
+   "sha256": "0470065fec6182702006c64d26d1bd3c0ce857355ec68d3df241968d3887c706"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/RegWindow.js",
+   "size": 1943,
+   "sha256": "8cb328cc6bdc2b424ba49d1b97b75213b7a71d7bd9bfeaf54575e9fbdb9688d8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/cn-global.js",
+   "size": 8178,
+   "sha256": "d0c3933e8a8b6556b6cb98372950ed62e51c9f2ee4e2e349c909730464080f67"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/EasePack.min.js",
+   "size": 5093,
+   "sha256": "02df591d57cf5382b03ed494f9749fc9048be38dafe3f9e2e5f8954930a9fcef"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/jquery-migrate.min.js",
+   "size": 7199,
+   "sha256": "1e67d8dbcca1f6fd94e077c85c2fb40fa1c2756c99238daa8da882144260a68d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/jquery.min.js",
+   "size": 92629,
+   "sha256": "c12f6098e641aaca96c60215800f18f5671039aecf812217fab3c0d152f6adb4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/modernizr.min.js",
+   "size": 16374,
+   "sha256": "d46e8fe2d0a670f624a7592715bcece6c265422bcd5735ea3908c7cba2b24315"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/ScrollToPlugin.min.js",
+   "size": 2285,
+   "sha256": "589e26806c946e12cb013d18fe4213b932140ee154be759251250515dc83c696"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/TweenMax.min.js",
+   "size": 94163,
+   "sha256": "71132abee3d24ecd993c27aa51cf6791a24e2e227d751a685f010d8e7fdd287b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/universal-nav.js",
+   "size": 18319,
+   "sha256": "79ad7c43b831fb2c0292f21675c748457efa4d5f06a5b1efc52e9723a91c6125"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  }
+ ]
+}

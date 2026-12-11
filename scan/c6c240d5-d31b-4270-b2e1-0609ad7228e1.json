@@ -1,0 +1,43 @@
+{
+ "id": "c6c240d5-d31b-4270-b2e1-0609ad7228e1",
+ "title": "Toonix: Food Fight!",
+ "platform": "Flash",
+ "url": "http://www.play-games.com/files/swf/Toonix-Food-Fight_1438629379.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.play-games.com/files/swf/Toonix-Food-Fight_1438629379.swf",
+   "size": 3177914,
+   "sha256": "bf770baed947c1078aaa612ea3f89774678a361e8548cd4a580070dea1328d65",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 540.0,
+    "fps": 35.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

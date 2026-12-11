@@ -1,0 +1,50 @@
+{
+ "id": "9e76ff42-e844-4458-a991-4f5eca916fe4",
+ "title": "Catering Cow",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/copa_catering/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/copa_catering/game.swf",
+   "size": 208501,
+   "sha256": "c08836a1d7fa28b72caeccff2eae47a55cb3be3f025e94acf5d82e7d5326f137",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 14,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/copa_catering/game.swf",
+   "size": 211637,
+   "sha256": "503a0743637ebb6ca55c085655f088eb168581def783799eb042386948499b09",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 14,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

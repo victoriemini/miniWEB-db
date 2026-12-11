@@ -1,0 +1,35 @@
+{
+ "id": "a2458d44-8dd1-4201-8b7a-a3dbea8cd810",
+ "title": "The Life & Times of Juniper Lee: Monster Mayhem!",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/juniperlee_monstermayhem/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkla.com/english/play/juniperlee_monstermayhem/game.swf",
+   "size": 2259844,
+   "sha256": "791a7e0353398aa67472aa5fb11f62f49f4c5f79631168326e9c4b59110f3162",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 38.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loading level"
+    ]
+   }
+  }
+ ]
+}

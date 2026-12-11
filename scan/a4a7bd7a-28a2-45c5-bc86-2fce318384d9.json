@@ -1,0 +1,36 @@
+{
+ "id": "a4a7bd7a-28a2-45c5-bc86-2fce318384d9",
+ "title": "Toonami: Twin Power",
+ "platform": "Flash",
+ "url": "http://www.andkon.com/arcade/shooter/twinpower/twinpower2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.andkon.com/arcade/shooter/twinpower/twinpower2.swf",
+   "size": 841696,
+   "sha256": "de761f03a035783a2a37bb34d5e26222553e5009e4aab7534505614891171bab",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 113,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

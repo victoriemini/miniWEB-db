@@ -1,0 +1,96 @@
+{
+ "id": "5dc04f05-a718-460b-a0d9-fe28b62e4b70",
+ "title": "Hall of Game Awards: Sudden Death",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/hallofgame/suddendeath/preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/hallofgame/suddendeath/FGShell.swf",
+   "size": 3512729,
+   "sha256": "ed105351ced760e421927b1ed241f30d1820d1ea64456f7bfce63984b40b185a",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 186,
+    "as": 3,
+    "classes": 260,
+    "packages": [
+     "FGShellWORKING_fla",
+     "com.greensock.core",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.greensock.easing",
+     "com.cartoonnetwork.connect",
+     "com.greensock",
+     "Shell"
+    ],
+    "loaders": [
+     "FGShellWORKING_fla.theIntroPB_2_160",
+     "FGShellWORKING_fla.theIntroZZ1_782",
+     "FGShellWORKING_fla.theIntro_842",
+     "FGShellWORKING_fla.theIntro_PB1_122",
+     "FGShellWORKING_fla.theIntro_PB3_198",
+     "FGShellWORKING_fla.theIntro_PB4_260",
+     "FGShellWORKING_fla.theIntro_PB5_298",
+     "FGShellWORKING_fla.theIntro_PB6_356",
+     "FGShellWORKING_fla.theIntro_TR1_644",
+     "FGShellWORKING_fla.theIntro_TR2_410",
+     "FGShellWORKING_fla.theIntro_TR3_494",
+     "FGShellWORKING_fla.theIntro_TR4_565",
+     "FGShellWORKING_fla.theIntro_TR5_711",
+     "FGShellWORKING_fla.theIntro_ZZ3_902",
+     "FGShellWORKING_fla.theIntro_ZZ4_961",
+     "FGShellWORKING_fla.title05_intro_MC_PB1_125",
+     "FGShellWORKING_fla.title10_intro_MCPB_2_163"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/hallofgame/suddendeath/preloader.swf",
+   "size": 839623,
+   "sha256": "22c0dd9ad323c1c96f1d5ed47bf704eb3bb0f2f4297a0b91bd424b8298f4dfcb",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "preloader",
+     "preloader_fla.LoadingProgress_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

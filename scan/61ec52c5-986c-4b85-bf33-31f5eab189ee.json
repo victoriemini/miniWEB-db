@@ -1,0 +1,72 @@
+{
+ "id": "61ec52c5-986c-4b85-bf33-31f5eab189ee",
+ "title": "Powerpuff Girls Z: Spot the Difference",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/powerpuffSpotTheDifference/powerpuff_girls_z_spot_the_difference.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 1138877,
+   "sha256": "ded6579861ca1f7dbc941144c302d92a309e2d5279d48e09c0450e90e8ccb48f"
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffSpotTheDifference/powerpuff_girls_z_spot_the_difference.swf",
+   "size": 1171328,
+   "sha256": "a2aa377e07bfb00c0fbd7dc3bc5c4e1e7d5443168b2eae0a160a3dfd24559caa",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffSpotTheDifference/settings.xml",
+   "size": 64,
+   "sha256": "ac49d47efe96ff3551eabb5051fc5b04875a55175bb4ae71806f2b364c6620ed"
+  },
+  {
+   "path": "localflash/iceboxCN/powerpuffSpotTheDifference/tracker_2_0.swf",
+   "size": 14025,
+   "sha256": "e4f6be5756ec68f9fea637d4657c815342ba58f54ea21fe09f1eacdd1dd36471",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 1054,
+   "sha256": "9aff09ec281197631b1825c431b4e34d0a33f7401a1054660854b8588e09f12e"
+  }
+ ]
+}

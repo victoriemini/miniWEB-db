@@ -1,0 +1,35 @@
+{
+ "id": "737aae37-29f7-42e1-b212-92aaa0527233",
+ "title": "One Day's Reign",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/billymandy_reign/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkla.com/english/play/billymandy_reign/game.swf",
+   "size": 638313,
+   "sha256": "bee0e75852b363aa6c96bbf23ddf2bd0dc00b4cfe3b7ea3800ef9315563cd6ff",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 6,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loadingloop"
+    ]
+   }
+  }
+ ]
+}

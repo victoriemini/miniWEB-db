@@ -1,0 +1,38 @@
+{
+ "id": "cc8b7d0a-5f76-4733-98a2-fe4dc3f49a4a",
+ "title": "Magnetface",
+ "platform": "Flash",
+ "url": "http://andkon.com/arcade/adventureaction/magnetface/magnetface.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "andkon.com/arcade/adventureaction/magnetface/magnetface.swf",
+   "size": 3277626,
+   "sha256": "04122aec70584ad8d18cfe52b1838705bcd72ec88c0e748529fdd4904a0cc359",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

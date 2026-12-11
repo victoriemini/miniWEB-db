@@ -1,0 +1,66 @@
+{
+ "id": "d3e3cb6d-1c8d-4384-b6fc-3f50156388b8",
+ "title": "Gwen Dress Up",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/gwenDressUp/gwendressup.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/gwenDressUp/_assets/AllText.xml",
+   "size": 8866,
+   "sha256": "7aa48b675fd5029831552ddadb2e1282fde09616f226179e25e82b33710f6981"
+  },
+  {
+   "path": "localflash/iceboxCN/gwenDressUp/config.xml",
+   "size": 225,
+   "sha256": "ff3b25ef5bccccd7e1f0fe001446b45bf3685f35e545102b4a4f0707615892b3"
+  },
+  {
+   "path": "localflash/iceboxCN/gwenDressUp/gwendressup.swf",
+   "size": 6272605,
+   "sha256": "356650fe4119ecbecec534be0b5dac1623fef0de473286e00505610aa31ccab0",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 781,
+    "packages": [
+     "gwendressup_fla",
+     "fl.motion",
+     "com.omniture",
+     "com.adobe.images",
+     "SoundManager.as$798",
+     "XML_Loader",
+     "com",
+     "ColorMatrix.as$94"
+    ],
+    "loaders": [
+     "XML_Loader.xmlLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/gwenDressUp/versioninfo.xml",
+   "size": 227,
+   "sha256": "3dd1da7f62fdfa2ee95a1a8757d2f8823dfbb6fa1d87605d868620b2dbbc8edd"
+  }
+ ]
+}

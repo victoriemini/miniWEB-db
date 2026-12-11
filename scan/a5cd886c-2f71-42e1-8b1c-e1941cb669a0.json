@@ -1,0 +1,118 @@
+{
+ "id": "a5cd886c-2f71-42e1-8b1c-e1941cb669a0",
+ "title": "Scooby-Doo! Dress Up",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/scoobyDressUp/ScoobyDooDressUp.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/it/language.xml",
+   "size": 81,
+   "sha256": "622354fa43b841d8fa206508d38e782a6a90e487851ee073955d7bb5f1758bbf"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/it/ScoobyDooDressUp.swf",
+   "size": 1317661,
+   "sha256": "666857e4cb6eb323d04d8ff5a1851a03e298e83ac3885040d7861f9b76fe406e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 69,
+    "as": 3,
+    "classes": 130,
+    "packages": [
+     "ScoobyDooDressUp_fla",
+     "customclasses.costume",
+     "customclasses.menus",
+     "customclasses.common",
+     "customclasses.scene"
+    ],
+    "loaders": [
+     "customclasses.menus.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loading",
+     "Preload"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/it/xml/EN.xml",
+   "size": 2014,
+   "sha256": "c112b749d4d400f9f8946ae9cff6fb69f56eef9b1c45373b85d76a2f1efddca9"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/it/xml/IT.xml",
+   "size": 2075,
+   "sha256": "5bb925b1c627f6bac493e33ea827d152358262d3fc1607a448a7b15cecf29f90"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/language.xml",
+   "size": 84,
+   "sha256": "440a70818bce1757cb3bd18347955f32c250da49184f3827c02146b053798673"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/ScoobyDooDressUp.swf",
+   "size": 1317661,
+   "sha256": "666857e4cb6eb323d04d8ff5a1851a03e298e83ac3885040d7861f9b76fe406e",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 69,
+    "as": 3,
+    "classes": 130,
+    "packages": [
+     "ScoobyDooDressUp_fla",
+     "customclasses.costume",
+     "customclasses.menus",
+     "customclasses.common",
+     "customclasses.scene"
+    ],
+    "loaders": [
+     "customclasses.menus.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loading",
+     "Preload"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/xml/EN.xml",
+   "size": 2014,
+   "sha256": "c112b749d4d400f9f8946ae9cff6fb69f56eef9b1c45373b85d76a2f1efddca9"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyDressUp/xml/IT.xml",
+   "size": 2075,
+   "sha256": "5bb925b1c627f6bac493e33ea827d152358262d3fc1607a448a7b15cecf29f90"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d47324f9-3e97-49a3-a7ae-1aa02e35850b",
+ "title": "The Jetsons: Space Soccer",
+ "platform": "Shockwave",
+ "url": "http://i.cnn.net/toonla/english/game_sources/space_soccer_2.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cnn.net/toonla/english/game_sources/space_soccer_2.dcr",
+   "size": 599112,
+   "sha256": "474374e2343dc4bfe707a269a70c564b2a85950d8ff530a6f9a7ec74ccc9f656",
+   "main": true
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "id": "d3066d95-68d8-4221-ade5-56d25dd13b53",
+ "title": "Teen Titans: Battle Blitz",
+ "platform": "Shockwave",
+ "url": "http://thisispop.com/archive/titans/battleblitz.dcr --setTheRunMode \"Plugin\" --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/titans/battleblitz.dcr",
+   "size": 2194924,
+   "sha256": "15bb6555ad3fe958cc227fdb9a6c174cd5ea8f28be1dc8aa132bd2a9ef1f1e40"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Beastboy.cct",
+   "size": 193193,
+   "sha256": "961a2be34df1ec86c4b1c0b6877b7f308317becdf90ddf786ab7c36b5d134234"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Cinderblock.cct",
+   "size": 388414,
+   "sha256": "983f52b05985ef9ba8b12e97afa6f4015c6f3b59e5e69dc2d1dba05ef9f00a57"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Cyborg.cct",
+   "size": 485930,
+   "sha256": "097d1321a636f8e0b560cf69c1c218d655c1bc08c894de6a70e79010d7c928a4"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Gizmo.cct",
+   "size": 356621,
+   "sha256": "c7355a21fd18ee7601e5cea4d29230b0fb618ea2fe0bf9a722be78a6ef460872"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Jinx.cct",
+   "size": 332206,
+   "sha256": "77a09d50839341bd8494eb52d683f0d85e8d3c1eb72135644ac50156fa9d0978"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Mammoth.cct",
+   "size": 245443,
+   "sha256": "1a956aa2a7e7ba46be0bc8625a3504ccb769b68fb4ccb6f71661f225977d9e68"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Plasmus.cct",
+   "size": 789172,
+   "sha256": "9c92d1fd445d7b0168c9031783cf9f89342aa4b0913915e20e48986a8e349ad2"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Raven.cct",
+   "size": 154889,
+   "sha256": "852b060e78279c05a7bf751214d5fa0306078f022e9cd09b66489c8364268590"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Robin.cct",
+   "size": 284044,
+   "sha256": "388b64040f64fb94333ae3a874182c87c9e9047ea66a9e9a6209dc13a6bfc9db"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_shared.cct",
+   "size": 370457,
+   "sha256": "b517a3f6ff89a55425d5b2fc29b49707805264621d71a8e13972f825ffe4aaba"
+  },
+  {
+   "path": "thisispop.com/archive/titans/char_Starfire.cct",
+   "size": 109206,
+   "sha256": "bac8877e3067b751629ba266b564fa608aedfae8b3fba0b793d2754296c97309"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Beastboy.cct",
+   "size": 457,
+   "sha256": "471780f91244acb59d0f4ecb8a7d241bf0b0dd65eb438db56a1493f67f94ab83"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Cinderblock.cct",
+   "size": 457,
+   "sha256": "36b723c5e4087c527371fdc24e76553cda7e70449b9a8fd1804e132070cc8730"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Cyborg.cct",
+   "size": 457,
+   "sha256": "94ca922b57162a5b78815889ae94c1a1896f8e6c1d5b9e5a767acf835950c1f2"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Gizmo.cct",
+   "size": 456,
+   "sha256": "1c201e9174f20a786f6ae920ca6dd16231352dad3e5a012358246e8b37b70d32"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Jinx.cct",
+   "size": 457,
+   "sha256": "285237806e82092c36fe0e7d1df05a602d0a13a1d9202ec742a52189a0364bc0"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Mammoth.cct",
+   "size": 456,
+   "sha256": "46943eebd3b5d7d2184fa01cd9cd345ec34e4ef77895bc6a2383eacf6d2a1765"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Plasmus.cct",
+   "size": 457,
+   "sha256": "b4ba4a9202dcf244db5e5471885949d7346b0e0dcdda18b0fd3243fa719737be"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Raven.cct",
+   "size": 456,
+   "sha256": "713cea4edc6ec24caee804c9a8cb7768aacaa6de877ab6959369b3f96ddaee7d"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Robin.cct",
+   "size": 456,
+   "sha256": "205ea93c9353580bda0234da37c44a8c043d0c1f1c17bf3e6dc19a47d27b8065"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_shared.cct",
+   "size": 457,
+   "sha256": "5879c49b894303e7c36ba93436b7bb6f0a27c7fc6a7cbc3eff23155d9d7cbd88"
+  },
+  {
+   "path": "thisispop.com/archive/titans/empty_Starfire.cct",
+   "size": 456,
+   "sha256": "b0e838e429fc601688ffc687b9ed240da1d226b1dcb5b46cf6755028a8c2b460"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Beastboy.cct",
+   "size": 193193,
+   "sha256": "961a2be34df1ec86c4b1c0b6877b7f308317becdf90ddf786ab7c36b5d134234"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Cinderblock.cct",
+   "size": 388414,
+   "sha256": "983f52b05985ef9ba8b12e97afa6f4015c6f3b59e5e69dc2d1dba05ef9f00a57"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Cyborg.cct",
+   "size": 485930,
+   "sha256": "097d1321a636f8e0b560cf69c1c218d655c1bc08c894de6a70e79010d7c928a4"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Gizmo.cct",
+   "size": 356621,
+   "sha256": "c7355a21fd18ee7601e5cea4d29230b0fb618ea2fe0bf9a722be78a6ef460872"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Jinx.cct",
+   "size": 332206,
+   "sha256": "77a09d50839341bd8494eb52d683f0d85e8d3c1eb72135644ac50156fa9d0978"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Mammoth.cct",
+   "size": 245443,
+   "sha256": "1a956aa2a7e7ba46be0bc8625a3504ccb769b68fb4ccb6f71661f225977d9e68"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Plasmus.cct",
+   "size": 789172,
+   "sha256": "9c92d1fd445d7b0168c9031783cf9f89342aa4b0913915e20e48986a8e349ad2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Raven.cct",
+   "size": 154889,
+   "sha256": "852b060e78279c05a7bf751214d5fa0306078f022e9cd09b66489c8364268590"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Robin.cct",
+   "size": 284044,
+   "sha256": "388b64040f64fb94333ae3a874182c87c9e9047ea66a9e9a6209dc13a6bfc9db"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_shared.cct",
+   "size": 370457,
+   "sha256": "b517a3f6ff89a55425d5b2fc29b49707805264621d71a8e13972f825ffe4aaba"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/char_Starfire.cct",
+   "size": 109206,
+   "sha256": "bac8877e3067b751629ba266b564fa608aedfae8b3fba0b793d2754296c97309"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Beastboy.cct",
+   "size": 457,
+   "sha256": "471780f91244acb59d0f4ecb8a7d241bf0b0dd65eb438db56a1493f67f94ab83"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Cinderblock.cct",
+   "size": 457,
+   "sha256": "36b723c5e4087c527371fdc24e76553cda7e70449b9a8fd1804e132070cc8730"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Cyborg.cct",
+   "size": 457,
+   "sha256": "94ca922b57162a5b78815889ae94c1a1896f8e6c1d5b9e5a767acf835950c1f2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Gizmo.cct",
+   "size": 456,
+   "sha256": "1c201e9174f20a786f6ae920ca6dd16231352dad3e5a012358246e8b37b70d32"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Jinx.cct",
+   "size": 457,
+   "sha256": "285237806e82092c36fe0e7d1df05a602d0a13a1d9202ec742a52189a0364bc0"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Mammoth.cct",
+   "size": 456,
+   "sha256": "46943eebd3b5d7d2184fa01cd9cd345ec34e4ef77895bc6a2383eacf6d2a1765"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Plasmus.cct",
+   "size": 457,
+   "sha256": "b4ba4a9202dcf244db5e5471885949d7346b0e0dcdda18b0fd3243fa719737be"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Raven.cct",
+   "size": 456,
+   "sha256": "713cea4edc6ec24caee804c9a8cb7768aacaa6de877ab6959369b3f96ddaee7d"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Robin.cct",
+   "size": 456,
+   "sha256": "205ea93c9353580bda0234da37c44a8c043d0c1f1c17bf3e6dc19a47d27b8065"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_shared.cct",
+   "size": 457,
+   "sha256": "5879c49b894303e7c36ba93436b7bb6f0a27c7fc6a7cbc3eff23155d9d7cbd88"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/empty_Starfire.cct",
+   "size": 456,
+   "sha256": "b0e838e429fc601688ffc687b9ed240da1d226b1dcb5b46cf6755028a8c2b460"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz/game.dcr",
+   "size": 1977039,
+   "sha256": "05265b0d9bf27b26d1a83d51b6ab10625468dce0bfd86ca7ec68977d6a6d4f2b"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Beastboy.cct",
+   "size": 193193,
+   "sha256": "961a2be34df1ec86c4b1c0b6877b7f308317becdf90ddf786ab7c36b5d134234"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Cinderblock.cct",
+   "size": 388414,
+   "sha256": "983f52b05985ef9ba8b12e97afa6f4015c6f3b59e5e69dc2d1dba05ef9f00a57"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Cyborg.cct",
+   "size": 485930,
+   "sha256": "097d1321a636f8e0b560cf69c1c218d655c1bc08c894de6a70e79010d7c928a4"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Gizmo.cct",
+   "size": 356621,
+   "sha256": "c7355a21fd18ee7601e5cea4d29230b0fb618ea2fe0bf9a722be78a6ef460872"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Jinx.cct",
+   "size": 332206,
+   "sha256": "77a09d50839341bd8494eb52d683f0d85e8d3c1eb72135644ac50156fa9d0978"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Mammoth.cct",
+   "size": 245443,
+   "sha256": "1a956aa2a7e7ba46be0bc8625a3504ccb769b68fb4ccb6f71661f225977d9e68"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Plasmus.cct",
+   "size": 789172,
+   "sha256": "9c92d1fd445d7b0168c9031783cf9f89342aa4b0913915e20e48986a8e349ad2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Raven.cct",
+   "size": 154889,
+   "sha256": "852b060e78279c05a7bf751214d5fa0306078f022e9cd09b66489c8364268590"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Robin.cct",
+   "size": 284044,
+   "sha256": "388b64040f64fb94333ae3a874182c87c9e9047ea66a9e9a6209dc13a6bfc9db"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_shared.cct",
+   "size": 370457,
+   "sha256": "b517a3f6ff89a55425d5b2fc29b49707805264621d71a8e13972f825ffe4aaba"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/char_Starfire.cct",
+   "size": 109206,
+   "sha256": "bac8877e3067b751629ba266b564fa608aedfae8b3fba0b793d2754296c97309"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Beastboy.cct",
+   "size": 457,
+   "sha256": "471780f91244acb59d0f4ecb8a7d241bf0b0dd65eb438db56a1493f67f94ab83"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Cinderblock.cct",
+   "size": 457,
+   "sha256": "36b723c5e4087c527371fdc24e76553cda7e70449b9a8fd1804e132070cc8730"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Cyborg.cct",
+   "size": 457,
+   "sha256": "94ca922b57162a5b78815889ae94c1a1896f8e6c1d5b9e5a767acf835950c1f2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Gizmo.cct",
+   "size": 456,
+   "sha256": "1c201e9174f20a786f6ae920ca6dd16231352dad3e5a012358246e8b37b70d32"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Jinx.cct",
+   "size": 457,
+   "sha256": "285237806e82092c36fe0e7d1df05a602d0a13a1d9202ec742a52189a0364bc0"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Mammoth.cct",
+   "size": 456,
+   "sha256": "46943eebd3b5d7d2184fa01cd9cd345ec34e4ef77895bc6a2383eacf6d2a1765"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Plasmus.cct",
+   "size": 457,
+   "sha256": "b4ba4a9202dcf244db5e5471885949d7346b0e0dcdda18b0fd3243fa719737be"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Raven.cct",
+   "size": 456,
+   "sha256": "713cea4edc6ec24caee804c9a8cb7768aacaa6de877ab6959369b3f96ddaee7d"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Robin.cct",
+   "size": 456,
+   "sha256": "205ea93c9353580bda0234da37c44a8c043d0c1f1c17bf3e6dc19a47d27b8065"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_shared.cct",
+   "size": 457,
+   "sha256": "5879c49b894303e7c36ba93436b7bb6f0a27c7fc6a7cbc3eff23155d9d7cbd88"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/empty_Starfire.cct",
+   "size": 456,
+   "sha256": "b0e838e429fc601688ffc687b9ed240da1d226b1dcb5b46cf6755028a8c2b460"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/battle_blitz_ve/game.dcr",
+   "size": 2581542,
+   "sha256": "371213a0ace0edd42791136e2254996ac86d044217e9efbed55163c340a51582"
+  }
+ ]
+}

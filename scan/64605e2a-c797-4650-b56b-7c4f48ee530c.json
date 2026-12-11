@@ -1,0 +1,233 @@
+{
+ "id": "64605e2a-c797-4650-b56b-7c4f48ee530c",
+ "title": "Tang: Mezclemos Más Diversión El La Mesa",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/tang/promo/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/tang/promo/index.html",
+   "size": 2055,
+   "sha256": "ccbad9e8834395ef68ebedb4b43f567ddbb1942d5ff286c263d3aa7bd081df6d",
+   "main": true
+  },
+  {
+   "path": "www.cemece.com.ar/tang/promo/promo.swf",
+   "size": 672230,
+   "sha256": "899eb3b72704c979988481914d747779503ab3cad40b9fc44fb5dd82fe03835a",
+   "swf": {
+    "version": 17,
+    "width": 780.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 54,
+    "as": 3,
+    "classes": 109,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "promo_fla",
+     "Box2D.Dynamics.Controllers",
+     "Box2D.Common",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/tang/promo/tang/area_halloween.swf",
+   "size": 1248059,
+   "sha256": "63b253fb392313ac2b963f774f92467ac110b523d883a3355852de7e677721a8",
+   "swf": {
+    "version": 17,
+    "width": 780.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 54,
+    "as": 3,
+    "classes": 183,
+    "packages": [
+     "area_halloween_fla",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics.Controllers",
+     "Box2D.Common",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/tang/promo/tang/area_mesa.swf",
+   "size": 1246606,
+   "sha256": "106a7774efe2403f8bd85c17c92df66e02b0b299a9cc42dc9c38f886d68dfa49",
+   "swf": {
+    "version": 17,
+    "width": 780.0,
+    "height": 600.0,
+    "fps": 38.0,
+    "frames": 54,
+    "as": 3,
+    "classes": 180,
+    "packages": [
+     "area_mesa_fla",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics.Controllers",
+     "Box2D.Common",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/tang/promo/tang/area_navidad.swf",
+   "size": 1377027,
+   "sha256": "7a75731bf0df92ce09d3cee64b018301091e88e94069cbd1212f89b3c43beb04",
+   "swf": {
+    "version": 17,
+    "width": 780.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 54,
+    "as": 3,
+    "classes": 182,
+    "packages": [
+     "juego_fla",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics.Controllers",
+     "Box2D.Common",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/tang/promo/tang/area_primavera.swf",
+   "size": 1277515,
+   "sha256": "07bfb51c453b778889b87db74a4b628375a8ab769fa9f6cd33f62669466235fc",
+   "swf": {
+    "version": 17,
+    "width": 780.0,
+    "height": 600.0,
+    "fps": 28.0,
+    "frames": 54,
+    "as": 3,
+    "classes": 182,
+    "packages": [
+     "area_primavera_fla",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics.Controllers",
+     "Box2D.Common",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  }
+ ]
+}

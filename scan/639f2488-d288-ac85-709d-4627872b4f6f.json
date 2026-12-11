@@ -1,0 +1,91 @@
+{
+ "id": "639f2488-d288-ac85-709d-4627872b4f6f",
+ "title": "Paintcan Panic",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/camplazlo/paintcanpanic/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/camplazlo/paintcanpanic/game.swf",
+   "size": 1976494,
+   "sha256": "8d4bbc85471d28ca9dee728222b9db4b3cb612c3158d48c07c52693a54555cab",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/camplazlo_paintcanpanic/game.swf",
+   "size": 1992009,
+   "sha256": "b14bc9fc61be4df65032116e35902b0bcf39040d4b337b70c667377a011b15a3",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 28,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/camp_lazlo/paintcan_panic/game.swf",
+   "size": 3833219,
+   "sha256": "1325d6bd2b42bd14986714973c1023ad32cef4f99c7cdd54c0739dd7a02b5e67",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

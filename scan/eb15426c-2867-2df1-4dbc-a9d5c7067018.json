@@ -1,0 +1,64 @@
+{
+ "id": "eb15426c-2867-2df1-4dbc-a9d5c7067018",
+ "title": "Big Shot Checkers",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/bigshotcheckers/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/bigshotcheckers/game.swf",
+   "size": 1043304,
+   "sha256": "4f7a1edeaa1c9de2c5ce1d0a4922b874841a2a921a583b9f05afdef8a75dbb42",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/foster_big_shot_checkers/game.swf",
+   "size": 1039128,
+   "sha256": "a03b13e4239dc2cdecb30542aa2b7956acc0e3d44227e5413031ba55566865cf",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

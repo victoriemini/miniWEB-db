@@ -1,0 +1,59 @@
+{
+ "id": "8f44377b-9dbd-448f-b640-961dfdf5d736",
+ "title": "Hoversword Hustle",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/magiswords/hoversword-hustle/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/magiswords/hoversword-hustle/game.swf",
+   "size": 3089296,
+   "sha256": "3ed5c9681bd9e8bfb1235a8eaf9fab280d12ce381da209f9f2ed496f5f9006d5",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 39,
+    "as": 3,
+    "classes": 327,
+    "packages": [
+     "com.game",
+     "swords_fla",
+     "com.greensock.plugins",
+     "com.fox",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.events",
+     "fl.motion"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.game.introani",
+     "com.game.introscreen",
+     "introani1",
+     "introani2",
+     "introscreen",
+     "swords_fla.CNLoadingProgress_2"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "af3c5d6b-7398-edf3-5d6a-31e145e35005",
+ "title": "Crash Lambding",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/sheep_crashlambding/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/crash_lambding/game.dcr",
+   "size": 500353,
+   "sha256": "f87abb733f1f868f6b7c652f8379f16d37783c8243df159ae703e0868c32d70a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/sheep_crashlambding/game.dcr",
+   "size": 515380,
+   "sha256": "833bf4ca8eff8bd6caff8e3626d177be0a396d9fafc4cac3e2ad2b820b2dc63e",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/crashlambding/SheepCrashLambding.dcr",
+   "size": 662100,
+   "sha256": "7372360156e47a5b9edbac1d7d965a3c3eb6bd2a9fd76046639bcc1ee19fcb4a"
+  }
+ ]
+}

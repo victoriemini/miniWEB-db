@@ -1,0 +1,206 @@
+{
+ "id": "003e7bae-9312-4c52-911a-97375739b8f6",
+ "title": "CN Wedgies Microsite",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/wedgies/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/index.html",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/index.html",
+   "size": 17550,
+   "sha256": "6657aeab1f0756812d7a20b330c46f800f41dbcd303a9f3b4016ed3313051427"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/js/swfaddress-optimizer.js",
+   "size": 2945,
+   "sha256": "ed3d94ba201bb8294bdafbb56d10db9fc431e002909d96a56234138786743da8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/js/swfaddress.js",
+   "size": 16556,
+   "sha256": "b6a3d5827883a876def8ea466d111fda0ee9715463730715be9206053c66514c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/swf/Main.swf",
+   "size": 588250,
+   "sha256": "79dd2803249ac71a1eb4809fe2c991fb70153b25ce4b45b8861758f96fd72dfa",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 169,
+    "packages": [
+     "com.cartoonnetwork.wedgies",
+     "fl.video",
+     "symbolLibrary_fla",
+     "org.puremvc.as3",
+     "br.com.stimuli",
+     "caurina.transitions",
+     "com.moxieinteractive.tracking",
+     "com.moxieinteractive.utils",
+     "com.asual.swfaddress",
+     "com.moxieinteractive.net",
+     "com.moxieinteractive.external",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.loadingtypes.BinaryItem",
+     "br.com.stimuli.loading.loadingtypes.ImageItem",
+     "br.com.stimuli.loading.loadingtypes.LoadingItem",
+     "br.com.stimuli.loading.loadingtypes.SoundItem",
+     "br.com.stimuli.loading.loadingtypes.URLItem",
+     "br.com.stimuli.loading.loadingtypes.VideoItem",
+     "br.com.stimuli.loading.loadingtypes.XMLItem",
+     "br.com.stimuli.loading.utils.SmartURL",
+     "symbolLibrary_fla.loadingClip_29"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/swf/omnitrackAS3.swf",
+   "size": 36179,
+   "sha256": "08d6c2f2f15ca776442c017eba3c5e83082b6bef9249542508fbd21cc6e10f04",
+   "swf": {
+    "version": 9,
+    "width": 250.0,
+    "height": 200.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 35,
+    "packages": [
+     "fl.managers",
+     "fl.controls",
+     "com.omniture",
+     "fl.core",
+     "com.moxieinteractive.tracking",
+     "com.moxieinteractive.utils",
+     "com.moxieinteractive.net",
+     "com.moxieinteractive.external",
+     "fl.events",
+     "omnitrackAS3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/swf/preloader.swf",
+   "size": 36504,
+   "sha256": "4f67e9bee7474c437e1c705f7f30f3b31171fe13ba04dad71cd8f7ccace23e50",
+   "swf": {
+    "version": 9,
+    "width": 997.0,
+    "height": 692.0,
+    "fps": 30.0,
+    "frames": 72,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "com.moxieinteractive.utils",
+     "caurina.transitions.properties",
+     "com.moxieinteractive.external",
+     "com.cartoonnetwork.wedgies"
+    ],
+    "loaders": [
+     "Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "RIGHT"
+    ],
+    "mouse": [],
+    "labels": [
+     "At F55 animation should go back to F20 and continue looping until loading completes",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/xml/config.xml",
+   "size": 14500,
+   "sha256": "b00419ecff5b8708df54020d55031bbe43ff0f0bf288f423bc6bb12228fe309a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/wedgies/xml/omniture.xml",
+   "size": 3008,
+   "sha256": "5a643ae271bc0eb2025a0d5f57d25b5098cb0678223656ec4877321afe3e3778"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "cb8ef021-132c-ccd3-a372-6631ae74343b",
+ "title": "Super Snowmobile Rally",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/sports/cc_snowmobilerally/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/snowmobile/game.dcr",
+   "size": 929288,
+   "sha256": "f79ac4ebb57a39c255c1873796c62d334b9530feeaecd82dcd1666df986e1180"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/sports/cc_snowmobilerally/game.dcr",
+   "size": 874782,
+   "sha256": "8a718622cf30e87dbefdab63d3e3c2d07c01ec1b43e2a4518ff0fddc96c79277"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/supersnowmobilerally/SnowmobileIT.dcr",
+   "size": 1204837,
+   "sha256": "bfb530c01e2cbbc038be4677de2e3350c03dd4c539f6ab7ad4bebb9c90c3a0b2"
+  }
+ ]
+}

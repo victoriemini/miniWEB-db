@@ -1,0 +1,74 @@
+{
+ "id": "2b461dc3-00ed-480b-a629-efb98a688591",
+ "title": "Cartoon Network Game Creator 2",
+ "platform": "Flash",
+ "url": "http://games.cartoonnetwork.asia/cnos/gamecreator2/game/GameCreator.swf?username=&cdnPath=http://static0.cartoonnetwork.asia/game/en/cnos/gamecreator2/&thumbPath=http://gamecreator2.s3.amazonaws.com/production/gc2_thumbs/&basePath=http://games.cartoonnetwork.asia/cnos/gamecreator2/&securityKey=&randomId=5b34c03278aa81530183730",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "gamecreator2.s3.amazonaws.com/crossdomain.xml",
+   "size": 197,
+   "sha256": "eb23d2aff211971cbb3c51ecda38d94e4e27d0b870c563fdd93dd57f03fc4903"
+  },
+  {
+   "path": "games.cartoonnetwork.asia/cnos/gamecreator2/game/GameCreator.swf",
+   "size": 175654,
+   "sha256": "63602e3780acf3bdec3b5c75bf36b9c425631438b16b9035c2ef990e34ca6228",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 1000.0,
+    "height": 646.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "com.game.managers",
+     "GameCreator_fla",
+     "com.game.config",
+     "com.game.events"
+    ],
+    "loaders": [
+     "GameCreator_fla.loadingBar_3",
+     "mcPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "games.cartoonnetwork.asia/cnos/gamecreator2/game/mainMenu.swf",
+   "size": 12276,
+   "sha256": "14de6a7a09a15d2a1780fd3ca4b32175e5dfb1e89f95ddb51a8575c2906a0f5b",
+   "swf": {
+    "version": 15,
+    "width": 1000.0,
+    "height": 105.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "mainMenu_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "games.cartoonnetwork.asia/crossdomain.xml",
+   "size": 197,
+   "sha256": "c44fadf4293dd0e65362b1c008efb37d85f6445b73bd6201d2b499d9c72ac69f"
+  }
+ ]
+}

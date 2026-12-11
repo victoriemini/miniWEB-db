@@ -1,0 +1,20 @@
+{
+ "id": "1d1c7212-a48f-43e4-8f7d-5d33980c768f",
+ "title": "The Grim Adventures of Billy & Mandy: Infernal Candy",
+ "platform": "Shockwave",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/infernal_candy/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/infernal_candy/game.dcr",
+   "size": 1654705,
+   "sha256": "8ef1ed7d680062c33d05af695c62b0b886f48ceec1611516fb97cec6f1834a68",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/infernal_candy/game.dcr",
+   "size": 1663313,
+   "sha256": "846f40de7e66df8bbaf4dc61cc305ff274f8b568ae4cf1ffefc37bae7e4c44f7"
+  }
+ ]
+}

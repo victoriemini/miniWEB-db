@@ -1,0 +1,25 @@
+{
+ "id": "f1104435-84f1-4042-bc46-ca7d9766e4dc",
+ "title": "Courage the Cowardly Dog in \"Bogey Nights\"",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/bogey_nights/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/courage_boogynights_it.dcr",
+   "size": 588494,
+   "sha256": "d3aea8c41e01ce9af9718a12dffef9de03ff2b5a07ce1c9084c28d957ccf4021"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bogey_nights/game.dcr",
+   "size": 520609,
+   "sha256": "93661ebcab9b2ed5dd85fe3ea2d408f20b4eee16aa7d528864848a68e09f63f8"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/bogey_nights/game.dcr",
+   "size": 394649,
+   "sha256": "bd9235be9a645453c00c78b33ae89370e74f8d9c34612261904f8d607a67aac6",
+   "main": true
+  }
+ ]
+}

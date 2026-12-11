@@ -1,0 +1,25 @@
+{
+ "id": "4edecda3-1998-4363-a7b4-498178c34131",
+ "title": "Help Help - It's the Hair Bear Game",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/game_sources/bear_help.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/giocodiNapoOrsoCapo.dcr",
+   "size": 151571,
+   "sha256": "9dea7676efca86ca5cb6d26983962e2594b186bf40d6d8bf6669c64ae83051bf"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bear_help/game.dcr",
+   "size": 133488,
+   "sha256": "f54dd772b052c64a5829a0e2dc9816e14bc014834e0674f650d933907a3ce5cd"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/game_sources/bear_help.dcr",
+   "size": 134192,
+   "sha256": "4d5b56709af42dc8ca0f54db44f74b43bef72ff1f81ae699f5743d948afa8c01",
+   "main": true
+  }
+ ]
+}

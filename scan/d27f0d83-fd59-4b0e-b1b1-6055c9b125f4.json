@@ -1,0 +1,38 @@
+{
+ "id": "d27f0d83-fd59-4b0e-b1b1-6055c9b125f4",
+ "title": "Johnny Test: Tests of Time",
+ "platform": "Flash",
+ "url": "http://static2.cartoonnetwork.asia/game/en/johnny_test/tests_of_time/achievegame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static2.cartoonnetwork.asia/game/en/johnny_test/tests_of_time/achievegame.swf",
+   "size": 1907288,
+   "sha256": "2c4e56076a59982df5521aa31988320b488fea54fe4677f92d549dc517a0e8e2",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 288,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

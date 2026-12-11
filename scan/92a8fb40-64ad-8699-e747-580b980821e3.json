@@ -1,0 +1,195 @@
+{
+ "id": "92a8fb40-64ad-8699-e747-580b980821e3",
+ "title": "Savage Pursuit",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/savagepursuit/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "f.kbhgames.com/2015/10/ben_10_savage_pursuit.swf",
+   "size": 1776473,
+   "sha256": "db50f37505f09bbe27561e4e475a0665dfba1e54c14f4717f4f12f38e7a1e516",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 89,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/achieveGame.swf",
+   "size": 112238,
+   "sha256": "7f3fd99b70910d2dd20e5feff7823f5b11b16b0e8bc74f9837731dcc286e851d",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/datasets.js",
+   "size": 8095,
+   "sha256": "01a79fbe690154c46fb9589c25199480bf5f81317310b17ed0ca8becbe9eaa15"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/game.js",
+   "size": 185,
+   "sha256": "ac4211de9a226ef758fb11c5c7fc1825cad0c0f21c23eee2b9ce4b261b935b06"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/loader.swf",
+   "size": 109302,
+   "sha256": "57711fd3a78e0f346448039da9890aa66131605463a513479d7ebbf54f719c1a",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/main.swf",
+   "size": 1777748,
+   "sha256": "3ce0220cabf6fd2cb8345762471d15e93c55aa6bafd477443468a05a3b98c29e",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 89,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/savagepursuit/stats.xml",
+   "size": 284,
+   "sha256": "3a83863701e081eede79de2de9a43b03e0f69587a23828b9a643fea5f1b8289a"
+  },
+  {
+   "path": "img.clickjogos.com.br/dl/3/3ca617375039fd5fbc868aef62f850c1/src.swf",
+   "size": 1772921,
+   "sha256": "9cf290473ae3f7dde5b741b25becb7cd3ab0b92a19d18f66c82205189077e932",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 89,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/savagepursuit/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

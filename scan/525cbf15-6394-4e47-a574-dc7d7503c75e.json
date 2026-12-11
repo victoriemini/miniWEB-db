@@ -1,0 +1,36 @@
+{
+ "id": "525cbf15-6394-4e47-a574-dc7d7503c75e",
+ "title": "Gerald McBoing Boing: Repeat Repeat",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/gerald/game/repeatx2/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/gerald/game/repeatx2/game.swf",
+   "size": 705722,
+   "sha256": "e6c01fdd86fbc3314c80564a9aa8c34c607c794cfaa65cfdf7d3b1c2d8644ceb",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 272,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "introtalk",
+     "introtalk2"
+    ]
+   }
+  }
+ ]
+}

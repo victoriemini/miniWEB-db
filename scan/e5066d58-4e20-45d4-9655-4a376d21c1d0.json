@@ -1,0 +1,35 @@
+{
+ "id": "e5066d58-4e20-45d4-9655-4a376d21c1d0",
+ "title": "Ben 10: Hero Matrix",
+ "platform": "Flash",
+ "url": "http://igrezadecu.com/ben10-alien-creator/ben_10_hero_matrix.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "igrezadecu.com/ben10-alien-creator/ben_10_hero_matrix.swf",
+   "size": 1524494,
+   "sha256": "702769458cace7933d82c51e48f796353949e035f9739a58eaface56b84f2bf4",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "f5fe8aff-4deb-eddb-3906-2ff243556dc2",
+ "title": "Heartthrob Hotshot",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/cc/heartthrobhotshot/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/heartthrobhotshot/CartoonNetworkMatchingGameApp.swf",
+   "size": 507036,
+   "sha256": "7512b23bee4fb2ee55a7a69e1522fc9c530afd0797f6c9c09093dc837e03837e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "mx.core",
+     "com.puny.engines",
+     "com.cartoonnetwork.tracker",
+     "com.puny.utils",
+     "MuteManager.as$79",
+     "mx.utils"
+    ],
+    "loaders": [
+     "EmbedManager_IntroScreen",
+     "PreloadManager"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/heartthrobhotshot/config.xml",
+   "size": 6119,
+   "sha256": "ef4d93242cdbe0cd095a0c5572153fc283658eef29595e7d62915a22b754c585"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/heartthrobhotshot/Preloader.swf",
+   "size": 78195,
+   "sha256": "5b88896208564a05f828fc1f3724934556b85418d8bd31c599fbe404e702f767",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "mx.core",
+     "MuteManager.as$39",
+     "mx.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader__Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader",
+     "loading_done",
+     "loading_loop"
+    ]
+   }
+  }
+ ]
+}

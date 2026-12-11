@@ -1,0 +1,99 @@
+{
+ "id": "0a56a632-97fd-fca9-7dee-d550d863ebdf",
+ "title": "Cheese Quest 3D: The Brother Lady Saga",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/fosters/cheese-quest-3d/cheese.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "gry.giercownia.pl/gry/w/1259763827_wyprawa_po_ser_3d_saga_o_poszukiwaczach_sera.swf",
+   "size": 1093466,
+   "sha256": "8c4ba8325f3a2f2f3e3fdb7a6e3a4c1b2d48f14c0e5e7950d0bb8399f95986c8",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 124,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/fosters/cheese-quest-3d/cheese.swf",
+   "size": 1103021,
+   "sha256": "a3b0f476f3758714528b8d075143aa9a31990c8dddc21f9352b69746c03497f0",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 124,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/fosters/cheesequest3d/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0001/cheese.swf",
+   "size": 1058860,
+   "sha256": "67fb28fb07aeb5f1cedab8ca475068eb2600f01ddde677c93e19dded14d9ce46",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 124,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

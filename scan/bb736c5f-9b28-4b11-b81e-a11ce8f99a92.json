@@ -1,0 +1,33 @@
+{
+ "id": "bb736c5f-9b28-4b11-b81e-a11ce8f99a92",
+ "title": "Krypto the Superdog: X-Ray Fetch",
+ "platform": "Flash",
+ "url": "http://d2lv662meabn0u.cloudfront.net/cartoonito/dynamic/web_game/00000000/30/desktop_game/krypto_v3.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "d2lv662meabn0u.cloudfront.net/cartoonito/dynamic/web_game/00000000/30/desktop_game/krypto_v3.swf",
+   "size": 815884,
+   "sha256": "02f84ab2543e4cf47921fbd3f85ad8aee06132796af60e72f798cf3321874e4d",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

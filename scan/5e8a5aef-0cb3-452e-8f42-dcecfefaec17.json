@@ -1,0 +1,705 @@
+{
+ "id": "5e8a5aef-0cb3-452e-8f42-dcecfefaec17",
+ "title": "Daredevil Danger",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regular-show/daredevil-danger/game_600_400.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/characterselection.swf",
+   "size": 1161492,
+   "sha256": "1c57a3f6bfbc0d338edf55b1087c59bdce0a1b94b47b455b8ce2a90f2c11124f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "characterselection_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/config/config.xml",
+   "size": 32121,
+   "sha256": "2a43bed6bb70addce5524b5f24540f6680cec513d5e81cc4b2659fae78cf5f48"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/exit.swf",
+   "size": 34680,
+   "sha256": "63af7b487886352c335e2aaffb1e7dfb0dbdfb2e49ff620415d18cd3442d7221",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 33,
+    "packages": [
+     "exit_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/fx.swf",
+   "size": 56889,
+   "sha256": "59ddbcd77b38bc8974457dee8c85f1b65a69b370c7594f2126f3b16a822312b4",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/game.swf",
+   "size": 171598,
+   "sha256": "522e32baf8f68d991b63f186fb0c847872bf5073ce47fb0025a1d0ca10df8d63",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 252,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "com.greensock.plugins",
+     "ui",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "com.greensock.easing",
+     "players",
+     "objectives",
+     "Box2D.Common.Math",
+     "levels.elements.sensors",
+     "levels.elements.obstacles"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/game_600_400.swf",
+   "size": 1007,
+   "sha256": "4fe4d9225641646c5747774a597bb0d6dc8fefd53ed291118bf6e05b406b5f27",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [
+     "PreloaderEntry"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/gamewon.swf",
+   "size": 1311060,
+   "sha256": "2b4689442adbfb2793b6285e236c9ff6db771a425681c44f4abd8bc3d9fd1e29",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "gamewon_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/hud.swf",
+   "size": 168104,
+   "sha256": "df7756e0cfacb1b5c7515e4c0927d3aebaed940f0b1e92d93228f35a0e295f27",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/ingame.swf",
+   "size": 2497165,
+   "sha256": "00346f927dbae6b34ada40f989e420bb3ce0944814b97da07809ebeeb5a8b7af",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "levels.definitions.bodydefinitions",
+     "ingame_fla",
+     "fx"
+    ],
+    "loaders": [
+     "watersplashfx"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/level.swf",
+   "size": 1141412,
+   "sha256": "10686f2e99e5e9cb72c91c2b1bfd180788733850625a8c409b369387306cdb91",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 96,
+    "packages": [
+     "levels.definitions.bodydefinitions",
+     "level_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/licenseandlevelselection.swf",
+   "size": 1643868,
+   "sha256": "be262ab6427f06bcb796466026e3a4d619d89dac6d5e8f3716b4793a2825c69d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "licenseandlevelselection_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/player_hifiveghost.swf",
+   "size": 45731,
+   "sha256": "022f8dc6a61f5cd3f1ddd91354eb4ffae97c90d7ba88f745bb8ccd525e39dd0b",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "player_hifiveghost_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/player_mordecai.swf",
+   "size": 110894,
+   "sha256": "e21e889d572270244bb550f993fdc3c926847882f7dd055897ef49d58497a61d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "player_mordecai_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/player_muscleman.swf",
+   "size": 94391,
+   "sha256": "15ef572acc5ed96d4666b45d6206c91e0d893706549d48e72a7c56d4beffca3a",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "player_muscleman_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/player_rigby.swf",
+   "size": 85601,
+   "sha256": "7a1988d1b8352a3bbdc6441e3f3abc56ec38d3c77893a46ca382b43a69578946",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "player_rigby_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/racingcar.swf",
+   "size": 57614,
+   "sha256": "90b92a585ef6892414a1c6370adf1f445fa7f3bb713ad9595a8bd8b3e59c6366",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/scenery_street.swf",
+   "size": 1250349,
+   "sha256": "ee877bc5de78fd08365cf437bce0ad4fe6539239e4387d868e1ab89de6c28aba",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/scenery_street2.swf",
+   "size": 1460624,
+   "sha256": "23b8a3eb9cd43ea566723defe46c73d8350f3434fb47d8cdce9dd73fab67a779",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/scenery_street3.swf",
+   "size": 1402520,
+   "sha256": "8d3fa95ec95d229bcc462494baba7ae6db055aff8db50dea9ca9405bdf0c7e17",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/sounds.swf",
+   "size": 2531517,
+   "sha256": "ef67b886b3b38ff9ef8e23fdc5b5d4a36093c6388eb038f347f6f90f9163048e",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 92,
+    "packages": [],
+    "loaders": [
+     "MusicIntro",
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/splash.swf",
+   "size": 2788392,
+   "sha256": "f28cbb492c5cb2faf1db6ce19f2222979e245d674583d6e56846aaa6fdafb93d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "splash_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "splash_fla._DownContinue_5",
+     "splash_fla._Down_12",
+     "splash_fla._Downskip_18",
+     "splash_fla._OutContinue_3",
+     "splash_fla._Out_10",
+     "splash_fla._Outskip_16",
+     "splash_fla._OverContinue_6",
+     "splash_fla._Over_13",
+     "splash_fla._Overskip_19",
+     "splash_fla.splashanimentracredits_35",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/texts/texts-eng.xml",
+   "size": 3199,
+   "sha256": "f93fc9f4b18a8db7a25ec74be3efec564182d90e990e43c55e81631c6320bbae"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/transitions.swf",
+   "size": 145128,
+   "sha256": "160bf190b6279182aab96f4e801397ef241d5db76a6621798ac8da3bfc4172ab",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "transitions_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "BackTxtLoading",
+     "ConfigLoader",
+     "ContinueTxtLoading",
+     "LevelLoadingTransitionAsset",
+     "LoadingContinueBtn",
+     "LoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/daredevil-danger/trialscreen.swf",
+   "size": 4027091,
+   "sha256": "d5c2db20d50ae27e3476e0e20ee39202ee8f87763a08950d3b65667e2bda1a15",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 567.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 49,
+    "packages": [
+     "trialscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

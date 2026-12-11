@@ -1,0 +1,81 @@
+{
+ "id": "d39143ad-bdd2-4366-830c-c133d9fa5a0f",
+ "title": "Looney Tunes Sled Escape",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/looneySledEscape/loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/looneySledEscape/loader.swf",
+   "size": 96061,
+   "sha256": "a7eb767602d2dd3256f9d99e8841e0d6ce45ede0101a470a4e87af489c2dec80",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 20,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "loader_fla"
+    ],
+    "loaders": [
+     "loader_fla.MainTimeline",
+     "loader_fla.loader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneySledEscape/Main.swf",
+   "size": 3877424,
+   "sha256": "fb15ff5b672fecf0c284078013dbc211ae8d32d52f2495d9fdcfb8a2e2794ecf",
+   "swf": {
+    "version": 11,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 320,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "com.greensock.plugins",
+     "com.liquidmindcreative.site",
+     "org.puremvc.as3",
+     "com.liquidmindcreative.sledescape",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "assets_fla",
+     "Box2D.Common.Math",
+     "com.greensock",
+     "Box2D.Collision.Shapes"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

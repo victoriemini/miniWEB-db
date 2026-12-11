@@ -1,0 +1,38 @@
+{
+ "id": "72476ff8-9c95-4718-bc50-c45463a93b85",
+ "title": "Toonami: Reactor Mindburn",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/reactorMindburn/index.htm",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/reactorMindburn/game.swf",
+   "size": 434155,
+   "sha256": "521fef7fa00c798cbeeb7b1c4b437681bdb36b8eaf5d59ddca77debaf0d39235",
+   "swf": {
+    "version": 4,
+    "width": 325.0,
+    "height": 225.0,
+    "fps": 14.0,
+    "frames": 973,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "keep_loading",
+     "keep_loading2"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/reactorMindburn/index.htm",
+   "size": 520,
+   "sha256": "d2c2894702d93b3dbc54939e4c364aca801e7f4fdb53ce4ff2cbc66f99ef9c5e",
+   "main": true
+  }
+ ]
+}

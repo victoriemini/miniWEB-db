@@ -1,0 +1,250 @@
+{
+ "id": "190e83c3-1c19-4ba3-8963-002ca3daec7a",
+ "title": "Path of the Jedi",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/tv_shows/starwars/games/layout/game.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/empty.cct",
+   "size": 439,
+   "sha256": "5af0d9ef4ace8dfaa26ffa87758e307f5072a9bf59ef32ca637262461e748ca8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/game.dcr",
+   "size": 662695,
+   "sha256": "47652ae90fcf21fb235442c727ea21ba098e9bee561dbb0e975c2334b179b7b5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/game.html",
+   "size": 446,
+   "sha256": "f699cbe00e0fcbdc28a73777a519012155c7eea09b31c6647969aa6fdb3e1780",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Asajj.cct",
+   "size": 1928831,
+   "sha256": "a777ddd8e0ff0d1b4531c40fc9b4937555fc665d363a67d00fee57a09554fe48"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Auxiliar.cct",
+   "size": 5282,
+   "sha256": "483b9edeb939597fb088b8f24846e4029c5ae4750bbd9e3437f70764813d09b3"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Background1.cct",
+   "size": 126226,
+   "sha256": "88f17a3baddc4ada55685e2eedb6f060294f91546ef90ded47879a45caf2f61a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Background2.cct",
+   "size": 276666,
+   "sha256": "0e80740a606838036d0ee93080cbcc2af7c87ffe9d2758cca3cc0c6469cbd201"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Background3.cct",
+   "size": 234442,
+   "sha256": "38e34ea62c9fcd1b76b91f3b1224d64b85c6c2a95d36c8799115229ba24bc879"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Background4.cct",
+   "size": 666867,
+   "sha256": "190d4d916c6ca52e7775f4df9a2e663a55dbb0752389b7bbb9200079b9ba7f2c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_BgMiddle1.cct",
+   "size": 213474,
+   "sha256": "b29142d4adbf3b59790ae46d7f50b2b798cbda60411a9a1adc8a66d74ca45ec4"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_BgMiddle2.cct",
+   "size": 182659,
+   "sha256": "0ccc1579bc9036414289fd4349ead5e6288d933680d4a8b1d1ca8cac70aaea12"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_BgMiddle3.cct",
+   "size": 132425,
+   "sha256": "5cb643e294b4068e0aacf60463e7db4aceec653829ca41575eac46688e7ba31f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_BgMiddle4.cct",
+   "size": 49516,
+   "sha256": "32d601b0b15655aa3ba8a89cc24b4360041e4aac595ba3ca15e6318f2054776d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Bridge.cct",
+   "size": 417275,
+   "sha256": "900a33e20daee362b7876a06be803d6b90938028b2d820e1caa95a0aeeca569c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Character.cct",
+   "size": 1206869,
+   "sha256": "611d0e920985b420688863565343d7476480818ffc18f4dc64e557f012d97f93"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Door.cct",
+   "size": 355241,
+   "sha256": "8dd699a600248d62dce2d08deb831d3c44eaa20f89d5fa3dae700f367468eb57"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Enemy.cct",
+   "size": 3300856,
+   "sha256": "cf45f2589fb21a73b4061b862c6424503e5c81e399bb23393ca8c9f0a5aede11"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Floor.cct",
+   "size": 372657,
+   "sha256": "a0f05eb2e065d9d07f383813982eaf8069ffba0c8e677ac0538b549dbb8ce4a3"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Force.cct",
+   "size": 20859,
+   "sha256": "5376a71283b0beeb37eb913fc12750ef4eae297f6c3aae8006b3f54fb77ca13a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Front1.cct",
+   "size": 245026,
+   "sha256": "a641353737db5ff8142f087e7277b7bdcce274b24414671aea9b58b1788fab28"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Front2.cct",
+   "size": 120878,
+   "sha256": "2f71ae8b1047a822272886398b60af2131fbcc9a924456b1535b607455278de4"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Grievous.cct",
+   "size": 6050658,
+   "sha256": "b31c78160bbb732a01b56f264e5cb71270f5e5ddd38b7ec181e17b33d00b1662"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_IconForce.cct",
+   "size": 20073,
+   "sha256": "a54c879322ff80e73e64401aa669b014e160cec7d91befcfce8ac16176e7abc2"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_LandMark.cct",
+   "size": 31338,
+   "sha256": "9b17c92b3afd20e781ae6291fdc7879019ee4f6f8a6daa24584b7678cbc7386e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Middle1.cct",
+   "size": 18030,
+   "sha256": "25f9918b1ecd1a597287f41c0d176fcd709d1449b1825e8e8196b9ecc6d02ed7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Middle2.cct",
+   "size": 2477,
+   "sha256": "bbbc8809b07efc086fe07f86e84c89392258b6889152ce4629394405379ec400"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Middle3.cct",
+   "size": 174151,
+   "sha256": "0cda50a69afefb9ea1cc8f85d31237f4a81dc60bd68a5b0a830355c20550d43c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Middle4.cct",
+   "size": 450034,
+   "sha256": "e75d65d52991e19d7bf12c4857736cdf7b18fae64da953577556c46f06faec45"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_MovilPlat.cct",
+   "size": 13053,
+   "sha256": "429b4ea1ca71d8e221659c4ad4379bd83be82ecc78a0065cba647940d29c25bf"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Object.cct",
+   "size": 569,
+   "sha256": "a825fb06cfe00011e16134be6b9aeb1ef915fd89ff000667efc17f37e2b812a7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_ObjectQuest.cct",
+   "size": 280835,
+   "sha256": "647a7dfa6f90c6825eaec9dd699ea4d560cf4ba91666a83358f8ac4cd9471ce5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Patches.cct",
+   "size": 23442,
+   "sha256": "a2fd24249eb14a02b59c824bc3445b07c3af63eba33ebb67174ed308bdf887f6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Platform1.cct",
+   "size": 16626,
+   "sha256": "c65beebefb992d202bd3105c23c2ec945f21c7c8af5cb6ef75094b13b769934a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Platform2.cct",
+   "size": 385,
+   "sha256": "0dd36ab252d86954d97654c952d32ab17754e7b60b47264384bbcc56856d6d79"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_PowerUp.cct",
+   "size": 18112,
+   "sha256": "b8255303f2c8c46cbb1ecfafe091877dd90c87ae5272f44f1040c47aebcd2bcc"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Switch.cct",
+   "size": 99535,
+   "sha256": "b3a3221d1aaf7e60aeac7738408dc46610d30025cc95c1fd6ff1762ec55e91a7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_Wall.cct",
+   "size": 7524,
+   "sha256": "73bd634f87a2fba424cf179ef0857e4efa61ff820689648fbb3a3a875eb2847a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area/Media_WallH.cct",
+   "size": 5220,
+   "sha256": "31a6e8172325a4781e2d7c964b65e05322e1a9be6dfbe3809faed0d9fecf9a31"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Area_Collision/Media_Collision.cct",
+   "size": 52191,
+   "sha256": "4b6a759d27a8db020676c1f937b96a3d42c251c933d7b1e50f48fea9ffceeaf6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Dynamic_Text/Dynamic Text - Media 2.cct",
+   "size": 791453,
+   "sha256": "f57b08c64925e58d890946b554cd46679f63d5df7275ae477b1eb2678c6349b0"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Dynamic_Text/Dynamic Text - Media.cct",
+   "size": 71870,
+   "sha256": "ff9a12d22dade7a8ceb71b2a869304ff4fdd5198704c4c62330200605936d634"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Level/LevelMedia.cct",
+   "size": 96921,
+   "sha256": "c14fe1e88b4e1c409fe09e9f792dc2e0e945bc822bd065238f543eb903238e82"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Level/Media_Interface.cct",
+   "size": 464972,
+   "sha256": "849ed809cc9b48f2f43c741eeb46c55ee24e776d069dd58c67547ba289a643e8"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Level/Media_Titlecard.cct",
+   "size": 1667812,
+   "sha256": "352abab26900598e683311cf1c57d0bf5f43cab572acd8c3fe27762d329ea0b6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Player/Media_Anakin.cct",
+   "size": 2653084,
+   "sha256": "df40db4985bf85590a3daa089e7f085e6d95db920e1f9b342169c04dee22d7df"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Player/Media_Player.cct",
+   "size": 1765693,
+   "sha256": "3a80a3f3441b5db3b7b49f04afc536ee8f7d0b5649860e1fdbe363b1849bf280"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Player/Media_Yoda.cct",
+   "size": 2086873,
+   "sha256": "a8f83eea23221f584c3d92b2f7776af25dd0469a83df220197e5b5326ebc66e2"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/layout/Media_Sound/Sound.cct",
+   "size": 730266,
+   "sha256": "df0feb664c4bb6ea3eaabba11f14b19472d565952cdc0b17cd57986dd6fb28ed"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "638b4ee0-2a18-4d6b-a327-6a57c3bd2dab",
+ "title": "Dee Dee Duplication Danger",
+ "platform": "Shockwave",
+ "url": "http://localsw/DEEDEE95/deedee.dxr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/DEEDEE95/deedee.dxr",
+   "size": 1875788,
+   "sha256": "17ea0f1b1d4c80870804e12f8be4cb3dd04eb9b1d19d7d35bf51e64059fe6702",
+   "main": true
+  }
+ ]
+}

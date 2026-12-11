@@ -1,0 +1,622 @@
+{
+ "id": "9e76bf0e-9648-4991-a534-6f315fe55d5e",
+ "title": "Patitas Skatemania",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/games/patitas-skatemania/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/invisiblewall.xml",
+   "size": 815,
+   "sha256": "0e8b8fe345003de4ae8f86f691c5a8a9307868caeba523a34b883c3e90eef148"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level10_0.xml",
+   "size": 3823,
+   "sha256": "c3b583917012dc00431179f09f56f04318b4abf72886d00f2e35fc5a23358949"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level10_1.xml",
+   "size": 3575,
+   "sha256": "1377018d5b395b7aaded304d36ec9bd7c64a9bc9b457e7d75f131360c618876f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level10_2.xml",
+   "size": 2454,
+   "sha256": "bf9c888dc44cdb2edffea9d77f1f699048f42bbdabba19b942c655c6278734b7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level11_0.xml",
+   "size": 2888,
+   "sha256": "c12fe7e25361b09c32f5d72cb613de647ced216975eb384dd543a245da867599"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level11_1.xml",
+   "size": 4465,
+   "sha256": "8e713969327639332750d092d26278361adc47ce410eedb9a0384767f5f1862c"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level11_2.xml",
+   "size": 4465,
+   "sha256": "8e713969327639332750d092d26278361adc47ce410eedb9a0384767f5f1862c"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level11_3.xml",
+   "size": 1404,
+   "sha256": "fb0111bc3f6a72d76572ad63c72aa1c0d72040fb9ba03dd6290c546686cca971"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level12_0.xml",
+   "size": 3810,
+   "sha256": "5aa24d902f16e45752aa5d8068bdd75cb18d6afabff07d2f70a8d8c05f1f09a4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level12_1.xml",
+   "size": 3797,
+   "sha256": "e7daa9074606e882f846650b80661c6742bf9403fe9a48c117289836d6a4d31c"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level12_2.xml",
+   "size": 3683,
+   "sha256": "6cfb3d740d6a117edb0057ae8f05cd6ef62c9ca5a15b0e0ad84734a4aa0addb8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level13_0.xml",
+   "size": 2195,
+   "sha256": "cc888854136e6354d27948d04f1af106de91811f5a772b235b986449ec340539"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level13_1.xml",
+   "size": 4023,
+   "sha256": "0342158c2ad51953494f389efc1b4461217dfa371c470b95d934b31364a5e3f5"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level13_2.xml",
+   "size": 3707,
+   "sha256": "b183dbe6b6de5060d2dc50d022da40e0b59761974c741c6566618332193a447a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level14_0.xml",
+   "size": 2551,
+   "sha256": "25523fea49c4c7677700e51a001616465ba7ec73dfc5fa8fc7141a7605f26f21"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level14_1.xml",
+   "size": 2985,
+   "sha256": "06f3bbefa103c25d3a7495100bce43446cc0dedb1b87f3dcf925dffb9fc8d6a4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level14_2.xml",
+   "size": 3557,
+   "sha256": "17027b6f2e79753d3c6fecea5b779eb801c522010565a5b11d70de4a5ee14ade"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level14_3.xml",
+   "size": 2755,
+   "sha256": "41f58b902fcca32ff6ce8169ca3d4739b3aa976df7e9cefb991a6847440ab7f8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level15_0.xml",
+   "size": 4054,
+   "sha256": "278fb3f2e9275bb38435762db52079fdb74e59220b33b92c0543060a8d0995bb"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level15_1.xml",
+   "size": 5140,
+   "sha256": "7858200c6b793a1e8e2efbe9b45b83a8589f806d43fe5c347dcd2f1f57b65296"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level15_2.xml",
+   "size": 1968,
+   "sha256": "838276f174b8b873c465e3edba77e1e63148430d93bec377e9fd46eb04d44780"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level15_3.xml",
+   "size": 1968,
+   "sha256": "838276f174b8b873c465e3edba77e1e63148430d93bec377e9fd46eb04d44780"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level16_0.xml",
+   "size": 4497,
+   "sha256": "e58d204a16f07e0c0979d943083ee4f8e106a8b647391300d863c85618902614"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level16_1.xml",
+   "size": 3218,
+   "sha256": "ecf5ff487628e696701418e735bf3d5f7eb16d62e8d7a4c4ef47c3efd6557816"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level16_2.xml",
+   "size": 3044,
+   "sha256": "f6005692531a1b7557ea2d295fb70a196794149697e6bda73711b9b99065252f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level16_3.xml",
+   "size": 3777,
+   "sha256": "8c222f65642114834801e24854f195e07229bc38d546d054690e37a630910f14"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level17_0.xml",
+   "size": 3715,
+   "sha256": "ab2fcf5ffe244668c6d997046364d9537aa2447ca1ec6cda2bf9f5daaa57e93d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level17_1.xml",
+   "size": 3771,
+   "sha256": "7e745269e228a6f73341ab0dd88da8d37998603cdac9cd53cc56afde2d46585b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level17_2.xml",
+   "size": 3566,
+   "sha256": "893325a0f42c84393866414bfbb14fbf05e9c749525c2c6ed560feb00859ed7c"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level17_3.xml",
+   "size": 2377,
+   "sha256": "e8b5fc9cf2b11539cc3af55c343efa8b8f4a65af90d3bf13d1f0f07a2495e584"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level18_0_new.xml",
+   "size": 3823,
+   "sha256": "c3b583917012dc00431179f09f56f04318b4abf72886d00f2e35fc5a23358949"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level18_1_new.xml",
+   "size": 5140,
+   "sha256": "7858200c6b793a1e8e2efbe9b45b83a8589f806d43fe5c347dcd2f1f57b65296"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level18_2_new.xml",
+   "size": 3771,
+   "sha256": "7e745269e228a6f73341ab0dd88da8d37998603cdac9cd53cc56afde2d46585b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level18_3_new.xml",
+   "size": 3777,
+   "sha256": "8c222f65642114834801e24854f195e07229bc38d546d054690e37a630910f14"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level19_0.xml",
+   "size": 3602,
+   "sha256": "1cb2e9e5ee90f2fc408fdce5f757d4bff2000acaf2b10ec10bea19c012769749"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level19_1.xml",
+   "size": 3384,
+   "sha256": "858fda4fe4c8b89ed396d7ea62395433594d9d6622576b4f512ac99bf9462204"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level19_2.xml",
+   "size": 3897,
+   "sha256": "8165b5112b646c3a2bffc2809a55b4ac6720fbc71edcb4da5447f9e1f0409066"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level19_3.xml",
+   "size": 3929,
+   "sha256": "39bcf02f2c802e685eadc1304fda7c331f55aa4b532fd83c517f3c12aeccc9f7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level19_4.xml",
+   "size": 1502,
+   "sha256": "4cf9c817bc4df016ceee27a9b73d05778846ffd0298e319bd3467c075ef555e2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level1_0.xml",
+   "size": 2020,
+   "sha256": "9858cb3c0ff3dc059a17847ad6a24539dabae9a104cbb12fd7a4b98fddbee7d8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level1_1.xml",
+   "size": 2776,
+   "sha256": "7239e6678f2e511eb4e849061b82cc1f7bd6d3da7ac95536e35a7ecf2151d9e8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level1_2.xml",
+   "size": 998,
+   "sha256": "5e23b818137e1b039c0c9362b6cc236055a07931d028fd4df6cfdad84f61c453"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level20_0.xml",
+   "size": 4177,
+   "sha256": "6ec5a64c3de8fb86877d338c896af00d8b5b0ddd63d858170d0f6aece10dbec7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level20_1.xml",
+   "size": 3373,
+   "sha256": "6d1635347a0b1f922bbe974384a6fd1c7ac9e6527b4001930e83ed2d3555ce0d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level20_2.xml",
+   "size": 1780,
+   "sha256": "d250566e1d7fcb7dd5e35aad947ab337d8f090df224d111133df1fe6708103c7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level2_0.xml",
+   "size": 3195,
+   "sha256": "2b44194c112e6c033df01ef91a36f72cb7681d85bc30f98c8faba6f43c2ea6ea"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level2_1.xml",
+   "size": 2298,
+   "sha256": "527938bd376594131f827db6244fc67b14fd368f53549bc0723f0b23046e04bd"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level2_2.xml",
+   "size": 2298,
+   "sha256": "731d194a44da28d7999170eb5cce365bac79c1acde3af367ea42d27184ade7e0"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level2_3.xml",
+   "size": 2081,
+   "sha256": "646f58b47e69a9c10bce4d0ec61f22427b82ab4aef0a9cf10c0ae7060e0786ab"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level3_0.xml",
+   "size": 3662,
+   "sha256": "1c8cf7eae44f6978e36185e8b8b16924ed86fae6793cd8fbc30f1f937e09fe5b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level3_1.xml",
+   "size": 4738,
+   "sha256": "96875c7d045b6ad3e8a14b4cef5f6c21d4fe39d6377b9567a3fca3bda3713822"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level3_2.xml",
+   "size": 5935,
+   "sha256": "768d1544ba48739468432259427d6bf8360d64ec69dd52708cec63b8cc8c26df"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level3_3.xml",
+   "size": 4224,
+   "sha256": "c5b4b38cac2c74328ef60200463c0868879889584b29e49ffbd79350197b0576"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level4_0.xml",
+   "size": 1329,
+   "sha256": "17f8eec91cc8dfb2de48892fb8fadaab4b0af3f325785afb17fe569f4ffc7fcf"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level4_1.xml",
+   "size": 1531,
+   "sha256": "7018af75552f9f2c7fb8d72eeff386e92d665de9d5b53fce62c8e5b5bc12e732"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level4_2.xml",
+   "size": 4968,
+   "sha256": "5378e2dba14b76a577addc58c4ff26414bdbcd1a76c59413047bf69245d53821"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level4_3.xml",
+   "size": 3174,
+   "sha256": "71aa85d06afd6a6c9db16ed1a39c511f2f0056ac6df2b92a92e27fdabcc510c3"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level5_0.xml",
+   "size": 2192,
+   "sha256": "80aef66630e857bbd8fb949aa53027f7a8f2f47c1324daa02a57de616f98512a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level5_1.xml",
+   "size": 1364,
+   "sha256": "815c3eb48ba332c6bc6d2cf68ea0a99ed45293c056797ffe7b43538faa151d1f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level5_2.xml",
+   "size": 1636,
+   "sha256": "5137f2dd573566f28d41527c2908f68fa12c40d6daac6cf8ab124d206805a0e4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level5_3.xml",
+   "size": 3202,
+   "sha256": "4d314146cce706557740e2fc5d1c36105cc4047f89f78b62ea01081081675291"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level5_4.xml",
+   "size": 2749,
+   "sha256": "a0cfe1467badc5e30d6176eda8224557aa48d1e761e2dbe7a7a45033b5f6fab0"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level6_0.xml",
+   "size": 3955,
+   "sha256": "f1164824b5683a692020c3b48fa6543cbedb9101d3144e895d1ae0d0c76df2d6"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level6_1.xml",
+   "size": 3263,
+   "sha256": "568ee2208254b445d0790ffb41200727e00be897e684ae33d39adff0d3e391b4"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level6_2.xml",
+   "size": 6617,
+   "sha256": "c3c2bd1bc07f734ec9d2777e232855b6794d3c10f92e7f05ebd9ab32424970e6"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level6_3.xml",
+   "size": 2530,
+   "sha256": "0d022775db1fa99b2a69c3c6cea1563d12fc8b213fe59f8cf117995d2973dd60"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level7_0.xml",
+   "size": 3049,
+   "sha256": "03c9c937f9ae3de1797b43fa229f62f4f784fce4a2af3e47e0a52823eeb9ea50"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level7_1.xml",
+   "size": 2911,
+   "sha256": "7b2cca7c6e58d0440740e806b9ad593b22654d84d3a69a75cbcb02a02091ae79"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level7_2.xml",
+   "size": 4522,
+   "sha256": "cb1b30bc9a8c9c441d35de3b76f171d8ba27572863ba3d23fbeea0defa35417d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level7_3.xml",
+   "size": 5152,
+   "sha256": "a22417ebf1998f7f9a457b4dbf35d727d29ea6996c483f1e8b0d9f03c722e8ca"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level8_0.xml",
+   "size": 3260,
+   "sha256": "0a7c7c0888b8c1fe56b241e67f51342a0549774609f05c6a232de64a1de1b23a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level8_1.xml",
+   "size": 3401,
+   "sha256": "c62090ee3a2aa665093f02782a0ab258e6b31df714e4e883e6135fe2bb9b08c0"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level8_2.xml",
+   "size": 3109,
+   "sha256": "1cd61541294709aa1603e28a03ea881ab04996a22522cee286b1c34addb4c1d9"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level9_0.xml",
+   "size": 3529,
+   "sha256": "65f191698f47a88fd02d7d246e7268554a74f79aff3552af9b2be120bd2b81b2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level9_1.xml",
+   "size": 4461,
+   "sha256": "5a3c04e9106a821b722a40b207f1355c3377096a8cb54f3440f21aeadb408859"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/assets/level9_2.xml",
+   "size": 2754,
+   "sha256": "808b5675204e9ccaeeaed348f6f917e3147fe31edcb0dfbd80a011930973ec2b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/characters.swf",
+   "size": 462252,
+   "sha256": "95b67357d51179be510515baa5bf0dbf4c081cf6e8b744bf11e275b8c76c51da",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "assets",
+     "characters_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/hud.swf",
+   "size": 27967,
+   "sha256": "dbbc043ab3cbe86d9d1f6e979c51844ca5f1b97ad4ff8f25e3adb52450f43c37",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "assets",
+     "hud_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/levels.swf",
+   "size": 73267,
+   "sha256": "50c16fc913520229eb5bc7590943891c46237de8328a8ca753dcf7df3089a308",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 116,
+    "packages": [
+     "assets",
+     "levels_fla",
+     "fl.motion"
+    ],
+    "loaders": [
+     "levels_fla.splash_35"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/levels_view.swf",
+   "size": 1768987,
+   "sha256": "378a64377fe03e1b2c06eaeaef5c12374e7acffa04062411e88d0d2e7071ae78",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 119,
+    "packages": [
+     "assets",
+     "levels_view_fla"
+    ],
+    "loaders": [
+     "levels_view_fla.splash_62"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/main.swf",
+   "size": 100118,
+   "sha256": "44a717793131e24d7f7e601781550fee8e658a17e8f218b93a5552fea5a5ec5a",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 183,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "bonus.states",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "bonus.errors",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "cb.display",
+     "cb.media",
+     "bonus",
+     "cb.data"
+    ],
+    "loaders": [
+     "LevelLoader",
+     "PreloadScreen",
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/preloader.swf",
+   "size": 145201,
+   "sha256": "4c0d8bb35c32cf1275ce058a9a0fcee05695b33ec7b062d990610473f27c84f7",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "preloader_fla",
+     "assets"
+    ],
+    "loaders": [
+     "assets.Preloader",
+     "preloader_fla.c3_pollo_3",
+     "preloader_fla.preloader_container_2"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/games/patitas-skatemania/screens.swf",
+   "size": 766556,
+   "sha256": "a87eb049f23dc27773a4253c19a7a552f4e4ee58212cc56420e4fc30447e69c7",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 293,
+    "packages": [
+     "screens_fla",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "assets",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "assets.Intro",
+     "screens_fla.intro_container_278"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

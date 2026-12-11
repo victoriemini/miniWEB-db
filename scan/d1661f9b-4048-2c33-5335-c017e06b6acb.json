@@ -1,0 +1,96 @@
+{
+ "id": "d1661f9b-4048-2c33-5335-c017e06b6acb",
+ "title": "The Secret Saturdays: Hunt for the Kur Stone",
+ "platform": "Flash",
+ "url": "http://swf4.gamegape.com/2d761494/2d761494.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/kurAirBattle/config/config.xml",
+   "size": 75941,
+   "sha256": "351e6a881fa2f7a0973366aff76f5674fb791715b3b14692f088dac6cdc150b5"
+  },
+  {
+   "path": "swf4.gamegape.com/2d761494/2d761494.swf",
+   "size": 1485994,
+   "sha256": "216c2606796b7c7d1615970e22bcaca5d0745a1eef48c267e0b40a6f28437c2c",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 49,
+    "as": 3,
+    "classes": 211,
+    "packages": [
+     "main_fla",
+     "com.tss",
+     "com.screens",
+     "com.utils",
+     "com.data",
+     "com.gui",
+     "com.fx",
+     "Tracker",
+     "com.cartoonnetwork.topscore",
+     "com.cartoonnetwork.net"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "com.utils.xmlLoader",
+     "main_fla.LOADER_1",
+     "main_fla.loaderingbar2copy_2",
+     "main_fla.loading_5"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/2d761494/tracker.swf",
+   "size": 578,
+   "sha256": "9e330e5b8c80989a167f3a1b063dfce32d9bb9b4f5232a07dcd31968890155d7",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf4.gamegape.com/2d761494/xml/levelMap.xml",
+   "size": 6389,
+   "sha256": "3f987610026e03d6fba9c48cc65602bf9bb655c74d1f3b06c3de9e15c5a2f5f2"
+  },
+  {
+   "path": "swf4.gamegape.com/2d761494/xml/levelSettings.xml",
+   "size": 52683,
+   "sha256": "b9edb907bddf88a48afc02c2248885674733eb9fcd83ab15c371f1b519b3c98e"
+  }
+ ]
+}

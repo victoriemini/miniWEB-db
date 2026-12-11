@@ -1,0 +1,30 @@
+{
+ "id": "6eddcc20-ae92-42e1-be2f-fd7882dc067e",
+ "title": "Codename: Kids Next Door Trading Card Game: KND Matching Game",
+ "platform": "Flash",
+ "url": "http://www.wizards.com/knd/images/KND_MatchingGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.wizards.com/knd/images/KND_MatchingGame.swf",
+   "size": 320183,
+   "sha256": "b0274089fe829d06649ba766482edcdb3681e9d4fa1e159d8900daf79eb683ec",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 550.0,
+    "height": 320.0,
+    "fps": 25.0,
+    "frames": 13,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

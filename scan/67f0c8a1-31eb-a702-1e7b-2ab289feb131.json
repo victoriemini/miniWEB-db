@@ -1,0 +1,30 @@
+{
+ "id": "67f0c8a1-31eb-a702-1e7b-2ab289feb131",
+ "title": "Hi Hi Puffy AmiYumi: World Tour",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/2068/menu.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2068/menu.swf",
+   "size": 128239,
+   "sha256": "906b5eb9d0c4e08cca75529cb39a0a74d1dd0f083a63a92ec500ead3235213f4",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 70,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

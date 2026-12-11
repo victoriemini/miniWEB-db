@@ -1,0 +1,142 @@
+{
+ "id": "e19c9b2e-13be-440e-8aec-315b2e27439c",
+ "title": "Listerine Kids Agente Cool Blue: Defensa Anti-Placadilla",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/config/config.xml",
+   "size": 7136,
+   "sha256": "a478d1440dd222e72a2ca414df42140f02aa63a087528d0bf120bbdb1ba11479"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/game.swf",
+   "size": 854229,
+   "sha256": "f1647eb2c2f6d0c2804306f216bdec933eed562778ac2c7fc73e8aae40db4354",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 236,
+    "packages": [
+     "Listerine_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "listerine",
+     "com.bourre.error",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "assets",
+     "com.luminicbox.log",
+     "gs"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/promo.swf",
+   "size": 404815,
+   "sha256": "cf69f0fc36d18dc0402c18915fb6bde419fb9c7938ccbdf8c7dc5b001d19965a",
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 30.0,
+    "frames": 235,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "fl.video",
+     "agent_cool_blue_fla",
+     "com.listerin.sections",
+     "com.listerin"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/sounds.swf",
+   "size": 246878,
+   "sha256": "1334d0eefaef498ca12d67c2fdacb879c555e89ef7b4318da90665f64fb25d50",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [],
+    "loaders": [
+     "Intro",
+     "Splash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200906/promolisterinemx13zip16989700043360187/texts/texts.xml",
+   "size": 617,
+   "sha256": "91c749f855b8de1b66e1b0270a3d627b66bd1af0bdf24d426423141e62266fd5"
+  }
+ ]
+}

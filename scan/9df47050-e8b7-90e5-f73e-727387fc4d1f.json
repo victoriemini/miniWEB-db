@@ -1,0 +1,186 @@
+{
+ "id": "9df47050-e8b7-90e5-f73e-727387fc4d1f",
+ "title": "Adventure Bound",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/flapjack/adventurebound/Flapjack_AdventureBound.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/flapjack/adventurebound/Flapjack_AdventureBound.swf",
+   "size": 3511049,
+   "sha256": "01a3815ba939b092d28b1be29d4264b9ea10ffcfcf4e49f04ddd6ca83e25b0ad",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 3,
+    "classes": 167,
+    "packages": [
+     "Flapjack_AdventureBound_fla",
+     "org.cove.ape",
+     "Game",
+     "Base",
+     "Game.GameStates",
+     "UI",
+     "code",
+     "Pad",
+     "Tracker",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "Effects"
+    ],
+    "loaders": [
+     "Flapjack_AdventureBound_fla.loaderingbar2copy_2",
+     "Flapjack_AdventureBound_fla.loading_5",
+     "Flapjack_AdventureBound_fla.preloader_1",
+     "spr_splash"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/flapjack/adventurebound/tracker.swf",
+   "size": 20222,
+   "sha256": "10071760cde403783e4d952c5a9537484c98bd34d6731853b4f50b0fe9ffeb59",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "img.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/80532/original/flapjack_-_adventure_bound.swf",
+   "size": 3460834,
+   "sha256": "39b559c3e88c99399ec8a11d645a1456583bdfa1d1a8e1e92436cef73f71a583",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 3,
+    "classes": 155,
+    "packages": [
+     "Flapjack_AdventureBound_fla",
+     "org.cove.ape",
+     "Game",
+     "Base",
+     "Game.GameStates",
+     "UI",
+     "code",
+     "Pad",
+     "Tracker",
+     "Effects"
+    ],
+    "loaders": [
+     "Flapjack_AdventureBound_fla.loaderingbar2copy_2",
+     "Flapjack_AdventureBound_fla.loading_5",
+     "Flapjack_AdventureBound_fla.preloader_1",
+     "spr_splash"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/flapjack/adventure_bound/Flapjack_AdventureBound.swf",
+   "size": 3322868,
+   "sha256": "256e182d1a72a367c3cb7cf2810c6f1ad491f3beda612427b75a0b6a3e5db358",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 3,
+    "classes": 168,
+    "packages": [
+     "Flapjack_AdventureBound_fla",
+     "org.cove.ape",
+     "Game",
+     "Base",
+     "Game.GameStates",
+     "com.omniture",
+     "Tracker",
+     "UI",
+     "code",
+     "Pad",
+     "Effects"
+    ],
+    "loaders": [
+     "Flapjack_AdventureBound_fla.loaderingbar2copy_2",
+     "Flapjack_AdventureBound_fla.loading_5",
+     "Flapjack_AdventureBound_fla.preloader_1",
+     "spr_splash"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

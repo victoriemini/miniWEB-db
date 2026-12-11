@@ -1,0 +1,32 @@
+{
+ "id": "5922c6aa-a2b2-411f-ad3d-c8780a2995f2",
+ "title": "Slide Puzzler: Featuring Scooby-Doo",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/scooby_slide_puzzler/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/scooby_slide_puzzler/game.swf",
+   "size": 212825,
+   "sha256": "843266cc6a6588a3b78f63a49ddaf2633a6b8b18e95666784501cb712ca06aad",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

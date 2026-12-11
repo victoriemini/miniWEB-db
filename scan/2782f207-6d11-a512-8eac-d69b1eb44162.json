@@ -1,0 +1,61 @@
+{
+ "id": "2782f207-6d11-a512-8eac-d69b1eb44162",
+ "title": "Harvey Birdman: File Frenzy",
+ "platform": "Flash",
+ "url": "http://i.adultswim.com/adultswim/games2/game-files/filefrenzy/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/filefrenzy/game.swf",
+   "size": 659946,
+   "sha256": "fe01428527e90a7a22f82a5772b12476b877b737e66209b2206884f8cea9f77c",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 120.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/filefrenzy/tracker.swf",
+   "size": 29,
+   "sha256": "78e43a17061a6f74f4e3048213636f387401529147c20572897057980cca287e",
+   "swf": {
+    "version": 6,
+    "width": 10.0,
+    "height": 10.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

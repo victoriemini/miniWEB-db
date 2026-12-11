@@ -1,0 +1,25 @@
+{
+ "id": "3c2f8231-24f0-4626-abad-1766fcecc6cb",
+ "title": "I Am Weasel: The World Has Gone Bananas",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/bananas/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/IRBABOONITAL.DCR",
+   "size": 360342,
+   "sha256": "a4cf8a55e413871a913b6a3f522298bef560d552f498f4857c8508dde58d6a10"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bananas/game.dcr",
+   "size": 465134,
+   "sha256": "1bbefce049b0a93d35c96f0ac5b18bb307a1f8eef1ffa2e2dd7ec9bda03ccb4d"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/bananas/game.dcr",
+   "size": 418860,
+   "sha256": "d5c912dcb05ead0561090d4e0194fad3b5cd319c312bb1272d9c97de61b2ab8e",
+   "main": true
+  }
+ ]
+}

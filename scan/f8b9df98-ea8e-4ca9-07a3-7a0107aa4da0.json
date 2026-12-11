@@ -1,0 +1,24 @@
+{
+ "id": "f8b9df98-ea8e-4ca9-07a3-7a0107aa4da0",
+ "title": "All Monsters Attack!",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/monsterattack/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/monsterattack/game.dcr",
+   "size": 954507,
+   "sha256": "35214d886906058f8cacce052cfc8e664ae58de8e5d6af4c0983a6d8fa1d0214"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/monsters_attack/game.dcr",
+   "size": 1047193,
+   "sha256": "71e4bf35d8beaba1c0bbb34f8322af2187dd805c8f372cd6a935a9806d4f6a7c"
+  },
+  {
+   "path": "www.cartoonnetwork.virgilio.it/play/content/it/ppg_monsters/ppgMonsters_IT.dcr",
+   "size": 1289833,
+   "sha256": "6e2f556a67edd709517ea61c6d8305d10c75af9c4e1921fe9c338d6c89f7773e"
+  }
+ ]
+}

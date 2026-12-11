@@ -1,0 +1,1043 @@
+{
+ "id": "b242d4ed-57ec-4c5e-95f4-ff5f54d116e9",
+ "title": "The Problem Solverz: Tomb of Nefertiti",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/Prelauncher.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/avatar/Avatar.swf",
+   "size": 91801,
+   "sha256": "2ee504530328815eb3bc891dd04e048c08b2dfdf86aeef2339e8450ee13edcdb",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 50,
+    "packages": [
+     "Avatar_fla"
+    ],
+    "loaders": [
+     "Avatar_fla.Fx3_SplashStars_121"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/avatar/Bullet.swf",
+   "size": 4714,
+   "sha256": "fd5d6ef8a4e4ce6c158b96ea0f656e4e21de0ce050ae0108dff01742cf7d8451",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/avatar/PowerUp.swf",
+   "size": 2543,
+   "sha256": "67dff34c72a5a97f3cf40b5f63f565df4dac7786102d13f4266561dac88a7bfc",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/avatar/SpaceGun.swf",
+   "size": 14940,
+   "sha256": "571aced3487a0f3f7d53050b3a23d71af43815290f60ecfbaaddacdf4fc23b1a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "SpaceGun_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/BossLevel5.swf",
+   "size": 94257,
+   "sha256": "750311840df7290516a9e3eaad631af20806546a87a0ac046b199d632848e40a",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "BossLevel5_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyBase.swf",
+   "size": 20063,
+   "sha256": "4d507b0bfaff82f9c43ef8cbcd44ebd6e58c1a4f2f9df1c997414701804f2341",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyLevel1.swf",
+   "size": 3983,
+   "sha256": "9145b1a1d55c839a44e14d86e6881e64ba2e77d85d9af689c1258d76400af42d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyLevel2.swf",
+   "size": 6502,
+   "sha256": "028a866daffd8c63cb8abb1824a23d4ebd311c650cc09fb96627392d3cb20b39",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyLevel3.swf",
+   "size": 3693,
+   "sha256": "1d323ea74219d9408582dab6e77eed01bcedf35fbdc9415e3f66202b3fe44999",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyLevel4.swf",
+   "size": 6159,
+   "sha256": "1bd42af09eb670e67b30b17c2166badc8ecda273964934bba77d5134e76a0dda",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/enemy/EnemyLevel5.swf",
+   "size": 7394,
+   "sha256": "6f1bd65f4e5c4e32a0b5cf506b323cc2d37950a16f6f815758e21b804f1a8c66",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/hud/Hud.swf",
+   "size": 28203,
+   "sha256": "fd648b29ef34c61a6840141bce7791866929e459719e0b488136c3c39f8078b3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "Hud_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/Level1.swf",
+   "size": 29689,
+   "sha256": "aaea800bdafd2e0d24ad67ccd4afd2b933f61432733dffc256bceae90630092b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/Level2.swf",
+   "size": 37225,
+   "sha256": "c0431c5763982598ada7afcdb4647244ffc28d10bcdb0e4ffc23d2f31de75de6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/Level3.swf",
+   "size": 29011,
+   "sha256": "61dd401a8cb68cec6ac0fb8e4b06ecf45bc6957e6b7b76082c71a82c64c2840b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "Level3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/Level4.swf",
+   "size": 73513,
+   "sha256": "a8577f5a24faa91ee76731cb6053ac35576a4053fd0e5fab00be2843d7ae22f1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/Level5.swf",
+   "size": 19863,
+   "sha256": "52747b0564bf714546533f7c7de615694c61bde8379ef6b901f51f966bcdd228",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/level/LevelGeneral.swf",
+   "size": 20554,
+   "sha256": "b8a4116bf10f62c81fba92ea7bb305be0755e79f07b2513eec75d60aaa675180",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "LevelGeneral_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/Loader.swf",
+   "size": 193746,
+   "sha256": "7ebe3735352964b724ae6caf7877c51f85e6aee18e762490623962af87a297c7",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [
+     "Loader_V"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/DifficultySelection.swf",
+   "size": 31910,
+   "sha256": "720c916f1d6f2f03159b4f18a5867e1bc226ef0fd8471cff11b7b3fa39faa568",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/GameOverMenu.swf",
+   "size": 7246,
+   "sha256": "2f3e7f272ed0c85e58c913dcc49d253b5cb78701dccbf69f14295ba3b37e9b61",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "GameOverMenu_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/LevelSelectorMenu.swf",
+   "size": 15195,
+   "sha256": "b44d34e8f00e927e203bcb57155495051c7b1707d088c11583176823c2a1a89f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/MainMenu.swf",
+   "size": 53374,
+   "sha256": "cc60978efe817c2a462fe61adb5fe89d5808de6000b04f1276aad1662d5ef9ea",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/OptionsMenu.swf",
+   "size": 28596,
+   "sha256": "2f88a075b1c3a48f4a658529105942256319ab48b40758316bbdd308505c2740",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/PauseMenu.swf",
+   "size": 16376,
+   "sha256": "adc327be867eb58e8899a4c67cad7c01fb5e320ff0cd8244b456f26bae20a697",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/menus/SplashMenu.swf",
+   "size": 20344,
+   "sha256": "31d1cc32176a0ea4283a6c59c15ffd79aea8b7e7255ee95105d02fb432161a79",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [
+     "SplashScreenMenu_V"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/DiePopup.swf",
+   "size": 40069,
+   "sha256": "888cafb4e8e01b69ac428ee453f55f22e29e37305e62dd9be2b9b6b3b5bb1a00",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/HowToPlayPopup.swf",
+   "size": 52398,
+   "sha256": "a4ea42adecb7655e2b1b88efff0e86d3103097184256029c7db09161aabcd7c5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "HowToPlayPopup_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/LevelBeatenPopup.swf",
+   "size": 36557,
+   "sha256": "35664cef38aac3972632b95c4f06c0a9a3f101587b0bcecdfcd6878132d1f500",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/PowerUpPopup.swf",
+   "size": 12223,
+   "sha256": "917c8fa7b610bdfa2e981322f77952275abbaca3c7c2d5a1123f9b13c7b0fab0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "PowerUpPopup_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/SlidePopup.swf",
+   "size": 13863,
+   "sha256": "68031a9d6985389d025902ace0663a847f5960162267cc44d4088dec930bf050",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/popups/SureWantToQuitPopup.swf",
+   "size": 89224,
+   "sha256": "946e0ab8805cd76bd198b565f0268030cf9f939dffbccf98095d20d9172338ac",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "SureWantToQuitPopup_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/PreGameAnim.swf",
+   "size": 56527,
+   "sha256": "e81a01935164639e2cdd7d3374d4cbefec8a6635231be47787def4fbeb92e955",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "PreGameAnim_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/Preloader.swf",
+   "size": 25078,
+   "sha256": "313e273e8880d27b32e7640b7a4833a69d5d77218846a7ad59f1e5084d21bbf4",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "Preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/AvatarSound.swf",
+   "size": 709619,
+   "sha256": "c6aa2339f84efea292c2a5bd10cd17c232931ff00d4ee442ebd06d1f291d593b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/EnemySound.swf",
+   "size": 174534,
+   "sha256": "d336ce992a28c154f9ef8f6514c14d6bad753ecd4edc5594651b43b8e1e310dc",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/SFXSound.swf",
+   "size": 234853,
+   "sha256": "4e5f7bd3e4cfc3c94a93b20637809608d1bf5f592f3e79aafe3bb08beefc03f2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/SoundLevelA.swf",
+   "size": 117463,
+   "sha256": "45d37b3176806af5e57eac09c074f23a6320024d272e4c3838b2a7969392f913",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/SoundLevelB.swf",
+   "size": 98893,
+   "sha256": "c84016707a3a83e40ec31cc15d5816436780ec38f99a467c1322c79b9eda91d6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/sound/SoundLevelC.swf",
+   "size": 161942,
+   "sha256": "e0413ce7ac4fa16dae10f7aec8ade65d0d7f2c21daca7bdacb9b927832ff32d8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/transition/TransitionLevel.swf",
+   "size": 212389,
+   "sha256": "7a3e8baede6753648e41b0a1341efe40bcedf6cc7c8f6fce3868eaafadd02dd7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "TransitionLevel_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/tutorial/Tutorial.swf",
+   "size": 4176,
+   "sha256": "e71feea013c7dd0cd3d25fdf603562177ce036fbb3e589075bfcf60770e19464",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/ui/Transition.swf",
+   "size": 540,
+   "sha256": "a288760ef953084bcb69357a6eac3ba2f746d22a0fd21272fa5038fb1b557874",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/assets/ui/UI.swf",
+   "size": 62974,
+   "sha256": "821e54707fe160c8fc067ccb67c4d874191ae8d75fd90789994d8f775ea6d51e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "UI_fla"
+    ],
+    "loaders": [
+     "SplashScreenButton_V"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/Prelauncher.swf",
+   "size": 3431,
+   "sha256": "746e14dd14caba612b969f6f65aeb4a32f7df61936cbccfef1d4e006484cca80",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.frimastudio.problemsolverz"
+    ],
+    "loaders": [
+     "com.frimastudio.problemsolverz.assets.ModuleLoaderConst"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/ProblemSolverz.swf",
+   "size": 136549,
+   "sha256": "39d0e648771c4bf1754dc2ae85b344e92906f7d2c64352a7c1e14d40e70bde4f",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 265,
+    "packages": [
+     "com.frimastudio.problemsolverz",
+     "com.frimastudio.as3ToolKit",
+     "com.hurlant.crypto",
+     "de.polygonal.ds",
+     "flash",
+     "de.polygonal.core",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.hurlant.util"
+    ],
+    "loaders": [
+     "com.frimastudio.as3ToolKit.event.BackgroundLoaderEvent",
+     "com.frimastudio.as3ToolKit.event.LoaderEvent",
+     "com.frimastudio.as3ToolKit.net.BackgroundLoader",
+     "com.frimastudio.as3ToolKit.net.IBackgroundLoader",
+     "com.frimastudio.as3ToolKit.net.ILoader",
+     "com.frimastudio.as3ToolKit.net.ILoaderFileGroup",
+     "com.frimastudio.as3ToolKit.net.Loader",
+     "com.frimastudio.as3ToolKit.net.LoaderFileGroup",
+     "com.frimastudio.as3ToolKit.net.LoaderPriority",
+     "com.frimastudio.problemsolverz.assets.ModuleLoaderConst",
+     "com.frimastudio.problemsolverz.loading.ILoadingManager",
+     "com.frimastudio.problemsolverz.loading.ISequentialLoader",
+     "com.frimastudio.problemsolverz.loading.LoadingEvent",
+     "com.frimastudio.problemsolverz.loading.LoadingManager",
+     "com.frimastudio.problemsolverz.loading.LoadingMessage",
+     "com.frimastudio.problemsolverz.loading.SequentialLoader",
+     "com.frimastudio.problemsolverz.loading.SequentialLoaderEvent",
+     "com.frimastudio.problemsolverz.menu.SplashMenu"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/theproblemsolverz/tombofnefertiti/ui/Transition.swf",
+   "size": 540,
+   "sha256": "a288760ef953084bcb69357a6eac3ba2f746d22a0fd21272fa5038fb1b557874",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

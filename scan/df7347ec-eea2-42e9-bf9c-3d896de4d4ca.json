@@ -1,0 +1,20 @@
+{
+ "id": "df7347ec-eea2-42e9-bf9c-3d896de4d4ca",
+ "title": "Skatoony: Balloon Buzz",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/play/games/skatoony_game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/events/it/skatoony/baloonbuzzit.dcr",
+   "size": 581990,
+   "sha256": "4ffa46d523c91e47b8611be83d9f5e81f1006ffd594d66bf41ffefd77559a682"
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/play/games/skatoony_game.dcr",
+   "size": 436048,
+   "sha256": "022e6ae029c0e82c0863adabf76b54c3bab726b88f43b754f9152a3b4aaaf926",
+   "main": true
+  }
+ ]
+}

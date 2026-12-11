@@ -1,0 +1,82 @@
+{
+ "id": "fc4a6cfa-9aed-4f12-babe-977bf188fb26",
+ "title": "The Mr. Men Show: Mr. Bump Pinball",
+ "platform": "Flash",
+ "url": "http://www.dan-dare.org/FreeFun/Games/CartoonsMoviesTV/pjinns_mr_men.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.dan-dare.org/FreeFun/Games/CartoonsMoviesTV/pjinns_mr_men.swf",
+   "size": 1578179,
+   "sha256": "554632c5c5e058bd9602d01f0d23a36488577170e9afeb17c5681f82f84c233a",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 590.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 15,
+    "as": 3,
+    "classes": 110,
+    "packages": [
+     "pinball_fla",
+     "com.digitaloutlook.mrmen",
+     "com.digitaloutlook.vectorengine",
+     "com.miniclip.highscores",
+     "com.digitaloutlook"
+    ],
+    "loaders": [
+     "com.digitaloutlook.mrmen.pinballtable.TheLoader",
+     "com.miniclip.highscores.HighscoresLoader",
+     "pinball_fla.ttlloader_5"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader_out"
+    ]
+   }
+  },
+  {
+   "path": "www.freegame.cz/public/download/flashovky/mr_men_pinball.swf",
+   "size": 1147746,
+   "sha256": "9de425b5bb19d5c2d58a306880cd4179180d6c95ce207c66e4fc1c3649516ef4",
+   "swf": {
+    "version": 8,
+    "width": 590.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "preload",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

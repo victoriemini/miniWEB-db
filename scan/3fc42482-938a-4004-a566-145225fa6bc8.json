@@ -1,0 +1,31 @@
+{
+ "id": "3fc42482-938a-4004-a566-145225fa6bc8",
+ "title": "Marvin the Martian Snapshot",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/MarvinSnapshot/Looney%20Tunes%20-%20Marvin%20Snapshot.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/MarvinSnapshot/Looney Tunes - Marvin Snapshot.swf",
+   "size": 244131,
+   "sha256": "fe52bb98ac0363952484eaa33a41917ad74ae5e14a86c789c4b617314b4b6237",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

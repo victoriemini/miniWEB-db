@@ -1,0 +1,15 @@
+{
+ "id": "08632fb4-a716-4730-9cd9-b331aaed50a8",
+ "title": "The Jetsons: Space Race",
+ "platform": "Shockwave",
+ "url": "http://localsw/jetrace/demo.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/jetrace/demo.dcr",
+   "size": 1416674,
+   "sha256": "41a0170d632b4b40e3fa02ef0f3af6cb69131c0dec035e586700fecd1392b5bf",
+   "main": true
+  }
+ ]
+}

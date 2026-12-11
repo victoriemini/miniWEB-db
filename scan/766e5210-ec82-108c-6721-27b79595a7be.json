@@ -1,0 +1,20 @@
+{
+ "id": "766e5210-ec82-108c-6721-27b79595a7be",
+ "title": "Crazy Experiment",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/crazy_experiment/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/crazy_experiment/game.dcr",
+   "size": 324781,
+   "sha256": "1cb4b44aafa41b5435d5fb9939d995251d4a65773ba9d73684af8eeae9031eda"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/crazy_experiment/game.dcr",
+   "size": 324229,
+   "sha256": "704404dca597ca12d39c4fd14f3c4f330e419d1687f375a2278c9d58cfba552e",
+   "main": true
+  }
+ ]
+}

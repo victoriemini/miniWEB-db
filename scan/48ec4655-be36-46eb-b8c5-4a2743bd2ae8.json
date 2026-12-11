@@ -1,0 +1,70 @@
+{
+ "id": "48ec4655-be36-46eb-b8c5-4a2743bd2ae8",
+ "title": "Staedtler: Bigger and Stronger",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/cntester/staedtler/staedtler/Tester.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/cntester/staedtler/staedtler/promo.swf",
+   "size": 1297004,
+   "sha256": "ae1e0e62863750e1fd6e304deca6c62c89e246f0b40984473dfa27929e4a86e2",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 160,
+    "packages": [
+     "promo_fla",
+     "com.greensock.plugins",
+     "com.chrometaphore.display",
+     "caurina.transitions",
+     "utils",
+     "com.greensock.core",
+     "com.greensock",
+     "caurina.transitions.properties",
+     "com.turner.caf",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "com.chrometaphore.display.preloaders.Twirl"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/cntester/staedtler/staedtler/Tester.swf",
+   "size": 20345,
+   "sha256": "70bd47d4b00bdaeb7e82be0fe2eb849aadb75ac50a4a5e51662a286be7819598",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

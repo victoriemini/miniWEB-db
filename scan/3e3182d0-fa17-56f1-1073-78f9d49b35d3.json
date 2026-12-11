@@ -1,0 +1,85 @@
+{
+ "id": "3e3182d0-fa17-56f1-1073-78f9d49b35d3",
+ "title": "Lemon Break",
+ "platform": "Flash",
+ "url": "http://frk.gamib.net/x/lemonbreak/lemonbreak.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "frk.gamib.net/x/lemonbreak/lemonbreak.swf",
+   "size": 3951163,
+   "sha256": "c40b66a514d24796081130bec7475475d1b69adbb73462f4ca21184c1bab9199",
+   "main": true,
+   "swf": {
+    "version": 17,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 99,
+    "as": 3,
+    "classes": 526,
+    "packages": [
+     "Lemongrab_gold_fla",
+     "com.ussgames.lemongrabsDungeon",
+     "com.ussgames.bombBugs",
+     "com.ussgames.golfish",
+     "com.ussgames.buttons",
+     "com.ussgames.platformEngine",
+     "com.ussgames.game",
+     "com.ussgames.bitClipKit",
+     "fl.managers",
+     "fl.controls",
+     "com.ussgames.general",
+     "com.ussgames.preRenderer"
+    ],
+    "loaders": [
+     "Lemongrab_gold_fla.LoadingProgress_2",
+     "Lemongrab_gold_fla.PreLoaderOut_6",
+     "Lemongrab_gold_fla.podgeSplashFade_steamdroid_v_fjhfjfg_12",
+     "Lemongrab_gold_fla.splashNew_15",
+     "LoaderClip",
+     "SplashEffect",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loader",
+     "podgeSplash",
+     "sponsorSplash"
+    ]
+   }
+  },
+  {
+   "path": "frk.gamib.net/x/lemonbreak/localisedtext.xml",
+   "size": 6131,
+   "sha256": "5fe48e9380b18a4a5f1137f319cc691f4469bd333489c43966fb6f82b1538c1d"
+  }
+ ]
+}

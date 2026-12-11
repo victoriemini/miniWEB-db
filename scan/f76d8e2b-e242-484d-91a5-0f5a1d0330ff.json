@@ -1,0 +1,88 @@
+{
+ "id": "f76d8e2b-e242-484d-91a5-0f5a1d0330ff",
+ "title": "Ben 10 Omniverse: Danger from Dimension 12",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/config/gameconfig.xml",
+   "size": 5835,
+   "sha256": "eacaf39ebde262f3dc96e66893f612add3b6a3afe3f005cd27a75ee86c6751d5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/config/locale.xml",
+   "size": 6230,
+   "sha256": "85c938f9b4414d46714bf8d1337cc3ca7ecf7598688dfb8276208de35d4351b0"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/game.swf",
+   "size": 10610398,
+   "sha256": "c6c08ecdfc98f1e81de3439ba1e3e17416767006351159f54521b8916ea7da7f",
+   "main": true,
+   "swf": {
+    "version": 17,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 241,
+    "packages": [
+     "com.gameroad.ben10",
+     "com.gameroad.walrus",
+     "starling.display",
+     "mx.core",
+     "starling.events",
+     "caurina.transitions",
+     "starling.utils",
+     "starling.textures",
+     "starling.core",
+     "starling.animation",
+     "starling.extensions",
+     "starling.joystick"
+    ],
+    "loaders": [
+     "LoaderAsset",
+     "Preloader",
+     "com.gameroad.ben10.AssetEmbeds_1x_splash",
+     "com.gameroad.ben10.AssetEmbeds_1x_splashTexture",
+     "com.gameroad.ben10.AssetEmbeds_1x_splashXml",
+     "com.gameroad.ben10.GameAudio_intro"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

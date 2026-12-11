@@ -1,0 +1,30 @@
+{
+ "id": "34e66430-4dfd-434d-b373-5e57169cd5fb",
+ "title": "The Banana Splits in \"Snorky's Castle Hassle.\"",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/bsep4.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/bsep4.swf",
+   "size": 1648588,
+   "sha256": "d321a79cd0038abc0e733068747b55a8165268bdc8b79879eba9083bf5d0b5a2",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 2218,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

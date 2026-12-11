@@ -1,0 +1,101 @@
+{
+ "id": "a5d7d937-232b-4e74-b0c7-1c31fbeac85c",
+ "title": "Johnny Test: Attack of the Killer Snowmen",
+ "platform": "Flash",
+ "url": "http://www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/snowBall.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/asset.swf",
+   "size": 1878042,
+   "sha256": "35ce11153faa4a74cd4a1e2c4d6c5b46455fd9afcded7c07be4d6dbc8d5c1f8e",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "heart",
+     "snow",
+     "wall",
+     "enemyHit",
+     "explode",
+     "extraTime",
+     "laser",
+     "music",
+     "throw",
+     "ticktock",
+     "townspeople",
+     "yourHit"
+    ],
+    "loaders": [
+     "introEn",
+     "introFr"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/settings.xml",
+   "size": 48275,
+   "sha256": "31d3961737cc80008bc04d69894fca0c7313ec7beb28c68db709d8fa10964414"
+  },
+  {
+   "path": "www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/snowBall.swf",
+   "size": 34309,
+   "sha256": "e173b7a42ce5a23e18a359cb04dfb2ef44c1f39a517f712c0d06bb96dcae83e6",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 36,
+    "packages": [
+     "hoolib",
+     "teletoon",
+     "fl.transitions.easing",
+     "hoolib.ui",
+     "hoolib.utils",
+     "hoolib.sound"
+    ],
+    "loaders": [
+     "Intro"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

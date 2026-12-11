@@ -1,0 +1,958 @@
+{
+ "id": "9035235c-fa9d-4c88-a21c-3cc0ec1a184b",
+ "title": "Alien Unlock 2",
+ "platform": "Flash",
+ "url": "http://media.numuki.com/ben-10/games/alien-unlock-2/alien-unlock-2.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/alien-unlock-2.html",
+   "size": 2314,
+   "sha256": "034148d55fdec47b60587b69c8bd7cc8d1fc7da4db67547dbc92ebd7e428116e",
+   "main": true
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/alien_unlock_logo.swf",
+   "size": 2705,
+   "sha256": "e8ea071a32177bdb4c4ebb3f0ca3d9af6ff87242b816847aa014993ac0207ddb",
+   "swf": {
+    "version": 12,
+    "width": 10.0,
+    "height": 10.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "alien_unlock_logo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/audio/ambient.swf",
+   "size": 400715,
+   "sha256": "5885c8eefa2a70e3c3a8887172ffc6983ff32f1168a2f5892c76b23c6bd0857e",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "ambient_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/controls/mission01.swf",
+   "size": 47236,
+   "sha256": "9ac02e30af5e17c86ee662fda66d982c363cbba02e4fd0ae2d56f5d4a1c7af54",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "mission01_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/controls/mission02.swf",
+   "size": 83147,
+   "sha256": "42de84bb0eb954edec62b2bb4013f229cdac8043aabe4e52374f900f137fb43e",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "mission02_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/controls/mission03.swf",
+   "size": 35574,
+   "sha256": "0dcf0d7527a0ba86c21ff413fc05656c3ae28cb4ceca9994e554dc333f298aaa",
+   "swf": {
+    "version": 12,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "mission03_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/controls/mission04.swf",
+   "size": 100962,
+   "sha256": "12ba636f09ad75ce1dfebcb7966898bdcc8e09f20c727741eb0b50345724de1c",
+   "swf": {
+    "version": 12,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "mission04_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/controls/mission05.swf",
+   "size": 48916,
+   "sha256": "09f9a47458bb0884c338bf3d2f1b8197fc32181c457150154d2f556f451f522f",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "mission05_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/instructions/mission01.swf",
+   "size": 65691,
+   "sha256": "c6a61c9b5163d1566819f8307b58185ac11885bf45f2c1f160bdd62128fabe2e",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "mission01_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/instructions/mission02.swf",
+   "size": 44702,
+   "sha256": "18e02bb44ac69f8318023800d7e1acd2759da9d2dda23e8516bd9a0561457992",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "mission02_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/instructions/mission03.swf",
+   "size": 24219,
+   "sha256": "06559bc9b2f3559bbceec160117c8fd868e4aac62c623afc02ab5863897f54ca",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "mission03_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/instructions/mission04.swf",
+   "size": 50591,
+   "sha256": "9d4d6a3c7510665510ab3d8a60caf6249dc0666ad7de993150b798fdc7b1b82e",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "mission04_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/assets/instructions/mission05.swf",
+   "size": 60717,
+   "sha256": "f43a2d2fee3ce7c269629ac6b95476fc37c8f4f25b4bf4e98ed6dc74c5797dd9",
+   "swf": {
+    "version": 11,
+    "width": 944.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "mission05_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/config/mission1.xml",
+   "size": 1727,
+   "sha256": "cbd8ab745070ceef4cf99446673c3ea6b12d2fbdccdbedffdf6e58399bb9d6df"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/config/mission2.xml",
+   "size": 2081,
+   "sha256": "f051916b0a51c6c81e7a6b3f00700a5af26dd9c45d42fbd71b41b54da8583924"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/config/mission3.xml",
+   "size": 1571,
+   "sha256": "832a6a5e0f35a38f57ee599249308fd70a5bdc7d4ab98ec977975bba47d9d27e"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/config/mission4.xml",
+   "size": 2118,
+   "sha256": "c490e30261ccd6a48a557a6b6e885349211ccafe4ed2cf06499fcf7a02bfad98"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/config/mission5.xml",
+   "size": 1639,
+   "sha256": "7c7c133ee465c43c922a5d97d2ac9a713c298107a5b78cb653af095712d66bb6"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/common.swf",
+   "size": 83703,
+   "sha256": "5a09fd7f5808c0376402f79f66b9cee78bb6394748eb6c97f8dcfa97b2448fb3",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "common_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/hero1.swf",
+   "size": 106677,
+   "sha256": "3e419318d5dd95a883688dfe8c326309f3adae666d4e951db3daadcd8dac48fa",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "hero1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/hero2.swf",
+   "size": 128725,
+   "sha256": "7f1f33e814b7845d15f9374a35b9a330fb820793ac6fd2ba04709ba76db51686",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "hero2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/hero3.swf",
+   "size": 74825,
+   "sha256": "2a7da42008837ddf91f158aebf61814b1da9dc58e4369180b0cbd704c13846f8",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "hero3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/hero4.swf",
+   "size": 142372,
+   "sha256": "22c4e3139672c67ef9649500361b9824496892615ebc9cedce108a763436c980",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "hero4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/hero5.swf",
+   "size": 88770,
+   "sha256": "553a435a4b4a4ec939aa8089f39d582c77a58d313ff560651d015126312b43fd",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "hero5_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/level1.swf",
+   "size": 273635,
+   "sha256": "6f1e082ed8c073f4f0455fd5505b96afe7ec5490cfffd8cc04b4cd17c2ae5542",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "level1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/level2.swf",
+   "size": 271957,
+   "sha256": "d239f3fa72c61f973465e971c6732d9598aeb793e4a10bc5f022aa6ca0820607",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/level3.swf",
+   "size": 308899,
+   "sha256": "a62d687777af3b175791649ac3e72456025a7c3d024b4f11f7dd5476ce10d294",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "level3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/level4.swf",
+   "size": 491430,
+   "sha256": "f8f487493aa1aa123004f6c2c6c7baa7ea7f9939da715fdf65a226efb0ee28a1",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "level4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/level5.swf",
+   "size": 298105,
+   "sha256": "53cba5215c054ef512a2569d2c7e42f30e8696c6f7c884beae29c245ec46c3f2",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "level5_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/qte1.swf",
+   "size": 3230060,
+   "sha256": "b19e34021094edef2037e5b75050efce38543cb305e7db6f03586698495c3279",
+   "swf": {
+    "version": 17,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "qte1_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "qte1_fla.MainTimeline__LoadingAnimation__",
+     "qte1_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/qte2.swf",
+   "size": 6550641,
+   "sha256": "794398ace3b2f6876a75dfa6c2d461632478fa86183f9fdc6e9e8543781476da",
+   "swf": {
+    "version": 17,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "qte2_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "qte2_fla.MainTimeline__LoadingAnimation__",
+     "qte2_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/qte3.swf",
+   "size": 7965155,
+   "sha256": "0fffbd3602ad19339b651cd7de1e18e29957cbaf89f9ece7738bb8c0d21944d2",
+   "swf": {
+    "version": 17,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "qte3_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "qte3_fla.MainTimeline__LoadingAnimation__",
+     "qte3_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/qte4.swf",
+   "size": 7535172,
+   "sha256": "aaf31f3c01c2e5d5b88201d97f18330de65ab4b1ca1c499dca5f5d4822c8a370",
+   "swf": {
+    "version": 17,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "qte4_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "qte4_fla.MainTimeline__LoadingAnimation__",
+     "qte4_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/qte5.swf",
+   "size": 4965893,
+   "sha256": "7498d83848b52b5370e34dc266ebed9d3df821b5774851e3fc87c9469aa5c340",
+   "swf": {
+    "version": 17,
+    "width": 660.0,
+    "height": 440.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "qte5_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "qte5_fla.MainTimeline__LoadingAnimation__",
+     "qte5_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/swf/sounds.swf",
+   "size": 2583277,
+   "sha256": "d1354a5062335574e2d5920dc3424e0d21a066e17b7be6d8809d4c0d16625c8a",
+   "swf": {
+    "version": 17,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 95,
+    "packages": [
+     "menupanel"
+    ],
+    "loaders": [
+     "sndWaterSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/files/xml/copy.xml",
+   "size": 2960,
+   "sha256": "ed03f2a2f390cc5a782a8e1e2b762eb33e972b97861a6ba51f67993af4414659"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/fonts/fonts.swf",
+   "size": 71897,
+   "sha256": "d0dc5e96e40c20efc930e97ab86ea4e56d6b1941aef00a6e8a03732bad340294",
+   "swf": {
+    "version": 9,
+    "width": 200.0,
+    "height": 300.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "mx.core",
+     "fonts_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/js/content.js",
+   "size": 6321,
+   "sha256": "94a112a6d75f92cbf24fcbe8400162e6ebb6bf45c6d011c7b88d5fc8d3f75536"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/js/jquery-1.7.1.min.js",
+   "size": 93872,
+   "sha256": "b85a9aa8456c78d485fbe0569d71ab727424cf3211bb96389574d4e3dadb7859"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/js/jquery.min.js",
+   "size": 93870,
+   "sha256": "5309ca3e99da2e0fa0de2575ea750847db37fd4f4f1dbbda2a513268c702ace3"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/js/swfobject.js",
+   "size": 10223,
+   "sha256": "a2d68e4530bbf55b595085ad00ef6999cb64574eb58b44b53ef0516fa7fa4aed"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/launcher.swf",
+   "size": 900234,
+   "sha256": "cf391af09f95a7dd4a8a3fb90a4ea5a82fb35307b20f805185c040da32aea18f",
+   "swf": {
+    "version": 10,
+    "width": 944.0,
+    "height": 600.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 300,
+    "packages": [
+     "com.jollywise.content",
+     "com.greensock.plugins",
+     "com.bit101.components",
+     "assets_fla",
+     "org.assetloader.loaders",
+     "com.greensock.easing",
+     "org.robotlegs.core",
+     "org.robotlegs.base",
+     "org.shamilton.utils",
+     "org.osflash.signals",
+     "org.assetloader.base",
+     "org.shamilton.ui"
+    ],
+    "loaders": [
+     "com.jollywise.content.events.LoadErrorEvent",
+     "org.assetloader.AssetLoader",
+     "org.assetloader.base.AbstractLoader",
+     "org.assetloader.base.AssetLoaderBase",
+     "org.assetloader.base.AssetLoaderError",
+     "org.assetloader.base.AssetType",
+     "org.assetloader.base.LoaderFactory",
+     "org.assetloader.base.LoaderStats",
+     "org.assetloader.base.Param",
+     "org.assetloader.core.IAssetLoader",
+     "org.assetloader.core.IConfigParser",
+     "org.assetloader.core.ILoadStats",
+     "org.assetloader.core.ILoader",
+     "org.assetloader.core.IParam",
+     "org.assetloader.loaders.BaseLoader",
+     "org.assetloader.loaders.BinaryLoader",
+     "org.assetloader.loaders.CSSLoader",
+     "org.assetloader.loaders.DisplayObjectLoader",
+     "org.assetloader.loaders.ImageLoader",
+     "org.assetloader.loaders.JSONLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "LEFT",
+     "UP"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/missions.swf",
+   "size": 247142,
+   "sha256": "8501f3e222f19903dc6026e5ee87d57d00b470c3cd0816ac51a1c39079ff7d1c",
+   "swf": {
+    "version": 17,
+    "width": 820.0,
+    "height": 460.0,
+    "fps": 31.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 161,
+    "packages": [
+     "unlocked.game.activeobjects",
+     "mission_fla",
+     "unlocked.events",
+     "unlocked.screens",
+     "caurina.transitions",
+     "unlocked.data",
+     "utils",
+     "br.com.stimuli",
+     "com.omniture",
+     "unlocked.utils",
+     "unlocked.game.view",
+     "model.vo"
+    ],
+    "loaders": [
+     "br.com.stimuli.loading.BulkErrorEvent",
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.LoadingItem",
+     "mission_fla.preloader_bar_6",
+     "unlocked.utils.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/preloader.swf",
+   "size": 71049,
+   "sha256": "b58aae100c9b9180c7b814780be5d1f666acc12b91c551249fb9132b9fce9417",
+   "swf": {
+    "version": 10,
+    "width": 944.0,
+    "height": 600.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.ui",
+     "assets_fla"
+    ],
+    "loaders": [
+     "Preloader",
+     "assets_fla.LoadingProgress_5",
+     "assets_fla.preloader_bar_3",
+     "com.ui.CNPreloadUI",
+     "com.ui.PreloadUI"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/text/copy.xml",
+   "size": 7201,
+   "sha256": "fefd50c05cbeb612672343ec58c1682ab80c98eac7b0327f3c8f46c903c20dfb"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/config (2).xml",
+   "size": 6351,
+   "sha256": "b5ed0b04e1582ea9c05556ada2738d745094d134263f98677367ac8404e3b22a"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/config (3).xml",
+   "size": 6351,
+   "sha256": "b5ed0b04e1582ea9c05556ada2738d745094d134263f98677367ac8404e3b22a"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/config (4).xml",
+   "size": 6351,
+   "sha256": "b5ed0b04e1582ea9c05556ada2738d745094d134263f98677367ac8404e3b22a"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/config.xml",
+   "size": 6351,
+   "sha256": "b5ed0b04e1582ea9c05556ada2738d745094d134263f98677367ac8404e3b22a"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/links.xml",
+   "size": 566,
+   "sha256": "021103a57e9e87eb65860559f8e23433c36a400f233829a0b237c25d9861f04a"
+  },
+  {
+   "path": "media.numuki.com/ben-10/games/alien-unlock-2/xml/omniture_tracking.xml",
+   "size": 2430,
+   "sha256": "891ddeb3684284ea5a4231f1772c70c606b6c952b648ce4ced733792a5635b91"
+  }
+ ]
+}

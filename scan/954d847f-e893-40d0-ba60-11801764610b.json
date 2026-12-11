@@ -1,0 +1,33 @@
+{
+ "id": "954d847f-e893-40d0-ba60-11801764610b",
+ "title": "The Othersiders: Shudder Speed",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/89089/original/shudder_speed.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/89089/original/shudder_speed.swf",
+   "size": 2344490,
+   "sha256": "8e681a1711ed9667b63609642830f008613ad2e1b3f321c0fbe64370a7ad0703",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

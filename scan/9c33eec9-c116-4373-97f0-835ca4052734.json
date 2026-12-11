@@ -1,0 +1,33 @@
+{
+ "id": "9c33eec9-c116-4373-97f0-835ca4052734",
+ "title": "6teen: Pseudo-Ku",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/6Teen-Pseudo-Ku.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/6Teen-Pseudo-Ku.swf",
+   "size": 216878,
+   "sha256": "53514ee06c2db7328551246c9d957ee860b456b519cf6569f374df043dc38489",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 600.0,
+    "fps": 36.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

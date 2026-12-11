@@ -1,0 +1,203 @@
+{
+ "id": "9d4e8331-5a1c-432e-9867-56af84995b25",
+ "title": "The Amazing World of Gumball: Jigsaw",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/turner_jigsaw.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "fpdownload.adobe.com/crossdomain.xml",
+   "size": 81,
+   "sha256": "8bae74d89dffdf433b0ee9b3a3bc12267d3e5ee39df6cfd51655665c05320879"
+  },
+  {
+   "path": "fpdownload.adobe.com/pub/swz/crossdomain.xml",
+   "size": 209,
+   "sha256": "864f23024bb6ad57c1a423c69832e12b7beeb6863be3c7dacad9279c14e6d2f4"
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/assets/en/fonts/turner_syntax_europe.swf",
+   "size": 159955,
+   "sha256": "e4a1dfac983eb7a905f139fc3eda26d15337215f33e93939a0a92715b05d8912",
+   "swf": {
+    "version": 10,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/assets/en/swf/arabic_tf.swf",
+   "size": 80071,
+   "sha256": "8eb595b2f48be0b6d7f4ecee501a8611346db6f58fe9c4949c822cddd7aa84ac",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "fl.rsl",
+     "hello_fla",
+     "fl.events"
+    ],
+    "loaders": [
+     "fl.rsl.RSLPreloader",
+     "hello_fla.MainTimeline__LoadingAnimation__",
+     "hello_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/assets/generic/swf/boomerang_preloader.swf",
+   "size": 36837,
+   "sha256": "04af1ba22f5c0614631c674cdcba2bb6500bc6316e79ea2a00a39a1f1229bb32",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "boomerang_Preloade_fla"
+    ],
+    "loaders": [
+     "boomerang_Preloade_fla.loaderingbar2copy_2"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/assets/generic/swf/cartoonito_preloader.swf",
+   "size": 8866,
+   "sha256": "a446c942d8094ab0fc84f410dcf7fbeb8923e4e9bffdd49b434b1c103094cf5d",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "cartoonito_preloader_fla"
+    ],
+    "loaders": [
+     "CartoonitoPreloader",
+     "PreloaderEntry",
+     "cartoonito_preloader_fla.LoadingProgress_2",
+     "cartoonito_preloader_fla.PreLoaderOut_6"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/assets/generic/swf/cartoonnetwork_preloader.swf",
+   "size": 2948,
+   "sha256": "39ee7f795554f36cbe9bb7c01d877c833ce60989dfabf7719750711b92441e28",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "cartoonito_preloader_fla"
+    ],
+    "loaders": [
+     "cartoonito_preloader_fla.LoadingProgress_2"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/gumball/sportsday-jigsaw/turner_jigsaw.swf",
+   "size": 225329,
+   "sha256": "1688926dc49476b9d50447f3a357927ec428ac2da5ce2d1006661abf9716b3da",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 136,
+    "packages": [
+     "com.bionic.framework",
+     "com.bionic.turner_jigsaw",
+     "com.greensock.plugins",
+     "br.com.stimuli",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "mx.core",
+     "org.bytearray.display",
+     "nl.demonsters.debugger",
+     "EndArrayPlugin.as$116",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.loadingtypes.BinaryItem",
+     "br.com.stimuli.loading.loadingtypes.ImageItem",
+     "br.com.stimuli.loading.loadingtypes.LoadingItem",
+     "br.com.stimuli.loading.loadingtypes.SoundItem",
+     "br.com.stimuli.loading.loadingtypes.URLItem",
+     "br.com.stimuli.loading.loadingtypes.VideoItem",
+     "br.com.stimuli.loading.loadingtypes.XMLItem",
+     "br.com.stimuli.loading.utils.SmartURL",
+     "com.bionic.framework.third_party_api.org.audiofx.mp3.MP3ByteArrayLoader",
+     "com.bionic.turner_jigsaw.controller.jigsaw.jigsaw_intro_clip_c",
+     "com.bionic.turner_jigsaw.controller.preloader_c",
+     "com.bionic.turner_jigsaw.view.jigsaw.jigsaw_intro_clip_v",
+     "com.bionic.turner_jigsaw.view.preloader_v"
+    ],
+    "families": [],
+    "keys": [
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

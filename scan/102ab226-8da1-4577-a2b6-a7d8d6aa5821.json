@@ -1,0 +1,20 @@
+{
+ "id": "102ab226-8da1-4577-a2b6-a7d8d6aa5821",
+ "title": "The Powerpuff Girls: Pillow Fight",
+ "platform": "Shockwave",
+ "url": "http://gamedoz.com/game/s/42384.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "gamedoz.com/game/s/42384.dcr",
+   "size": 423891,
+   "sha256": "ec576eca990ccc67aa9c19ffee0ac982dc5ccc5f600fc58e8870f442ba5dcb49",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/pillow_fight/game.dcr",
+   "size": 599461,
+   "sha256": "25e69c1ac929fa6835a2fa1016f14d0f9aec21ec720b03aa008c1df8dfabd31a"
+  }
+ ]
+}

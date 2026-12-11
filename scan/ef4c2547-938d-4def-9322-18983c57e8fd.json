@@ -1,0 +1,44 @@
+{
+ "id": "ef4c2547-938d-4def-9322-18983c57e8fd",
+ "title": "Foster's Home for Imaginary Friends: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Fosters-E-Card.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Fosters-E-Card.swf",
+   "size": 939726,
+   "sha256": "b4e1e5ec42f4c920b705545d9617a14f5b6d6fa9384a32ae36fda3f2592b9fc0",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

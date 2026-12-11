@@ -1,0 +1,20 @@
+{
+ "id": "16bfd136-50ca-73ce-dae4-bc6eb14b264a",
+ "title": "Ed, Edd n Eddy: Jawbreaker Mine",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/jawbreaker_mine/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/jawbreaker_mine/game.dcr",
+   "size": 190294,
+   "sha256": "717ddc14d8a44bfaa08b6a2855a61d16b2a7424b7f1bdd2bf022c1aff1181805"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/jawbreaker_mine/game.dcr",
+   "size": 196072,
+   "sha256": "4085091e2136a5eec041adff500af827f243c68fb60a3616b19967bb4f9ea82b",
+   "main": true
+  }
+ ]
+}

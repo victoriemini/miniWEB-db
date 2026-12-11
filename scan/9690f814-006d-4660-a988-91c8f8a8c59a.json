@@ -1,0 +1,29 @@
+{
+ "id": "9690f814-006d-4660-a988-91c8f8a8c59a",
+ "title": "Courage the Cowardly Dog: Calculator",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/CourageCalculator/Courage%20The%20Cowardly%20Dog%20-%20Calculator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/CourageCalculator/Courage The Cowardly Dog - Calculator.swf",
+   "size": 44507,
+   "sha256": "2fd1bca6ef735f98ef11b8f4f07bb61c0a8548b70217ebf5ab376bb0850ab6cf",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 350.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "704b20b0-d399-c620-3196-205035ce8847",
+ "title": "When Stuffed Animals Attack!",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/stuffedanimals/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/stuffedanimals/game.swf",
+   "size": 648507,
+   "sha256": "04cc1c6eebdecef10999a38df110b006e64e150801d29f6d431245e30adb6c64",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/animals_attack/game.swf",
+   "size": 778769,
+   "sha256": "d030258f1c59ccbe2b2b18d024c6b27979fdcf0ae011ac45bd350a14abc84064",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

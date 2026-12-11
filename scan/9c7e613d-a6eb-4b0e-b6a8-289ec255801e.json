@@ -1,0 +1,97 @@
+{
+ "id": "9c7e613d-a6eb-4b0e-b6a8-289ec255801e",
+ "title": "Chop Socky Chooks: Way of the Chook",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/chopsocky/wayofthechook/wayofthechook_loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/chopsocky/wayofthechook/swf/gameData.xml",
+   "size": 42906,
+   "sha256": "35dcc0117b8a1d54085be59a811b0c95d03e567bae5c2f3bda9f7c607880f637"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/chopsocky/wayofthechook/swf/wayofthechook.swf",
+   "size": 2478551,
+   "sha256": "a1b46ba02a4713ff13609e5a999c44bb50f76d51dc504be553f5597ec654b771",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 301,
+    "packages": [
+     "com.chopsockychooks.kungfu",
+     "gs.utils.tween",
+     "gs",
+     "fl.motion.easing",
+     "bigroom.input",
+     "gs.events"
+    ],
+    "loaders": [
+     "bubbaIntro01FX",
+     "bubbaIntro02FX",
+     "introVideMC"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/chopsocky/wayofthechook/wayofthechook_loader.swf",
+   "size": 50653,
+   "sha256": "464de2683cee38155a14e0d22ff0d51ff78bcb6dd93c35bad89a7880404cda25",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "wayofthechook_loader_fla",
+     "gs"
+    ],
+    "loaders": [
+     "CNUKLoaderMC",
+     "kungfuLoader",
+     "wayofthechook_loader_fla.loaderingbar2copy_2",
+     "wayofthechook_loader_fla.loading_5"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

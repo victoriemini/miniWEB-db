@@ -1,0 +1,24 @@
+{
+ "id": "51977a13-e835-4cce-a6a9-b15b7cd659d6",
+ "title": "Cartoon Cartoon Summer Resort Episode 3: Vivian vs. The Volcano",
+ "platform": "Shockwave",
+ "url": "http://i.cartoonnetwork.com/games/cc/summerresort/3.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/italsummerep3.dcr",
+   "size": 602364,
+   "sha256": "e404b185b086f42cd11a4e6f1e121aa6b3409c9af7437b9ea717199ed0c6f54d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/cc/summerresort/3.dcr",
+   "size": 579405,
+   "sha256": "883406137f8b2826fc6bb0800faca0e7175f8ce018b30c6ddef3c3fb11163e2e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/vivian_vs_volcano/game.dcr",
+   "size": 596280,
+   "sha256": "f65e19f85b3d87a8699ba969e62bcc1d8e82148e4e5cf27b4733115e09445088"
+  }
+ ]
+}

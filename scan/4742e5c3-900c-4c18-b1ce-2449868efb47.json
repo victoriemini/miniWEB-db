@@ -1,0 +1,1007 @@
+{
+ "id": "4742e5c3-900c-4c18-b1ce-2449868efb47",
+ "title": "Powerpuff Girls: Robot Madness",
+ "platform": "Flash",
+ "url": "http://www.gamesxl.com/lib/game/html5/15896/plugin/default/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "filehost1.gimme5games.com/bomb-it-7/bomb-it-7.swf",
+   "size": 8740427,
+   "sha256": "21ff6d4a2e442e97300ddb3f7abc73a4863a16f83b0b0769720b2fff0ab6d482",
+   "swf": {
+    "version": 14,
+    "width": 700.0,
+    "height": 510.0,
+    "fps": 40.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 1079,
+    "packages": [
+     "zlong.bombIt.maps",
+     "com.google.analytics",
+     "zlong.bombIt.gameEngine",
+     "zlong.bombIt.ui",
+     "zlong.bombIt.commands",
+     "zlong.bombIt.items",
+     "zlong.bombIt.gameEvent",
+     "com.greensock.plugins",
+     "zlong.localization",
+     "dragonBones.objects",
+     "zlong.bombIt.utils",
+     "zlong.renderengine"
+    ],
+    "loaders": [
+     "Art_Loading",
+     "Art_UI_Loading",
+     "Art_UI_Uploading",
+     "loadingBomb",
+     "zlong.Template.AbstractLoadingClass",
+     "zlong.Template.TextLoader",
+     "zlong.bombIt.ui.LoadingMapUI",
+     "zlong.bombIt.ui.UILoading",
+     "zlong.bombIt.ui.avatar.UploadingScrren"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "UiLoading"
+    ]
+   }
+  },
+  {
+   "path": "fpdownload.adobe.com/crossdomain.xml",
+   "size": 81,
+   "sha256": "8bae74d89dffdf433b0ee9b3a3bc12267d3e5ee39df6cfd51655665c05320879"
+  },
+  {
+   "path": "fpdownload.adobe.com/pub/swz/crossdomain.xml",
+   "size": 209,
+   "sha256": "864f23024bb6ad57c1a423c69832e12b7beeb6863be3c7dacad9279c14e6d2f4"
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/config/config.xml",
+   "size": 24590,
+   "sha256": "60b498b27762ee97d05f3c4d7287d4736f25805c4ddf4bcab6941cf35f15b84e"
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/fx.swf",
+   "size": 20000,
+   "sha256": "eb8164fdfc7ff981a45ab8f3d2d04a6b68909fa564a8448e65494a694dd9fe7c",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/game.swf",
+   "size": 306264,
+   "sha256": "ddb60d71258fa83e0b58e28db39638925c0e1878e81452b96cc105dae23ea226",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 403,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "com.greensock.plugins",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flow",
+     "players.ship",
+     "flashx.textLayout.events",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "players.ship.ShipState_Intro",
+     "txt.TextLoader",
+     "ui.widgets.LoadingTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/hud.swf",
+   "size": 293531,
+   "sha256": "434162f5a6cef1d835418263b0f77cdcc38f054df7d22f724625fef13c607b40",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 300,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "hud_fla",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/level1.swf",
+   "size": 39636,
+   "sha256": "709683a7bd4679fbba2bbf95341bf4598a84a83d1ede3bef88c178de51db8456",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "level1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/player.swf",
+   "size": 177504,
+   "sha256": "c806d93b55f12bb06e6e1ea924854a94dffef5cb8c99313d253e80368fc69b2a",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 47,
+    "packages": [
+     "player_fla",
+     "gameobjects",
+     "gamearea",
+     "utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/Player2.swf",
+   "size": 55562,
+   "sha256": "d04da2de58848f3ad080b7367540dd9393f67b74b19345f09721255286013ebc",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "Player2_fla",
+     "gameobjects",
+     "gamearea",
+     "utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/Player3.swf",
+   "size": 61628,
+   "sha256": "81743f8daff447f85b7fcaa3a0d19fc95df34e37a2c192d1cd203d3f3c512c0b",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "gameobjects",
+     "Player3_fla",
+     "gamearea",
+     "utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/preloader.swf",
+   "size": 344479,
+   "sha256": "e0b424e86a70f0b87c61898dab3985ade5c0ddc8969811b3bdbca844362595d1",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 254,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [
+     "LoadingTxt",
+     "PreloaderAsset",
+     "preloader_fla.CNGamesAnimation_8",
+     "preloader_fla.Font2_45",
+     "preloader_fla.LoadingProgress_3",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/scenery_street.swf",
+   "size": 792412,
+   "sha256": "d719af86f91a893c2ec92589b4aef62e1d17e78c7081295c91d7c71e99c3cb06",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/ships.swf",
+   "size": 301982,
+   "sha256": "3b4fa46583fea95c1eb488dd14209d4ed5c84e57731d426e7cb70e13463679f1",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "gameobjects",
+     "gamearea",
+     "utils",
+     "MovieClipUtils.as$195",
+     "ships_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/sounds.swf",
+   "size": 1227331,
+   "sha256": "a1e406ec93b71bb8285764f221a6235d424d0155911cb6a578e33705c7bc2484",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [],
+    "loaders": [
+     "loading",
+     "splash",
+     "splashInto"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/texts/texts-en.xml",
+   "size": 2749,
+   "sha256": "7d4c296634accc24e273eb86b1c95b30a8d2ceba2dfc8b03b7657f21d2990162"
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/characterselect.swf",
+   "size": 326531,
+   "sha256": "4a9af10db869927a9f524054bc1e044862d9ea16aa79304a3030369fcdc81609",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 290,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "characterselect_fla",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/credits.swf",
+   "size": 317998,
+   "sha256": "1f500192ba453ce17e5547ab6b6310745bc85bb62f2c7e52ebda7abdf9747732",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 392,
+    "as": 3,
+    "classes": 275,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/gameover.swf",
+   "size": 87176,
+   "sha256": "b5145cc6d891253c67c9b62233873f9b1493d54adf14970d0c29ac8c16e7dd0e",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "gameover_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "gameover_fla.MainTimeline__LoadingAnimation__",
+     "gameover_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/ingame.swf",
+   "size": 845,
+   "sha256": "d7d9d6180c49dc7ad0a95aeb15f35cac1d7059ec3604415ffd2577a0aaa0fdc8",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "ui.widgets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/instructions.swf",
+   "size": 280335,
+   "sha256": "cafaadefb94cd8b79aa3c3ecf98c6e845a2e6988a761ef3e1ad2a055b8b399cc",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 70,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/levelcomplete.swf",
+   "size": 56949,
+   "sha256": "eedf78ead9f1d3986a88d6a9e867e3612641ee1102770477b75d80dc2e24ca9e",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "levelcomplete_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "levelcomplete_fla.MainTimeline__LoadingAnimation__",
+     "levelcomplete_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/levelcompletetransition.swf",
+   "size": 657470,
+   "sha256": "1310cb1bea916ce74f495a7855bb8acb0f7bdd1d4e2181d2592fb6403080dd7a",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 85,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "levelcompletetransition_fla",
+     "ui.widgets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/levels.swf",
+   "size": 232765,
+   "sha256": "b6590ba0a772eeec21a336219bd465e2c99c26299f44cabdcd9365cd4daed6be",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "levels_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "levels_fla.MainTimeline__LoadingAnimation__",
+     "levels_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/mainmenu.swf",
+   "size": 2334524,
+   "sha256": "0f5601b9ea96f4fbeb756a1689ce9a767a09667a7cd9f80c636eabb64bb928bd",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 292,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "mainmenu_fla",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/setup.swf",
+   "size": 77338,
+   "sha256": "d180e75274078245cc72e5c1280016b6bca55f98241c958ea4e12f088d907b6a",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "setup_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "setup_fla.MainTimeline__LoadingAnimation__",
+     "setup_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/transitions.swf",
+   "size": 293882,
+   "sha256": "b786eec60b05fee07a4a8fe96a2f89fc1e4021253996d18760f70c88eb536b7c",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 274,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "loading",
+     "loadingtransitionAsset",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.gamesxl.com/lib/game/html5/15896/plugin/default/widgets/wingame.swf",
+   "size": 259860,
+   "sha256": "345bdcdc7dc3291bc45b3935398ce1ffcde6c9c20c0424f92c4377e0d7ce73a3",
+   "swf": {
+    "version": 15,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 276,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

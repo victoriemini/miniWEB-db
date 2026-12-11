@@ -1,0 +1,20 @@
+{
+ "id": "731841c4-50ed-4866-91ea-07c29eda8514",
+ "title": "Boomerang Wacky Races",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/play/games/wackyraces_gprix/wacky_Races.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/content/it/wr_grandprix/WRGRPRIXITAL.DCR",
+   "size": 452679,
+   "sha256": "931513c464783923ab82693e41aaea0ceb817620a68c3e1f5d706ac158b273ab"
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/play/games/wackyraces_gprix/wacky_Races.dcr",
+   "size": 390102,
+   "sha256": "dd403062dd46dca7712dd2b62572ac4dafdef2f9b9de71f572330e90c172e95e",
+   "main": true
+  }
+ ]
+}

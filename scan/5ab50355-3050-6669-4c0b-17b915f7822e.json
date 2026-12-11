@@ -1,0 +1,30 @@
+{
+ "id": "5ab50355-3050-6669-4c0b-17b915f7822e",
+ "title": "Courage Encounters",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/couragel.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/couragel.swf",
+   "size": 13395,
+   "sha256": "acf2335f4890a8290c5a4c9fd52133174a33c909ebc19c94b2ccb87d115d121e",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

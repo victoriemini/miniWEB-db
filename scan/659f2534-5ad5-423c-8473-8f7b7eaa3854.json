@@ -1,0 +1,32 @@
+{
+ "id": "659f2534-5ad5-423c-8473-8f7b7eaa3854",
+ "title": "Transformers: Get Your Transformers Name",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/TransformersGenerator/Transformers%20-%20Generator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/TransformersGenerator/Transformers - Generator.swf",
+   "size": 537479,
+   "sha256": "2634365cf2a8b53fd61ab44f002c71ea2803583772f5468fd14e94da6c575eab",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

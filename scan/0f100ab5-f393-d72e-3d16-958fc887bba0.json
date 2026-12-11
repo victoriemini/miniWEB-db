@@ -1,0 +1,20 @@
+{
+ "id": "0f100ab5-f393-d72e-3d16-958fc887bba0",
+ "title": "Dexter's Laboratory: Dexter's Robot Rumble!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/robot_rumble/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.it/games/content/robotrumble/dextrobotrumbleital.dcr",
+   "size": 893066,
+   "sha256": "127c12f19000544759e6276ba62ebc160c4995bb71bde79a2c2233d20fe960af"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/robot_rumble/game.dcr",
+   "size": 797047,
+   "sha256": "827320fab4662e3db366467e0df5f7fbb540bc37b99c64a5c85f26b6e57b4863",
+   "main": true
+  }
+ ]
+}

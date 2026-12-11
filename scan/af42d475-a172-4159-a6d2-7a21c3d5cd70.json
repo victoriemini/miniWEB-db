@@ -1,0 +1,275 @@
+{
+ "id": "af42d475-a172-4159-a6d2-7a21c3d5cd70",
+ "title": "Boomerang Pet Parlour",
+ "platform": "Flash",
+ "url": "http://awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-clipper.swf",
+   "size": 78812,
+   "sha256": "0e9eb11097b25a24e5553e52769086dd2b843179b184c5ade06c28fdec0d953d",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-combing.swf",
+   "size": 149804,
+   "sha256": "43f9a42565afdbab4be45d8f25f25b9888c284a830f1c446a49fa29dfb6f0b4d",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-hairdrier.swf",
+   "size": 446109,
+   "sha256": "ccc1df47d9bf7b0a5bf088bc1da6cc2985aa6dd44b5afec0af7a2bcee681734b",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-shower.swf",
+   "size": 121597,
+   "sha256": "127335489185ba65567462f0832918fbf7df998211719c26261fc862814f82fa",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-toothbrush.swf",
+   "size": 168420,
+   "sha256": "1178a275d01f8c768f3877f0c859835328cc9f8e11e6a853b213b5e0867e1345",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/grooming-animation-wax.swf",
+   "size": 106803,
+   "sha256": "6a3b5724902f1cf92b4c3fb2565ddbd24e7711edb1fdfb7d504836124affe149",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "grooming_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/pet.swf",
+   "size": 54943,
+   "sha256": "3d94a8e18b51ea1ff10562854ecb1ddd43b83721f04666879bee2a4195f38beb",
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "pet_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/assets/rooms.swf",
+   "size": 653617,
+   "sha256": "1fa8c8b1166c8ae56c75f96307f9c23c681ee7049688fff2a3df9a68b8543b6b",
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "fl.motion",
+     "rooms_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/config.xml",
+   "size": 727,
+   "sha256": "6dce21351a75e6ab4e463196a24a114ea4b2038dafeb5813dabd210ec3084dfd"
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/loader.swf",
+   "size": 18601,
+   "sha256": "c4e310e14bbbfb1035863b9758844b8eb9966a96a51bf337015a24e1a8836644",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "loader_fla",
+     "com.greensock"
+    ],
+    "loaders": [
+     "loader_fla.MainTimeline",
+     "loader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "awards.boomerangtv.co.uk/static/ugc/en_GB/assets/pet-parlour/main.swf",
+   "size": 134182,
+   "sha256": "f30b7991ffe6998662fb6e5cdf2ad8b3cf232a1f9dba6a24f759812b6f195f3c",
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 87,
+    "packages": [
+     "org.cove.ape",
+     "com.cn.petparlour",
+     "com.greensock.plugins",
+     "br.com.stimuli",
+     "com.greensock.easing",
+     "de.spielzeugz.util",
+     "main_fla",
+     "com.greensock.core",
+     "com.adobe.images",
+     "com.greensock",
+     "com.philippevk.as3",
+     "com.reintroducing.sound"
+    ],
+    "loaders": [
+     "br.com.stimuli.loading.BulkErrorEvent",
+     "br.com.stimuli.loading.BulkLoader",
+     "br.com.stimuli.loading.BulkProgressEvent",
+     "br.com.stimuli.loading.loadingtypes.BinaryItem",
+     "br.com.stimuli.loading.loadingtypes.ImageItem",
+     "br.com.stimuli.loading.loadingtypes.LoadingItem",
+     "br.com.stimuli.loading.loadingtypes.SoundItem",
+     "br.com.stimuli.loading.loadingtypes.URLItem",
+     "br.com.stimuli.loading.loadingtypes.VideoItem",
+     "br.com.stimuli.loading.loadingtypes.XMLItem",
+     "com.cn.petparlour.IntroView",
+     "com.reintroducing.sound.SoundManager"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

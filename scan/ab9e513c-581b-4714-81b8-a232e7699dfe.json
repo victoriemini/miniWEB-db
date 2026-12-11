@@ -1,0 +1,58 @@
+{
+ "id": "ab9e513c-581b-4714-81b8-a232e7699dfe",
+ "title": "Total Drama Action: Braaains!!!",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/tda/braaains/Braaains.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tda/braaains/Braaains.swf",
+   "size": 858717,
+   "sha256": "e76e8bd9ad17008938226145fb774c292b51498fe86e8b8b84455b4c15be4cb6",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 84,
+    "packages": [
+     "com.zincroe.games",
+     "levels",
+     "com.zincroe.media",
+     "braaains_fla",
+     "com.zincroe.utils",
+     "com.zincroe.display",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "com.teletoon.games"
+    ],
+    "loaders": [
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

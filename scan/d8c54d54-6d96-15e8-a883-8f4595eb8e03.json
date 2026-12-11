@@ -1,0 +1,44 @@
+{
+ "id": "d8c54d54-6d96-15e8-a883-8f4595eb8e03",
+ "title": "Toonami Lockdown",
+ "platform": "Shockwave",
+ "url": "\"http://www.cartoonnetwork.com/play/adventure/toonami_lockdown/lobby.dcr\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/level1.dcr",
+   "size": 591510,
+   "sha256": "e6bc9fc4a5d5ffb06ddcdb295cf5a962a9b3e144132bfe085cf368ed3dc532a7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/level2.dcr",
+   "size": 442029,
+   "sha256": "c6a3975a47af0274bcd3489624605b203b25f42ece28da35092835b4ddf6f59e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/level3.dcr",
+   "size": 475424,
+   "sha256": "3abd9ece58de5b23d39216fff4005cde675407882c64b5fd06cea628e960edf3"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/level4.dcr",
+   "size": 544043,
+   "sha256": "c0ccc071866eabc69695b343c11e5cbbc66e9b08002a6cb35ac4ba0bcad3f639"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/lobby.dcr",
+   "size": 2612,
+   "sha256": "b10d58bfa48dd9ad6824851c54a0633afcddba8df134423d41abff1dcb91c685"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/lobby_.dcr",
+   "size": 297983,
+   "sha256": "38563cd634e1c1cde542c95fc8ecc8e913ec5eb7d36b9c23de45017427cf4616"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/toonami_lockdown/shared.cct",
+   "size": 688144,
+   "sha256": "d4d09c55da57fa7e583cfadf66d6a9f43798f9dd8790bd734170fc67e8321a28"
+  }
+ ]
+}

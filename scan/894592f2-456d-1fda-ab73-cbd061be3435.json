@@ -1,0 +1,90 @@
+{
+ "id": "894592f2-456d-1fda-ab73-cbd061be3435",
+ "title": "Scooby-Doo and the Creepy Castle",
+ "platform": "Flash",
+ "url": "http://y8.com/games/scooby_doo_and_the_creepy_castle/scooby_doo_and_the_creepy_castle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/creepy_castle/game.swf",
+   "size": 869072,
+   "sha256": "188b3532f3a8a3e88cab15743eb8c066be687bd1d36faf730dfcb22e74e167f5",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 15.0,
+    "frames": 22,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/creepycastle/scoobyscarycastleit.swf",
+   "size": 869571,
+   "sha256": "c0e69db86398ee9ff6863f955df7bb77e82bd9dd5aaa6c249eb2a8e1791020db",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 15.0,
+    "frames": 22,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/scooby/scarycastle/game.swf",
+   "size": 891517,
+   "sha256": "054684a7c1a6bb3269cff4fa77e7365fce0fa16e5322c3829790c0dfb0e07e20",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 15.0,
+    "frames": 22,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "y8.com/games/scooby_doo_and_the_creepy_castle/scooby_doo_and_the_creepy_castle.swf",
+   "size": 881047,
+   "sha256": "b6c71079c2918df1d5918813b50b4bc0a66fa92044c30d0cb47151a957e32816",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 15.0,
+    "frames": 23,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

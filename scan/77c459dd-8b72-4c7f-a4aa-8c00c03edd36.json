@@ -1,0 +1,80 @@
+{
+ "id": "77c459dd-8b72-4c7f-a4aa-8c00c03edd36",
+ "title": "Patitas Pegajosas Edición Limitada",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/cntester/pegajosas/pegajosas/Tester.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/cntester/pegajosas/pegajosas/promo.swf",
+   "size": 603748,
+   "sha256": "091f6c08c0aba63a6a4f132246adffd53c8eab080d15d253f2cd36aafe5fd835",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 24.0,
+    "frames": 134,
+    "as": 3,
+    "classes": 97,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "promo_fla",
+     "com.greensock.core",
+     "com.greensock",
+     "com.turner.caf",
+     "ascb.util",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/cntester/pegajosas/pegajosas/Tester.swf",
+   "size": 20345,
+   "sha256": "70bd47d4b00bdaeb7e82be0fe2eb849aadb75ac50a4a5e51662a286be7819598",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

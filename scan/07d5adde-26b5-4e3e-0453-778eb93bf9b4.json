@@ -1,0 +1,20 @@
+{
+ "id": "07d5adde-26b5-4e3e-0453-778eb93bf9b4",
+ "title": "The Powerpuff Girls: Girl Power",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/girlpower/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/girl_ita1.dcr",
+   "size": 183995,
+   "sha256": "cf06bbf5bd29a3b632572ace92e481a229a20745c9576146933a3f64e9c0b882"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/girlpower/game.dcr",
+   "size": 200280,
+   "sha256": "f61eb74325bf3a6c6bc321dd9b9fd93b34cefef1551803ef51d1f470393ef669",
+   "main": true
+  }
+ ]
+}

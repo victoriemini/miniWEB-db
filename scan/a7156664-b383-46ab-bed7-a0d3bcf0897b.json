@@ -1,0 +1,98 @@
+{
+ "id": "a7156664-b383-46ab-bed7-a0d3bcf0897b",
+ "title": "Detentionaire: Break Out",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/breakOut/breakOut.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/breakOut/asset.swf",
+   "size": 3158110,
+   "sha256": "8c101af73608ce00a92873856d09ed1fbde5e77026af4277b8cc794217da2aed",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 220,
+    "packages": [
+     "click",
+     "countDown",
+     "doorClose",
+     "doorOpen",
+     "drag",
+     "drill",
+     "dynamite",
+     "electrocute",
+     "fall",
+     "gadgetPlaced",
+     "hypnotize",
+     "ladder"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/breakOut/breakOut.swf",
+   "size": 244076,
+   "sha256": "023489bf71882d3575e2ad65072aaf1d864fbddf0a6f040d18a484ad5f95cb7f",
+   "main": true,
+   "swf": {
+    "version": 12,
+    "width": 820.0,
+    "height": 560.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 115,
+    "packages": [
+     "com.corus.breakOut",
+     "mx.core",
+     "hoolib.ui",
+     "hoolib.utils",
+     "hoolib.tween.easing",
+     "teletoon",
+     "hoolib.tween",
+     "hoolib.sound",
+     "hoolib.fx",
+     "mx.utils"
+    ],
+    "loaders": [
+     "com.corus.breakOut.game.Intro"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "11287276-4aa7-4cb4-98e4-ecfe697e759e",
+ "title": "Toon Cup 2012",
+ "platform": "Flash",
+ "url": "http://sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/assets/assets.xml",
+   "size": 5623,
+   "sha256": "ed56c57ebc8e7ba08f1c1bef588820eb6caa498d71ce6e0a0b8a2aab097083cc"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/data/AIgeneral.xml",
+   "size": 2971,
+   "sha256": "fdb3e97a26feb25307bdcdd8dd260ef6a4c46a983c2eef5367c3f92bc5c348a9"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/data/dtAchievements.xml",
+   "size": 338,
+   "sha256": "8d113242029d13e3e95ce5969cbfb9ff40dcf8e1fea92fbca3090871cdb2598b"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/data/dtCountries.xml",
+   "size": 3466,
+   "sha256": "cdfdde7f59009e2b064bbd734fc3523ea6a5223d660d4cbd15358b39dbbe4466"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/data/dtTeams.xml",
+   "size": 3517,
+   "sha256": "48adbad0cf921f4ab88b3c7ad51b7038f33d6daf7ccc7dbc7f505842743fffd0"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/data/dtTournament.xml",
+   "size": 218,
+   "sha256": "b72cc674f7adecca5679e4fff1d49c5a471acb67d609c6bad6db2ef4a7a8588b"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/game_config.xml",
+   "size": 166,
+   "sha256": "bbb441f10c999e448c7992f932654e15e6b0b44d342667c0fad62a77c5238165"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/games/level01/lvl02.xml",
+   "size": 6357,
+   "sha256": "9c35e5b184eb764d14a67edeba7dde370f47eb2fe438076fe8d58cb6e57fcbdc"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/settings.xml",
+   "size": 1096,
+   "sha256": "9e6076f65682b416a648db12ddf5a92c7a8422e0e97c48865790a9318a60dafd"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/sounds.xml",
+   "size": 3491,
+   "sha256": "3a698582f76aaa74c07109e5f8ea4e58c04fa012ee043b9e1979f3a9e3b5e48b"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/strings/strings.xml",
+   "size": 4585,
+   "sha256": "5ce20ed9126defe78c72e42267c7b8919c7896d9a784ccc930f37dbd08f46df8"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/toon_cup_content1.swf",
+   "size": 1236642,
+   "sha256": "73bd307a1087b9c12e720d030268c9b32a9cb7241e06225e2bbd5646fbcf9fec",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 106,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_content1_fla"
+    ],
+    "loaders": [
+     "com.framework.minigames.demo.movieclips.mcIntroGame",
+     "com.framework.minigames.demo.movieclips.mcLoader",
+     "mcLoader",
+     "toon_cup_content1_fla.LoadingProgress_427"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/toon_cup_content2.swf",
+   "size": 524817,
+   "sha256": "1dd13724914b842888485f58e562ff12adf5ca55eeab67f6407d5ab96aa3700b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 291,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_content2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/toon_cup_loader.swf",
+   "size": 66800,
+   "sha256": "cfc6808170d6e675927a989d724b347d9d4c5b8350ea5d5bf50f8c42f473bead",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "toon_cup_loader_fla"
+    ],
+    "loaders": [
+     "mcLoader",
+     "toon_cup_loader_fla.LoadingProgress_2",
+     "toon_cup_loader_fla.MainTimeline"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/toon_cup_sound.swf",
+   "size": 524538,
+   "sha256": "0aa2f62dd09fa36eca07ce09f5c3b919213e02120410b46135ed1d86360f8b8f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 95,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_sound_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/demo/urls.xml",
+   "size": 1078,
+   "sha256": "43d2a32174f6dcb404af5a92ad25eca47c0065853289cf7320091da9062e4a2f"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/game.swf",
+   "size": 342064,
+   "sha256": "f2ea368afd6d01b0c1da7a6f44b3cc960d9b1a5aec5166cda963eec8a68aa051",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl"
+    ],
+    "loaders": [
+     "Main__LoadingAnimation__",
+     "Main__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/global_config.xml",
+   "size": 656,
+   "sha256": "434e7ed13054cb65f17b7f723b58f74a7b9088dbb08296cf04bb36bd93a91fe0"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/tracking.xml",
+   "size": 167,
+   "sha256": "6f8b077d03d93aaacfd9775a363d1399674b246f0fc3ac52f5dab59199606a7c"
+  }
+ ]
+}

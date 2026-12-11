@@ -1,0 +1,30 @@
+{
+ "id": "8001afa8-0d44-40ff-b78a-c96d247aa43e",
+ "title": "Cartoon Network Coloring: Cow and Chicken (Easter)",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/color/easter/easter.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/color/easter/easter.swf",
+   "size": 114970,
+   "sha256": "c279e683662bb8127cbbd90403e0912dfe7b51ff7a588c07fff2519140404d9a",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

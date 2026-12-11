@@ -1,0 +1,58 @@
+{
+ "id": "c29984fa-fb8f-48fa-8d22-570e0a6d48ca",
+ "title": "Total Drama Action: Chef's Ninja Training",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/tda/chief_ninja_training/Ninja.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tda/chief_ninja_training/Ninja.swf",
+   "size": 905584,
+   "sha256": "45dcad0509557e3a30884bb32f2ab96e45141086d281054867dc0847fe25c404",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "com.zincroe.games",
+     "com.zincroe.media",
+     "Ninja_fla",
+     "com.zincroe.display",
+     "com.zincroe.utils",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "gs",
+     "com.teletoon.games"
+    ],
+    "loaders": [
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

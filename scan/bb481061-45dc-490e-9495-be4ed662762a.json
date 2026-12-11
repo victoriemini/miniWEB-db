@@ -1,0 +1,30 @@
+{
+ "id": "bb481061-45dc-490e-9495-be4ed662762a",
+ "title": "The Riddler's Secret Identity Inventor",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/play/gizmos/batman_riddlersgenerator/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/gizmos/batman_riddlersgenerator/game.swf",
+   "size": 96878,
+   "sha256": "47d2a78277beb97766b77940c9766d291280caac5403646049c2350ed51cbcf2",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 203,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

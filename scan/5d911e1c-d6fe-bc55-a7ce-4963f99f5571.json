@@ -1,0 +1,35 @@
+{
+ "id": "5d911e1c-d6fe-bc55-a7ce-4963f99f5571",
+ "title": "Fred Fredburger's Game of Yes",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/billymandy/gameofyes/ffb_YES.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/gameofyes/ffb_YES.swf",
+   "size": 656989,
+   "sha256": "97e4de6b25c104cca8f90b46b33f255a3d1e90b91161f159140908fefb8e0b74",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 480.0,
+    "fps": 12.0,
+    "frames": 99,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

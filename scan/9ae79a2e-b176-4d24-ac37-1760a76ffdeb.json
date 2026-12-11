@@ -1,0 +1,386 @@
+{
+ "id": "9ae79a2e-b176-4d24-ac37-1760a76ffdeb",
+ "title": "Republic Ace",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/starwars/games/StarWars_Season3.swf?1.1.0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/config.xml",
+   "size": 873,
+   "sha256": "275ef670b09cfa9a69132a793fb8310c179217886614e2dbf84368b816402a64"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/en/Upgrades_en.xml",
+   "size": 6411,
+   "sha256": "ebda1bfbb20f94fe1d7d638e2250b41faed78dcb4bb92d4ca71968c630b85277"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/LvlDEpisode1.swf",
+   "size": 1183438,
+   "sha256": "7677e6ecdcd99a9e2938f3d81c44e6274df815a9bb6720dde62454ffe0bdaf6b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 281,
+    "packages": [
+     "com.cn.swcwseason3",
+     "LvlDEpisode1_fla",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.gui",
+     "invisible.box.topleft",
+     "net.yamago.system",
+     "net.yamago.utilsCS4",
+     "invisible.disk.center"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/LvlDEpisode2.swf",
+   "size": 514313,
+   "sha256": "7a47336c34fb3e14dcf45608485c01310ec7172857c39ae7b2bdd7b6b6755a94",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 352,
+    "packages": [
+     "com.cn.swcwseason3",
+     "LvlDEpisode2_fla",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.utilsCS4",
+     "net.yamago.gui",
+     "net.yamago.system",
+     "invisible.box.invisible",
+     "invisible.box.topleft"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/LvlDEpisode3.swf",
+   "size": 1584999,
+   "sha256": "5c972aca9ca8a6f976e11f3ccda445fe9a15171b902e8185ed53c1c69684f1ff",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 376,
+    "packages": [
+     "com.cn.swcwseason3",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "LvlDEpisode3_fla",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.utilsCS4",
+     "net.yamago.gui",
+     "net.yamago.system",
+     "invisible.box.invisible",
+     "invisible.box.topleft"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/LvlDMotions.swf",
+   "size": 115642,
+   "sha256": "afd9cfa1c90cd270c5406ccb872ec8b5735d51485733bc8ebbc25503c060c61a",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 201,
+    "packages": [
+     "fl.motion",
+     "com.cn.swcwseason3",
+     "net.yamago.utilsCS4",
+     "net.yamago.math",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "invisible.box.topleft"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/Main.swf",
+   "size": 674334,
+   "sha256": "652afabd01195c41a76daee098cd12d62a18223a911a39da3fe3754e74c35ac2",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 223,
+    "packages": [
+     "com.cn.swcwseason3",
+     "main_fla",
+     "net.yamago.templates",
+     "net.yamago.gui",
+     "net.yamago.effects",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "HelpButtono.swcwseason3.game",
+     "MuteButtono.swcwseason3.game",
+     "SoundButtono.swcwseason3.game",
+     "net.yamago.swcwseason3",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "com.cn.swcwseason3.main.AScreenLoadingLevel",
+     "com.cn.swcwseason3.main.sprites.TCLoadingE1",
+     "com.cn.swcwseason3.main.sprites.TCLoadingE2",
+     "com.cn.swcwseason3.main.sprites.TCLoadingE3",
+     "com.cn.swcwseason3.main.sprites._TC_loading",
+     "com.cn.swcwseason3.main.sprites._TC_loading_InterS",
+     "com.cn.swcwseason3.main.sprites._TC_loading_closeS",
+     "com.cn.swcwseason3.main.sprites._TC_loading_openS",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/preload.swf",
+   "size": 100811,
+   "sha256": "1046dd3f6fdc23304b9bb510e4143a78982603dbc712f36ed516c5d83beb4880",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.lang",
+     "net.yamago.loader",
+     "net.yamago.system",
+     "preload_fla",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "SWFPreload",
+     "com.cn.swcwseason3.shell.Preload",
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarInterSAnim",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "preload_fla.LoadingProgress_12",
+     "preload_fla.PreLoaderOut_7"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/sound.swf",
+   "size": 941978,
+   "sha256": "bde02d164e5e6f22e305abe2e83b565e18447b6827c8425d54ca396e9a561496",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/sound.xml",
+   "size": 1700,
+   "sha256": "7b73bcd639fcf2e73af0f500e7bad779080608baf7dea2c3a6305aaac855a784"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/SpritesEpisode1.swf",
+   "size": 1720816,
+   "sha256": "be57d668c8e2bee2e8eaefde5461075e4beb9dcced8e9cd4e077140a3ff39d59",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 430,
+    "packages": [
+     "com.cn.swcwseason3",
+     "SpritesEpisode1_fla",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "invisible.box.invisible",
+     "net.yamago.utils",
+     "HelpButtono.swcwseason3.game",
+     "MuteButtono.swcwseason3.game",
+     "SoundButtono.swcwseason3.game",
+     "net.yamago.swcwseason3",
+     "net.yamago.gui",
+     "invisible.disk"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/starwars/games/StarWars_Season3.swf",
+   "size": 407318,
+   "sha256": "2f4b010985edb3e8dec8c161114d8e2212c0325b9e11c9f26e5a1103275be39d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 272,
+    "packages": [
+     "com.cn.swcwseason3",
+     "fl.motion",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "Paddle.as$187",
+     "net.yamago.shell",
+     "net.yamago.utilsCS4",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "com.cn.swcwseason3.main.AScreenLoadingLevel",
+     "com.cn.swcwseason3.shell.Preload",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

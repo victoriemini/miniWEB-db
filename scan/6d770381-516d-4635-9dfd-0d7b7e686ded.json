@@ -1,0 +1,696 @@
+{
+ "id": "6d770381-516d-4635-9dfd-0d7b7e686ded",
+ "title": "ThunderCats: The Orb of Madness",
+ "platform": "Flash",
+ "url": "http://1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/thunder.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/AC_RunActiveContent.js",
+   "size": 8321,
+   "sha256": "dd4af212d2dce74565cb3360308141d23548e15a5a23d9a49c9cab69b55d95de"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/index.html",
+   "size": 1993,
+   "sha256": "ffcb5a1ef999c614b5171ba157859fc81c68a518f8f177e8970fb083eeffef8f"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/CastlePlundarr_Tileset.swf",
+   "size": 177831,
+   "sha256": "2eef26666cfe4eefa4374ad1c87148eb2adf2d33813b8085b3bee4d1873b01d5",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "ScrollingAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/DemoSet.swf",
+   "size": 95882,
+   "sha256": "8967c6285efdb12d83b6b8fc45902e39e20c9c09ddb91192025ee31cee4db09f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "AI.Boss",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "TileTypes.Triggers",
+     "Managers",
+     "ParallaxAPI",
+     "SoundAPI",
+     "DemoSet_fla",
+     "TileTypes.Ground",
+     "Utils.vc",
+     "Utils.KeyManager"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/EnemyTileSet.swf",
+   "size": 1262115,
+   "sha256": "34d046b33ab5a94cdfc0fc938bd7052c4e96461a8a1187c0cade6a1524d642b6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 128,
+    "packages": [
+     "EnemyTileSet_fla",
+     "AI.Boss",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "Managers",
+     "SoundAPI",
+     "ParallaxAPI",
+     "TileTypes.Ground",
+     "TileTypes.Triggers",
+     "Utils.vc",
+     "Utils.KeyManager"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/Jungle_Tileset.swf",
+   "size": 486856,
+   "sha256": "857197a1464947a506c1539393562bf62085bde9e5bfec793fe537694c9289b9",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "ScrollingAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/Lair_Tileset.swf",
+   "size": 79787,
+   "sha256": "2918aea5087ec8fcbdb5989d63dbec8d6605a2d381ee6cd7f7bd1e38433e8a60",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [
+     "ScrollingAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/Pyramid_Tileset.swf",
+   "size": 115139,
+   "sha256": "570332750cb0464cff534816a686fee9786176c64e6638d0da86558d5a2da973",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "ScrollingAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/tileset/Volcano_tileset.swf",
+   "size": 513369,
+   "sha256": "de647f2d8e69bf561fc3e3437e06e675b1676261c3d545189fc798cda09f0bf4",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "ScrollingAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/ChapterUI.swf",
+   "size": 172063,
+   "sha256": "610594a94cfb8bd8f8e5ed9b9b7d18f70da8964c7b250d3d28868d4ec40cb8b1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "Managers",
+     "Events",
+     "ChapterUI_fla",
+     "ChapterSelect"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/Cutscene.swf",
+   "size": 680968,
+   "sha256": "26d5a49314ad0a1ada3b76ce212d46019f11ba69ada090855409d428eea9b943",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "Cutscene_fla",
+     "Cutscene",
+     "Events",
+     "Utils.XMLLoader"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader",
+     "Utils.XMLLoader.XMLFileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/GameOver.swf",
+   "size": 115638,
+   "sha256": "f6ccedeaecff707fec0571c5a39e66f6bf684ec897a42ca2b22e7f7764020c9d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "AI.Boss",
+     "com.tierra.scoring",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "Managers",
+     "SoundAPI",
+     "ParallaxAPI",
+     "Events",
+     "TileTypes.Ground",
+     "Utils.vc",
+     "Utils.KeyManager"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/LoaderScreenUI.swf",
+   "size": 441150,
+   "sha256": "ec0f02e60b67bf5fcdfce76bf9c6bda430b62ffef90eed9802fdba6ca23c6b60",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 92,
+    "packages": [
+     "LoaderScreenUI_fla",
+     "AI.Boss",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "Managers",
+     "ParallaxAPI",
+     "SoundAPI",
+     "Events",
+     "TileTypes.Ground",
+     "TileTypes.Triggers",
+     "Utils.vc"
+    ],
+    "loaders": [
+     "LoaderScreenUI_fla.P_Panthro_BlockOut_139",
+     "LoaderScreenUI_fla.P_Panthro_BlockStill_138",
+     "LoaderScreenUI_fla.P_Panthro_Block_136",
+     "LoaderScreenUI_fla.P_Panthro_Fall02_140",
+     "LoaderScreenUI_fla.P_Panthro_GrabOut_127",
+     "LoaderScreenUI_fla.P_Panthro_GrabStill_126",
+     "LoaderScreenUI_fla.P_Panthro_GrndHit_141",
+     "LoaderScreenUI_fla.P_Panthro_JumpAttack02_145",
+     "LoaderScreenUI_fla.P_Panthro_PowerUp_142",
+     "LoaderScreenUI_fla.P_Panthro_jump_124",
+     "LoaderScreenUI_fla.TC_ControlsBut01_203",
+     "LoaderScreenUI_fla.TC_ControlsButMain01_204",
+     "LoaderScreenUI_fla.TC_Waiter02_211",
+     "LoaderScreenUI_fla.TCats_Block_Out_52",
+     "LoaderScreenUI_fla.TCats_Block_Still_51",
+     "LoaderScreenUI_fla.TCats_Block_in_48",
+     "LoaderScreenUI_fla.TCats_FallAnim02_53",
+     "LoaderScreenUI_fla.TCats_FallAttack_60",
+     "LoaderScreenUI_fla.TCats_GndHitAnim_55",
+     "LoaderScreenUI_fla.TCats_GrabAnim_out02_33"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/MainGame.swf",
+   "size": 886631,
+   "sha256": "4f136ebd53d533d5cb650c4c4e7fce8ecc91e5b72065b03867887e0551cd6689",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 137,
+    "packages": [
+     "MainGame_fla",
+     "AI.Boss",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "Events",
+     "ParallaxAPI",
+     "Managers",
+     "SoundAPI",
+     "MainGame",
+     "TileTypes.Ground",
+     "TileTypes.Triggers"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/TitleScreenUI.swf",
+   "size": 290261,
+   "sha256": "6b1c040d4c44525b19ef0affc1c19d1b05607ad64165fb61e1fd32d8107d6330",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 17,
+    "packages": [
+     "Events",
+     "Managers",
+     "TitleScreen"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/Transition.swf",
+   "size": 2405,
+   "sha256": "1d576bea91839b147e4f50ad95c6f8d92cc70bdc8fcd5cce400b7e78a6020720",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Transition_fla",
+     "TransitionScreen"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/swf/UI/VictoryScreen.swf",
+   "size": 195924,
+   "sha256": "346ad3fd39734e21697b27dd3ed8d2c09b9ba6aa7c01f33afa95f28225dc794e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "AI.Boss",
+     "AI.Enemy",
+     "ScrollingAPI",
+     "AI",
+     "Managers",
+     "SoundAPI",
+     "ParallaxAPI",
+     "Events",
+     "TileTypes.Ground",
+     "TileTypes.Triggers",
+     "Utils.vc",
+     "Utils.KeyManager"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/thunder.swf",
+   "size": 64849,
+   "sha256": "8e6857017b953bf0ad071205f9bb381a15e2648ec7e674fdb926672ae17776b9",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 75,
+    "packages": [
+     "AI.Boss",
+     "AI.Enemy",
+     "com.tierra.scoring",
+     "Events",
+     "ScrollingAPI",
+     "AI",
+     "SoundAPI",
+     "Managers",
+     "MainGame",
+     "Cutscene",
+     "ParallaxAPI",
+     "TileTypes.Ground"
+    ],
+    "loaders": [
+     "Events.EventOpenLoader",
+     "Utils.SwfLoader.ResourceLoader",
+     "Utils.XMLLoader.XMLFileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/configuration.xml",
+   "size": 537,
+   "sha256": "c55f3864d1755d32aada2c47af26515e69ca4b2c5166c05ba208743309a4222f"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/cutscenes/scenes.xml",
+   "size": 13854,
+   "sha256": "cbcadc19e2d20b391abd8866add96dc3446ad9a02db16301ff6c1be8f7d3abb6"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels.xml",
+   "size": 2016,
+   "sha256": "ccdfe5df9b2c08f580a8114555a45dd08d1750b558966ba76f9dee4ac0873fe3"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/01 - cats1.xml",
+   "size": 100363,
+   "sha256": "cf5da2f7b7dd78226d0110a891b55ef22c81d85bab8d057971f23e1ea4a9b271"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/02 - cats2.xml",
+   "size": 95868,
+   "sha256": "f2b46f860e583ece3567b9ff7d5871b11a82bd9ce3435ac77c7351bd35f34abf"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/03 - cats3.xml",
+   "size": 70394,
+   "sha256": "03430c586397d685865a71453714eb8af8486a41e114ba4ddd4c5c0cc78d1b7b"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/04 - boss1.xml",
+   "size": 20564,
+   "sha256": "3ed16babb8c1591f84a1f4dde2ba29b8530cd1e0e8cb99935b47135865104f21"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/05 - jungle1.xml",
+   "size": 190461,
+   "sha256": "8765485003441da5424af22f6d4d520dd12b616583a5eaccdcebabf1060e643a"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/06 - jungle2.xml",
+   "size": 116987,
+   "sha256": "f8a2714ed5c7322cba9202206c5be0db51ec8615f55c5c4d54ea72b88fb5350d"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/07 - jungle3.xml",
+   "size": 62937,
+   "sha256": "3f553d1cd60775a3fedccb1813949437e9e9097a7db55b7bb279cf6a84d569ee"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/08 - boss2.xml",
+   "size": 7402,
+   "sha256": "11b30be6691ab5689a25591952e311e3178a987b466fdd572522e17d4779c09f"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/09 - plundar1.xml",
+   "size": 125701,
+   "sha256": "be9ebcbfbc530ab9f97669cf03f637115bd436ba03bbd67a6b734af4bff018ef"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/10 - plundar2.xml",
+   "size": 161066,
+   "sha256": "463bdbcc2debfc731dc75a157b530d8a8db0b1dd3c48edba8530da4d89ca4686"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/11 - plundar3.xml",
+   "size": 174873,
+   "sha256": "248eb9b38e0cb02e9fbff83284cbd05f0ac51f91b300172be718d5d881e83648"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/12 - plundar boss.xml",
+   "size": 20504,
+   "sha256": "4d7247a662200bc7088574ac969e380c6acd7d95651a9a8484b1c620adfe5055"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/13 - volcano1.xml",
+   "size": 139306,
+   "sha256": "53a975e34e3abd14ad9ab1ddc39d673199ac61824b4f87e03e04d1b31919b46c"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/14 - volcano2.xml",
+   "size": 136461,
+   "sha256": "35bd2dc2a56c4963c6c0b06d3c41adc8239cbced4778c79264c2dfbcf1013052"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/15 - volcano3.xml",
+   "size": 113246,
+   "sha256": "380717346c5ac79add5d3a2936e2d34047bab2790eecdd073a9440819494f62e"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/16 - volcano boss.xml",
+   "size": 15145,
+   "sha256": "0b00502d3f10504ed54c42833d84ba07efa3b30214d1e3114c5ecee5c51c9acb"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/17 - Pyramid1.xml",
+   "size": 182375,
+   "sha256": "799301a545a4ddde028b3db75984333701ddb46170e0c3366a17389ce4889210"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/18 - Pyramid2.xml",
+   "size": 144837,
+   "sha256": "60dea624ebc80ffcfbd64cdda8f64719c82c8b486a4a77388c8f829d96919ab3"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/19 - Pyramid3.xml",
+   "size": 263054,
+   "sha256": "3362d9eed4ff50897bcdf110b00828562502448060176a221bfe7a83aa03b8b4"
+  },
+  {
+   "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/xml/levels/20 - Pyramid - Boss.xml",
+   "size": 29758,
+   "sha256": "d45a1686babf9b8fa2ee90e8e73f548c2b352bf00440ef239f51b4362df3e4bd"
+  }
+ ]
+}

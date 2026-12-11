@@ -1,0 +1,85 @@
+{
+ "id": "64ed1d4c-b300-4986-97c6-1f902717c881",
+ "title": "Star Wars: The Clone Wars - Sith Assault",
+ "platform": "Flash",
+ "url": "http://www.starwarsgamesonline.com/games/sith-assault.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.starwarsgamesonline.com/games/sith-assault.swf",
+   "size": 6278073,
+   "sha256": "589cea321656a1dcf004e34026cf8ba1cdf9106be5d7d7d29f4c9f312744e689",
+   "main": true,
+   "swf": {
+    "version": 12,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 333,
+    "packages": [
+     "Box2D.Collision",
+     "com.greensock.plugins",
+     "Box2D.Dynamics.Joints",
+     "states.level.gameObjects",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "states.level",
+     "com.nodename.Delaunay",
+     "com.greensock.loading",
+     "states",
+     "Box2D.Common.Math",
+     "states.level.bombs"
+    ],
+    "loaders": [
+     "EmbedLevelsLoader",
+     "LevelLoader",
+     "LevelLoader_level10Class",
+     "LevelLoader_level11Class",
+     "LevelLoader_level12Class",
+     "LevelLoader_level13Class",
+     "LevelLoader_level14Class",
+     "LevelLoader_level15Class",
+     "LevelLoader_level16Class",
+     "LevelLoader_level17Class",
+     "LevelLoader_level18Class",
+     "LevelLoader_level19Class",
+     "LevelLoader_level1Class",
+     "LevelLoader_level20Class",
+     "LevelLoader_level21Class",
+     "LevelLoader_level22Class",
+     "LevelLoader_level23Class",
+     "LevelLoader_level24Class",
+     "LevelLoader_level25Class",
+     "LevelLoader_level26Class"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

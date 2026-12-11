@@ -1,0 +1,70 @@
+{
+ "id": "d3ebcc9b-bf53-b100-92cc-8befc654134d",
+ "title": "Operation S.T.A.T.",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-s.t.a.t-stop-the-adult-takeover/au/op_stat/puzzle_game_gold_nonevent.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-s.t.a.t-stop-the-adult-takeover/au/op_stat/puzzle_game_gold_nonevent.swf",
+   "size": 727843,
+   "sha256": "04158a6aa71f8e99e56ae38f6698b23a817c9a1917d21e1a76e2f61817359cbb",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/operation_stat/game.swf",
+   "size": 726575,
+   "sha256": "d8eac9492b7a10d382b374895564994dcc8648eccf66ae61b55218575ecdd84a",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/missionpuzzle/KND_PuzzleGame_IT.swf",
+   "size": 726034,
+   "sha256": "96c7eafa86e17a41020dc8aeafadbd3d4ee34606052c9125531c86d53e4d8444",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "42f26659-444c-3d40-c876-2493df296d5b",
+ "title": "Grounded",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-2380/codename-kids-next-door-grounded.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2380/codename-kids-next-door-grounded.swf",
+   "size": 1021824,
+   "sha256": "b6c0fd94107b3614057536603d6be4b6bb994121a73618387b84c760d6b85ddc",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

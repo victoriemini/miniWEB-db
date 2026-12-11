@@ -1,0 +1,19 @@
+{
+ "id": "a9c25d3b-262a-4e19-bc01-4999c1874d33",
+ "title": "Showdown in the Sky 3D",
+ "platform": "Shockwave",
+ "url": "\"http://www.cartoonnetwork.com/play/action/ppg_showdowninsky/wrapper_ezo_close.dcr\"  --do \"member('gameName').text = 'pp0.dcr'\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/action/ppg_showdowninsky/pp0.dcr",
+   "size": 619222,
+   "sha256": "166252da5c472c87d8f52823887d1a0ceab945657c10a085e77e872c1de23005"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/ppg_showdowninsky/wrapper_ezo_close.dcr",
+   "size": 9327,
+   "sha256": "37ef070616237ddd9ef71cfb6ae44f478af34a4bc29d14015cde7415abf1c3e1"
+  }
+ ]
+}

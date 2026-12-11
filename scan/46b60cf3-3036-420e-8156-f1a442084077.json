@@ -1,0 +1,56 @@
+{
+ "id": "46b60cf3-3036-420e-8156-f1a442084077",
+ "title": "Trial by Fire",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/knd_trial_by_fire/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/knd_trial_by_fire/game.swf",
+   "size": 554569,
+   "sha256": "fcb98df73079b248a12c55b4adb9a43e325a7f8646010ff3f96de599a9b3cd23",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/trial_by_fire/game.swf",
+   "size": 544491,
+   "sha256": "b3f1a0ceefc0f68cb913227a42e52c92561e281af69fb2502a294c17a8d31034",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

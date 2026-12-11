@@ -1,0 +1,235 @@
+{
+ "id": "4b9072e4-8bfe-4ff8-97d0-7348b96c1c07",
+ "title": "Fuel Run",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/fuelRun/SmartBomb2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
+   "size": 143674,
+   "sha256": "c9b3c8b9df814a120e4de08857fe2e54e9e81e8ab99252b321ad1cf5bdf06357",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/main.swf",
+   "size": 1020043,
+   "sha256": "1f00085b384b8b7d420c1b755d11b865e5e8704a80eb083566dbbe8b7f195291",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 90,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "INTRO",
+     "INTRODUCTION"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/stats.xml",
+   "size": 318,
+   "sha256": "b4604d2c3b257c474e5ab56a35443a3c57ae2c32b923f577eeba0360d54c5d86"
+  },
+  {
+   "path": "kdata1.com/2015/10/the_alien_device/configuration.xml",
+   "size": 6261,
+   "sha256": "4d93e3356526e92ce800064c092036d517f28b2122dfcad08e5852ca966db0ff"
+  },
+  {
+   "path": "kdata1.com/2015/10/the_alien_device/game.swf",
+   "size": 304631,
+   "sha256": "94ed4c94f93ebee1e220cba8ab2b8f08ffb616526c35dddc74ccaefb0fd4ed88",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 542,
+    "packages": [
+     "com.mp.gameComponents",
+     "com.turner.dmtla",
+     "com.mp.configuration",
+     "actions",
+     "screens.gui.ingame",
+     "com.turner.caf",
+     "entities.visualEntities.graphicEntities",
+     "saverLoader.saveGameData",
+     "subgames.DefendThePlane",
+     "dao",
+     "mx.core",
+     "subgames.CannonCross"
+    ],
+    "loaders": [
+     "DynamicLoader",
+     "Library_LOADER",
+     "MultiDynamicLoader",
+     "adventure.loadersParsers.Ben10WorldLoader",
+     "adventure.saverLoader.Ben10SaveGame",
+     "adventure.saverLoader.saveGameData.Ben10AreaDataData",
+     "adventure.saverLoader.saveGameData.Ben10ExtraData",
+     "com.mp.assets.IMultiLoader",
+     "com.mp.assets.MultiLoader",
+     "com.mp.assets.MultiLoaderEvent",
+     "com.mp.assets.MultiLoaderParallel",
+     "com.mp.assets.MultiLoaderSerial",
+     "com.mp.assets.MultiLoaderType",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoader",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoaderEmbeded",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoaderExternal",
+     "dao.AssetsFileLoader",
+     "loadersParsers.LanguageLoader",
+     "loadersParsers.TextConstantsLoader",
+     "loadersParsers.WorldLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/fuelRun/settings.xml",
+   "size": 151,
+   "sha256": "1203b2d9e333809e907948cb4f1fbba9fdaa39de29289c231a2309fac6773cd0"
+  },
+  {
+   "path": "localflash/iceboxCN/fuelRun/SmartBomb2.swf",
+   "size": 1797914,
+   "sha256": "540795acf31b47c8cb8e613f97278c2879511133bce0d2b6b989861cc74e23d3",
+   "main": true,
+   "swf": {
+    "version": 13,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 692,
+    "packages": [
+     "zpp_nape.util",
+     "com.indigoentertainment.smartbomb2",
+     "zpp_nape.geom",
+     "com.indigoentertainment.epf",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "nape.geom",
+     "flashx.textLayout.edit",
+     "nape.callbacks",
+     "com.indigoentertainment.modules"
+    ],
+    "loaders": [
+     "com.indigoentertainment.EPPreloader",
+     "com.indigoentertainment.epf.preloader.EPPreloaderBase",
+     "com.indigoentertainment.epf.xmlloader.EPXMLLoader",
+     "com.indigoentertainment.epf.xmlloader.EPXMLLoaderEvent",
+     "com.indigoentertainment.epf.xmlloader.EPXMLObject",
+     "com.indigoentertainment.smartbomb2.assets.PreloaderGraphic"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "com_indigoentertainment_EPPreloader"
+    ]
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-495/settings.xml",
+   "size": 148,
+   "sha256": "3961bcc38f343eeb1a28d4106a249d60b0694361159eccd2cc4bd6a7d1d5d2af"
+  }
+ ]
+}

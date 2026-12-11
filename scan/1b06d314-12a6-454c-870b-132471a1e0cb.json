@@ -1,0 +1,65 @@
+{
+ "id": "1b06d314-12a6-454c-870b-132471a1e0cb",
+ "title": "Total Drama Action: Blast the Cast",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/tda/blast_the_cast/BlastTheCast.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/tda/blast_the_cast/BlastTheCast.swf",
+   "size": 692072,
+   "sha256": "d0bf429c8611c3f30422d0f057c88466bbec2767cfffcb5a4749c6333ce55651",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 109,
+    "packages": [
+     "com.zincroe.games",
+     "org.cove.ape",
+     "com.zincroe.media",
+     "com.zincroe.display",
+     "plinkout_fla",
+     "fl.transitions.easing",
+     "com.zincroe.utils",
+     "fl.transitions",
+     "com.teletoon.games"
+    ],
+    "loaders": [
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

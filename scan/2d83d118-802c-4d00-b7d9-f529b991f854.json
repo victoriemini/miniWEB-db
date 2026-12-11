@@ -1,0 +1,44 @@
+{
+ "id": "2d83d118-802c-4d00-b7d9-f529b991f854",
+ "title": "Ed, Edd n Eddy: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/EdEddEddy-E-Card.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/EdEddEddy-E-Card.swf",
+   "size": 1274627,
+   "sha256": "0bcf00e8be45001d445c12926da9c83c594570e43ea9e5e0ed3a6fcaa03e6e52",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

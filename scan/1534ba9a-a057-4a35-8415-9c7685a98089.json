@@ -1,0 +1,603 @@
+{
+ "id": "1534ba9a-a057-4a35-8415-9c7685a98089",
+ "title": "Transformers Animated: Action Packs",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/transformers/actionpacks/CN_GToons_Transformers_v1.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/CN_GToons_Transformers_v1.swf",
+   "size": 565557,
+   "sha256": "f631b841c7e00ebfbe1135b07293747941dc3332a787760a98406ec4b715225a",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 837,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "loading",
+     "showIntro",
+     "unloading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Blackarachnia/TFA_Blackarachnia.swf",
+   "size": 27004,
+   "sha256": "454fb944b226ebd93b8e48c0d48f3807d6f6df389fd91e80963828fa4f945ab7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Blitzwing/TFA_Blitzwing.swf",
+   "size": 31211,
+   "sha256": "be326ca688ed637a7072631b0376a3fa2c6dbd22b780470168d8b0fca21b7541",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Bulkhead/TFA_Bulkhead.swf",
+   "size": 41116,
+   "sha256": "710406fbf8e8654267b5311f62da4857e77729cfe018632beddb57a09d9b1d77",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Bumblebee/TFA_Bumblebee.swf",
+   "size": 13428,
+   "sha256": "94b451da1d9391479b9588dfeff819159b15948affe9335e4fb5be9244a7ef7c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_DPD/TFA_DPD.swf",
+   "size": 9628,
+   "sha256": "5a550b2ab9ddc69965a5b085cdc321bf2a6f87ad55d5bb38886f8820369d2769",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Fanzone/TFA_Fanzone.swf",
+   "size": 8006,
+   "sha256": "42229de38120037493a9871adf252a2379e7ae0962b626c9d17ae59aa6caf8b3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Headmaster/TFA_Headmaster.swf",
+   "size": 13099,
+   "sha256": "471ff1e9f9128e4575adf8bc43f93f5eb5622e20a8f22a6852f1c57b8f4ff0c2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Ironhide/TFA_Ironhide.swf",
+   "size": 16856,
+   "sha256": "9e04f0910a59b5566a5141ccfb999fb6abe567e32b97b630235d7f253fdedf7f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Issac/TFA_Issac.swf",
+   "size": 9276,
+   "sha256": "682bc3f53b2c7cea783ddcb020a905aaf19c0721340970aa1b48a3788eab471e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Lockdown/TFA_Lockdown.swf",
+   "size": 13452,
+   "sha256": "33b700df89e855d1484408ea03a54c35ba7ae15b7698c383e534ff05933d1c1c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Lugnut/TFA_Lugnut.swf",
+   "size": 10891,
+   "sha256": "859ef4f31acc32353a314dc195f0e51103eece8200196e85af39e77637f2e188",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Megatron/TFA_Megatron.swf",
+   "size": 22375,
+   "sha256": "5bd321c47fba814d920f231564383606a720cd239dcc72b060f65784d547e356",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Nanosec/TFA_Nanosec.swf",
+   "size": 12728,
+   "sha256": "3cf9abd3031a2528d10b2b7ef662af27fd975f9a84cd444ec4b260de5a272013",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Optimus/TFA_Optimus.swf",
+   "size": 58314,
+   "sha256": "f0d40b28fc0bef88146f064d9a146b37fae217d1d763b576be60ad4448d80fce",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Prometheus/TFA_Prometheus.swf",
+   "size": 14818,
+   "sha256": "bae6fc805007ea71a40c600d144121193df70a129be9ad063132195842239463",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Prowl/TFA_Prowl.swf",
+   "size": 8784,
+   "sha256": "20f572eb690d1a429cc2ff132e64a654e1aea2260c5a8e109b7d16198d9c7163",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Ratchet/TFA_Ratchet.swf",
+   "size": 11134,
+   "sha256": "2ff0ef9f3404f0ad19df9409d6ebee1e27156e86faa44e4f255ae268c2684513",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Sari/TFA_Sari.swf",
+   "size": 12887,
+   "sha256": "0301577c16afcd071703c342444ab86fb086cdb0901cfe3949e392e15401389a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Scrapper/TFA_Scrapper.swf",
+   "size": 10892,
+   "sha256": "72a860843638abebf2c267dfbb56bf51e655e905efe7db73e8380563347a2055",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Sentinel/TFA_Sentinel.swf",
+   "size": 35505,
+   "sha256": "3edee59a459c452473b788548d50f4c5ecf8cc8d046ff823dea66148d676ed8d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Soundwave/TFA_Soundwave.swf",
+   "size": 10854,
+   "sha256": "17f2341496e3149c6c1d2d44db9dbdba8f9d9dce65dad32cbfeb38e9e8718697",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Starscream/TFA_Starscream.swf",
+   "size": 11451,
+   "sha256": "5ff66475d7a38db887d8108fcb47fa93070fb9aebdf7aa74d0606737ee7e40f5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_SWAT/TFA_SWAT.swf",
+   "size": 16520,
+   "sha256": "7dd03193c018cbe798fe28a84e333bf9212c0ed2827c7d249b4c4aa5a21745f0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/cToonMedia/gToons/TFA/TFA_Ultra/TFA_Ultra.swf",
+   "size": 36035,
+   "sha256": "86916ca206278bf70990e88cdd6b1b48b8f6273bfeb6a853706c6ae64619581d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/game_files_training/config.xml",
+   "size": 870,
+   "sha256": "899b469758407581576aee2b3d71d01c504e6efc98b29ff27be8d5c41d48d5cb"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/game_files_training/counterGToons.xml",
+   "size": 3549,
+   "sha256": "f3b434def69ec98463c734566852a39e65d59f3a20df810d58871ba382d239e0"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/game_files_training/decksTest.xml",
+   "size": 16330,
+   "sha256": "531162bb1a3d0213c6a7834f596df6ee417e08faa86139a9b9281db4b6c4af29"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/game_files_training/decksTestComp.xml",
+   "size": 61431,
+   "sha256": "fe68cd8433815dff8418d0f673208c76ad478cf35357c1edf7574ba2573b7b11"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/game_files_training/PhaseList.xml",
+   "size": 4099,
+   "sha256": "ed5836c7e9c2862c00e22d9de2ebb572a98af9c584b818579eb68a80c818a55d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/graphics/autobot.swf",
+   "size": 595,
+   "sha256": "d5a2caed41475a78f86e3638fa9ca91ed4c6e500f2eded9a17e138f5a7f4e27b",
+   "swf": {
+    "version": 8,
+    "width": 31.0,
+    "height": 31.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/graphics/decepticon.swf",
+   "size": 646,
+   "sha256": "4e007e7a3078b518f4747bfca8c22e6b12997430cbf78f345c7959cda8818425",
+   "swf": {
+    "version": 8,
+    "width": 31.0,
+    "height": 31.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/transformers/actionpacks/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

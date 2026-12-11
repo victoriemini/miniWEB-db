@@ -1,0 +1,35 @@
+{
+ "id": "33aea87c-41db-558d-76e6-6c9aa8b27287",
+ "title": "Rainbow Monkey Rundown",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-919/codename-kids-next-door-games-rainbow-monkey-rundown.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-919/codename-kids-next-door-games-rainbow-monkey-rundown.swf",
+   "size": 1159793,
+   "sha256": "46aeaa951cfe78ade330b1b23d9c420a24a1895a7a1c002ac5a5659dfe0b25db",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 56,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": [
+     "splash"
+    ]
+   }
+  }
+ ]
+}

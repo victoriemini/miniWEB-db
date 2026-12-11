@@ -1,0 +1,81 @@
+{
+ "id": "5ac8012f-6e15-db94-e5bf-6546142600dd",
+ "title": "Cartoon Network: Ready, IM, Fire!",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/cc/readyimfire/readyimfire.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/readyimfire/configuration.xml",
+   "size": 168,
+   "sha256": "73a27a7a3f907647709b0131d9229ce2aaab3cb2435764ac817ba2d0e426f37c"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/readyimfire/readyimfire.swf",
+   "size": 660173,
+   "sha256": "69ac5c2fc325b1b99fe09162f7aa75ddda91548299e50fd09c5e5ae46e32dc1f",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 130,
+    "as": 3,
+    "classes": 149,
+    "packages": [
+     "readyimfire_fla",
+     "Tracker"
+    ],
+    "loaders": [
+     "readyimfire_fla.mc_loader_1",
+     "readyimfire_fla.sbefectosplash1_422",
+     "readyimfire_fla.stloader_15"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "IMPACT_SPLASH",
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/readyimfire/tracker.swf",
+   "size": 20222,
+   "sha256": "10071760cde403783e4d952c5a9537484c98bd34d6731853b4f50b0fe9ffeb59",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

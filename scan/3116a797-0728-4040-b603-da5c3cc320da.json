@@ -1,0 +1,64 @@
+{
+ "id": "3116a797-0728-4040-b603-da5c3cc320da",
+ "title": "Total Pandamonium",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/total-drama/total-pandamonium/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/total-drama/total-pandamonium/game.swf",
+   "size": 2157527,
+   "sha256": "4d5cdac43119b62e3548f6983ea96cbb8f288a4eb0d479b740ff2ff4bb5cb0e3",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 660.0,
+    "height": 550.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 135,
+    "packages": [
+     "com.zincroe.games",
+     "enemies",
+     "com.zincroe.media",
+     "com.zincroe.utils",
+     "Panda_Game_fla",
+     "com.zincroe.display",
+     "levels",
+     "com.greensock.core",
+     "levels.assets",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "items"
+    ],
+    "loaders": [
+     "IntroAnimation",
+     "MusicIntro",
+     "com.teletoon.games.screens.TeletoonLoadingScreen",
+     "com.zincroe.display.DocumentPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

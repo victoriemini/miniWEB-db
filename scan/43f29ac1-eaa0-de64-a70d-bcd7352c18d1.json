@@ -1,0 +1,19 @@
+{
+ "id": "43f29ac1-eaa0-de64-a70d-bcd7352c18d1",
+ "title": "Samurai Jack in Desert Quest",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/samjack_desertquest/game.dcr --forceTheExitLock 0 --do \"set the centerStage to 1\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/desert_quest/game.dcr",
+   "size": 1110988,
+   "sha256": "5f9455aefc741d5a8fb49a4a9339e4377800c995bdd7a39779b42d2dbc757457"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/samjack_desertquest/game.dcr",
+   "size": 865729,
+   "sha256": "2a25498d9a9d1662d3ebc58fafecaefa585194eb3e278a8b3108b419684dc13b"
+  }
+ ]
+}

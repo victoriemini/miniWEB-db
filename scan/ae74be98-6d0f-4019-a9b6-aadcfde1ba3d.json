@@ -1,0 +1,32 @@
+{
+ "id": "ae74be98-6d0f-4019-a9b6-aadcfde1ba3d",
+ "title": "George of the Jungle: Swingin' Kingdom",
+ "platform": "Flash",
+ "url": "http://www.to14.com/games/game-1255504049.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.to14.com/games/game-1255504049.swf",
+   "size": 1045421,
+   "sha256": "03013190f2047bba08f93d72c44d6725ddde025dbb57a50bc4bfb6b7863156fc",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

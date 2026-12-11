@@ -1,0 +1,57 @@
+{
+ "id": "2dc248ab-9126-4a79-863b-3c246ee8dcbf",
+ "title": "One Sweet Roll",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventure-time/one-sweet-roll/OneSweetRoll.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/one-sweet-roll/OneSweetRoll.swf",
+   "size": 4555036,
+   "sha256": "2abb985651ce10de2677108d545f5a7ff40d53fb740a2c64932f8a5d8c04f1b8",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 81,
+    "packages": [
+     "Utils",
+     "ui_fla",
+     "Pages",
+     "Levels",
+     "Preloader_fla",
+     "game_fla",
+     "SWFProfiler.as$47",
+     "Types"
+    ],
+    "loaders": [
+     "DiscoFishSplashLogo",
+     "Preloader",
+     "PreloaderEntry",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "preloader_mc",
+     "splash"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

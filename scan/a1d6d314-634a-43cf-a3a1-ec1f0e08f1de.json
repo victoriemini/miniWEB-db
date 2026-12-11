@@ -1,0 +1,30 @@
+{
+ "id": "a1d6d314-634a-43cf-a3a1-ec1f0e08f1de",
+ "title": "Pink Donkey and the Fly Episode 3: Shopping",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/pdep03.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/pdep03.swf",
+   "size": 2931496,
+   "sha256": "1c604bc229bc3cc2fbc46104507fa03dd4faeda7fe90a5ccb951cefc002df3e0",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 5111,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

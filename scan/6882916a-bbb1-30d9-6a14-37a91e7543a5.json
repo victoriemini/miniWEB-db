@@ -1,0 +1,25 @@
+{
+ "id": "6882916a-bbb1-30d9-6a14-37a91e7543a5",
+ "title": "Toy Builders",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/mikeluog_toybuilders/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/OgallavoroITALIAN.dcr",
+   "size": 230450,
+   "sha256": "f2db12c79404f8be41afab8c2df74f9cf6eb8c0d892300e64925cfd5bd40b36b"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/mike_lu_og/game.dcr",
+   "size": 230021,
+   "sha256": "c5b47bbc47906e9e701144afac5c1d353386a52dc600c0a4f77762756b9f133e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/mikeluog_toybuilders/game.dcr",
+   "size": 172989,
+   "sha256": "537dc654d52e4a4fc1ead1d6b8a85b7adb90de0895d9ed086bd70bc1a2cb5bec",
+   "main": true
+  }
+ ]
+}

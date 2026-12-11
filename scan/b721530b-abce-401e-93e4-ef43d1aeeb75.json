@@ -1,0 +1,52 @@
+{
+ "id": "b721530b-abce-401e-93e4-ef43d1aeeb75",
+ "title": "¡Mucha Lucha!: Build Your Own Wrestler",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/muchalucha/buildwrestler/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/muchalucha/buildwrestler/game.swf",
+   "size": 96440,
+   "sha256": "d974329cdae33ef8e49f1b180f1d40c459dd5e1b604500a21ad43d0168b61407",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 350.0,
+    "fps": 12.0,
+    "frames": 6,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/muchalucha/buildwrestler/wrestlerMovie.swf",
+   "size": 67606,
+   "sha256": "aece187c70e2cd5af245abcdcbf69018f161f25beff8df9a05139fc6854ecd46",
+   "swf": {
+    "version": 5,
+    "width": 300.0,
+    "height": 300.0,
+    "fps": 30.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

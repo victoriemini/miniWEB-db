@@ -1,0 +1,59 @@
+{
+ "id": "e7c0d0eb-1b7f-41df-b936-4948bd02124e",
+ "title": "Third Rock Rescue",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/ThirdRockRescue/Class%20Of%203000%20-%20Third%20Rock%20Rescue.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/ThirdRockRescue/Class Of 3000 - Third Rock Rescue.swf",
+   "size": 822606,
+   "sha256": "988c2d0793883d7a213c2727a6bb46c9a5af6bd7bfba19af28499d7fdd5f3a68",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": [
+     "loader",
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/ThirdRockRescue/tracker.swf",
+   "size": 52,
+   "sha256": "fd2fc67fc7d115da52482ba11d3cf3f090e5f96aba1169ed3093981720b7caac",
+   "swf": {
+    "version": 99,
+    "width": -195.04999999999998,
+    "height": -234.64999999999998,
+    "fps": 54.21,
+    "frames": 12338,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

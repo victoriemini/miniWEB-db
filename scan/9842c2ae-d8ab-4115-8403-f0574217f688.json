@@ -1,0 +1,76 @@
+{
+ "id": "9842c2ae-d8ab-4115-8403-f0574217f688",
+ "title": "Yogi Bear: Sandwich Stacker",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/yogiStacker/YogiBearSandwichStacker.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/yogiStacker/translation.xml",
+   "size": 6043,
+   "sha256": "480e6cef658816e1169745fbc32e7d787286fe3e913c1c1fd1bdb0dcfb18fd35"
+  },
+  {
+   "path": "localflash/iceboxCN/yogiStacker/YogiBearSandwichStacker.swf",
+   "size": 2444150,
+   "sha256": "23f3d408e427560d22ab07fc435e88c2008e451b63055e3abba55e158be14e66",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 860.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 194,
+    "packages": [
+     "com.google.analytics",
+     "com.greensock.plugins",
+     "engine.entity",
+     "engine",
+     "mx.core",
+     "pages",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.bitbattalion.pages",
+     "com.soapcreative.net",
+     "com.bitbattalion.input"
+    ],
+    "loaders": [
+     "YogiBearFactory_Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

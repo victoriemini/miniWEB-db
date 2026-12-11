@@ -1,0 +1,80 @@
+{
+ "id": "400a92b6-8cd6-5203-bcad-6f8203c18ab5",
+ "title": "Blockade Blitz",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
+   "size": 143674,
+   "sha256": "c9b3c8b9df814a120e4de08857fe2e54e9e81e8ab99252b321ad1cf5bdf06357",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/main.swf",
+   "size": 1020043,
+   "sha256": "1f00085b384b8b7d420c1b755d11b865e5e8704a80eb083566dbbe8b7f195291",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 90,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "INTRO",
+     "INTRODUCTION"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/stats.xml",
+   "size": 111,
+   "sha256": "580ef8ecc4486cb83e07caaeb7398a25109bf7f6d2bddd4eaace0ecbc78f90ab"
+  }
+ ]
+}

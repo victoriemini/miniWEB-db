@@ -1,0 +1,120 @@
+{
+ "id": "4c5b2d82-6562-483d-a58f-1f5497a2f449",
+ "title": "Scooby-Doo! and the Toon of Mysteries: Alphablanks",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/toon/games/hangman/hangman1.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/toon/games/hangman/hangman1.swf",
+   "size": 406088,
+   "sha256": "f496fa7ae95e6fc570698fceefcda0cda266f00dc53fceace154ecec541d51ee",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 268,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/hangman/hangman2.swf",
+   "size": 460438,
+   "sha256": "ce4d6e91f382d9be18fb7df03bdb8c07d6ad5a18ffff6446ca362a345cb5af22",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 268,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/hangman/hangman3.swf",
+   "size": 499349,
+   "sha256": "66617f7a45c80641d9528a4cb6615315bd02eb7b8894bb793dad0dce7a600ca5",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 268,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/hangman/hangman4.swf",
+   "size": 530091,
+   "sha256": "d436423fbca5185fe4dc3dabe94dfd15e47174120824b7765e3740637d33e1f9",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 268,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/hangman/hangman5.swf",
+   "size": 450298,
+   "sha256": "981ab423e93a98c39223e1a4f247143db5338fea428f8e1a1e3aa7c5d9d25828",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 21.0,
+    "frames": 268,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

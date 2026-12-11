@@ -1,0 +1,269 @@
+{
+ "id": "7af852a0-876a-2143-a58b-b2a9cdab3e8f",
+ "title": "The Looney Tunes Show: There Goes the Neighborhood",
+ "platform": "Flash",
+ "url": "http://www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/achieveGame.swf",
+   "size": 226841,
+   "sha256": "510a5caca53121a76c74be73afba4d12e2aee41925b6388c6362de44f6f0ed47",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 180,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiCutSceneIntro",
+     "com.bamtang.game.gui.GuiPopIntroLevel",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/AssetLibrary.swf",
+   "size": 2953448,
+   "sha256": "40dc9713c79de5c37eac4151475dec9f497b9fe608e1400c5aee6e9b235128eb",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 349,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [
+     "mcGuiCutSceneIntro",
+     "mcGuiPopUpIntroLevel1",
+     "mcGuiPopUpIntroLevel2",
+     "mcGuiPopUpIntroLevel3"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/assets/assets.xml",
+   "size": 1479,
+   "sha256": "cfd4e8cd6405af288851e63766bfe096a98a1e094109682eec82855654d779c4"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/data/dtActorsScore.xml",
+   "size": 357,
+   "sha256": "3c590627939223822f37fd76f9739ec7b213326702b0a5f2044855959540c710"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/data/dtDifficultyConfig.xml",
+   "size": 1576,
+   "sha256": "be22b56e46b58cc0115b62276a6e96fe0694048c67f5518bc5a3cfbd7f648080"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/data/dtEnemyStates.xml",
+   "size": 37620,
+   "sha256": "f9e9a8ea91b161255df9f9608e155f40e735d165f43b5bc4a678bfb6b83b8b25"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/data/dtPlayerConfig.xml",
+   "size": 1269,
+   "sha256": "2c3ac4086499b04f08b45ecdd0a3b7bd390e69461bded9051c7dd99048f53b32"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level01/general.xml",
+   "size": 2151,
+   "sha256": "fcc2a82698d30f217267cf9babd71df65b2e939e09fd7c0c8d5aea12f5a864c8"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level01/lvl01.xml",
+   "size": 27467,
+   "sha256": "e3e974ba260957a5b59c15e8d43dd0e9634529ceb4bf99c758e4d0662ee0c968"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level02/general.xml",
+   "size": 2151,
+   "sha256": "fcc2a82698d30f217267cf9babd71df65b2e939e09fd7c0c8d5aea12f5a864c8"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level02/lvl02.xml",
+   "size": 35599,
+   "sha256": "1137ccf9d12afdcbb7a51b054c11d8cd5856d3b789fcf7e12d05ccc6fa8e099d"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level03/general.xml",
+   "size": 2151,
+   "sha256": "fcc2a82698d30f217267cf9babd71df65b2e939e09fd7c0c8d5aea12f5a864c8"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level03/lvl03.xml",
+   "size": 37814,
+   "sha256": "229a3de9053b4f42c550167b585af411121fc853a493bf93eb62b980001c2687"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level09/general.xml",
+   "size": 2073,
+   "sha256": "fff698b53f8332e2deba6d843cc8222300171458475cd31068e02ea8ee54b4e1"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level09/lvl09.xml",
+   "size": 3020,
+   "sha256": "63b3f99dd17f5ea2457fc2fa5f60efc7eb0aa8797356443cf593431b75256a71"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level10/general.xml",
+   "size": 2151,
+   "sha256": "fcc2a82698d30f217267cf9babd71df65b2e939e09fd7c0c8d5aea12f5a864c8"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level10/lvl10.xml",
+   "size": 3561,
+   "sha256": "3aeca5b9f221349e9696f0308ad8e3d940e6d2fe821619438d74c85ea0ae89b9"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level11/general.xml",
+   "size": 2151,
+   "sha256": "fcc2a82698d30f217267cf9babd71df65b2e939e09fd7c0c8d5aea12f5a864c8"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/games/level11/lvl11.xml",
+   "size": 3680,
+   "sha256": "8997764e80d2d1ff106fbbf65cf62494960184b5cfb7f91d64753040e4bdf5ea"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/Loader.swf",
+   "size": 66907,
+   "sha256": "9773d5809dab4ecc2e828fabd77853387b4e12d2b6aa39effada1fe2df47c921",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.LoadingProgress_2",
+     "Loader_fla.MainTimeline",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/SoundLibrary.swf",
+   "size": 655868,
+   "sha256": "e1f8d3974dc1aecc46630820da9a2540a9863a2749338fe17430a15eaf59ff87",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 100,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [
+     "snd_LT_buttons_click_introduction"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/sounds.xml",
+   "size": 6504,
+   "sha256": "4429710f0707597081ad293fe03544fc6d531a970402c567d7189dfe9443b4be"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/stats.xml",
+   "size": 550,
+   "sha256": "fdcf9f46d92d6e9ce3145e549067576c0b9e7155023aa57213e2cc6d19a8d731"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/strings/strings.xml",
+   "size": 15030,
+   "sha256": "470261b47984e102f4f10250c51039a70ac84b89fafc0b4116ef957b3dac3c06"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/urls.xml",
+   "size": 1888,
+   "sha256": "28c5fb3939caad7856cb779f9cfaa45b2feb69a5ca26963925692ab48e2cf37a"
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/demo/World.swf",
+   "size": 1156656,
+   "sha256": "1edc224d27e968dfcd875f34c710b3376e5e3ba7283c36bbb6267279e0d2f015",
+   "swf": {
+    "version": 9,
+    "width": 120.0,
+    "height": 120.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 397,
+    "packages": [
+     "World_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/global_config.xml",
+   "size": 430,
+   "sha256": "760d3567ce841ec821fe1c97d9c5f8716c71555d27c75700a629fc786437b86c"
+  }
+ ]
+}

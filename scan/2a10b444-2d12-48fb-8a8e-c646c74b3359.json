@@ -1,0 +1,32 @@
+{
+ "id": "2a10b444-2d12-48fb-8a8e-c646c74b3359",
+ "title": "Sakura Cardcaptors: Slide Puzzler",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/sakura_slide_puzzler/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/sakura_slide_puzzler/game.swf",
+   "size": 917665,
+   "sha256": "3b0efaa40293e0991b9f5eb404b9e62dda8460f5c9e344c172650bad857b5041",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

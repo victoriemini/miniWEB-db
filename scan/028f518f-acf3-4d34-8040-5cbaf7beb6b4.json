@@ -1,0 +1,820 @@
+{
+ "id": "028f518f-acf3-4d34-8040-5cbaf7beb6b4",
+ "title": "Ben 10 Bicycle Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikeparts.swf",
+   "size": 669265,
+   "sha256": "df72eafd01782110d59788ffc2569b0b7a438c3de542c28e048c1ab3cb7520dc",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "bikeparts_fla",
+     "com.toolbox9.components",
+     "com.cartoonnetwork.bikeparts"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/chain0.swf",
+   "size": 128346,
+   "sha256": "5eb8f6996201f8db5954b2ee8e7a74f3510d61da6bfc4339a727b356f6f6e9a6",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender0.swf",
+   "size": 132332,
+   "sha256": "197311e4f44eeb4506e598bd56e02ca8aa50500e285d5b6724c8fe1d2ed56f2e",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender1.swf",
+   "size": 136408,
+   "sha256": "884a4d3410c08828b97f004785430fedecfb69a607a46817e190d2a3fe48d0b5",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender2.swf",
+   "size": 133371,
+   "sha256": "c2764f66b32d1ca3a2e1ff78788fa5108a3a309e3e2274a8c2c5137417eed0b3",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender3.swf",
+   "size": 122690,
+   "sha256": "43cf0596d6f4b14dd1a3beaf3c804d00bcf3289d0a9aa4696f970954a1bc71ef",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender4.swf",
+   "size": 126611,
+   "sha256": "aececbcec0d311469030238af29ee5e7f0f354e6a0c46952e40dbbaaaa3e8733",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender6.swf",
+   "size": 122221,
+   "sha256": "1e48e7e27ce61c2704f2574aded508a0673444d6dc827b61f91e44d1fb34a719",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender7.swf",
+   "size": 133604,
+   "sha256": "ce8afce4c4392f637514cca201f59cd71978ed0b8c802a3e2a8d13577636e200",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/fender8.swf",
+   "size": 131503,
+   "sha256": "e02530211d6197148a29a099e47e1c4c7687b2b7e6f325d382ad82c4715eb161",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame0.swf",
+   "size": 432184,
+   "sha256": "0336779ec84e406fb27dc937bb79c2e2637564ae3f45d6dea5eb5c0ed3d96d8f",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame1.swf",
+   "size": 414638,
+   "sha256": "556284cd0deacdc8c4fd347cee5bb0de0c818f8223764cb54f80d326a9813866",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame2.swf",
+   "size": 405038,
+   "sha256": "f5914fc8d8d0aac41507483618e7ec80ce61195059f7bdd9fe0927868639ad37",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame3.swf",
+   "size": 394581,
+   "sha256": "83d512bd7a3d1b8896e8851a1ed281a8ba4df959733213dc7901598ef45f50d1",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame4.swf",
+   "size": 377757,
+   "sha256": "55550ee44c489182405245a97aa12420b61007cd8a1821528080f0f167ee4683",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame5.swf",
+   "size": 385511,
+   "sha256": "07f0fd31ccd6d1df8283fd4c2b1219d7ed8261b888adbfc08b5ab36795c9734a",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame6.swf",
+   "size": 371484,
+   "sha256": "49ca3e9c80fba3a45f0fd4bca657f69f1fe6c77bc117ca3a42059b872c71b58d",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/frame7.swf",
+   "size": 396438,
+   "sha256": "4bed6e53f0a5760c1eb8321806cbadc832bbc5fc0ef211c95b976e355453b50b",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars0.swf",
+   "size": 57096,
+   "sha256": "f2342fd4e16d3c2fa1d244beaf7fcc7fea8c88544e5e6ef2a5729e529d0237d7",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars1.swf",
+   "size": 58279,
+   "sha256": "4274053fb451656435c315e5ff200c0350aa3ac0e82eba49aaee0b90ba18a91a",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars2.swf",
+   "size": 53988,
+   "sha256": "248c3535c9ccbea3d6ddbd95dd657de9d0fbbf712db9b05cf9efb0aeb9177342",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars3.swf",
+   "size": 57168,
+   "sha256": "c50b5b53d78202fe6bf2c84eebbcf4c824f278fbc20b0082db0a1bff0a2c668c",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars4.swf",
+   "size": 49848,
+   "sha256": "cb21b2e8c05937f26051583286bcd75411cc61eb838da31782c081e4b04838a9",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars5.swf",
+   "size": 56218,
+   "sha256": "6cf3780c7dd646e2506ba38241402623a6a20e664a0562751855ab4a47cce46e",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars7.swf",
+   "size": 57592,
+   "sha256": "da94896b34e25eb36846b4261b0d06476501ec0ea6039e91b15bb59328222c19",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/handlebars8.swf",
+   "size": 57097,
+   "sha256": "c69ce567dc9e3c210f650c59b125570f09f02f24bfa87503695182fd4ee105c9",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat0.swf",
+   "size": 58730,
+   "sha256": "83d583d4c72192e5cc36d549e3c69c98593901025e16f642b2b4ba8118d725b5",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat1.swf",
+   "size": 61517,
+   "sha256": "583151f86b36d86d73dd481e89fad18331a30a13bed7ab17d70cbb9b080888ca",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat2.swf",
+   "size": 54733,
+   "sha256": "e2599cbb3391fd6feca0848ec8d7f698ba0007f92d53a9e0179cd61df218a7a3",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat3.swf",
+   "size": 57735,
+   "sha256": "78f3ac68723fa134d0b03bbe5a84315b3b3bf1cf8d1c3627b000254ca9751a9c",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat4.swf",
+   "size": 54309,
+   "sha256": "99a539c107d6aa008bd4201f48b4fc58078f91e0b58f48d8576691e73a220a76",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat5.swf",
+   "size": 56089,
+   "sha256": "dd878ac2f05c83acaa99ba4143faab8feb6625df8187a06eeedcbd605bdf2922",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat6.swf",
+   "size": 52350,
+   "sha256": "cc6df18f45c235ec70ebed61c0080b413a39d832b225618e480c698c910395d2",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat7.swf",
+   "size": 56747,
+   "sha256": "d7a256f357f45d8bd7a6719a7486c6410b1d6fb6ff3fb827d11c6cc08c94d5c2",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/seat8.swf",
+   "size": 56498,
+   "sha256": "62bbea0ae7d4830b4f857fb8263999aca45f5d9c845ca09818abe8ab1576036c",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/bikespins/wheels0.swf",
+   "size": 437428,
+   "sha256": "1997aca6561cbf629fe9ec7ecb7c63c883790c9309c897bbef7fa9e0b2967853",
+   "swf": {
+    "version": 10,
+    "width": 480.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/index.html",
+   "size": 16365,
+   "sha256": "a8d47d5fd759694bccad644a9e0d475a84a518703f07fb82ce0c5a4233d657a8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/rules.html",
+   "size": 21487,
+   "sha256": "36c4dadc013ed696a9a84436d71e50bc8123dc5ace261404a507adef8c41652c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_burgerking/trickyourbike.swf",
+   "size": 407160,
+   "sha256": "ef31609e5b89cf69edceec04e11dc9dd5ee429cbd70b67c47726b8892d790354",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 29,
+    "as": 3,
+    "classes": 113,
+    "packages": [
+     "com.cartoonnetwork.trickyourbike",
+     "caurina.transitions",
+     "trickyourbike_fla",
+     "com.toolbox9.components",
+     "com.toolbox9.form",
+     "com.omniture",
+     "com.toolbox9.events",
+     "gs",
+     "fl.transitions.easing",
+     "com.toolbox9.video",
+     "com.toolbox9.loaders"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.trickyourbike.IntroNavigation",
+     "com.toolbox9.loaders.BasicSWFLoader",
+     "introEnterButton",
+     "introGalleryButton",
+     "introGameButton",
+     "trickyourbike_fla.burgerKingIntro_266",
+     "trickyourbike_fla.introBike_270",
+     "trickyourbike_fla.introPaul_272",
+     "trickyourbike_fla.preloadRing_124"
+    ],
+    "families": [],
+    "keys": [
+     "isDown"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro",
+     "preloadComplete"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  }
+ ]
+}

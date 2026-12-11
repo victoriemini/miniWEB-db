@@ -1,0 +1,130 @@
+{
+ "id": "67fff6f6-1948-4e2e-8b75-a20b06f3b5ef",
+ "title": "Reveal",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/reveal.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/hud.swf",
+   "size": 278318,
+   "sha256": "bb2456e32cb2dfce36677d24353461f58180ec394d61a98a804693a75c83457c",
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 250,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/reveal.swf",
+   "size": 54984,
+   "sha256": "d086d5a05f07c51f5ac0d5fc6b565251e6caea22fd819a7f574c451d56fa77b6",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "bonus",
+     "cb.media",
+     "cb.data",
+     "cb.display",
+     "cb.conditions",
+     "cb.actions",
+     "cb.utils",
+     "cb.signals",
+     "bonus.events"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/reveal/assets.swf",
+   "size": 333371,
+   "sha256": "75beb3f77efcd9be49a401f6e772ba90d1f41e086a71df038a3a688e46e8ed6c",
+   "swf": {
+    "version": 21,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "assets",
+     "assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

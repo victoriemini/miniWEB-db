@@ -1,0 +1,32 @@
+{
+ "id": "4f6e9770-f1dd-4540-bcbd-82aee9c4a55a",
+ "title": "The Powerpuff Girls: Slide Puzzle",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/PowerpuffGirls-SlidePuzzle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/PowerpuffGirls-SlidePuzzle.swf",
+   "size": 144833,
+   "sha256": "da2e90be7720784e1d144ec92fb8bd109667619b9f4d04da4773538efab69d48",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

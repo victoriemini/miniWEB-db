@@ -1,0 +1,24 @@
+{
+ "id": "b71fa533-2e36-40f2-a85f-b61a76ed3fad",
+ "title": "Way of the Warrior",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/samjack_wayofwarrior/en/game.dcr --preload #movie",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/content/it/sj_wayofthewarrior/SamJack_IT.dcr",
+   "size": 1375057,
+   "sha256": "4598ff1c3524a726a730f637d24127ebed54f3e7284e1590f2c7837756e9389e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/samjack_wayofwarrior/en/game.dcr",
+   "size": 1150139,
+   "sha256": "2434434c78069efa02e6444a1a9f2075219d62aee2cb9ca0321fcb352d1d569a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/samjack_wayofwarrior/es/game.dcr",
+   "size": 1260141,
+   "sha256": "480513a082308ed09d11aaf04f68ee0813f1b7a3dad26df7214576f6df43956b"
+  }
+ ]
+}

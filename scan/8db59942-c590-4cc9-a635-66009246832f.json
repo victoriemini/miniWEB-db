@@ -1,0 +1,69 @@
+{
+ "id": "8db59942-c590-4cc9-a635-66009246832f",
+ "title": "Garbage Pile",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/regular_show/garbage-pile/junkmonster_e.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/regular_show/garbage-pile/junkmonster_e.swf",
+   "size": 589783,
+   "sha256": "4205c38e4883abde20d999dcf7774ec157dfbcc7c67a129b323fbb3bd74114bc",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 33,
+    "as": 3,
+    "classes": 85,
+    "packages": [
+     "com.novelgames.flashgames",
+     "be.boulevart.as3",
+     "fl.managers",
+     "com.cartoonnetwork.util",
+     "com.omniture",
+     "fl.controls",
+     "fl.core",
+     "fl.events",
+     "junkmonster_e_fla"
+    ],
+    "loaders": [
+     "com.novelgames.flashgames.preloader.Logo",
+     "com.novelgames.flashgames.preloader.Preloader",
+     "junkmonster_e_fla.PreLoaderOut_7"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loading",
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/regular_show/garbage-pile/settings.xml",
+   "size": 48,
+   "sha256": "79bba0497a7451e5ee909ce5c010228476cb112385b154dec2a039ba16c33fae"
+  }
+ ]
+}

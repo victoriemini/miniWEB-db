@@ -1,0 +1,125 @@
+{
+ "id": "d8f164b1-0488-49d6-9ad1-62b012d37528",
+ "title": "Krypto the Superdog: Heroes Unleashed",
+ "platform": "Flash",
+ "url": "http://swf5.gamegape.com/58be68fd/58be68fd.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf5.gamegape.com/58be68fd/58be68fd.swf",
+   "size": 141969,
+   "sha256": "bf09a4bfb279c384cb445363fc1e7589877d2066d79176ba31202065013aa128",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 31,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf5.gamegape.com/58be68fd/game1.swf",
+   "size": 367700,
+   "sha256": "df3449c6012b75e086c541a41c646471de46f46c7a2ceb464ae4fd93e417ac04",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 31,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf5.gamegape.com/58be68fd/game2.swf",
+   "size": 275837,
+   "sha256": "1fdecc7291efe5448d16f76f610a9fabb0a7fc3c43ce8cab10d6277be5572808",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 25,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf5.gamegape.com/58be68fd/game3.swf",
+   "size": 315811,
+   "sha256": "cb34dfb5fb138622bb990230f72bf9094a6c2ab0c0ae5a4eb6c67e1cf4af63e8",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 26,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf5.gamegape.com/58be68fd/tracker.swf",
+   "size": 578,
+   "sha256": "9e330e5b8c80989a167f3a1b063dfce32d9bb9b4f5232a07dcd31968890155d7",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

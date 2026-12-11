@@ -1,0 +1,15 @@
+{
+ "id": "167737fb-b688-431b-8417-eabcf40ffc50",
+ "title": "Fred's Bowling Nightmare",
+ "platform": "Shockwave",
+ "url": "http://www.boomeranghq.net/sites/www.boomeranghq.net/files/flash/data/FredsBowling8_0/FredsBowling8.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.boomeranghq.net/sites/www.boomeranghq.net/files/flash/data/FredsBowling8_0/FredsBowling8.dcr",
+   "size": 629373,
+   "sha256": "bd457c5aef4943e7d5ed667f2b5435cd3af536416e16bb47ff8efa7345c06651",
+   "main": true
+  }
+ ]
+}

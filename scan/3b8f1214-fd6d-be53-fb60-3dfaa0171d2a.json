@@ -1,0 +1,19 @@
+{
+ "id": "3b8f1214-fd6d-be53-fb60-3dfaa0171d2a",
+ "title": "Justice League: Curse of the Underworld",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/jl_curseofunderworld/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/curse_of_the_underworld/game.dcr",
+   "size": 1173936,
+   "sha256": "45bb763eff31df1c37107a8a8aab61419d8506fbf7122c050ad97a81b853c9c7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/jl_curseofunderworld/game.dcr",
+   "size": 862796,
+   "sha256": "75defacb17c3dd41ee4cc1321c5466c2a54e0d1ff61db2d8c9ff1f3c6038225e"
+  }
+ ]
+}

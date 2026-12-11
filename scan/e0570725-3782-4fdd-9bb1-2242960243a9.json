@@ -1,0 +1,19 @@
+{
+ "id": "e0570725-3782-4fdd-9bb1-2242960243a9",
+ "title": "The Haunted World of Scooby-Doo! Episode 1: The Pirates of the North",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/the_haunted_world_of_scooby_doo_the_pirates_of_the_north.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/scoobydoo/games/hauntedwourld/game1north.dcr",
+   "size": 382643,
+   "sha256": "61374e468e4b5973a5608f7d39da2a182b74f1cc267697dae90c7e4e4b5dbbcf"
+  },
+  {
+   "path": "www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/the_haunted_world_of_scooby_doo_the_pirates_of_the_north.dcr",
+   "size": 327039,
+   "sha256": "52a33f37fb1bbe3f41365a1c5d335623473874be2879dc7744b696f663ae6320"
+  }
+ ]
+}

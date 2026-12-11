@@ -1,0 +1,30 @@
+{
+ "id": "5b9a2340-b77b-48b7-881a-43abab017da6",
+ "title": "Little Robots: What's Different?",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/littlerobots/game/whatsdifferent/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/littlerobots/game/whatsdifferent/game.swf",
+   "size": 374741,
+   "sha256": "f32a3ffd6efdb567c380dfbb3d86e67217ca3ea45e6607e2c457c3396d573ccf",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 63,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "2f0767e7-b29e-41c2-9f58-370b2ea15db2",
+ "title": "Holiday Hero Match-Up",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/cnos/holiday-hero-match-up/CN_Christmas_Special.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/cnos/holiday-hero-match-up/CN_Christmas_Special.swf",
+   "size": 692397,
+   "sha256": "eb1743e3e61efe9e04a671fe1d5fa106049cadf063ba78e7897e40fb49c08c79",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

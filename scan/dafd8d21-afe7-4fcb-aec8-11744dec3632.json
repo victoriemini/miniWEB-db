@@ -1,0 +1,424 @@
+{
+ "id": "dafd8d21-afe7-4fcb-aec8-11744dec3632",
+ "title": "Camp Lazlo Japanese Microsite",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.jp/lazlo/index.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/clam.swf",
+   "size": 49353,
+   "sha256": "32a3b7c7532126ad43e06108200f57fe13f96df422858c471417a71983d97938",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/dung.swf",
+   "size": 25494,
+   "sha256": "59294d91158e95de5826966304801503e75233a50629baa41b402e799375570e",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/edward.swf",
+   "size": 21493,
+   "sha256": "9c76a25dc4cd1484945fc9026020beef18e17a366fa7ae1c09bb4127aa3ef8e4",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/front1.swf",
+   "size": 48117,
+   "sha256": "df976eb111bbb61badb0474e0a8e308c33b555c73cd9a6ad7c0b9b8fa47d367a",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/lazlo.swf",
+   "size": 64588,
+   "sha256": "5b26775d444bfd89d10f10ae0a19e53c5aba4be4eb9dd4c72bc6b78b0b1ea77f",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/lumpus.swf",
+   "size": 26389,
+   "sha256": "c84ad0bb3694057f22f6019b440437ca67ee74ae912566422539caf72a05e2ae",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/raj.swf",
+   "size": 54691,
+   "sha256": "db1a1686936b44af97cb74a6bf1936bbc36d649bc0b9316b8d58c1227b89bc41",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/slinkman.swf",
+   "size": 18897,
+   "sha256": "2dec44d4def8bba95cc82f9c5606915e279ad8ffda97cc39aa2290e7ba750c53",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/chars/squirrels.swf",
+   "size": 42457,
+   "sha256": "fc3507342e134d7b4c6679da1c4dff65583b9515780e80d68ebabb7c34f7529c",
+   "swf": {
+    "version": 7,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 9,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode001.xml",
+   "size": 983,
+   "sha256": "c0c7c0e958406d00aaee54b4d23ecbcc24fbbaaeac5ca07b1e679ff36dace4af"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode002.xml",
+   "size": 875,
+   "sha256": "7d2617237cf6238ec55ff4c8f844f9daf4144aeb55f0ba340b9859f15a6709fb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode003.xml",
+   "size": 923,
+   "sha256": "b6642d7ee4c75d163ecacbb23f78df328ca6b53e9d2e4167f9ec45a7d0e7dd2c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode004.xml",
+   "size": 852,
+   "sha256": "efe8062edd076ada3bc967fc16488251d1dbb2bc6e4d3d634572fbafec1e84d7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode005.xml",
+   "size": 886,
+   "sha256": "8cc5fd2d02489b3c9be919bbffc08b75bde0308d0c840f7de96138a27a9d90ab"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode006.xml",
+   "size": 912,
+   "sha256": "58acf5fce226d0ee5d7ac87c8f6a25df31e6f2bb8103b19734e544818d913439"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode007.xml",
+   "size": 884,
+   "sha256": "f7f443d4a2550a313ebd4ec861cf38a2d0362384818445af6cc977d0135c7e6d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode008.xml",
+   "size": 887,
+   "sha256": "2d0a8056cf4f4d939746bcbe7ee7aa1fb2d7237a4b04bdc2e13451cdc0a26113"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode009.xml",
+   "size": 875,
+   "sha256": "417e68fefafce990663a09e4a6a77972042bb5effdf0ff8ec73d1b6fe63c7bea"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode010.xml",
+   "size": 851,
+   "sha256": "cb8d0fc7104888964b68e9df63d3c02786dce62de69accaa929eab07048adaeb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode011.xml",
+   "size": 869,
+   "sha256": "93c255f2552bf10467ef09e37841d82e5601e239826a335d191a9d03d2c95813"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode012.xml",
+   "size": 842,
+   "sha256": "6953d2bbec2c33471a9f519cccdb824f210cd9e4325f0adbb735c9c55842a9c0"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode013.xml",
+   "size": 854,
+   "sha256": "81d9f75e70be10c548362f251eec1a74669d83f4774da3183dc3f6b67ce9c34e"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode014.xml",
+   "size": 815,
+   "sha256": "740a384cedfbdb72fd72e813d72aecaa847dddedbb0f57a7fc9a6aa06b101042"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode015.xml",
+   "size": 878,
+   "sha256": "090f9b5172b947810da6a0fc13ae6889ad74b5b8804a008c4162caf33cfc0bd5"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode016.xml",
+   "size": 911,
+   "sha256": "56db8e59ce9abccdbb42ca29cec608839ef7623977750eea5d0bf28e10cbbd51"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode017.xml",
+   "size": 830,
+   "sha256": "f33823e980aca24ea0aef7095478bcb633c5755a8559425c5602db07fc62b28c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode018.xml",
+   "size": 863,
+   "sha256": "4e1386d98d569c3c6423aa8c6175038447274f4ca4fd2002121e3f959aec826b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode019.xml",
+   "size": 764,
+   "sha256": "2fd4e62c66b792a2e20cd8f50c21870570fcec0bdd1373e66ca1e5bc0834f6f5"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode020.xml",
+   "size": 773,
+   "sha256": "c9660ad8d3725c3c1b60317f2383a7c3efac2be95f9051133cce57fd8b939ee7"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode021.xml",
+   "size": 788,
+   "sha256": "3d52d22d75fe651029624f42bd032836a444ad862740adb39dddb92c47f6386c"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode022.xml",
+   "size": 734,
+   "sha256": "2f1f935bdd18f01d3d67dfbd84970d7776ff713c4d4cbee7ff4735b7abdcc816"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode023.xml",
+   "size": 755,
+   "sha256": "008d3a9a37fd543757b9316ed346541fe87e8b6ee2e3735dc0b9955a16656d2e"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode024.xml",
+   "size": 677,
+   "sha256": "7f177e228bbffe3591b9f8eb4737ddd2f347908c3c69608acc5a2e7d4e751fd2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode025.xml",
+   "size": 749,
+   "sha256": "143874d9ccf4e29c1a85f73733d18ea8dd063cec650a39db2c063ae076ff4b57"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode026.xml",
+   "size": 435,
+   "sha256": "c30b4ae4ec41d927fda74cdb24df4971c737feb15e3efa076b51158659efd21d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode027.xml",
+   "size": 384,
+   "sha256": "e7e90f702639c55bc7abee6f51d6e19f8646bcf051cf1aa005afecf902f0e6d8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode028.xml",
+   "size": 713,
+   "sha256": "879b473a50e0ba58892d6cee6fcb9190aeec7efad9a08b5dc739a775abe83107"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode029.xml",
+   "size": 776,
+   "sha256": "f0c5d222c53ef29b117537315b142cb528ae7c1d5f9b6100126f5a1014ac30a2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode030.xml",
+   "size": 845,
+   "sha256": "2f6b053b7ad8ac35f4a642b350bcf5dc97a580b88f0be368bf19425e8fca8b60"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode031.xml",
+   "size": 749,
+   "sha256": "82b9f14771fbce668e130cd106f4a635694f4e24cde71ec573272efa2455bf90"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode032.xml",
+   "size": 809,
+   "sha256": "f418a91585ed0d6173da6f8f24c23c48431ec689507fbd3ae394082144f3d71e"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode033.xml",
+   "size": 830,
+   "sha256": "46804e5d4158c46b852fc8c9d3fc36e117660876a00b1957c9de661aa838e676"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode034.xml",
+   "size": 779,
+   "sha256": "da552a84a3fa2df25eac5e7505ef5586c69d93a5e834591ada7d301a2343f58a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode035.xml",
+   "size": 617,
+   "sha256": "0767a434e3d1222b848fd93a676920d3295d838e70011f66c51934f62497abc8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode036.xml",
+   "size": 884,
+   "sha256": "546611eb401e84ab4b32b3efb984d6040b837c28471b8e87c1e244abbbf2b31a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode037.xml",
+   "size": 761,
+   "sha256": "166abe40b5d734e7ebfdacffeeb28a76e8765ab330caaa0da5e597f8dd2e5e09"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode038.xml",
+   "size": 827,
+   "sha256": "c677c017e3f8052b6b46f6cc6c662d71648ce52ea9d9cca2d5b3e8bfbf3d71d6"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/eg/episode039.xml",
+   "size": 785,
+   "sha256": "269d8e451d99d2fe833ebe1f6f4d95a1e47e7890a82bf97eaa11acd1f3783fe5"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/index.swf",
+   "size": 492074,
+   "sha256": "cdca02d4ecd5d2477a941f294fdfc7c366255405e91006de89b87744a8dfa83a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 425.0,
+    "fps": 30.0,
+    "frames": 53,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/xml/config.xml",
+   "size": 2452,
+   "sha256": "860a407d16468da67e8ffa034136980b694ef25c097c5c5f11d21e7fe34f1b81"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/lazlo/xml/schedule.xml",
+   "size": 164,
+   "sha256": "ec395c690e1ccfb443a3c0291b322ceb3bf38a6e78dcc94c553c3dea6a6b92c4"
+  }
+ ]
+}

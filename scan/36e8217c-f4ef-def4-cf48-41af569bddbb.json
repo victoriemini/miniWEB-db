@@ -1,0 +1,35 @@
+{
+ "id": "36e8217c-f4ef-def4-cf48-41af569bddbb",
+ "title": "Simply Smashing",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/simplysmashing/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/simplysmashing/game.swf",
+   "size": 377566,
+   "sha256": "43bdcf0551e2d3f1052e86888b201e7833b1546c32ae2d68eba7822603371264",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 83,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

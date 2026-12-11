@@ -1,0 +1,15 @@
+{
+ "id": "1cd8f07f-0aef-408e-b7de-378c3d562f0e",
+ "title": "The Cramp Twins: Swamp Fever",
+ "platform": "Shockwave",
+ "url": "http://www.cartoon-network.co.uk/play/content/uk/ct_swampfever/cramptwins.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoon-network.co.uk/play/content/uk/ct_swampfever/cramptwins.dcr",
+   "size": 294389,
+   "sha256": "1fe1bb23590b54d5e92b2a1044db2f4574bbc12624c15d913999e3714e425005",
+   "main": true
+  }
+ ]
+}

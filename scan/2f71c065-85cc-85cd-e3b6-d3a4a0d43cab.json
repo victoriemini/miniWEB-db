@@ -1,0 +1,86 @@
+{
+ "id": "2f71c065-85cc-85cd-e3b6-d3a4a0d43cab",
+ "title": "Ben 10 Alien Force: Forever Defense",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/ben10/foreverdefense/mainBenAF.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/foreverdefense/Level.xml",
+   "size": 4694,
+   "sha256": "83ec463991ba2445284297e01c64822a3a7b2bd5ef2f47f3177caed13a6a2cf7"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/foreverdefense/mainBenAF.swf",
+   "size": 1202915,
+   "sha256": "6c8b39b3a07a6412543b2e0e9e3c6fe2d35a9cd907aaedffe2445e7492e957b5",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 83,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "achieveGame_fla",
+     "com.alienforce.framework",
+     "fl.managers",
+     "fl.controls",
+     "com.alienforce.util",
+     "fl.core",
+     "com.alienforce.bean",
+     "com.alienforce.sound",
+     "com.tracker",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.events"
+    ],
+    "loaders": [
+     "Snd_introGwen",
+     "Snd_intro_kevin",
+     "achieveGame_fla.AF_dragon_boss_walk_intro_443",
+     "achieveGame_fla.LOADER_1",
+     "achieveGame_fla.loaderingbar2copy_2",
+     "achieveGame_fla.loading_5"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "INTRO",
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/foreverdefense/Stats.xml",
+   "size": 11313,
+   "sha256": "09de7d27f308ff160cfc4669e8abc96d4af8afb23985567e233911d1a4b60c81"
+  }
+ ]
+}

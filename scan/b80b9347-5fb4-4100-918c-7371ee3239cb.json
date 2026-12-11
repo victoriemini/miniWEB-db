@@ -1,0 +1,91 @@
+{
+ "id": "b80b9347-5fb4-4100-918c-7371ee3239cb",
+ "title": "The Muppets: Meet & Greet",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201111_muppets/muppetLoader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201111_muppets/muppetLoader.swf",
+   "size": 16797,
+   "sha256": "5d700bcbb7e6e466efb7e3bbc502b2db1c6206770168ea4b3f0229083aae4276",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 36,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "com.toolbox9.components",
+     "com.cartoonnetwork.muppets"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.muppets.mainloader.MainLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201111_muppets/muppets.swf",
+   "size": 320435,
+   "sha256": "f9e54e90b319220069024eb9795265bfd45ca36ac04286a5f94c44de6e29265b",
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 8,
+    "as": 3,
+    "classes": 130,
+    "packages": [
+     "fl.video",
+     "com.cartoonnetwork.muppets",
+     "com.toolbox9.components",
+     "muppets_fla",
+     "com.omniture",
+     "com.greensock.core",
+     "com.toolbox9.events",
+     "fl.transitions.easing",
+     "com.greensock",
+     "com.toolbox9.utils",
+     "SWFProfiler.as$167",
+     "com.toolbox9.loaders"
+    ],
+    "loaders": [
+     "com.toolbox9.loaders.BasicImageLoader",
+     "muppets_fla.preloadCircle_90"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

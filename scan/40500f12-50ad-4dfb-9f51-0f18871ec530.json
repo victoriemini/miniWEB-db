@@ -1,0 +1,59 @@
+{
+ "id": "40500f12-50ad-4dfb-9f51-0f18871ec530",
+ "title": "Up to Snow Good",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/uncle-grandpa/up-to-snow-good/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/uncle-grandpa/up-to-snow-good/game.swf",
+   "size": 1848941,
+   "sha256": "bdba72910e780f003670cfbcc3ddf25b05d9c1066c542077ffbfff03e595427f",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 42,
+    "as": 3,
+    "classes": 89,
+    "packages": [
+     "CMZM_fla",
+     "com.greensock.plugins",
+     "src.steve",
+     "com.greensock.core",
+     "com.greensock",
+     "src",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.leaderboards",
+     "com.cartoonnetwork.connect",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "CMZM_fla.CNpreloader_2",
+     "src.steve.Splash"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "SPLASH1",
+     "SPLASH2",
+     "SPLASH3"
+    ]
+   }
+  }
+ ]
+}

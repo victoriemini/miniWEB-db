@@ -1,0 +1,20 @@
+{
+ "id": "19481d03-8f4e-20a4-972b-63c682a459a8",
+ "title": "Hong Kong Phooey: Reservoir Rescue",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/hkphooey_resevoirrescue/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/hkprritalian.dcr",
+   "size": 516507,
+   "sha256": "c44a9f0604f64d7564c9dc50c126469e90322f7a3a86c8b3dfb9e1539e28122f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/hkphooey_resevoirrescue/game.dcr",
+   "size": 410590,
+   "sha256": "161d9050d58ea0277b77e61b5027805a2fff349e992345696a5a2b927ff021c8",
+   "main": true
+  }
+ ]
+}

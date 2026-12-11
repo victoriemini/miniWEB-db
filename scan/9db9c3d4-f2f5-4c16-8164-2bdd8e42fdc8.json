@@ -1,0 +1,285 @@
+{
+ "id": "9db9c3d4-f2f5-4c16-8164-2bdd8e42fdc8",
+ "title": "Diary of a Wimpy Kid: Rodrick Rules",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/index.html",
+   "size": 10117,
+   "sha256": "408a0056642edd00ee66102f484c71241264fd29721e857a58644e78f7f37755",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/js/flashscaler.js",
+   "size": 1985,
+   "sha256": "2d1b5bbd9f53653b65f4b8591d1b5622de953bd2bb252ffeec397691f06c4a5f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/js/swfobject.js",
+   "size": 25560,
+   "sha256": "73e3fbd3b6c791205f9b2b90a80b881f418fb06ed8b18924638eb907e904d2b9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/Landing.swf",
+   "size": 1720223,
+   "sha256": "0865143e565e4eb3acd7bfe66c981dd3d72b88227788fe597a2d179a19f3e284",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 880.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/LODEDDIPER/index.html",
+   "size": 5167,
+   "sha256": "6878eea6a7035448068cbad5832d46ed06cc7d24c9ae924c0007bae1696d7610"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/LODEDDIPER/LoadedDiper.swf",
+   "size": 1097975,
+   "sha256": "28e4c3c08d8e812357aa8074246e1b9a4a41b74119559232fd8b133670da135f",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 950.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/LODEDDIPER/tracking.swf",
+   "size": 16482,
+   "sha256": "b44559d4034f4b9a754b9b25f307d80ad877742e7d7506d2f7c85570bbc220e3",
+   "swf": {
+    "version": 10,
+    "width": 1.0,
+    "height": 1.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.omniture",
+     "tracking_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/rowley_greg/badges.html",
+   "size": 1472,
+   "sha256": "f2513edee672049bfbe3df155d8df3214696406ba0186a4af4562ff002288949"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/rowley_greg/greg-rowley.swf",
+   "size": 742881,
+   "sha256": "de3c8d75fbd10b11de0e87051c5da402dc6dc8e151fe048920d0a8db15a3cc59",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 700.0,
+    "fps": 15.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/rowley_greg/index.html",
+   "size": 5305,
+   "sha256": "0ef138d3aa867f60b7f7fa2c8f9457f6ae21a0ff445eb3dff3e63292dab3f41a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/rowley_greg/mom-bucks.html",
+   "size": 1044,
+   "sha256": "0fd80d732f44b7d847bd47a6d83d5cd607ee79a2dc674fe29ba75692859ddd47"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/rowley_greg/tracking.swf",
+   "size": 16482,
+   "sha256": "b44559d4034f4b9a754b9b25f307d80ad877742e7d7506d2f7c85570bbc220e3",
+   "swf": {
+    "version": 10,
+    "width": 1.0,
+    "height": 1.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.omniture",
+     "tracking_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/tracking.swf",
+   "size": 16482,
+   "sha256": "b44559d4034f4b9a754b9b25f307d80ad877742e7d7506d2f7c85570bbc220e3",
+   "swf": {
+    "version": 10,
+    "width": 1.0,
+    "height": 1.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.omniture",
+     "tracking_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/navigation.xml",
+   "size": 8349,
+   "sha256": "a7dafe9074bcadc368229d90d92f5d52b575372d6c277e78354fbefcdd7778a2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/ac_fl.js",
+   "size": 8021,
+   "sha256": "7a4244c0164467c1624a823c2d707d69b697462f75eaa9f9abd3abedd3e2ab49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/FlashVideoComm.js",
+   "size": 2712,
+   "sha256": "4813292890122fc7b9c1eb37a75dd9bc094cb0e21a25cf5186acbc041ff014e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/globalnav.js",
+   "size": 10546,
+   "sha256": "ef525af634e65a481308d09dae22f4208f36aae3d29f67e0f676f4ca60a71a49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/login_module.js",
+   "size": 26,
+   "sha256": "0d515ba9fae1f44d28c2edf21bfef91a1dff8aaf1d318b0c50ef54d115bffe1c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/HttpUtils.js",
+   "size": 1812,
+   "sha256": "d46c1eed989d37410291ae38728785a726e37386f827beeab93930385d94e373"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jq.js",
+   "size": 69989,
+   "sha256": "9bb7215ec64011fa295930f1103687765f225f99230018ff046772306f196476"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.cookie.js",
+   "size": 4246,
+   "sha256": "4f6a9c99d36c51fabdd3e290c6a7fafb8252e6f34627d37d133ee9381a7880e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.jcarousel.min.js",
+   "size": 15956,
+   "sha256": "5703c36189c512be91e612a8deb81a5d46fba2029e1bf98ea8d67801ab252c61"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/parseTime.js",
+   "size": 1611,
+   "sha256": "d27a7491eab2590cbe2fa325aba528c780d5f4e3fcdf581db94722cf585445dd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  }
+ ]
+}

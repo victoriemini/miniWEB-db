@@ -1,0 +1,54 @@
+{
+ "id": "f140bc10-d51b-4429-83ef-1f2efa38f695",
+ "title": "Surf or Sink",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Stoked-SurfOrSink.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Stoked-SurfOrSink.swf",
+   "size": 927005,
+   "sha256": "e9bc68112403c84845c8c8e663c956ef11c43cea61f5cee074b2fc1341022709",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 450.0,
+    "fps": 24.0,
+    "frames": 6,
+    "as": 3,
+    "classes": 85,
+    "packages": [
+     "surforsink_fla",
+     "fl.transitions.easing",
+     "fl.transitions"
+    ],
+    "loaders": [
+     "LoadingScreen",
+     "SingleSplash",
+     "SplashBigSound",
+     "SplashSmallSound"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

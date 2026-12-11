@@ -1,0 +1,2015 @@
+{
+ "id": "e488f261-34ab-4d44-b8b1-31f2fa8fc398",
+ "title": "Ben 10 E-Comics",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/ecomic/en/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/01.html",
+   "size": 1902,
+   "sha256": "d96cdde9d2427ce601f64a8f79b13e8b79baeefde10c70d15c1d67f95594887f"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/02.html",
+   "size": 2642,
+   "sha256": "d7650dc7c22a32ba5f57a8a23cbcece6eb8b2777f7f167d6eb6d5aac68f312e4"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/03.html",
+   "size": 2642,
+   "sha256": "bda346c50b15a0db82565e62f039db42832abf20e57001a8c6905c43cf85cc7a"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/04.html",
+   "size": 2642,
+   "sha256": "e523e9c53db7e02d31cfab5c827bd29821258d8bbca4d513588869b5693786f2"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/05.html",
+   "size": 2642,
+   "sha256": "55eed5ca5def60639423b1fe6a0c1d19a467db7a0036cf1d7f8edd8ad5cd2012"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/01/Ole_issue2_3.swf",
+   "size": 4311623,
+   "sha256": "02b210832f1d74fb3af47dfd411886cfb75b05b40dbb50eedfb94c2668194a31",
+   "swf": {
+    "version": 10,
+    "width": 1400.0,
+    "height": 650.0,
+    "fps": 18.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/02/02d.swf",
+   "size": 524017,
+   "sha256": "ef0d53e6275f4f3fa99d310e3e8bf72376b6fd1a3b56d2c105d3001ad202092c",
+   "swf": {
+    "version": 10,
+    "width": 770.0,
+    "height": 889.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/02/02e.swf",
+   "size": 83440,
+   "sha256": "cccd6973ee9d96e906e005b034b189d829bd2859d808658f04261e2ea564cee5",
+   "swf": {
+    "version": 10,
+    "width": 615.0,
+    "height": 539.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/03/03c.swf",
+   "size": 80206,
+   "sha256": "e47d65adf652dbefbc0c0e80da75f136701de14c47510b41218f83ff6b4e8f81",
+   "swf": {
+    "version": 10,
+    "width": 463.0,
+    "height": 373.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/03/03d.swf",
+   "size": 75255,
+   "sha256": "61d966ad2d2f73f1e36d5b44c4d111aa446ad32209e6f5480d8b021febe6ab9a",
+   "swf": {
+    "version": 10,
+    "width": 463.0,
+    "height": 373.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/04/04c.swf",
+   "size": 630536,
+   "sha256": "3257a8fb1e153741547d2f6f9fabfa7e47f302244714d54f68139f95dd67c86c",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 532.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/04/04e.swf",
+   "size": 216289,
+   "sha256": "c7485cfad4cad22423fdc55952188ec2debfc2cdfa14c3ca8c23ee96052f1cd6",
+   "swf": {
+    "version": 10,
+    "width": 845.0,
+    "height": 762.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/05/05d.swf",
+   "size": 172941,
+   "sha256": "11789d80bb4ba65507216632b4f52ba6b473aec9d58e835b6cb6a83b6046a610",
+   "swf": {
+    "version": 10,
+    "width": 821.0,
+    "height": 634.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/06/06a.swf",
+   "size": 73280,
+   "sha256": "8ea4f870d3354d2a1131541b30e26ca5d8b4ff7fde516f9afb76c82206adf334",
+   "swf": {
+    "version": 10,
+    "width": 647.0,
+    "height": 700.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/06/06c.swf",
+   "size": 43548,
+   "sha256": "54aae85e7eca39c8994a3b86f1952cf08e83b946bf59c5302207ea28eef62821",
+   "swf": {
+    "version": 10,
+    "width": 525.0,
+    "height": 775.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/07/07f.swf",
+   "size": 134408,
+   "sha256": "067a01942c251491df37476b6dcce28cc3ded30af19e05f0b3748bfb849086cc",
+   "swf": {
+    "version": 10,
+    "width": 516.0,
+    "height": 628.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/08/08b.swf",
+   "size": 114494,
+   "sha256": "6dd99134f52a67b8665a277b8cb36bf9d7db9287548a792cd6859433c08142e0",
+   "swf": {
+    "version": 10,
+    "width": 583.0,
+    "height": 799.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/assets/08/08f.swf",
+   "size": 35463,
+   "sha256": "e0ae1331332eabcf56d9a573adff43dd6e2591eb69987e7e753772297cef9ce0",
+   "swf": {
+    "version": 10,
+    "width": 754.0,
+    "height": 703.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/02/config.xml",
+   "size": 9860,
+   "sha256": "c40afd8e6e2902fbdf46856733ec1bca61fa6c67bf6f58734bb2b686e86b64e1"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/01/01a.swf",
+   "size": 205911,
+   "sha256": "9bc75eafe510d66c02e0a7a036b8b9244fc81feeb9d7fcbc955308242be20df9",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 457.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/02/02a.swf",
+   "size": 108439,
+   "sha256": "3f5ebcdfef81aa3acde156b3efac53e1093f3fec432ec5a386d1fcb5bc853911",
+   "swf": {
+    "version": 10,
+    "width": 708.0,
+    "height": 658.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/02/02c.swf",
+   "size": 240742,
+   "sha256": "9a0f066b4e0601a5717818f2e904b210a7001da62da4f63e2be6c465a5a71e62",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 644.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/03/03a.swf",
+   "size": 126372,
+   "sha256": "48d31265f75540eaaab5b407348092393a0b526894a3e269346df86f7e4e8cc7",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 459.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/03/03b.swf",
+   "size": 84982,
+   "sha256": "9aefd4ff93e0f59ec6ec3bdd6b493175d51c4994f8771a422a8e62e2b136df14",
+   "swf": {
+    "version": 10,
+    "width": 665.0,
+    "height": 560.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/03/03c.swf",
+   "size": 70411,
+   "sha256": "ffcdf31ccb1792b46c551099077579141510defe6496fd58b13e57fe0926394f",
+   "swf": {
+    "version": 10,
+    "width": 681.0,
+    "height": 510.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/04/04c.swf",
+   "size": 128959,
+   "sha256": "2b424a679d998529ff5b1e9380440d9350906dfa5f27d3d0f56ae0e1f5fb5a30",
+   "swf": {
+    "version": 10,
+    "width": 857.0,
+    "height": 685.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/04/04d.swf",
+   "size": 58385,
+   "sha256": "a7b15b9a2f1be5562dcdd46f8f2e4e62645e4249d6cec1ddf971d268f8282d44",
+   "swf": {
+    "version": 10,
+    "width": 489.0,
+    "height": 679.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/04/04f.swf",
+   "size": 59372,
+   "sha256": "5131c31e6e31e15b7aebe3dc8e0462315959a7cf80daed8eeda95f5bb787d51e",
+   "swf": {
+    "version": 10,
+    "width": 472.0,
+    "height": 598.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/05/05e.swf",
+   "size": 158507,
+   "sha256": "5a049cd7390c15ee5267f4b79cda29412e38fd7cbbe46da85795af990600c603",
+   "swf": {
+    "version": 10,
+    "width": 733.0,
+    "height": 823.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/05/05f.swf",
+   "size": 28310,
+   "sha256": "853a514c5575e929a97e2d00ebd05c49fa8439cbf65c56d3e5ce1493d9bb4bf0",
+   "swf": {
+    "version": 10,
+    "width": 456.0,
+    "height": 208.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/06/06b.swf",
+   "size": 75618,
+   "sha256": "1ce5cb8e479e8b3201559110fef88d2eab72165ddb31c27a69cba39e62a8bc2d",
+   "swf": {
+    "version": 10,
+    "width": 628.0,
+    "height": 656.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/06/06c.swf",
+   "size": 108093,
+   "sha256": "7ed875062e18f3acebf0cc19e25a73c571a77f01443e9a28abf3037b0d7fab41",
+   "swf": {
+    "version": 10,
+    "width": 715.0,
+    "height": 658.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07a.swf",
+   "size": 236437,
+   "sha256": "b2ba3046afba1b6cf42da8c054be2d50d6be28580e32aaef4a0673d14e7fa4d1",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 541.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07c.swf",
+   "size": 38706,
+   "sha256": "008295c7c7f15be75875e47977bbe2277ce79e4c26a9c93eae602bbcd4dd50b9",
+   "swf": {
+    "version": 10,
+    "width": 312.0,
+    "height": 267.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07d.swf",
+   "size": 86095,
+   "sha256": "9d2b68dc707cca9918440d3cd46dec4ed783c4fbf4b3f09100f57993ebb37408",
+   "swf": {
+    "version": 10,
+    "width": 554.0,
+    "height": 566.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07e.swf",
+   "size": 73196,
+   "sha256": "dcecc8ee91c69ff93ce710d26d25d4cada19a6520c1f03aee07e55181e7d5a0e",
+   "swf": {
+    "version": 10,
+    "width": 632.0,
+    "height": 476.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07f.swf",
+   "size": 122148,
+   "sha256": "2db2522b573226f1bdd381e9b44f38c407b6ee111d2874d0036d6a7038bac898",
+   "swf": {
+    "version": 10,
+    "width": 705.0,
+    "height": 454.0,
+    "fps": 24.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/07/07g.swf",
+   "size": 243440,
+   "sha256": "540edd827f578ed055c2ee0112b376a6816d4e9fc3896213f68aa8e2e4c414e3",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 464.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/08/08a.swf",
+   "size": 129773,
+   "sha256": "6cd0cdfe8d47604a2f8d8ae1c5ecfb671714f10ab3cec9e5e9100569262bd0b8",
+   "swf": {
+    "version": 10,
+    "width": 684.0,
+    "height": 563.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/08/08b.swf",
+   "size": 86359,
+   "sha256": "49a040d62b4f18b8615c45094efb9e60cfcb1e2cf5992078e03da0db7e4f6c0c",
+   "swf": {
+    "version": 10,
+    "width": 661.0,
+    "height": 565.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/08/08d.swf",
+   "size": 139053,
+   "sha256": "2861e0872ff3fd37f04434aad4ef527df65f485e8e109446083cb8b8003083c6",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 385.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/assets/08/08e.swf",
+   "size": 74908,
+   "sha256": "e5750dd1367b0d17cbd8f472427d3e2db905e1b3692a7394d2b1b1b0c3cc655b",
+   "swf": {
+    "version": 10,
+    "width": 424.0,
+    "height": 677.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/03/config.xml",
+   "size": 15360,
+   "sha256": "65e0801eada0ae248a44172deb320648da9305fec290d73de417996cf8c59b46"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/01/01a.swf",
+   "size": 81896,
+   "sha256": "fa617e704a2e332a925aa6babca7f231dd6051a3bb17d6dd44fc4537766afb7c",
+   "swf": {
+    "version": 10,
+    "width": 396.0,
+    "height": 590.0,
+    "fps": 24.0,
+    "frames": 14,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/01/01c.swf",
+   "size": 87237,
+   "sha256": "3d34a061961a73da37c155cc261de6a08367789abbcf559055729af1e7248507",
+   "swf": {
+    "version": 10,
+    "width": 377.0,
+    "height": 632.0,
+    "fps": 24.0,
+    "frames": 27,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/01/01d.swf",
+   "size": 51381,
+   "sha256": "37842757569e62b5fcec41fd588a6cabd21e9e5d789cfcde2e7ab4f83b5ce8f3",
+   "swf": {
+    "version": 10,
+    "width": 359.0,
+    "height": 624.0,
+    "fps": 24.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/02/02b.swf",
+   "size": 122626,
+   "sha256": "116b87ea1965af51c32d09c4d40c197373774a0c41a3b27c6eb20582c28b8202",
+   "swf": {
+    "version": 10,
+    "width": 857.0,
+    "height": 641.0,
+    "fps": 24.0,
+    "frames": 50,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/02/02c.swf",
+   "size": 91648,
+   "sha256": "b2dd6a9ccaca8a283d66be50daeafbdc647db3dcbbc7944a95c420ed3936436a",
+   "swf": {
+    "version": 10,
+    "width": 568.0,
+    "height": 690.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/02/02d.swf",
+   "size": 161227,
+   "sha256": "e081ed6c6ad1788b280acfd0093c41682b5cce98d01b5a7222755f38690a4ebe",
+   "swf": {
+    "version": 10,
+    "width": 786.0,
+    "height": 788.0,
+    "fps": 24.0,
+    "frames": 5,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/02/02e.swf",
+   "size": 170867,
+   "sha256": "24b4d53891cc6195d523113a675112b2171f44f741269beabbf368ffdae91e2f",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 607.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/03/03a.swf",
+   "size": 142751,
+   "sha256": "0c9ca4feb8d9cda7a27d2245e91404fec4319f896f9fe1751778df0afbdadc5d",
+   "swf": {
+    "version": 10,
+    "width": 812.0,
+    "height": 713.0,
+    "fps": 24.0,
+    "frames": 33,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "_03a_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/03/03b.swf",
+   "size": 148624,
+   "sha256": "a6e700cabea6a8fb18027564ed1778e218712f98d586ee5d7a9d5c1ed106189f",
+   "swf": {
+    "version": 10,
+    "width": 517.0,
+    "height": 752.0,
+    "fps": 24.0,
+    "frames": 27,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/03/03d.swf",
+   "size": 167167,
+   "sha256": "68497cf81813748a60882ca1d92e824a8932d31984b376d710a6020e679de298",
+   "swf": {
+    "version": 10,
+    "width": 536.0,
+    "height": 1156.0,
+    "fps": 24.0,
+    "frames": 30,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04a.swf",
+   "size": 133052,
+   "sha256": "a959a014d2715bc71730b5cc755c263cf83fd188c4f0b0ea9ba486837a338034",
+   "swf": {
+    "version": 10,
+    "width": 517.0,
+    "height": 926.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04b.swf",
+   "size": 130538,
+   "sha256": "38ff2e72874b4cfccc419110e9846c1fe5ebe9fa2471c6e9dd200f9115983093",
+   "swf": {
+    "version": 10,
+    "width": 836.0,
+    "height": 505.0,
+    "fps": 24.0,
+    "frames": 10,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04c.swf",
+   "size": 110788,
+   "sha256": "a8875384e1ffc962512819844ce31251f67c342986167d24775d8b19cce66b76",
+   "swf": {
+    "version": 10,
+    "width": 838.0,
+    "height": 477.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04d.swf",
+   "size": 119845,
+   "sha256": "10e885d7a41c4991513efdd8466691c24b76bc9df02a1face90b1961a151df2a",
+   "swf": {
+    "version": 10,
+    "width": 504.0,
+    "height": 1104.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04e.swf",
+   "size": 61110,
+   "sha256": "4f674b332f565344a25ce7b37a0fa9152e86ca982c48b94e65520b3e40fd9994",
+   "swf": {
+    "version": 10,
+    "width": 413.0,
+    "height": 1081.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/04/04f.swf",
+   "size": 64949,
+   "sha256": "79d9da67a5fe53777aaa0de35f81ab5527a19ae3196be30c33c734c5675c5661",
+   "swf": {
+    "version": 10,
+    "width": 410.0,
+    "height": 1075.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/05/05a.swf",
+   "size": 113452,
+   "sha256": "092f373edd2b73355e4ab4abed9ee0dcaab06f2bfa260b94994eedac430d21d5",
+   "swf": {
+    "version": 10,
+    "width": 460.0,
+    "height": 746.0,
+    "fps": 24.0,
+    "frames": 17,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/05/05c.swf",
+   "size": 100329,
+   "sha256": "ccdc2f1a90323ecca8c4a535d6fae0abd7f9f14e83a551c1ab440154eae588af",
+   "swf": {
+    "version": 10,
+    "width": 906.0,
+    "height": 539.0,
+    "fps": 24.0,
+    "frames": 9,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/05/05g.swf",
+   "size": 57794,
+   "sha256": "cccc2d3e82cbcfa6fc6f70838290cdf670f40bfc1bd66c2356056108c91c92e3",
+   "swf": {
+    "version": 10,
+    "width": 726.0,
+    "height": 577.0,
+    "fps": 24.0,
+    "frames": 9,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/06/06a.swf",
+   "size": 131647,
+   "sha256": "ec16799036abdd24c6765616d809dcf4db9c56d70838bd1e9cdc659f349bc9d2",
+   "swf": {
+    "version": 10,
+    "width": 809.0,
+    "height": 728.0,
+    "fps": 24.0,
+    "frames": 20,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/06/06b.swf",
+   "size": 89754,
+   "sha256": "82e0495b3c17656be1d1a97d1f2818ff8f7fd863222d6643815fc6d0c0a0afca",
+   "swf": {
+    "version": 10,
+    "width": 540.0,
+    "height": 728.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/06/06d.swf",
+   "size": 328831,
+   "sha256": "d7829b04965bbbc11c74d524fe5b03acc73461867dd04443a985b3ca5b9a77dd",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 958.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/07/07a.swf",
+   "size": 84893,
+   "sha256": "667d1122d95b7dd96ed33f64d843a9029a7bb4d5ecbce579fa018c06ddedd6d5",
+   "swf": {
+    "version": 10,
+    "width": 598.0,
+    "height": 707.0,
+    "fps": 24.0,
+    "frames": 10,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/07/07e.swf",
+   "size": 220727,
+   "sha256": "b0043d9939a0d29271cace91adf89001f919cb168ec2ab629875f3869d27ed26",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 654.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/08/08a.swf",
+   "size": 407473,
+   "sha256": "124c91422beb738c9533f2df4b5835f39ecb2e640b933fb80924329ffcb43ae7",
+   "swf": {
+    "version": 10,
+    "width": 1375.0,
+    "height": 778.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/08/08b.swf",
+   "size": 119178,
+   "sha256": "ae250f33c8781f5d70489a63a0e054fcafe57e8b156c7a545776c818d2970b1a",
+   "swf": {
+    "version": 10,
+    "width": 372.0,
+    "height": 595.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/assets/08/08d.swf",
+   "size": 62728,
+   "sha256": "cefd5549c59b4d34e1ff08d2290dabfbad0e299daa2bc45fe1611d55f0823315",
+   "swf": {
+    "version": 10,
+    "width": 415.0,
+    "height": 484.0,
+    "fps": 24.0,
+    "frames": 7,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/04/config.xml",
+   "size": 13075,
+   "sha256": "940518192b32abb13e8baa5395b649b02db11fba84ff6c3ccd6467e069a44f39"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/01/01a.swf",
+   "size": 335666,
+   "sha256": "292b9312c98625020969d21110d91a0bf47d2fcca11b8dcacdd8616fb16a0d1f",
+   "swf": {
+    "version": 11,
+    "width": 1199.0,
+    "height": 1375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/02/02a.swf",
+   "size": 140194,
+   "sha256": "f87004fe1a3250abb004066b1213703c8db4d3299f1385b09912d4d56f8f00f4",
+   "swf": {
+    "version": 15,
+    "width": 778.0,
+    "height": 783.0,
+    "fps": 24.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/02/02c.swf",
+   "size": 94673,
+   "sha256": "ddb39338c6b93496319ee0716e97f5350ae5fb1d1887d34d0b69336caeec89ad",
+   "swf": {
+    "version": 15,
+    "width": 580.0,
+    "height": 509.0,
+    "fps": 24.0,
+    "frames": 29,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/02/02d.swf",
+   "size": 63808,
+   "sha256": "69d44f09fd416413c98f9eb2e952d7212e44c30819780c5f6f9990d1f3ca1e66",
+   "swf": {
+    "version": 11,
+    "width": 580.0,
+    "height": 509.0,
+    "fps": 24.0,
+    "frames": 19,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/02/02f.swf",
+   "size": 73617,
+   "sha256": "fc633e63f3f384de4de06f96787ae30c2343fcd950c6844a27edb886cc626369",
+   "swf": {
+    "version": 15,
+    "width": 580.0,
+    "height": 510.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/03/03a.swf",
+   "size": 50180,
+   "sha256": "68197175eec650b0f4457535d2cb2607b0a2030682c710fc9f01e811ed32d5a5",
+   "swf": {
+    "version": 15,
+    "width": 377.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/03/03b.swf",
+   "size": 110774,
+   "sha256": "a98b4dc9b1a9d5b0f348b30a42ae93a57c32bd312ae07a760d822d881ea7fedb",
+   "swf": {
+    "version": 15,
+    "width": 367.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 14,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/03/03c.swf",
+   "size": 61022,
+   "sha256": "6496765b72a3ba6d6d148453e39ee8dd533f072bffb430c31d820b0c78f1933f",
+   "swf": {
+    "version": 15,
+    "width": 368.0,
+    "height": 633.0,
+    "fps": 24.0,
+    "frames": 72,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/03/03d.swf",
+   "size": 108000,
+   "sha256": "0ee44967808e66c1398c1c61b5673d1fe6af662658a9257a132c39bbddbfbd93",
+   "swf": {
+    "version": 15,
+    "width": 1192.0,
+    "height": 423.0,
+    "fps": 24.0,
+    "frames": 28,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/03/03e.swf",
+   "size": 208358,
+   "sha256": "c1a155a057a146383e146e36d4d63c4bbfbb949b3fec83e4ab255e8327ed6b76",
+   "swf": {
+    "version": 15,
+    "width": 1194.0,
+    "height": 718.0,
+    "fps": 24.0,
+    "frames": 37,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/04/04a.swf",
+   "size": 142168,
+   "sha256": "f556c2def1a4f5d2bc3108fe14800edfca7d6cd6f776819c90a4d46313e7baae",
+   "swf": {
+    "version": 15,
+    "width": 1191.0,
+    "height": 387.0,
+    "fps": 24.0,
+    "frames": 60,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/04/04b.swf",
+   "size": 95341,
+   "sha256": "e37152d819a7f1cad159fb322e013c587eadac092e6a0576f2f0fbdae45690db",
+   "swf": {
+    "version": 15,
+    "width": 657.0,
+    "height": 594.0,
+    "fps": 24.0,
+    "frames": 49,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/04/04c.swf",
+   "size": 75397,
+   "sha256": "d566ccf782d9ecb50651800e51646cb6fab142ea0e0875bc8d6d5dbc61484461",
+   "swf": {
+    "version": 15,
+    "width": 488.0,
+    "height": 595.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/04/04d.swf",
+   "size": 271710,
+   "sha256": "db0e0180ddeab20bc18fcdd247e827657fc77199e5cf3b04c380949e6672c51a",
+   "swf": {
+    "version": 11,
+    "width": 824.0,
+    "height": 830.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/04/04f.swf",
+   "size": 74304,
+   "sha256": "794201c21ae595fab7cb42eb3cdad82845bd9bc58d1a6ff07ed6985628b8cee3",
+   "swf": {
+    "version": 15,
+    "width": 576.0,
+    "height": 384.0,
+    "fps": 24.0,
+    "frames": 34,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/05/05a.swf",
+   "size": 69261,
+   "sha256": "94704ce0528804992e2644680edbc1efecef131b38263bc0aacd9fae10583fec",
+   "swf": {
+    "version": 15,
+    "width": 248.0,
+    "height": 1118.0,
+    "fps": 24.0,
+    "frames": 68,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/05/05b.swf",
+   "size": 195376,
+   "sha256": "1b1f63fc3036e9ab31a43d588d099f34f3d0544884e80e41277cf7df194e1753",
+   "swf": {
+    "version": 11,
+    "width": 747.0,
+    "height": 1215.0,
+    "fps": 24.0,
+    "frames": 69,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/05/05c.swf",
+   "size": 80381,
+   "sha256": "1c4a1ce7b7ddb3b28b0d5ba2f0e55ecd18862acbcbf19fa1420462b8235d6371",
+   "swf": {
+    "version": 15,
+    "width": 314.0,
+    "height": 1124.0,
+    "fps": 24.0,
+    "frames": 41,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/06/06a.swf",
+   "size": 63894,
+   "sha256": "d4ac3c17b4c800a931b644e881554e663d0d24f58837ba51fd2df1acb9cdd6b2",
+   "swf": {
+    "version": 15,
+    "width": 377.0,
+    "height": 633.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/06/06d.swf",
+   "size": 217253,
+   "sha256": "0114e9c4516fae3b3e3b4fedb3f1ed8eba417408fe939db548ec6bbc976ff1db",
+   "swf": {
+    "version": 15,
+    "width": 1189.0,
+    "height": 700.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/06/06e.swf",
+   "size": 112623,
+   "sha256": "44575968bbb3593eeef48a265b06b26ed2f25bcdaf8c7876292cbb5350f31574",
+   "swf": {
+    "version": 15,
+    "width": 1193.0,
+    "height": 448.0,
+    "fps": 24.0,
+    "frames": 36,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/07/07c.swf",
+   "size": 399261,
+   "sha256": "0d474f00eb9bcb1039b21e683ac005ef511d320e65c0ce82d34ab51eb5061325",
+   "swf": {
+    "version": 11,
+    "width": 1260.0,
+    "height": 1154.0,
+    "fps": 24.0,
+    "frames": 33,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/07/07d.swf",
+   "size": 155681,
+   "sha256": "9f63b2fe44e8e18730aa1fc07d70fba1418884dbd4538fb68a11acd4ef72085d",
+   "swf": {
+    "version": 15,
+    "width": 592.0,
+    "height": 520.0,
+    "fps": 24.0,
+    "frames": 22,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/07/07e.swf",
+   "size": 108862,
+   "sha256": "3ebe392ac035e554e31de295468bdc4c3d0089daf059219102d5be8aec2e2e3e",
+   "swf": {
+    "version": 15,
+    "width": 562.0,
+    "height": 513.0,
+    "fps": 24.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/assets/08/08d.swf",
+   "size": 180038,
+   "sha256": "cb85048c30f9ffb178a911dfc7f1da7fc2b09f835b3330feb4bd675f989d5310",
+   "swf": {
+    "version": 11,
+    "width": 1195.0,
+    "height": 833.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/ben10/05/config.xml",
+   "size": 13726,
+   "sha256": "9d8c504fff8f274fc21260205587297ebfb231a42edbcfb76ca47c6bf37f4b2b"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/eComic.swf",
+   "size": 29594,
+   "sha256": "ad9e82657c0a87e801bcac2ba378233a089904569c3e7e935d71bf23574162d3",
+   "swf": {
+    "version": 10,
+    "width": 980.0,
+    "height": 650.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "com.cartoonnetworkasia.eComic",
+     "com.omniture",
+     "com.cartoonnetworkasia.display",
+     "com.cartoonnetworkasia.util",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "eComic_fla"
+    ],
+    "loaders": [
+     "eComic_fla.loading_holder_2",
+     "loading_circle"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/eComic_1_1.swf",
+   "size": 38843,
+   "sha256": "80d3440b8ed951ef3acd79c89bf3a14aacf793e195d880998bcfeac5d66e0de0",
+   "swf": {
+    "version": 10,
+    "width": 980.0,
+    "height": 630.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "com.cartoonnetworkasia.eComic",
+     "com.omniture",
+     "com.cartoonnetworkasia.display",
+     "com.cartoonnetworkasia.util",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "com.adobe.utils",
+     "eComic_1_1_fla"
+    ],
+    "loaders": [
+     "loading_circle"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/index.html",
+   "size": 4065,
+   "sha256": "54cfdbf376af556e8e3a662213ff3da515c8081eef21a3d777618d1d048faa74",
+   "main": true
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/ecomic/en/js/swfobject.js",
+   "size": 8868,
+   "sha256": "aad4f11790ae41d11a7c7bb613b9f82206f37eb4894966fe15e5f880c5d9b72a"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/layout/en/game/img/badge_module.swf",
+   "size": 73250,
+   "sha256": "1b3cd6f5e1745ffcd5719c70548c60b76082115b36bf722dd120080bc4638d65",
+   "swf": {
+    "version": 17,
+    "width": 1000.0,
+    "height": 195.0,
+    "fps": 12.0,
+    "frames": 22,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/cdn.js",
+   "size": 577,
+   "sha256": "be08ee14cf6a74b09705d6aa1f1041426d946e762cdc81c4ceee7c22043c42c8"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/common.js",
+   "size": 17431,
+   "sha256": "6fe595bb2f2e6bd3f678f06e8e093dd1eec218f3a32fa146739f3d2686046d13"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/contest.js",
+   "size": 7511,
+   "sha256": "ff1af84a94dca20e67b03be431e2fd1116f3cca3e5df5628004dcfa406543ed2"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/cookie.js",
+   "size": 1421,
+   "sha256": "6a22ba1c3a8cc688a872f6a114c42f8f2d0c923987c1a7ea2d73e3ecfa63793e"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/country_code.js",
+   "size": 10588,
+   "sha256": "2b279388598cb32d788b8e8a0f8a7b42d4536de2ab79e08ba5e36391f3ef026e"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/date.js",
+   "size": 12211,
+   "sha256": "fbd4251faff5e0e310ce6b7ceb45fdf689ebdd2f2fc8cb9aa01971a0f4436a91"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/flash.js",
+   "size": 897,
+   "sha256": "560d70984ec8687d67b862785446ca40525b4c2c3c50b8f6f2104c682274e1dd"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/globalnav.js",
+   "size": 5825,
+   "sha256": "b22ada6ee2c54b58b9634ba2fdb7ba3792b92d8e2d3993956c9b3cabb97445e0"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/jquery/jquery-1.4.2.min.js",
+   "size": 72174,
+   "sha256": "e23a2a4e2d7c2b41ebcdd8ffc0679df7140eb7f52e1eebabf827a88182643c59"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/jquery/jquery-ui.min.js",
+   "size": 206991,
+   "sha256": "9beb42abc9da03187ae4983742c5bc51ce0667003695795efc69b56d543ae3bd"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/jquery/jquery.md5.js",
+   "size": 9287,
+   "sha256": "50d474e9a0f04527cc54d2e81cf176de5023e14482805f59e1ede1713dd2e224"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/json.js",
+   "size": 17413,
+   "sha256": "356614d2260c69b92680d59e99601dcd5e068f761756f22fb959b5562b9a7d62"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/rc4.inc.js",
+   "size": 1268,
+   "sha256": "e3017099f94a06c7892bc640b0bf85dba618ebe7157be2fa616f0c7b9b5ed7d3"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/scripts/tracer.js",
+   "size": 582,
+   "sha256": "be5d3fd63c4944f914562f8bb60489f8fad5e900daa8a6c7f2e4b9d22fa12aec"
+  }
+ ]
+}

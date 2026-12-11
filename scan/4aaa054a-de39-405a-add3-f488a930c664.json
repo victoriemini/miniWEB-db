@@ -1,0 +1,105 @@
+{
+ "id": "4aaa054a-de39-405a-add3-f488a930c664",
+ "title": "Avalaunch!",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventure-time/avalaunch/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/avalaunch/assets.swf",
+   "size": 1278912,
+   "sha256": "02c9f89efb37b9fa522cbed6d559003d2f4383d18f9a92f1ef7c5747b0e75a0d",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/avalaunch/main.swf",
+   "size": 103108,
+   "sha256": "ddf76df0b83f9406e01aa823d485e65840973d62ce24771defda866d23e01d31",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 164,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "bonus.states",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "caurina.transitions",
+     "Box2D.Common.Math",
+     "bonus.errors",
+     "Box2D.Collision.Shapes",
+     "bonus",
+     "cb.media",
+     "cb.data"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KeyboardEvent"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/avalaunch/preloader.swf",
+   "size": 23038,
+   "sha256": "d3be10c400f4c55f0782950ba9751c0fce9623d5a5238fa396a43e37e41d0fa6",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "preloader_fla.CNGamesAnimation_6",
+     "preloader_fla.LoadingProgress_2",
+     "preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

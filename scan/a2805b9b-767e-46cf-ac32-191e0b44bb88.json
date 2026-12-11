@@ -1,0 +1,50 @@
+{
+ "id": "a2805b9b-767e-46cf-ac32-191e0b44bb88",
+ "title": "The Powerpuff Girls Movie: Stack'N'Match",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/stackyl.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/stackyg.swf",
+   "size": 92980,
+   "sha256": "b9ac2dfe2504bcf8e81e7ccb6f3ae12ed61db6f409edb0574104f9ce92f449cd",
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 12.0,
+    "frames": 34,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/stackyl.swf",
+   "size": 15501,
+   "sha256": "38e4ebcf6e60f21335d509aff59c5cd5440cb992fe8f7840004ef4f2b0ad494f",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

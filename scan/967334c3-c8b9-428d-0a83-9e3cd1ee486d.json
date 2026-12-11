@@ -1,0 +1,20 @@
+{
+ "id": "967334c3-c8b9-428d-0a83-9e3cd1ee486d",
+ "title": "Infect-ed: The Tainted Jawbreaker Game",
+ "platform": "Shockwave",
+ "url": "http://img-hws.y8.com/cloud/y8-dcr-game/contents/item_versions/dcr_games/214/original/infect_ed.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/eee_infected_it.dcr",
+   "size": 683011,
+   "sha256": "50d79136bd0ff9329f54050ccf2e29446ac3a9b498a24e031b2cfae2861f0d8e"
+  },
+  {
+   "path": "img-hws.y8.com/cloud/y8-dcr-game/contents/item_versions/dcr_games/214/original/infect_ed.dcr",
+   "size": 538669,
+   "sha256": "da3d672ed9cf5c06512de966a44b1b73d408aff9aeb05a067233becff576bb3d",
+   "main": true
+  }
+ ]
+}

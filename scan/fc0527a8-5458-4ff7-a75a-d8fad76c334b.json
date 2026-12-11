@@ -1,0 +1,985 @@
+{
+ "id": "fc0527a8-5458-4ff7-a75a-d8fad76c334b",
+ "title": "Ben 10 Omniverse: Galactic Monsters Collection",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/galacticmonsters/GameCreatorBen10.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/448/alien-rivals/game/sa/ben10_alienrivals_v2_280820.0214b41e/scripts/register-sw.js",
+   "size": 270,
+   "sha256": "18fe572e42d7cd5834e892d5eb3613bc49f64477831a2dc2568b39341376ef65"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/blitzwolfer.swf",
+   "size": 136296,
+   "sha256": "003f03d89788386f9e8dc22be17504f4b838d3b6017a05220487f88f2fe962ac",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 126,
+    "packages": [
+     "com.cn.gmaker",
+     "blitzwolfer_fla",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "bidon",
+     "invisible.box"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/blitzwolfer_sound.swf",
+   "size": 282961,
+   "sha256": "ee6ba59b8b449c12adad7cab3d0b5a1344502460d252b25b8884c874a47f58e8",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/characters/blitzwolfer.swf",
+   "size": 136296,
+   "sha256": "003f03d89788386f9e8dc22be17504f4b838d3b6017a05220487f88f2fe962ac",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 126,
+    "packages": [
+     "com.cn.gmaker",
+     "blitzwolfer_fla",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "bidon",
+     "invisible.box"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/characters/blitzwolfer_sound.swf",
+   "size": 282961,
+   "sha256": "ee6ba59b8b449c12adad7cab3d0b5a1344502460d252b25b8884c874a47f58e8",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/characters/help_ben10.swf",
+   "size": 184339,
+   "sha256": "35cd32506cf00a3b03a768d6446963a8f5b74ddb76c34f7befc8185a7918c566",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 80,
+    "packages": [
+     "help_ben10_fla",
+     "com.cn.gmaker",
+     "help.sub1",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "help.bt",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/characters/snareoh.swf",
+   "size": 124599,
+   "sha256": "2ab5e3b4a9607e1e316da05b1de47b5277298c77c1087ea7a80f564ba5a3f3c1",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 135,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "snareoh_fla",
+     "bidon",
+     "invisible.box"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/characters/snareoh_sound.swf",
+   "size": 362137,
+   "sha256": "68821b9eac74a4fd30953809d7a97b140374ea3c756fae1a1730016f968ac3c6",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/config.xml",
+   "size": 612,
+   "sha256": "2535cd2b54538276023e558f9da19e7376bcc92e05dc5994939fec29530a7ef4"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/config_oc_ben10.xml",
+   "size": 2279,
+   "sha256": "77002896af978627a3253c648c11a2fd7ec8180ee18916fd50915dad66557092"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/config_player_ben10.xml",
+   "size": 1045,
+   "sha256": "f4eac6722cfd3eea468ea2843c6843875a953ee09ba17f9e0b6e51d473f30a6e"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/debugHelp.swf",
+   "size": 143918,
+   "sha256": "716209d9597d44f6534cec081e18a489fc4f60384f39cd358aa612c58ef41fa7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "debugHelp_fla",
+     "help.sub1",
+     "net.yamago.event",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.ultimatecollection",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "help.bt"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/GameCreatorBen10.swf",
+   "size": 666121,
+   "sha256": "7d14e4cde5de489b1792ca985badefa7a083d55786c1b3aa7bbf2abf85476893",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 419,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "net.yamago.gui",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.event",
+     "net.yamago.shell",
+     "flashx.textLayout.events"
+    ],
+    "loaders": [
+     "net.cyclo.loading.CycloLoader",
+     "net.cyclo.loading.CycloLoaderListener",
+     "net.cyclo.loading.CycloLoaderMgr",
+     "net.cyclo.loading.ICycloLoaderListener",
+     "net.cyclo.loading.file.LoadingFile",
+     "net.cyclo.loading.file.LoadingFileDisplay",
+     "net.cyclo.loading.file.LoadingFileSnd",
+     "net.cyclo.loading.file.LoadingFileTxt",
+     "net.cyclo.loading.file.MyFile",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesCloseS",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingCart"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/lang/en/DIN.swf",
+   "size": 16742,
+   "sha256": "2b49310016b9f50d9e34e3e4929e74e0497962a99d8ad8803fc61b2b6a6727b7",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "DIN_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/lang/en/main_en.xml",
+   "size": 3897,
+   "sha256": "f4c3ee38a751cda17b0ff53a5bfca2ffe360d2a2e5ffaecb99e55cf01ef9f029"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/lang/en/PiekosFX Basic BB.swf",
+   "size": 20600,
+   "sha256": "d8641731f8a3b42bf3d01fb3d4ce39a2e0a7fcd85f2cf141c239a0c86271d056",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "PiekosFXBasicBB_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/launcher_ben10.swf",
+   "size": 769490,
+   "sha256": "0a6bd9a084e3bf0560e998ba2ac17a5a21de45fa544c9e46eb4b311b769d3451",
+   "swf": {
+    "version": 14,
+    "width": 750.0,
+    "height": 600.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 438,
+    "packages": [
+     "com.cn.gmaker",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "flashx.textLayout.events",
+     "net.yamago.templates"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/ocshell_sound_ben10.swf",
+   "size": 190814,
+   "sha256": "84ac0c4dffc72e05eb5ae7e59f3ff90644b7705d57ef250aa908f67c0f6be779",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/player_main_ben10.swf",
+   "size": 161970,
+   "sha256": "0c4783fd196e9f42f7ed859777fbe51e96a76b3933369f78b9facc9a5dc208f5",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 227,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "player_main_ben10_fla",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "bt",
+     "net.yamago.text",
+     "net.yamago.lang"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/player_preload_ben10.swf",
+   "size": 72608,
+   "sha256": "209af570eda1198f787afe6c579a09dc4e1209d6dd169313f7c268f43cc626ce",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 53,
+    "as": 3,
+    "classes": 97,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.gui",
+     "net.yamago.tools",
+     "com.cn.gmaker",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.system",
+     "com.cartoonnetwork.apps"
+    ],
+    "loaders": [
+     "bmc_preload_bg",
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "player_preload_ben10_fla.fpsbg_7"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/player_sound_ben10.swf",
+   "size": 180671,
+   "sha256": "fbc49dd618cabaf738f0767c4ce26451d87cecec1224420cfe87f00a549b4ba3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/preload.swf",
+   "size": 146970,
+   "sha256": "d75bfde7a2ef63fdbd32afeca4c6416e84cf42de152cfce6404900e8982c2ffd",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 101,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.gui",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.text",
+     "net.yamago.loader",
+     "net.yamago.lang",
+     "net.yamago.ultimatecollection",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesCloseS",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.system.ConfigLoader",
+     "net.yamago.ultimatecollection.shell.PreloadOC",
+     "net.yamago.ultimatecollection.shell.Preloadben10OC",
+     "preload_fla.LoadingProgress_4",
+     "preload_fla.fpsbg_19"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/blitzwolfer_0.xml",
+   "size": 21237,
+   "sha256": "b5fac6b50e15e8774d235450e50d46dd265c049f8aa8d2efa6d2eea2d35e6de5"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/blitzwolfer_1.xml",
+   "size": 31373,
+   "sha256": "e78ad6ff4857c8f87069433045f733351409783586de65646a93b29b2372c856"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/blitzwolfer_2.xml",
+   "size": 31202,
+   "sha256": "d386dca6c54709d3331a6402beacc88501b900d451394bad0591bb8897070672"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/blitzwolfer_3.xml",
+   "size": 24045,
+   "sha256": "09d4ac8357c0116960d3ecb207baca9e96533c00fddcabead3434a71b5642949"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/blitzwolfer_4.xml",
+   "size": 21736,
+   "sha256": "2064149da07959429a98003ff52807d5a015a797907c8190c820091f6918574c"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/snareoh_0.xml",
+   "size": 14964,
+   "sha256": "cab7319c9cc28b6b12fff51a9dcc8308791b22c5d5b929db58165716e4db2e79"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/snareoh_1.xml",
+   "size": 19514,
+   "sha256": "f007a086bf423c1d6a47ea6af15349762fc4278bd8adfac11c0939742d582c3f"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/snareoh_2.xml",
+   "size": 28808,
+   "sha256": "6849d4403c14f07e6226d5a598f5dec1b13995e3fd3a363f3b3938fc74fcff63"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/snareoh_3.xml",
+   "size": 17246,
+   "sha256": "70c87504961959f4e37044b968582830d667b10dfeb3388b1c3872b8a7b9809b"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/save/snareoh_4.xml",
+   "size": 26147,
+   "sha256": "2b82ccbad5c457c471d39449b808116ab635fda3f57d13b6e9d3572116bba614"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/shellOC.swf",
+   "size": 2465801,
+   "sha256": "147e64d81f4e1de972846c6a7ae810405349ce2e681644008a7d73f0b7abb9c3",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 533,
+    "packages": [
+     "net.yamago.ultimatecollection",
+     "shellOC_fla",
+     "net.yamago.gui",
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools"
+    ],
+    "loaders": [
+     "_BtnBGTCLoading",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/snareoh.swf",
+   "size": 124599,
+   "sha256": "2ab5e3b4a9607e1e316da05b1de47b5277298c77c1087ea7a80f564ba5a3f3c1",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 135,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.shell",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "snareoh_fla",
+     "bidon",
+     "invisible.box"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/snareoh_sound.swf",
+   "size": 362137,
+   "sha256": "68821b9eac74a4fd30953809d7a97b140374ea3c756fae1a1730016f968ac3c6",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/sound_ben10.xml",
+   "size": 2790,
+   "sha256": "7409609c77484bc3ec8fe7ee195bcae569b5841be08f8c5c8dcfd9a6e451fe94"
+  },
+  {
+   "path": "localflash/iceboxCN/galacticmonsters/sprites_ben10.swf",
+   "size": 1097520,
+   "sha256": "01463fa4386e9e590897aaba3c28a3196aaa2be2bd55536c671102e6858ebafc",
+   "swf": {
+    "version": 9,
+    "width": 1024.0,
+    "height": 768.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 569,
+    "packages": [
+     "com.cn.gmaker",
+     "sprites_ben10_fla",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "bmc_goal",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "bmc_Generator.counter",
+     "bmc_Bonus_phantom.content"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/6/game/ben-to-the-rescue/english/bentotherescue/config.xml",
+   "size": 581,
+   "sha256": "f279c6984f3eecb9934c63b08cb54a810d704fe85b4ef5cc83a7d1b3d5d8e06b"
+  }
+ ]
+}

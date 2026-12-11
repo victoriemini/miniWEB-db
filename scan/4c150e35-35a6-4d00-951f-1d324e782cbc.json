@@ -1,0 +1,20 @@
+{
+ "id": "4c150e35-35a6-4d00-951f-1d324e782cbc",
+ "title": "Dragon Ball Z Pong",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.nl/play/games/toonami/DBZpong.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/dbz_pong/game.dcr",
+   "size": 210807,
+   "sha256": "5ba4d18f7eecc95a8cb9dd5d61b75b839d0fe663ad19f333ecaf8de26578754f"
+  },
+  {
+   "path": "www.cartoonnetwork.nl/play/games/toonami/DBZpong.dcr",
+   "size": 201368,
+   "sha256": "fed7e9768886745b99644ba1024b63afcdc3b4ed13b40cad83c7e3d6eedf4f04",
+   "main": true
+  }
+ ]
+}

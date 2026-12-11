@@ -1,0 +1,32 @@
+{
+ "id": "54aaf2a5-da99-40a7-9e5f-8a66ef8c1e67",
+ "title": "Gerald McBoing Boing's SwirlyGig",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/gerald/game/swirlygig/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/gerald/game/swirlygig/game.swf",
+   "size": 579699,
+   "sha256": "049d6709849ccaa308d6d449d73a5149e0095b66fffd1827ff2b275b4b05a7e5",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

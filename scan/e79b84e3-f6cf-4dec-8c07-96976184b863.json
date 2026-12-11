@@ -1,0 +1,32 @@
+{
+ "id": "e79b84e3-f6cf-4dec-8c07-96976184b863",
+ "title": "Dragon Ball Z",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/microsites_advertiser/uk/atari/game/_img/game1.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites_advertiser/uk/atari/game/_img/game1.swf",
+   "size": 57959,
+   "sha256": "818891dc4169407a958671909dd2bfae91ccb30b22122450070919f3a2d0ec38",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 430.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 25,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

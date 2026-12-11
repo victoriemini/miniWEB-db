@@ -1,0 +1,29 @@
+{
+ "id": "fe82d0d0-870b-412f-b201-92e270adc717",
+ "title": "Pharaoh Phobia",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/coo/games/arcade/couragethecowardlydogpharaohphobia/en/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/coo/games/arcade/couragethecowardlydogpharaohphobia/en/game.dcr",
+   "size": 826455,
+   "sha256": "f0ac775188cb3b4bcd53aba89c4cd5610ddf67d4eb1788df0ac2dcd054748590"
+  },
+  {
+   "path": "cartoonnetwork.com/coo/games/arcade/couragethecowardlydogpharaohphobia/sp/game.dcr",
+   "size": 986636,
+   "sha256": "3e39ca61114fc8b1f5da00e06459eace7b59c6d37b4e5de69c50e3d2b603f463"
+  },
+  {
+   "path": "cartoonnetwork.virgilio.it/play/content/it/co_pharoahphobia/PharaohPhobiaIT.dcr",
+   "size": 1313933,
+   "sha256": "c402728759f9f55d6dcbb85da3e5b03997c05c1310f40cd805bdffdf92286cc0"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/pharoah_phobia/game.dcr",
+   "size": 980126,
+   "sha256": "271791d912fba7c344b52ff2da2ea0cf37bae790c39838c2df322e2d6e0d847d"
+  }
+ ]
+}

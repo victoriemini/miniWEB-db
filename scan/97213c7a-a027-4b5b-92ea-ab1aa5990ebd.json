@@ -1,0 +1,52 @@
+{
+ "id": "97213c7a-a027-4b5b-92ea-ab1aa5990ebd",
+ "title": "Regular Show: Winging It",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regular-show/winging-it/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/winging-it/game.swf",
+   "size": 1106310,
+   "sha256": "f8009d0004bf16c1e8aec67c84e880cbff6a15ec2c7770bccbec7ea897308838",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 25,
+    "as": 3,
+    "classes": 142,
+    "packages": [
+     "game_fla",
+     "com.game5",
+     "com.game",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.motion",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "com.game.loadingassets",
+     "game_fla.CNLoadingProgress_2",
+     "game_fla.CNPreLoaderOut_6"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

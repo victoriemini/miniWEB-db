@@ -1,0 +1,109 @@
+{
+ "id": "e0465091-6039-4222-9761-47cf2b58ab4d",
+ "title": "Stellar Showdown",
+ "platform": "Flash",
+ "url": "http://i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/StellarShowdown.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Actor/BombSheet.xml",
+   "size": 11656,
+   "sha256": "ac1498b49f170629793034ac474ce83e09a257eec4e21da04cf2c75bd6d45a5c"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Actor/PipeActorsNew.xml",
+   "size": 120187,
+   "sha256": "321e58788f5c5e22725366959f46b2e055ba1748acc9c5564177a4ba153907d1"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Actor/ShipRobin.xml",
+   "size": 30026,
+   "sha256": "fd12cef68e96ef6e930b9a6c290903b7bfdb7797131e7d57fcecfcf85e612d0e"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Enemies/EnemySheet.xml",
+   "size": 53540,
+   "sha256": "e5d864a84c058df7218c0ea352394bedaef62188a70d0eb18ba3c6ace0a3fcde"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Enemies/SpaceEnemies.xml",
+   "size": 33538,
+   "sha256": "16e3b2fd4f70c174027099ba5de125fab5d59ee2481f3f428c89546be861c4f5"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/PipeSheet.xml",
+   "size": 3417,
+   "sha256": "c4c783ce7ac4264adaa24013b36dce42e5529907a2c264cbc4a69355e016549a"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/SpaceSheet.xml",
+   "size": 2304,
+   "sha256": "41bdf630bdcb64e2af8be1c9bd263e71c42238ade48f955f189ecacc31d6adfd"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/ui/UISheet.xml",
+   "size": 9401,
+   "sha256": "70c9bae9cfad5a35942f451281faba1ba7c309e24bb58ef89ae5e97c59fd2451"
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/StellarShowdown.swf",
+   "size": 6783353,
+   "sha256": "110617c9e2b39a221711f913745fed40cd7b1c3af74da799b3f2a56c48d40e46",
+   "main": true,
+   "swf": {
+    "version": 20,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 335,
+    "packages": [
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "objects.space.enemies",
+     "Box2D.Dynamics",
+     "starling.display",
+     "Box2D.Dynamics.Contacts",
+     "starling.utils",
+     "UI",
+     "starling.events",
+     "mx.core",
+     "objects.pipes.enemies",
+     "components.weapons"
+    ],
+    "loaders": [
+     "SpaceLoader",
+     "StellarShowdown_fla.LoadingProgress_2",
+     "StellarShowdown_fla.preloader_1",
+     "UI.SpaceLoading",
+     "bossINTRO",
+     "endlevelmenuINTRO",
+     "pipemodeINTRO",
+     "spacemodeINTRO",
+     "startmenuINTRO"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

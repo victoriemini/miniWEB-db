@@ -1,0 +1,66 @@
+{
+ "id": "c0cb6716-b260-4b71-ad9f-e202e79f1d32",
+ "title": "Pokémon Diamond and Pearl: Breakdown Blast",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/toon/games/pokemon/breakdownblast/pokemoncollapse.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/toon/games/pokemon/breakdownblast/pokemoncollapse.swf",
+   "size": 561409,
+   "sha256": "415218d4c477e9c88db8794f2744bbe820b21ef92dd8dc46bd8b3d5cc774deb3",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.games-kids.com/files/swf/pokemon-breakdown-blast-1471810106.swf",
+   "size": 543850,
+   "sha256": "a57067ffddfb3856a4cc711344f6b5d714476ee3d273235104956efa1ca1bd45",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

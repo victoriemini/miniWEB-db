@@ -1,0 +1,67 @@
+{
+ "id": "d5836df9-f268-44c3-abd6-a00cc27cc0e7",
+ "title": "Battle Bowlers",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/gumball/battle-bowlers/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/gumball/battle-bowlers/game.swf",
+   "size": 7214874,
+   "sha256": "3abb64084361d38f311b62438bd5630d187cae03b0de2359c4f99b04344e8562",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 22.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 321,
+    "packages": [
+     "Gumball_fla",
+     "Objs",
+     "Objs.Enemies",
+     "Objs.PowerUps",
+     "PlayerClasses",
+     "mx.core",
+     "Objs.FX",
+     "fl.transitions.easing",
+     "fl.transitions",
+     "Objs.Balls",
+     "PowerUps",
+     "mx.utils"
+    ],
+    "loaders": [
+     "BossIntro",
+     "Gumball_fla.LoadingProgress_2",
+     "Gumball_fla.preloader_1",
+     "Objs.FX.Splash",
+     "Splash",
+     "WaterSplash1",
+     "WaterSplash2",
+     "WaterSplash3"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

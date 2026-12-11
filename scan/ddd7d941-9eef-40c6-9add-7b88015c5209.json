@@ -1,0 +1,107 @@
+{
+ "id": "ddd7d941-9eef-40c6-9add-7b88015c5209",
+ "title": "Royal Ruckus!",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/royal-ruckus/uk/royalruckus-en/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/royal-ruckus/uk/royalruckus-en/Main.swf",
+   "size": 11127023,
+   "sha256": "52c950b2ce7d961db5ad99da7f567622865940d19145125829ecbbd2ce65f759",
+   "swf": {
+    "version": 12,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1026,
+    "packages": [
+     "cmodule.Box2D",
+     "Box2DAS.Dynamics.Joints",
+     "com.greensock.plugins",
+     "Box2DAS.Common",
+     "Box2DAS.Dynamics",
+     "extras",
+     "Main_fla",
+     "Box2DAS.Collision",
+     "misc",
+     "shapes",
+     "wck",
+     "Box2DAS.Collision.Shapes"
+    ],
+    "loaders": [
+     "BKB_intro",
+     "DC_introA",
+     "IntroLoop",
+     "Main_fla.repIntroA_769",
+     "REP_intro",
+     "SSTIntroMask",
+     "cmodule.Box2D.FSM__ZSt16__introsort_loopIP6b2PairiPFbRKS0_S3_EEvT_S6_T0_T1_"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro",
+     "splash_down",
+     "splash_left",
+     "splash_right",
+     "splash_up"
+    ]
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/royal-ruckus/uk/royalruckus-en/Preloader.swf",
+   "size": 25846,
+   "sha256": "42939fa297575482ee12a855f68ade958bee6a21a2fcd3a37ffce7b13e3d1b9f",
+   "main": true,
+   "swf": {
+    "version": 12,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "Preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

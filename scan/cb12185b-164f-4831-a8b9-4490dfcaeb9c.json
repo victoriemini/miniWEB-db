@@ -1,0 +1,79 @@
+{
+ "id": "cb12185b-164f-4831-a8b9-4490dfcaeb9c",
+ "title": "Cow and Chicken: Ballet Parking",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/ballet_parking/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/ballet_parking/game.swf",
+   "size": 937261,
+   "sha256": "2d73a49ed74a989e884836a004c6d010eae2648ea84a6663468dbb073c04f028",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 558,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/balletparking/balletparking_IT.swf",
+   "size": 956296,
+   "sha256": "794dfd22f37993fd70d8c245f93469ed8fcf246f1de4c6de2ebdeca8d836b1c7",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 558,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/ballet_parking/game.swf",
+   "size": 932458,
+   "sha256": "c9ee10c14f880afea1b20e750246cf23a59fc1f09102543808a3d956567157b5",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 18.0,
+    "frames": 558,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

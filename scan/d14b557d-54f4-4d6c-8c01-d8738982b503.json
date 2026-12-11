@@ -1,0 +1,20 @@
+{
+ "id": "d14b557d-54f4-4d6c-8c01-d8738982b503",
+ "title": "Skatoony: Truckatoony",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/events/uk/truckatoon/game-hacked.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/events/uk/truckatoon/game-hacked.dcr",
+   "size": 4803462,
+   "sha256": "bc9c87f5dae86bb522daeecac32ad0b2f88617ce520401fdbe4d50c77755d143",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/events/uk/truckatoon/game.dcr",
+   "size": 1274727,
+   "sha256": "c0071839829919b96b1f0c0c960552ecbb0573406ad3d4bc86e466f727b60c83"
+  }
+ ]
+}

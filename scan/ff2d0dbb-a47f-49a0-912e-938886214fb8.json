@@ -1,0 +1,15 @@
+{
+ "id": "ff2d0dbb-a47f-49a0-912e-938886214fb8",
+ "title": "KND Operation R.O.B.B.E.R.S",
+ "platform": "Shockwave",
+ "url": "http://static0.cartoonnetwork.asia/game/en/cknd/operation_robbers/knd_tren.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/cknd/operation_robbers/knd_tren.dcr",
+   "size": 2349832,
+   "sha256": "abd6897ddc0193ededd7f28a3dff15a270385424d67f33f0e38bba861f1c89e4",
+   "main": true
+  }
+ ]
+}

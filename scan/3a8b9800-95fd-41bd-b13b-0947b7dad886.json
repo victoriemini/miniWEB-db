@@ -1,0 +1,77 @@
+{
+ "id": "3a8b9800-95fd-41bd-b13b-0947b7dad886",
+ "title": "Oggy and the Cockroaches: Craaa-ssssh!",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/crashh_hack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/badge_popup.swf",
+   "size": 55851,
+   "sha256": "7250fb9e4d7b3e6064337604db6793f7ed910133f2ad49cd06d17a0303a3f410",
+   "swf_error": "error('Error -5 while decompressing data: incomplete or truncated stream')"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/crashh.swf",
+   "size": 603486,
+   "sha256": "e25077d4b5a3ec52c870884871794a44a8d99477dfbbd6ac9884f9812ab6a734",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 83,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/crashh_hack.swf",
+   "size": 603454,
+   "sha256": "5472255827379d2befa94db0759357455d264f301abda73bf99d88480067c5cf",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 83,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/settings.xml",
+   "size": 109,
+   "sha256": "d566d0f8bd76c4c25daa2bbde6c2bf75d1a6bf860dcaaf347ac0258c18485e5f"
+  }
+ ]
+}

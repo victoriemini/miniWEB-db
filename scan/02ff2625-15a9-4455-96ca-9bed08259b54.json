@@ -1,0 +1,33 @@
+{
+ "id": "02ff2625-15a9-4455-96ca-9bed08259b54",
+ "title": "Super Squad",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Crossover-SuperSquad.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Crossover-SuperSquad.swf",
+   "size": 901127,
+   "sha256": "3ce619b5d71e254cbffb3a5e917c0cf2c4bea488ec5cb0c0647c2ef5e95022e9",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

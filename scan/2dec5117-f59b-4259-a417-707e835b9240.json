@@ -1,0 +1,99 @@
+{
+ "id": "2dec5117-f59b-4259-a417-707e835b9240",
+ "title": "Rapid River Rescue!",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/roll_no21/rapid_river_rescue/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/rapid_river_rescue/Krishna.swf",
+   "size": 1813525,
+   "sha256": "4433296e5e2c4242430d8e2f371859c92a450af2e4bad7b157393d1ff6b2c581",
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 123,
+    "packages": [
+     "Krishna_fla",
+     "com.greensock.plugins",
+     "be.boulevart.as3",
+     "com.apargames",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.apargames.cnfiles",
+     "com.greensock.easing",
+     "EndArrayPlugin.as$221",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "LoadingClip",
+     "Splash",
+     "Splash1",
+     "Splash2",
+     "Splash3",
+     "Splash4",
+     "Titlesplash"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/rapid_river_rescue/localized/en-us/text/alltext.xml",
+   "size": 2625,
+   "sha256": "fa7f794753b9cc00f66db1f2ff9a6727fcc6bd699eb9f4dd6102c3e71d651057"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/rapid_river_rescue/localized/en-us/text/images.xml",
+   "size": 619,
+   "sha256": "ab410178376a7f817e25782cb2c5e7f937dffb55ab16579352028ff734aee0f1"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/roll_no21/rapid_river_rescue/main.swf",
+   "size": 17233,
+   "sha256": "03d33c8bbba5e97cdc2542f7f852827763e9afa5c9573f03b322395a52c7cf9d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 640.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "main_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

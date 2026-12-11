@@ -1,0 +1,33 @@
+{
+ "id": "c5c6b838-8d3e-324f-aba5-7e5d5a947ea5",
+ "title": "Hong Kong Phooey: Mahjong",
+ "platform": "Flash",
+ "url": "http://www.gametur.com/games/HongKongPhooeyMahjong.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.gametur.com/games/HongKongPhooeyMahjong.swf",
+   "size": 422889,
+   "sha256": "03f2af8bff61eed9d1452a4e6af59a5a89ee756abfdb63cbfe48180a1efb5329",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loader",
+     "loading"
+    ]
+   }
+  }
+ ]
+}

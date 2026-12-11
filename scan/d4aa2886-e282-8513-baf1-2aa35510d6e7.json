@@ -1,0 +1,229 @@
+{
+ "id": "d4aa2886-e282-8513-baf1-2aa35510d6e7",
+ "title": "Humungosaur Giant Force",
+ "platform": "Flash",
+ "url": "http://localflash/ben10giantforce/mainapp.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/ben10giantforce/config/config.xml",
+   "size": 36613,
+   "sha256": "eca902e183616480902955f872917eaba616e40e5a15bbb5d4c7f15d9c6f0c7b"
+  },
+  {
+   "path": "localflash/ben10giantforce/level2.swf",
+   "size": 285828,
+   "sha256": "77959f2cdfefda791bc904409e17c028211f7ab08232390ecc2e6fb862caadaa",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level2_fla",
+     "model"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/level3.swf",
+   "size": 263857,
+   "sha256": "ea5fd20281c5017f4cf83b6bcf7a14f47447f3e19e107a7912c22ef25a87f040",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level3_fla",
+     "model"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/level4.swf",
+   "size": 263904,
+   "sha256": "8bb8765e300fe1fd4e052a3a4b83c1e798bdd991b10e33952567cb13159bfe46",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level4_fla",
+     "model"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/level5.swf",
+   "size": 211605,
+   "sha256": "aef15643b39fb0a507b262d594e8449faf508b09e6750b00c16a695733e602e9",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level5_fla",
+     "model"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/level6.swf",
+   "size": 211591,
+   "sha256": "5ac10317210fd8b93747a1ff686c1803075e9d7d73727732f7a2b15be40e4fac",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "level6_fla",
+     "model"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/mainapp.swf",
+   "size": 4830520,
+   "sha256": "76898346039e1d1ec40754d8af52214fa000e9bb4f8982d8207307dae87a093d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 538,
+    "packages": [
+     "mainApp_fla",
+     "model",
+     "gs.plugins",
+     "com.bourre.load",
+     "com.bourre.log",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error",
+     "view",
+     "com.luminicbox.log"
+    ],
+    "loaders": [
+     "LevelPreloaderAsset",
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/sounds.swf",
+   "size": 1107525,
+   "sha256": "0030b4b70dfcd084bee350c22b9fd6e4e32f75e57886aa2465d97bed6037ec26",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 47,
+    "packages": [],
+    "loaders": [
+     "MusicIntro",
+     "VideoIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/ben10giantforce/texts/texts-eng.xml",
+   "size": 1711,
+   "sha256": "99584678593e36c5f5fe85b025681ef52c161b26b2e56bef8717e86c51e330a5"
+  }
+ ]
+}

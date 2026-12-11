@@ -1,0 +1,19 @@
+{
+ "id": "2ffc3be0-5684-6d93-2946-95967df88f47",
+ "title": "Some Assembly Required",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkhq.com/games/roadrunner_puzzle/game.dcr --setTheRunMode",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/roadrunner/game.dcr",
+   "size": 623832,
+   "sha256": "94149386258ffc259ae11389d05fb82a025d13d671318bb28284b82d745df9fd"
+  },
+  {
+   "path": "www.cartoonnetworkhq.com/games/roadrunner_puzzle/game.dcr",
+   "size": 537714,
+   "sha256": "1da190ade1d6c9ebc0e84f25a60e7b89800aa25b03ae320bb3548323642253c1"
+  }
+ ]
+}

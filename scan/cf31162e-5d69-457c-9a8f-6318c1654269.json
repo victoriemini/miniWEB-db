@@ -1,0 +1,38 @@
+{
+ "id": "cf31162e-5d69-457c-9a8f-6318c1654269",
+ "title": "Gulliver's Big Photo Match",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201011_gullivers/index.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201011_gullivers/index.swf",
+   "size": 631778,
+   "sha256": "55adc469cee6ef61c84888ac974ccbd44c54a747cc2322776900370c00faf94d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "fl.rsl",
+     "achieveGame_fla",
+     "fl.events"
+    ],
+    "loaders": [
+     "achieveGame_fla.MainTimeline__LoadingAnimation__",
+     "achieveGame_fla.MainTimeline__Preloader__",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

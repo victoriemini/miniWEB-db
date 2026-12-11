@@ -1,0 +1,42 @@
+{
+ "id": "b36df11e-0144-7368-6c55-537029405316",
+ "title": "Cavern Run",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/cavernrun/caverunner.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/cavernrun/caverunner.swf",
+   "size": 1048065,
+   "sha256": "d1641701fb7cdd817790d37a87bc03e3293399de4b041267a6b5892f21f240be",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 156,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

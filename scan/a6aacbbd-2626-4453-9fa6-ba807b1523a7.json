@@ -1,0 +1,1453 @@
+{
+ "id": "a6aacbbd-2626-4453-9fa6-ba807b1523a7",
+ "title": "Ben 10: The Alien Device",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/ben10/the-alien-device/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/airfieldHangar.swf",
+   "size": 820838,
+   "sha256": "b16d3316a98afb59d4bcfa925dec692a09d0772747e62554c74d389d81458de2",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "airfieldHangar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/airfieldRunway.swf",
+   "size": 670342,
+   "sha256": "2276baf293896b88f626fc8c46ed66973280a47b89be37e58cbd97a46f3ab572",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/avatar.swf",
+   "size": 2220856,
+   "sha256": "b52b33d12b1f6ca4dabe9b6d1305f034f5dc2e8a020b4b1220c6e9f3509f593e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "avatar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/blockedRoute.swf",
+   "size": 823137,
+   "sha256": "df961e6441bfbbd87d22c93ea54377e45f0abec2ac59184918b6aeba1939c95d",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cannonSubGame.swf",
+   "size": 721268,
+   "sha256": "6631c163d52c604b7042cff4adc3d1aa17b636c21f40a1078aaa95132962e0cf",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "com.mp",
+     "cannonSubGame_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cave.swf",
+   "size": 995737,
+   "sha256": "30dbbeb774da562dc55d5a09dfc51074ff5189c99b0ae3b34494a9e6ded1ed6f",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "cave_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/city.swf",
+   "size": 342705,
+   "sha256": "edfb8ea842d475db8d7a82ae81ba66cdffdca8462289d6e42d43aa7f2d9ca42c",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cliff.swf",
+   "size": 360376,
+   "sha256": "89c39fcb91f3d36976c820e51c8df111f376db37d210aab5e684ab59379fe8a4",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/coreLocations.swf",
+   "size": 12768,
+   "sha256": "742f63eb8c5bfc9edb084dc8f6303f44fa7989bb609d31c109420502f0ff3c0d",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneAirplane.swf",
+   "size": 3584500,
+   "sha256": "3fb7026f09edcbdd7a14c0458a8ced5dea8886eb8086611cedff56e7fe8aa859",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "cutsceneAirplane_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneCliff.swf",
+   "size": 131338,
+   "sha256": "aabf5a530a64f361f183226cfa0d219ee586962cd727afc6e36bfb8c3abc43cc",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneFinal.swf",
+   "size": 1165457,
+   "sha256": "998516a6a2f7b3072452fcf91da21903d862c7233f1e4fd24caf0e14c11d6176",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneHangar.swf",
+   "size": 2747066,
+   "sha256": "5033334f8155d11a5c71aa3c9fb0664c95e1e03af489c5485bbb72308d54add5",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "cutsceneHangar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneKevin.swf",
+   "size": 307591,
+   "sha256": "ef901203eb6d44cb83421fd3281b8ab6b1de6f565d9c79919db612ea65efec21",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneMaxGwen.swf",
+   "size": 175789,
+   "sha256": "e03d430a00618fe0c9b484c2bfa7d92e5e08d3b94b81ae330294a1a5f1c486cd",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/cutsceneRV.swf",
+   "size": 404096,
+   "sha256": "90178008a54e17c11795a899d0f165d16bb73ba20a0caa47cb50d64c581e7fc5",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "CamionetaLlega",
+     "MusicaIn",
+     "MusicaIncident",
+     "MusicaOut",
+     "cutsceneRV_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/desert.swf",
+   "size": 350809,
+   "sha256": "441b4a14a339598d954aac8746bbe3f62f52ed32b2e5153d6e87004ffd6274ab",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "desert_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/desertBridge.swf",
+   "size": 229644,
+   "sha256": "10644baba273e5f43e08d6295896b68ce95b034ffc8674f38e9150e00d320e22",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/energyDevice.swf",
+   "size": 619608,
+   "sha256": "fcf0716ec5ce0b677ec9dfa186d0fa594566a91a427cfbe29eac6ae9642a95a4",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/gasstation.swf",
+   "size": 307253,
+   "sha256": "530194ac1e051b4cdbc5c4350baf584dee9c7da29fcd876d4a7d3045af94ddbf",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/gui.swf",
+   "size": 2164031,
+   "sha256": "56b1e1f4a12b8b649f97a410feba37aba3bb8b92a7cceeadaf366185c578933b",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "gui_fla",
+     "com.mp"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/mapLocations.swf",
+   "size": 166810,
+   "sha256": "c70ca3b73b8da92c1ccf552b5c39c7fc44a886ba5ec2867b05512f7107e9a9a2",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/menues.swf",
+   "size": 480608,
+   "sha256": "b42c70d82425dde79e96c434b7d7dd13a97e6c05ee6d98243b2d0325ddf7a1ff",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [
+     "menues_fla"
+    ],
+    "loaders": [
+     "IntroVideo"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/menumusic.swf",
+   "size": 59059,
+   "sha256": "bd1104545d86e90602195604775b02b42e4f7ef97f3ed31bf80b853625b1eef9",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "MAINTITLES"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/militaryBaseCorridor.swf",
+   "size": 446108,
+   "sha256": "b11fd52a95f36eccc2b9339a1e1437b0b0fa21512dc14721d743328476c2c647",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/militaryBaseHangar.swf",
+   "size": 3517720,
+   "sha256": "2087a64cf4e5c982b5596ba79b5d3a879d611912fead142c66195c79e30de145",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "militaryBaseHangar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/mountRushmoreTop.swf",
+   "size": 1329087,
+   "sha256": "cf8028b435df0751bcfd468b6d9303f0b851da43cd6da5f09b125629f55eb9d7",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "mountRushmoreTop_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/mountSubGame.swf",
+   "size": 1258078,
+   "sha256": "30d2fb46a8ad042ed27243a1c108bbf2f3f106bcc48fc03d86b979dd4f53f5cb",
+   "swf": {
+    "version": 9,
+    "width": 300.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 175,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "com.mp.mountRushmore",
+     "mountSubGame_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_actiontheme1.swf",
+   "size": 31101,
+   "sha256": "8bd91c530625d6bc953722a7d35170910f43e30f5d8abe51b3e7c1a904f03011",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "ActionTheme1"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_ending.swf",
+   "size": 42898,
+   "sha256": "9a8232a0cdb04e91eb854159343f3108cc0b41249003ab08c73658a321d74e2e",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "Ending"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_idletheme1.swf",
+   "size": 23387,
+   "sha256": "405f760c74c0da773f8df0a2a4813ffc80aceae21829625ea0449055d3729e27",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "IdleTheme1"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_map.swf",
+   "size": 12899,
+   "sha256": "1487b3956f67d0c6a9b0103521713a0e0e4c9a00c493a923db49f3c9ba4e3d7c",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "Map"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_suspensetheme1.swf",
+   "size": 14477,
+   "sha256": "bf4184dd230f9788f9f559820383f30cf49840273d2c59089201341f55381702",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "SuspenseTheme1"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_suspensetheme3.swf",
+   "size": 44645,
+   "sha256": "9204c7b46ee6e5f51f4e8c8ed6eea1547d1eb97752a499463fd819a21fb7564f",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "SuspenseTheme3"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_suspensetheme4.swf",
+   "size": 22824,
+   "sha256": "afa61ccf0df15fd3928e6ebef91fc6d2ad723f4dd6f6670ffb5201618d2534fb",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "SuspenseTheme4"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_suspensetheme9.swf",
+   "size": 32780,
+   "sha256": "d25f9131fe86eb0bb31193e5d0a89b974824320a512d3af3e68c035e0aab345d",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "SuspenseTheme9"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_tensiontheme1.swf",
+   "size": 84967,
+   "sha256": "b9161e7da0550b6c6a510cd800796077a5e90fbf8beff544a6cc2fd51fda9a64",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "TensionTheme1"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_tensiontheme2.swf",
+   "size": 31555,
+   "sha256": "b315bb15091dcdc3838a60ee7924a1fc4a1a91073f997130056a9100fbaa3c33",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "TensionTheme2"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_victorytheme1.swf",
+   "size": 21301,
+   "sha256": "4a7bdf58193c851f2f95d519acf76c32e7ab0771552772da2f94bcc89e42b633",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "VictoryTheme1"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/park.swf",
+   "size": 1410193,
+   "sha256": "4c9b2aa44ae4f253ff9e6bd01a9d5972ed179a4bf266ce2f8eb083c5845a191a",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 17,
+    "packages": [
+     "park_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/planeSubGame.swf",
+   "size": 1384736,
+   "sha256": "b2c28c506ccb452c26ac1f629d83a89f4a2abbf91d48893995c86a726dd2681d",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "com.mp"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/plumberBaseCorridor.swf",
+   "size": 566498,
+   "sha256": "a4d307c233025637c213ad37a93bb7cf880d989df25d207cd686eeb29a983d51",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/plumberBaseEntrance.swf",
+   "size": 238676,
+   "sha256": "3c38058e2cea3315d3a00e8af6587b987e4531b7d0e5ff22f8f99eabc1d7e83a",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/plumberBaseRoom.swf",
+   "size": 249561,
+   "sha256": "a179eafe1cee70ae1724e2e30926c50dd41bdb26ca5c5123d9d2e57f42eae61b",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "plumberBaseRoom_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/radio.swf",
+   "size": 136826,
+   "sha256": "6971e2a2d90ed7abc3b87a09e6ba11610e5a929d3fa9db86398af60ac838409b",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "radio_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/route.swf",
+   "size": 474384,
+   "sha256": "0d2b900332e2c0b9f43eca45d9ae5812179cc0f0501a2676f7544904fda1753e",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "route_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/shootSubGame.swf",
+   "size": 1588361,
+   "sha256": "80102adb0bf26de236010c11375f7926f98a13b4de1a040cae7a768d150b4029",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 430.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "com.mp",
+     "com.mp.shoot"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_airfieldHangar.swf",
+   "size": 237100,
+   "sha256": "4f8f38a2600b503b453461a6978f4135caba2c8531be0654e409ad7bd3afc6ef",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "AirplaneLanding",
+     "AirplaneLeftRight",
+     "AirplaneRightLeft",
+     "Compressor"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_airfieldRunway.swf",
+   "size": 111972,
+   "sha256": "5c37fa51ce78146044e4d4a98e245da61ef2974303c1504a9c7b18c71fba3b97",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "AirplaneLoop",
+     "Dog",
+     "XLR8PickupBone"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_ambient.swf",
+   "size": 833840,
+   "sha256": "6b8dbd377215e490a91eb512f2042f1cb3d015e30c2b931e9883d70716d3abac",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "Incidental1",
+     "Incidental11",
+     "Incidental13",
+     "Incidental15",
+     "Incidental22",
+     "Incidental23",
+     "Incidental25",
+     "Incidental26",
+     "Incidental27",
+     "Incidental28",
+     "Incidental30",
+     "Incidental32"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_city.swf",
+   "size": 509453,
+   "sha256": "2f7c6a1b1eb737af4aca299ce6b6713884ed986a43c5cbe6b380ed3c1c253fb1",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "CityAmbience"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_common.swf",
+   "size": 888179,
+   "sha256": "bc4c3ef50855e024ca6ac71af29e4b355da14ccec181c50490316a78f2256ba8",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "AirplaneDamage",
+     "AirplaneFar",
+     "BotPassing",
+     "Button",
+     "Button1",
+     "Button2",
+     "Button3",
+     "ComDevice",
+     "Crow",
+     "Explosion",
+     "Fire",
+     "GoingNullVoid"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_core.swf",
+   "size": 185597,
+   "sha256": "02c98c6211a7039b003e1d1212bb336694b30d8533b007348d43a9de40eb1d2b",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "ButtonClick",
+     "ButtonOver",
+     "CloseSubGameDoor",
+     "GoggleOn",
+     "GogglesLoop",
+     "HintPopup",
+     "HintPopupOut",
+     "ObjectPopup",
+     "OpenSubGameDoor"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_gasStation.swf",
+   "size": 157312,
+   "sha256": "a61962e742c924001b43578ec8d902f6b1a045d9c2783030e9e95dc119c8a89a",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Filling",
+     "GasStationAmbience",
+     "PumpBell",
+     "Shortcircuit"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_militaryBaseHangar.swf",
+   "size": 138368,
+   "sha256": "eb8aabe30b3e1ba97dba195990d423f024cee9c3e5415a8aa10d9dff9c09dc70",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "EnergyDeviceLoop",
+     "EnergyDeviceOff",
+     "EnergyDeviceOn",
+     "VilgaxPunch"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_park.swf",
+   "size": 337660,
+   "sha256": "39492d09e4daff27d06c4a95f1fa17c7b1faa5f81a3f3217f0ce96a129d80e6f",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "CamionetaSeVa",
+     "Duck",
+     "Frisbee",
+     "FrisbeeHit",
+     "Gwen",
+     "Headphones"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_plumberBase.swf",
+   "size": 124307,
+   "sha256": "b0bc68355b2476281565754378ebd646f3ab4b501527c425498c0a2fc4401be0",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "Clean",
+     "DoorClosing",
+     "DoorOpening",
+     "GreyMatterHacking",
+     "LaserOff",
+     "Lasers",
+     "PlatformDown",
+     "Shield",
+     "ShieldOff",
+     "TileOff",
+     "TileOn"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/TransformGame.swf",
+   "size": 477176,
+   "sha256": "52ae017d00b3ae2d2d004e2ac0c18be675cf48ffcaf5aa2a91e05daf7b8a9bc8",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "com.mp.transform",
+     "com.mp",
+     "TransformGame_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/assets/vilgaxSubGame.swf",
+   "size": 1553123,
+   "sha256": "3934d2c19fa9181563407840eef795d09f6705ca26fa6f764e1893e2378eb35b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "com.mp.vilgaxChallenge",
+     "com.mp.VilgaxChallenge",
+     "vilgaxSubGame_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/configuration.xml",
+   "size": 6118,
+   "sha256": "80060a9837b6fa181bae30eec4b67e9fa646b4596ebae3c71a4ef09c6d6a8763"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/data/assets.xml",
+   "size": 3055,
+   "sha256": "a1238d314a2d5c9a040a0abc9aa380a6100954fe4ac7473552a7d9bc6309233e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/data/languages/en-us.xml",
+   "size": 47351,
+   "sha256": "9af0f7bcd5c25ac2f92f20359a72b5c931af7a7f26ba1001d612595b19af214e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/data/languages/textconstants.xml",
+   "size": 3664,
+   "sha256": "bcbf19866fa594628899736edd4978f704551ac279a43a89205e192624def585"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/data/world.xml",
+   "size": 363811,
+   "sha256": "55bb79cd0599f63eedc496f88ab761b55f95cb3fd2daa30aed7bd8c2b76f310c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/data/world_original.xml",
+   "size": 363810,
+   "sha256": "496a88a11e9b6a625836f6cd9035f70c5a6462027ce9fdc425a4070369112e58"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/ben10/the-alien-device/game.swf",
+   "size": 304631,
+   "sha256": "94ed4c94f93ebee1e220cba8ab2b8f08ffb616526c35dddc74ccaefb0fd4ed88",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 572.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 542,
+    "packages": [
+     "com.mp.gameComponents",
+     "com.turner.dmtla",
+     "com.mp.configuration",
+     "actions",
+     "screens.gui.ingame",
+     "com.turner.caf",
+     "entities.visualEntities.graphicEntities",
+     "saverLoader.saveGameData",
+     "subgames.DefendThePlane",
+     "dao",
+     "mx.core",
+     "subgames.CannonCross"
+    ],
+    "loaders": [
+     "DynamicLoader",
+     "Library_LOADER",
+     "MultiDynamicLoader",
+     "adventure.loadersParsers.Ben10WorldLoader",
+     "adventure.saverLoader.Ben10SaveGame",
+     "adventure.saverLoader.saveGameData.Ben10AreaDataData",
+     "adventure.saverLoader.saveGameData.Ben10ExtraData",
+     "com.mp.assets.IMultiLoader",
+     "com.mp.assets.MultiLoader",
+     "com.mp.assets.MultiLoaderEvent",
+     "com.mp.assets.MultiLoaderParallel",
+     "com.mp.assets.MultiLoaderSerial",
+     "com.mp.assets.MultiLoaderType",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoader",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoaderEmbeded",
+     "com.mp.gameComponents.xmlUtilities.xmlLoader.XMLLoaderExternal",
+     "dao.AssetsFileLoader",
+     "loadersParsers.LanguageLoader",
+     "loadersParsers.TextConstantsLoader",
+     "loadersParsers.WorldLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

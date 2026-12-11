@@ -1,0 +1,218 @@
+{
+ "id": "11ab6295-697c-58aa-9625-a3acfcad8333",
+ "title": "Fionna Fights",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventure-time/fionna-fights/FionnaFights.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/bonus.js",
+   "size": 8712,
+   "sha256": "804bba96c3a52b317e61b9036bdbeb13a840db8aac30595f8bd532ab0075aeb9"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/crystal.js",
+   "size": 554,
+   "sha256": "e53ddb42e372470ddf7c9e3e03374229b8c19c5431298d4f9ccea610ce7cceb9"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/cutscene1.js",
+   "size": 5871,
+   "sha256": "0aa57c98f7eb96e74718ee50e87aa5e04e349494118d023a49a0c22f3c50a2f4"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemybird1.js",
+   "size": 1138,
+   "sha256": "75a89f4ca278781de9a354dd88a9df1c033cad2374bc01b4933f4526cab8b6d5"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemybutterfly1.js",
+   "size": 1017,
+   "sha256": "fb1e849ffc0fdedfe31ed0e608f545347084e8cce90b5b762a44756f80bab5b5"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemybutterfly2.js",
+   "size": 1050,
+   "sha256": "1951fad21e9c51e5ad507ea715e624297bd64aac5d336c03a9cfcb7836d7ae45"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemybutterfly3.js",
+   "size": 1055,
+   "sha256": "e98e1517a963c58ec328292ed5846cb73d012ec433f592033153c351e3595059"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemydrone1.js",
+   "size": 308,
+   "sha256": "f110b7e556459d91768d3041612b96925360da5fe5ed87bfa9e21d81aec0201d"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemydrone2.js",
+   "size": 366,
+   "sha256": "b7ab8ef9d3efc138e6f86ccea94344123c2a913d5c7435c8738c5340e92bb034"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/enemydrone3.js",
+   "size": 329,
+   "sha256": "ed6dbf551497af49e29d072aef5f31bd1e09a47f12e471d18cc7b74d59bbbb24"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/explosion.js",
+   "size": 580,
+   "sha256": "7edca04c43383d6bb23e0b3e78c614c94106fc3571ba6a2ac8decaf3e409a58d"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/fionnaattack.js",
+   "size": 6906,
+   "sha256": "a25cf267b9e7bac1b58bda2056ef3c145081e20366185b60b5eaae72a83a1784"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/fionnabounce.js",
+   "size": 2841,
+   "sha256": "5ff967a2db1354aae7178b8f34840dfb43b6b5d0abf720c1f078219287c31ef4"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/fionnastand.js",
+   "size": 1271,
+   "sha256": "20f4bea0c48071954c593bef698d4d99019671008b47d43a9ca8f4fc3ef90386"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/fox/foxmovingbackground.js",
+   "size": 1054,
+   "sha256": "2c9579ed13b1dfacb283c601cb98efaaf55b653eddbd956dd60e68fb6a628b5a"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/gem.js",
+   "size": 959,
+   "sha256": "0fd04c123d017e12086a515c54c0551a3a8a98ebc04608f80d0428989dcf868f"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/hint.js",
+   "size": 1135,
+   "sha256": "fc50e7fe6d55b92d574a66c963efbe94b8cb7b1e91c0fed87b400e27f161d4e6"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/knife.js",
+   "size": 1651,
+   "sha256": "5af9b83c6cae6367257345606599b5b13706e3bcec1e8617d651afa7999c2eba"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/main.js",
+   "size": 24748,
+   "sha256": "42ae551821d8ef03829d93f0ba389f95d772a619bbb4df8d83177aa345d944bc"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/marshall.js",
+   "size": 4008,
+   "sha256": "6c2a0a2e7c6466005ac66da0bd99ac58f045450c50bcea5ecf2a66fb13dff78a"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popbonusname.js",
+   "size": 849,
+   "sha256": "0907b5ebf5c2bac204d83956988fd966dda0eec36e405397396b3219a1b9449c"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/pophits.js",
+   "size": 1219,
+   "sha256": "b700da0fc6612af3d26caf9ef4be1be45bfa1191a04826b7582da1e5cf58177f"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popmessage.js",
+   "size": 727,
+   "sha256": "5871064e7454a6a056adac4ed2b1249e402e3aa8898eff9b3b1328cbc5159ff6"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popmiss1.js",
+   "size": 632,
+   "sha256": "1bbf9dfd1704364c4aeb0729f5a6dcaa2ebb4eac2dc0f488014237dc4bfb2a14"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popmiss2.js",
+   "size": 600,
+   "sha256": "995822f53f39c395606805c27b586214a6d73522e48e65db92a81fd1da51386e"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popreset.js",
+   "size": 3910,
+   "sha256": "3bdbd1032e7274aae71299f3848654d727db7d63c22ff494bfb5009bb8c0f8c2"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/popscore.js",
+   "size": 758,
+   "sha256": "5b43f23a50742c8a04412582006520bf40e20a644e8ae089d1aeb91c56a5fbd9"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/robot.js",
+   "size": 1247,
+   "sha256": "1db56b528af29f223918de47d5a45992950207c818b00ce9738006d195504405"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/shield.js",
+   "size": 595,
+   "sha256": "baab59834ababf386e20ed2c95f529a35270884d7cf77a145d420c20ac0b8c33"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/SoundManager.js",
+   "size": 5304,
+   "sha256": "cf9de02e89672966214ce580d3123a90564a3d48fb58688f6610e618dc2d1866"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/typedarray.js",
+   "size": 44903,
+   "sha256": "ba3afbe1872cbb54712f435e5c56104faf40c0b0702445c14a9dee0c2721e49d"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/vampire.js",
+   "size": 2353,
+   "sha256": "3df27b00c01022ed7876965e6fc1292f79a0e7700e9a375d289ec0e2c59f626a"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventure-time/fionna-fights/FionnaFights.swf",
+   "size": 2585548,
+   "sha256": "6e350919832ed147c8a74793af88cea2dde321dddd53bf202003ca2010e8c5cb",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 27,
+    "as": 3,
+    "classes": 245,
+    "packages": [
+     "com.game",
+     "fionna_fla",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.greensock.easing",
+     "com.cartoonnetwork.connect",
+     "com.greensock",
+     "fl.motion"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "fionna_fla.CNLoadingProgress_2",
+     "fionna_fla.CNPreLoaderOut_6"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

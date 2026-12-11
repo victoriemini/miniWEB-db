@@ -1,0 +1,70 @@
+{
+ "id": "05d8882c-d94d-3f1f-ecef-e7d612bb4c8c",
+ "title": "Nightmare Vacation",
+ "platform": "Flash",
+ "url": "http://localflash/couragethecowardlydognightmarevacation/courage-the-cowardly-dog-games-nightmare-vacation.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/couragethecowardlydognightmarevacation/courage-the-cowardly-dog-games-nightmare-vacation.swf",
+   "size": 804039,
+   "sha256": "d3cae5f0125d58ba01167b1649918b9b13544ce2619634e6491f96fc0308edee",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/nightmare_vacation/game.swf",
+   "size": 1041378,
+   "sha256": "f671c1c9ecc53f7a506d1231c797c5caba6f361615c9cefb354f3f49ef2e7e0d",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/nightmarevacation/courage_NightV.swf",
+   "size": 876393,
+   "sha256": "999806b03e69877c3adf56df7fa1da32b98b6671b35bfd539a886df71e0924f4",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

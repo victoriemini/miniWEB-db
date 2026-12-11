@@ -1,0 +1,20 @@
+{
+ "id": "9cdc8946-f4be-4ac6-9056-9bf5f5e35e17",
+ "title": "Cow and Chicken in Bombs Away",
+ "platform": "Shockwave",
+ "url": "http://localsw/CC95/cc.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/it/cowandchicken/game/ccbombit.dcr",
+   "size": 465061,
+   "sha256": "a95fa6278a474333dee057dc7590ffef686d0d917eaab67a812109f2cbe64ac6"
+  },
+  {
+   "path": "localsw/CC95/cc.dcr",
+   "size": 1361920,
+   "sha256": "19d1575432c9e72ee343bafbfbb82b6304b8409d8ced5c8f2ca77f92d7b414ca",
+   "main": true
+  }
+ ]
+}

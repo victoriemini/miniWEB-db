@@ -1,0 +1,210 @@
+{
+ "id": "792e68d5-eba2-4fed-bd58-6226403eba87",
+ "title": "Pokémon: Catch 'Em All",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/game.swf",
+   "size": 58667,
+   "sha256": "63657e89fb0ac90bd434b5b8e011511499b638b9fbaa6cf7ea58ad57bb8ed468",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 82,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones10.swf",
+   "size": 35489,
+   "sha256": "dcbfbf6dae513b4f8b51c2639b87b6c77f60bfab1b02970c90c4e2770adc78f9",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones11.swf",
+   "size": 25692,
+   "sha256": "27996018733c3a86bb829834c404ba98076ed4c9f19a6ef39af3478c87a566b7",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones3.swf",
+   "size": 36997,
+   "sha256": "45a358c36a040af53d1fd4f22a7a461eb76539c356c08fa88ea2aa713b853141",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones4.swf",
+   "size": 35872,
+   "sha256": "47403a8ae4d2371e070030e3ed6b14492f1b9d8b4f5dcab7c2ac1bdb2071f318",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones5.swf",
+   "size": 44975,
+   "sha256": "66582cf84b84865bc059252cc816456a680db726557659e12aee0f8ea5477867",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones6.swf",
+   "size": 30795,
+   "sha256": "2c8c0c39e12b019ef5ea5034ce6323eb8184709cad86681db6208a0afd218212",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones7.swf",
+   "size": 47528,
+   "sha256": "798c48baad6b9ab6b47bf7ee8bc5fc0f4cd06c650c9d616bc77f507377b5e4ef",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones8.swf",
+   "size": 70065,
+   "sha256": "d5ad0779ebe39e8e1fc391c7ea922c7b09ef3ede30f0a2f6bc23b9028cd40746",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/pokemon_catch_em_all/swf/pokemones9.swf",
+   "size": 41966,
+   "sha256": "a69f49c65d6dd7e193fe2cd0605576b5147ab657d53c2909a41209963959c0ae",
+   "swf": {
+    "version": 5,
+    "width": 475.0,
+    "height": 215.0,
+    "fps": 15.0,
+    "frames": 13,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

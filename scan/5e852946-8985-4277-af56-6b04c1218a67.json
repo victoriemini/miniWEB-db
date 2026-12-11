@@ -1,0 +1,30 @@
+{
+ "id": "5e852946-8985-4277-af56-6b04c1218a67",
+ "title": "Fashion Face Off",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/6437/original/fashion_face_off.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/6437/original/fashion_face_off.swf",
+   "size": 344403,
+   "sha256": "a262a734201321b4f44ea6d001d41f49cfd01b972d1188911e5c26665fcf97f8",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 740.0,
+    "height": 540.0,
+    "fps": 25.0,
+    "frames": 4,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

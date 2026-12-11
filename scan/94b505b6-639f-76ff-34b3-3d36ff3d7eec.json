@@ -1,0 +1,161 @@
+{
+ "id": "94b505b6-639f-76ff-34b3-3d36ff3d7eec",
+ "title": "Cannonbolt Pinball: Ghostfreak's Revenge",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/cannonbolt-pinball/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/cannonbolt-pinball/achieveGame.swf",
+   "size": 271153,
+   "sha256": "4abee1e3e84225d4a585bb7351e46177ce3e2f5740605f5135193cb593ec195d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 50.0,
+    "frames": 90,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "Cannonbolt_fla",
+     "com.utils",
+     "com.Tracker",
+     "com.cannonbolt",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.cartoonnetwork.topscore",
+     "com.cartoonnetwork.net"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "com.utils.clsXMLLoader",
+     "mc_LoadingScreen"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/cannonbolt-pinball/Cannonbolt_Level1.swf",
+   "size": 1016461,
+   "sha256": "84c703c03adb90c13b3020b05a553c4c0d01a1f0f179cc84adbab7f2f1ce65d5",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 50.0,
+    "frames": 35,
+    "as": 3,
+    "classes": 469,
+    "packages": [
+     "Cannonbolt_Level1_fla",
+     "com.cannonbolt",
+     "com.org.cove",
+     "com.cannonbolt.devices",
+     "com.cannonbolt.boss",
+     "com.cannonbolt.floorcreators",
+     "fl.managers",
+     "fl.controls",
+     "com.utils",
+     "fl.core",
+     "com.UI",
+     "com.Tracker"
+    ],
+    "loaders": [
+     "com.utils.clsXMLLoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/cannonbolt-pinball/Cannonbolt_Level2.swf",
+   "size": 1206022,
+   "sha256": "1334de88c0f8bcd238669949f5b2df6e72386c826fb7b0434aec60eecbc75e96",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 50.0,
+    "frames": 35,
+    "as": 3,
+    "classes": 518,
+    "packages": [
+     "Cannonbolt_Level2_fla",
+     "com.cannonbolt",
+     "com.org.cove",
+     "com.cannonbolt.devices",
+     "com.cannonbolt.boss",
+     "com.cannonbolt.floorcreators",
+     "fl.managers",
+     "fl.controls",
+     "com.utils",
+     "fl.core",
+     "com.UI",
+     "com.Tracker"
+    ],
+    "loaders": [
+     "Cannonbolt_Level2_fla.CB_machine_ghostfreak_Intro_218",
+     "com.utils.clsXMLLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/cannonbolt-pinball/CannonboltSettings.xml",
+   "size": 2767,
+   "sha256": "7a3fd92ec883ff48062154f33c9611e714add28dbf60080dc34401ab3a424585"
+  }
+ ]
+}

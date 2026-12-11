@@ -1,0 +1,56 @@
+{
+ "id": "45c47d9a-8725-42dc-b50f-a7bd3776f172",
+ "title": "Cartoon Soundboard",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/games/content/cartoonsoundboard/soundboard.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/cartoonsoundboard/soundboard.swf",
+   "size": 1086301,
+   "sha256": "b9b773329a05c35ccb8e2e24edc34b250f85336b7fc20063c2770f36fcc17a94",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 414,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/games/content/cartoonsoundboard/soundboard.swf",
+   "size": 1040833,
+   "sha256": "4444fb305abb63c597a7cd8610364e1849c1f49dbd8229a27790b39e869360df",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 414,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

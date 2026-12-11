@@ -1,0 +1,132 @@
+{
+ "id": "e25bb552-001e-4c62-9a3a-f89cb4ac19b8",
+ "title": "Vilgax Crash",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/vilgax-crash/SWFRoot.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/vilgax-crash/SWFRoot.swf",
+   "size": 2342343,
+   "sha256": "933775d4382f45f6be905d8325cc943f4c3abb7695542a75c39419a8315056f0",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 168,
+    "packages": [
+     "uk.co.stdio",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Collision.Shapes",
+     "Box2D.Common.Math",
+     "org.osflash.signals",
+     "mx.core",
+     "com.gskinner.motion",
+     "Box2D.Common",
+     "com.kerb.tracking"
+    ],
+    "loaders": [
+     "uk.co.stdio.ben10.Preload",
+     "uk.co.stdio.ben10.Preload_PreloaderSWFBytes"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "uk_co_stdio_ben10_Preload"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/vilgax-crash/textresources.xml",
+   "size": 1495,
+   "sha256": "2466d6af116c990fcde81e5f82631e948fb62945fb11f9084afa6d2163997bb6"
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/ben10_alien_force/vilgax_takedown/SWFRoot.swf",
+   "size": 2342343,
+   "sha256": "933775d4382f45f6be905d8325cc943f4c3abb7695542a75c39419a8315056f0",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 168,
+    "packages": [
+     "uk.co.stdio",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Collision.Shapes",
+     "Box2D.Common.Math",
+     "org.osflash.signals",
+     "mx.core",
+     "com.gskinner.motion",
+     "Box2D.Common",
+     "com.kerb.tracking"
+    ],
+    "loaders": [
+     "uk.co.stdio.ben10.Preload",
+     "uk.co.stdio.ben10.Preload_PreloaderSWFBytes"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": [
+     "uk_co_stdio_ben10_Preload"
+    ]
+   }
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/ben10_alien_force/vilgax_takedown/textresources.xml",
+   "size": 1472,
+   "sha256": "580973645d5ca24f5d06ebc63c8d9567537820386866ac72c1beacca61749e04"
+  }
+ ]
+}

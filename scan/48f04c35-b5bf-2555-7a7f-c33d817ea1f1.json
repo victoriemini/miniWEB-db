@@ -1,0 +1,58 @@
+{
+ "id": "48f04c35-b5bf-2555-7a7f-c33d817ea1f1",
+ "title": "Outer Space Trace",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/outerspacetrace/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/outerspacetrace/game.swf",
+   "size": 2077005,
+   "sha256": "aeb69fb26a8d304ff8b7791095e320665ee946bbd3eea69645862de3b2c46f3e",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/outerspacetrace/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

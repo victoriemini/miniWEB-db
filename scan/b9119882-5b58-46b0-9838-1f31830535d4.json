@@ -1,0 +1,34 @@
+{
+ "id": "b9119882-5b58-46b0-9838-1f31830535d4",
+ "title": "Teenage Mutant Ninja Turtles Quiz",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkhq.com/fridays/tmntquiz/quiz.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkhq.com/fridays/tmntquiz/quiz.swf",
+   "size": 224428,
+   "sha256": "6c120ab28590294d820bfbbf8c8d88bae39b7eab0d62f60265da8f5ff034964d",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 409.0,
+    "height": 265.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

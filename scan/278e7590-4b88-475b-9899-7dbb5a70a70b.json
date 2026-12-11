@@ -1,0 +1,35 @@
+{
+ "id": "278e7590-4b88-475b-9899-7dbb5a70a70b",
+ "title": "Toon Cup 2010",
+ "platform": "Flash",
+ "url": "http://localflash/tooncup/tooncup2010.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/tooncup/tooncup2010.swf",
+   "size": 537262,
+   "sha256": "f489494590e3f9178919a2aaf544cb8c6b9fe820f166d5cde922e8e2d2c4bb1c",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 115,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

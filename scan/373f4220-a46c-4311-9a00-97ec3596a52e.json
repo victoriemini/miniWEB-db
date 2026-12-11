@@ -1,0 +1,32 @@
+{
+ "id": "373f4220-a46c-4311-9a00-97ec3596a52e",
+ "title": "Peppa Pig: Clicker Doodle",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.jp/game/0040/peppa%20clickerdoodle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.jp/game/0040/peppa clickerdoodle.swf",
+   "size": 35745,
+   "sha256": "5b91470f9440b7492d6598b5a063c67724a55926310347bd931d719f3fda9540",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 15,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

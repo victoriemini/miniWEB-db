@@ -1,0 +1,116 @@
+{
+ "id": "94d5fc6b-06a0-2ec4-777c-9c6485016120",
+ "title": "Foster's Home for Imaginary Friends: Door to Door",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/doortodoor/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/doortodoor/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/doortodoor/cn_files/config.xml",
+   "size": 857,
+   "sha256": "74644458a327ec2544a51b130c38278b67590399a97ea681acc9ba3c556da72b"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/doortodoor/game.swf",
+   "size": 505763,
+   "sha256": "5fc5a0ad9c01c3d2d7019e84da52cbac7202d0b9e7c4dd0b94a5d66606471cf0",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_doortodoor/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_doortodoor/cn_files/config.xml",
+   "size": 842,
+   "sha256": "f23ad03aa091ec65d75900c3e1f181b5c432e312c26eceabaeac44097e8fc266"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_doortodoor/game.swf",
+   "size": 540700,
+   "sha256": "39fbf06141e0f72d1203953a18075980a24f640cc7af1dfac714129e0484c5b6",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

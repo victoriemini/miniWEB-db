@@ -1,0 +1,974 @@
+{
+ "id": "e91b50f5-e42e-4880-a05b-cda5df66018c",
+ "title": "Paint War",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regularshow/paint-wars/bin/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/characterselect.swf",
+   "size": 849623,
+   "sha256": "7f935e0a9e5a1d6f81b5e1fee74ffc85905bee2d83e645c4b7e32ade8645f1ed",
+   "swf": {
+    "version": 10,
+    "width": 800.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 75,
+    "packages": [
+     "characterselect_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/config/behaviors.xml",
+   "size": 98412,
+   "sha256": "d1c9db22574a55149dc59863b5e00034f90940256053e147a802255bebc67a71"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/config/config.xml",
+   "size": 53412,
+   "sha256": "f0c8843f7375cf45d6ece2509be4cf2b9ccfec5c3e68d0e4cfa1a2a4cf712248"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/config/config_original.xml",
+   "size": 53414,
+   "sha256": "2cd44bf07d5ad7d82e01c2cab915a77f4e7a6826659f6b49c8e33acbd36f00fb"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/daycomplete.swf",
+   "size": 33519,
+   "sha256": "c4c9e47d6787c95b8f41bb53f409de212fc8ea836d25e8441bf2371343c0c07d",
+   "swf": {
+    "version": 11,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 35,
+    "packages": [
+     "com.luminicbox.log",
+     "daycomplete_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/dayresults.swf",
+   "size": 757281,
+   "sha256": "e68501a48b697771a04069f488c5bdbdf479d9fdc52d2e417e48e7e618fa7ee5",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "dayresults_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/debug_assets.swf",
+   "size": 13384,
+   "sha256": "48c6660fa062961b89bb5101153d3d47318d2a340987ad631c1c31e1f891d297",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/exit.swf",
+   "size": 415763,
+   "sha256": "80c05c91a961c64e30152dd1b87c76d8d17b3b54d7d79576298ae5bd117dab57",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "exit_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/fx.swf",
+   "size": 10422,
+   "sha256": "204969683a65ef30a2a00a4689b4d9b17db02ff67eb0737ee5e53fbdae32de23",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "fx_fla",
+     "fx"
+    ],
+    "loaders": [
+     "GrenadeSplashFloorAsset",
+     "RegularShotSplashFloorAsset"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/game.swf",
+   "size": 336633,
+   "sha256": "b7ff77f093d3dc49415fce5b49965c6094a936526d1c96635ec3ee24d70bfe30",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 244,
+    "packages": [
+     "com.greensock.plugins",
+     "ui",
+     "behaviors",
+     "enemies",
+     "com.greensock.easing",
+     "players",
+     "behaviors.common",
+     "shots",
+     "obstacles",
+     "powerups",
+     "fx",
+     "communication.database"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "behaviors.BehaviorsLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "game_fla._Preloader_1",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/guy.swf",
+   "size": 237078,
+   "sha256": "22699f1b8a29cf16985856b1b89812289708b87033c849d99774ce6573ccfc90",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "guy_fla",
+     "specialassets",
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/hud.swf",
+   "size": 646882,
+   "sha256": "cd68244a60062c4148ffc1cec2ed1748c4a3e73ceaef768aec2c83ff72b79684",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 56,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/items.swf",
+   "size": 39786,
+   "sha256": "8c39d8b3fab316945b8b033c65d92cbbe64f6c56131203e2f4b7af76bb5206b3",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "items_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/level1.swf",
+   "size": 45621,
+   "sha256": "ea2c82ccc2e89b85682ffe0707bda439ad4c1b805802314cf8fa2621c4ba7c66",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 17,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/level2.swf",
+   "size": 67579,
+   "sha256": "4b2921e44ed86ed62da6fbba1c4de189f72b0fd0709601f97c40f2206b12d710",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/level3.swf",
+   "size": 47655,
+   "sha256": "08d24e8ee4fc872a41ae233f55d0a448553847b180c868e78724b3e23058070f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/level4.swf",
+   "size": 46357,
+   "sha256": "97f1ed7dc95280bc1ae03627c0173ee5837c229dd4bd42722af27c2558eb85ec",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 17,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/levelfinish.swf",
+   "size": 426979,
+   "sha256": "eb03c3680f0e1b9a3b2f059e51c842178be57b2b5a7f849a30cf8567ec1677fc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "levelfinish_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/map.swf",
+   "size": 1087717,
+   "sha256": "bad80c0b5891b39a6f50a940b8f7b7a044957174c0dfeebb822d777521eaab3c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 95,
+    "packages": [
+     "map_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "buttons",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoginLoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/mordecai.swf",
+   "size": 304672,
+   "sha256": "f4661678a4f144aa4480f8909a915b0457d8711753012d8a6a29ea3aa9bf6b9a",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 61,
+    "packages": [
+     "mordecai_fla",
+     "fx",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "utils",
+     "com.greensock"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/muscleman.swf",
+   "size": 219283,
+   "sha256": "9f562cdd12165497edfe021fb4cc8679040622a73688916284180176ba63ef12",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 41,
+    "packages": [
+     "muscleman_fla",
+     "specialassets",
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/obstacles.swf",
+   "size": 75579,
+   "sha256": "1dab5b4811b4ddfe803253bf8f64ff916afb1bf6dedde23a40d9c01d842562a0",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/ranking.swf",
+   "size": 824383,
+   "sha256": "a39ce766b80b738a10ce552555debcd255f12b11c19c9659bdf61e9606d891d0",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "ranking_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/rigby.swf",
+   "size": 265344,
+   "sha256": "166b11b92d1444a331479cdca419db231701597dfad1263655632165295540ad",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 55,
+    "packages": [
+     "rigby_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "utils",
+     "com.greensock"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/scenery1.swf",
+   "size": 780893,
+   "sha256": "735344067455ffb7cc4d5c41312b94b7f1ac4f4f084772f17c5524cb56f4fc83",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/shop.swf",
+   "size": 944941,
+   "sha256": "b9acb615710ffdc7c6f5ddb5d86f9dca28dc82577693e501eaf95bc8064c4792",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 77,
+    "packages": [
+     "shop_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoginLoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/shots.swf",
+   "size": 118107,
+   "sha256": "d72458ed8b0ab11db43ac690ed240299c89de95479e58bb8f52e3f9154b32820",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "shots_fla",
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/sounds.swf",
+   "size": 1181116,
+   "sha256": "fae3e64d49340090d4a3d80b292dfabf56b0047cd215bb0ee3d42b1fac9c4afd",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 61,
+    "packages": [],
+    "loaders": [
+     "MusicSplash",
+     "SplashBoton1",
+     "SplashBoton2",
+     "SplashBoton3",
+     "SplashPaintball",
+     "SplashWar",
+     "SplashWooo",
+     "SplashZoom"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/splash.swf",
+   "size": 1336176,
+   "sha256": "2d00ccd364608cd17b6db8c16758e222be1e4ae51fabb2b9b506c24b952d45d6",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "splash_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LoginLoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "splash_fla.CNLoginPopup_36",
+     "splash_fla.Code_3",
+     "splash_fla.ConnectionErrormc_53",
+     "splash_fla.NewTeamBack_57",
+     "splash_fla.NewTeamPopup_56",
+     "splash_fla.Textocheat_5",
+     "splash_fla._DownCode_20",
+     "splash_fla._DownContinue_33",
+     "splash_fla._DownNewTeamOK_66",
+     "splash_fla._Down_27",
+     "splash_fla._Downnot_44",
+     "splash_fla._Downsi_39",
+     "splash_fla._Ok_7",
+     "splash_fla._Okcopy_9",
+     "splash_fla._OutCode_18"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/texts/texts-eng.xml",
+   "size": 20951,
+   "sha256": "2b0406e30162c6d5b69f487db330147eb6230cf56d2d9fc10ff383c19ee48bcf"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/texts/texts-esp.xml",
+   "size": 22038,
+   "sha256": "ba6ffc8ff2d67217d5c34a2763b24b03c2cd79f6b62c6237307b43770c0ad78f"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/texts/texts-por.xml",
+   "size": 21602,
+   "sha256": "021da330f5aa97c090eb0fdcf08e2b5c236f64b9819a74a482f3be103ed62650"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/transitions.swf",
+   "size": 877882,
+   "sha256": "46e785d54d203b1fdde9399d20c97b9a279ccfe5758f05738b48eebd77405780",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "transitions_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "BackTxtLoading",
+     "ConfigLoader",
+     "ContinueTxtLoading",
+     "LevelLoadingTransitionAsset",
+     "LoadingContinueBtn",
+     "LoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regularshow/paint-wars/bin/weekresults.swf",
+   "size": 954598,
+   "sha256": "7c69928b0afa089fd97de5e0798a5c354bbfdbb9fac550bb5655ce273e2acb85",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [
+     "weekresults_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  }
+ ]
+}

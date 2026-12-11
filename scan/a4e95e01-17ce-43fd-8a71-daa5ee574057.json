@@ -1,0 +1,33 @@
+{
+ "id": "a4e95e01-17ce-43fd-8a71-daa5ee574057",
+ "title": "gToon Match",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g203_v12.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g203_v12.swf",
+   "size": 274213,
+   "sha256": "2785616a2c15a2f8f5059c6fb13dc84b42fdd79ad3e271a7d176fd676c151c1e",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 450.0,
+    "height": 470.0,
+    "fps": 18.0,
+    "frames": 71,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "gotointro",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

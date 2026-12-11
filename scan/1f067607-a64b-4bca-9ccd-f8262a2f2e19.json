@@ -1,0 +1,66 @@
+{
+ "id": "1f067607-a64b-4bca-9ccd-f8262a2f2e19",
+ "title": "Up the Creek",
+ "platform": "Flash",
+ "url": "http://media.numuki.com/total-drama/games/up-the-creek.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.numuki.com/total-drama/games/up-the-creek.swf",
+   "size": 2866736,
+   "sha256": "a8f5b5aff52ef0ba977eb8778c6eff43d01c1b473ed4bd05999254692d65fefb",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 207,
+    "packages": [
+     "Up_The_Creek_fla",
+     "com.greensock.plugins",
+     "com.gameScreen",
+     "com",
+     "be.boulevart.as3",
+     "com.greensock",
+     "com.omniture",
+     "com.greensock.core",
+     "com.classes.globalClasses",
+     "com.cartoonnetwork.util",
+     "anifire.util.Crypto",
+     "com.greensock.easing"
+    ],
+    "loaders": [
+     "FallSplash1",
+     "FallSplash2",
+     "Fallsplash3",
+     "Sound_splash1",
+     "Sound_splash2"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

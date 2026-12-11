@@ -1,0 +1,30 @@
+{
+ "id": "fa1151d9-c452-489f-9675-923fdc734b0c",
+ "title": "Silent Night Mojo's Night",
+ "platform": "Shockwave",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/cc_christmas/loader.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_christmas/game.dcr",
+   "size": 74749,
+   "sha256": "51b6b10c40875085564a570c64b349f3d78d5ee5fe81e165a759d2fcb11a930b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_christmas/gfx.cct",
+   "size": 4142111,
+   "sha256": "54868c554966af7faf1e0b3b7b5e936cf6fbc064992f1d29c34e060adfb31614"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_christmas/loader.dcr",
+   "size": 128024,
+   "sha256": "d60b704a7c20c49344a340c141dc2c18b81113b027d8dbacc32067542f7d045a",
+   "main": true
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_christmas/sound.cct",
+   "size": 456989,
+   "sha256": "ddc85c084716de1b407284d7738ee07b5847181d6954bb1c6e0648b6b25e4478"
+  }
+ ]
+}

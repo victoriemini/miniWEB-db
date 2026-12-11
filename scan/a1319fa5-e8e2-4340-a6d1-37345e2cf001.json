@@ -1,0 +1,100 @@
+{
+ "id": "a1319fa5-e8e2-4340-a6d1-37345e2cf001",
+ "title": "Turma da Mônica em Aventura no Skate",
+ "platform": "Flash",
+ "url": "http://localflash/monicaskate/loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/monicaskate/app.swf",
+   "size": 2291222,
+   "sha256": "649155638a1ac2c5825c1b019bc3f59a7478243920e3b1f9033535854fb5920c",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 422,
+    "packages": [
+     "cmodule.cson",
+     "monicaPatines.views",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "monica.levels",
+     "monica",
+     "pirxit.core",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "monica.sounds",
+     "pirxit.as2DBox",
+     "gs.plugins"
+    ],
+    "loaders": [
+     "Splash_fla.unzoomingButton_4",
+     "Splash_fla.zoomingButton_3",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "intro_fla.unzoomingButton_10",
+     "intro_fla.zoomingButton_9",
+     "monica.sounds.inSplash",
+     "monicaPatines.loader.LoaderScreen",
+     "monicaPatines.ui.SplashScreen",
+     "monicaPatines.views.Intro"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "TAB",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/monicaskate/index.html",
+   "size": 2021,
+   "sha256": "5c129c60242b6b18a9f40f8eded15649232fd93781c72fec95aa7e6682634496"
+  },
+  {
+   "path": "localflash/monicaskate/loader.swf",
+   "size": 25913,
+   "sha256": "25092dee895fea0bb713b17ffa39e8f53f55846b24be3d37f283847bbf2ff97e",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "monicaPatines.loader"
+    ],
+    "loaders": [
+     "MonicaLoader",
+     "monicaPatines.loader.LoadingScreen"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

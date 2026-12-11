@@ -1,0 +1,1063 @@
+{
+ "id": "5f867a37-9d94-4e6c-8960-57588294ffd6",
+ "title": "Ben 10: The Mystery of the Mayan Sword",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/game.swf?stage=local&lang=en&episode=y7sewr6P",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/adventureCommon/audio.swf",
+   "size": 25173,
+   "sha256": "aacd75325c5f54f2e50dea11225d00cd9019d458c3e96698e01df781a68ddd1a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "HeroOff",
+     "HeroOn",
+     "ui.episode01_tobe_continue"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/adventureCommon/common.swf",
+   "size": 64834,
+   "sha256": "a17f1c43e371af9bc0bea7864af3190f6709b5766bfea6dc55ee69b7f6275007",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/characters/avatar.swf",
+   "size": 2614285,
+   "sha256": "9e14e8153671ad0582765ea562061687612694e9a21c01829c1c15068b4da5e7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "avatar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/characters/greyMatter.swf",
+   "size": 253843,
+   "sha256": "2c2327bda814cbb00c8712cb044e002cf37093a1d6803cf482f30f23c4f53bff",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "greyMatter_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep01/audio.swf",
+   "size": 133070,
+   "sha256": "738354981f2a80b622cadc8d095a99cb7a58d00060eaf3c333d5233c84682671",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "ambience_exterior",
+     "basementLever_put",
+     "basementMusic_basement",
+     "basementPush_lever",
+     "basementSliding_box",
+     "oilSiteMusic_exterior",
+     "oilSiteSliding_box",
+     "oilSiteTruck_door",
+     "pasilloButton_elevator",
+     "pasilloDoorClosing",
+     "pasilloDoorOpening",
+     "pasilloMusic_passage"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep01/basement.swf",
+   "size": 314036,
+   "sha256": "c89da110e696321cadd86c1190992ef38287ec4cc7d2813543ffdc7a965c6398",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "basement_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep01/oilSite.swf",
+   "size": 1873825,
+   "sha256": "8a10667347206459d3fa9ac84fe887f973cc89b24d141053d30be4ffc80b8bf0",
+   "swf": {
+    "version": 9,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "oilSite_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep01/pasillo.swf",
+   "size": 349087,
+   "sha256": "b280f78e7f864b20e361428be89d1f42f7f52ecc6aa4f7918c5128baea178bf0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "pasillo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep01/restRoom.swf",
+   "size": 118594,
+   "sha256": "ca2794b0199919d89a0e69e229a59c441e40e42a459acbf95ef7962e5fcdf64c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "restRoom_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/audio.swf",
+   "size": 304940,
+   "sha256": "420a98a218ec9a6736a7478a48c910e4e5667797544e8e1e03fd49d3d9683cd6",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "SuspenseTheme3",
+     "SuspenseTheme9",
+     "WindAmbience",
+     "ben_throws_rock",
+     "birdDropStick",
+     "birdStealMask",
+     "branch_falling",
+     "branch_falling_sequence",
+     "branch_moving",
+     "branch_on_water",
+     "falling_tree",
+     "grey_matter_floating"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/cave.swf",
+   "size": 155547,
+   "sha256": "297d3e4889cd19245feec318a95bed8dcf35b20dcefecdd282f148c35df8cb8e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "cave_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/desert.swf",
+   "size": 2799843,
+   "sha256": "98e8c38cdb90e33673bae47a6abe0ce9535f08ab838f09bbc11c3c2158032383",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "desert_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/pantano.swf",
+   "size": 1708999,
+   "sha256": "5fb8aba32cf067e67ab060157f439f8a0c77efef1c1057b0f009b072a5d8fb6b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "pantano_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/pantanoPiramide.swf",
+   "size": 346421,
+   "sha256": "aaa97e6e922a77e6a1667dc8f9f4c50b395553a84cdb48d26369544d16a0c483",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "pantanoPiramide_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep02/pantanoPozo.swf",
+   "size": 1112675,
+   "sha256": "d2858b8febc60dfcc0e5be250da7ee479a09dc0df49a925bd154ea2c2bf0585e",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "pantanoPozo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep03/audio.swf",
+   "size": 219381,
+   "sha256": "895c7933eb76f5800a213688310d792128e659c07efe4830518867af27d6d2a8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "Music_minigame3",
+     "brick_pushl",
+     "game_rock_move",
+     "helicopter_door",
+     "keys",
+     "music_pyramidHall2",
+     "music_pyramidHallEntrance",
+     "music_pyramidOutdoor1",
+     "music_pyramidOutdoorEntrance",
+     "music_pyramidOutdoorHeliSide",
+     "pyramidOutdoorMusic",
+     "rock_crack"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep03/pyramidHalls.swf",
+   "size": 1063314,
+   "sha256": "9b289fd8fae92b049f5fd439d929d9429d72275cffb45f04aac1ef8b452ba0ff",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "pyramidHalls_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep03/pyramidOutdoor.swf",
+   "size": 1471552,
+   "sha256": "29f04e2dbd694977d5ec07d6fbb872c34b615271da11e861baa6a536ea9ba4ac",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "pyramidOutdoor_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep04/audio.swf",
+   "size": 231846,
+   "sha256": "def3b0cfd479ab7b6175226d8685f78d912aa99fed7632f6d182f9bf03954528",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "animo_ray",
+     "game_rock_move",
+     "laser_pistol",
+     "music_animo",
+     "music_cave_eclipse",
+     "music_cave_hallway_crocodile",
+     "music_cave_hallway_warrior",
+     "music_cave_statues",
+     "music_cave_sword",
+     "music_fun",
+     "music_minigame4",
+     "put_skull"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep04/first3Rooms.swf",
+   "size": 814446,
+   "sha256": "61f9b2e6379f57bf9b6cb3618bfd891883b247e0a219df3e0070d40ae280c3e5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "first3Rooms_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/ep04/lastRooms.swf",
+   "size": 3986351,
+   "sha256": "5e263b6b7e04b4ba8a718523dfccb72dbbdfecdf54b9d35340d339b9a3eca8c5",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "lastRooms_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/menues/audio.swf",
+   "size": 126455,
+   "sha256": "6b2e48ea979ba88c9404332ce6877d0bc67dabe00593a8b2b352ef40ca27d873",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [
+     "ui.ButtonClick",
+     "ui.ButtonOver",
+     "ui.CloseSubGameDoor",
+     "ui.GoggleOn",
+     "ui.GogglesLoop",
+     "ui.HintPopup",
+     "ui.HintPopupOut",
+     "ui.MAINTITLES",
+     "ui.ObjectPopup",
+     "ui.OpenSubGameDoor",
+     "ui.SubGameDefeat",
+     "ui.SubGameVictory"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/menues/fonts.swf",
+   "size": 51310,
+   "sha256": "286c67ab2b8502bb8d0149f794007070baa737911c9ba88303ff5fca39e2350b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/menues/gui.swf",
+   "size": 1151381,
+   "sha256": "d76e97953e9d0de1850bc20507108605ded1d13c524347a5d006a2832a4cca2e",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 570.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "gui_fla",
+     "gui"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/menues/loader.swf",
+   "size": 50117,
+   "sha256": "43c9d11c108d81b0e020e454cda221652539bce7ff132007e22eb0480dd788ef",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 570.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [
+     "loading"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/menues/menues.swf",
+   "size": 2124296,
+   "sha256": "4ff2fbb46c3a7c9a5fcb18a3043d11e5aa856d3585c87cc243762b0172441862",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 570.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "menues",
+     "menues_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/gray/sounds.swf",
+   "size": 28137,
+   "sha256": "be5dd2c6ebbfec1368906fa2288a594a042156b75cbd98d68cd8dbd43e298fb3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "minigames.greymatter.sounds",
+     "graymatter.Music"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/gray/world.swf",
+   "size": 816959,
+   "sha256": "b8d0bdf428f21653b40b034a04f43dd35be4e265694fac14da8e05e59e37ac8c",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "minigames.greymatter",
+     "world_fla",
+     "jumper",
+     "jumpingAvatar"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/insect/world.swf",
+   "size": 1176423,
+   "sha256": "244c1c610c826ccfb21dd80b488b90c600bbf991cad97a2b2548cd74464bddcc",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [
+     "minigames.insect",
+     "minigames.insect.sounds",
+     "world_fla",
+     "com.mp"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/mayanGodFight/mayanGodFight.swf",
+   "size": 5546297,
+   "sha256": "197caff7064e9aef8ca42129b64b1fa8c7be420d06f1176b4de7dd1f01dd1c67",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "minigames.mayanGodFight.sounds",
+     "characters.brawl2",
+     "mayanGodFight_fla",
+     "characters.brawl2.fx",
+     "gui.brawl2.menues"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/omnitrix/omnitrix.swf",
+   "size": 472923,
+   "sha256": "1c0657204c0d316df9c8fb50fc21a2945b790601d1cda25dbb1e936ba81ce418",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 15,
+    "packages": [
+     "com.mp.transform",
+     "omnitrix_fla",
+     "com.mp",
+     "omnitrix",
+     "omnitrix.AlienOn",
+     "omnitrix.Hit",
+     "omnitrix.Miss",
+     "omnitrix.Move",
+     "omnitrix.Music"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/pyramid/world.swf",
+   "size": 345537,
+   "sha256": "bcf6572a5462a80f6bfcd497d6b8b20b171c085204d99067b426b9311d3575c4",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 570.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "characters.objects",
+     "minigames.pyramid.sounds",
+     "minigames.pyramid",
+     "world_fla",
+     "ui.ingame",
+     "characters.backgrounds.backtile",
+     "characters",
+     "characters.avatar",
+     "characters.backgrounds"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/assets/minigames/safe/safe.swf",
+   "size": 414719,
+   "sha256": "160ff502e0e576dc814b13d74890892dbb2acd747ba733c959f50c463231c109",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "minigames.safe",
+     "safe.Music",
+     "safe"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/configuration.xml",
+   "size": 10722,
+   "sha256": "b1c350c3e786cd6bb8d1153f66ec72bdb0aad150edc494d1bb63929ddad1b37f"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep01/localizations/es/en.xml",
+   "size": 21555,
+   "sha256": "0fe8ce9d3f727710bdba4a55158f4414c0d6764f92284059ef178a23b7ea1965"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep01/localizations/es/es.xml",
+   "size": 22620,
+   "sha256": "364d7ba89233584e046ead85c161e000606515f66a3718d696112e496e638da5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep01/localizations/es/pt.xml",
+   "size": 21461,
+   "sha256": "0fc47a62660493c2b520f7e6187e789d1694e000f78aecd2fef0739546944822"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep01/localizations/es/textconstants.xml",
+   "size": 60,
+   "sha256": "f041a1e276ada64784010f5121565020591524547930adfd76bfb4bb10b6d215"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep01/world.xml",
+   "size": 160576,
+   "sha256": "819a3590bae8733f02eb1ec48001dfc65c952edfba479270f31aa2f95aa0f3bb"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep02/localizations/es/en.xml",
+   "size": 16408,
+   "sha256": "3206f129d44aa30b95ec5ad6524ff4b508f5722192769659630922ae99b4e4a3"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep02/localizations/es/es.xml",
+   "size": 17648,
+   "sha256": "5300e281eb6c8c987657560a02035378e9b420958a445e0eb0889f40198bfbde"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep02/localizations/es/pt.xml",
+   "size": 16589,
+   "sha256": "1d55fa910fa46676c9c2ce73668dffd9ab9071f7390d79a22dee6da679278060"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep02/localizations/es/textconstants.xml",
+   "size": 60,
+   "sha256": "f041a1e276ada64784010f5121565020591524547930adfd76bfb4bb10b6d215"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep02/world.xml",
+   "size": 138862,
+   "sha256": "0595ccfd8085503f16b8234a2b7aedd9edcb9cc232e6dd47f716c2dfe61bb22e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep03/localizations/es/en.xml",
+   "size": 12235,
+   "sha256": "0f2db8d86eeb84546296e9bef20cbdc6772352cbdf9c2813a7bb0517c6e23625"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep03/localizations/es/es.xml",
+   "size": 12833,
+   "sha256": "02446cc451c2661a9c3b92b271373c546c46e2f7a12d4dd6ca0427b2d8936123"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep03/localizations/es/pt.xml",
+   "size": 12272,
+   "sha256": "6e67d937e4daa23252f3629b61bb1da6c80a904e7bf3b5b01031614f3b6c4283"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep03/localizations/es/textconstants.xml",
+   "size": 60,
+   "sha256": "f041a1e276ada64784010f5121565020591524547930adfd76bfb4bb10b6d215"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep03/world.xml",
+   "size": 113949,
+   "sha256": "64f222f0b568a813ce3300782f08e09ab111e911641a8868704247b964331911"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep04/localizations/es/en.xml",
+   "size": 10256,
+   "sha256": "407aa2548c4e168b9a0a617aad7116492a11486e8a1c313eaf6034abcf7935d0"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep04/localizations/es/es.xml",
+   "size": 11062,
+   "sha256": "2f8196ec8a7ce489de7caace9533cdb411fbc65750dd80dd6dab585addd09ddd"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep04/localizations/es/pt.xml",
+   "size": 10490,
+   "sha256": "a347d43079cde8df97b91f471da4f1e0514b390449a3c9c5e54800e360416103"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep04/localizations/es/textconstants.xml",
+   "size": 60,
+   "sha256": "f041a1e276ada64784010f5121565020591524547930adfd76bfb4bb10b6d215"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/ep04/world.xml",
+   "size": 110600,
+   "sha256": "ff9807ef33bfc35a00cecad6ffe76a866bf66cbc107492694ba57f4e019ab2f2"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/episodes.xml",
+   "size": 427,
+   "sha256": "8caeae485fff2ede0f15a9069ddf3fa25aecb94474dea099aae2e3808bb11d75"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/localizations/en/lang.xml",
+   "size": 9668,
+   "sha256": "88c592cb63cb02ccf0e147c538ba28e1d9dd48b0a5ad69152f81783e06eee1a4"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/localizations/es/lang.xml",
+   "size": 10014,
+   "sha256": "a13ca7d206371c603eb57d97857b5878686a8381b75f409bf95f1dae1dc1fa52"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/localizations/pt/lang.xml",
+   "size": 9874,
+   "sha256": "2d7050683f65bab85cb679f06242344da960f9bf9b5d07c91ad07bd8088473e4"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/graymatterParallax.xml",
+   "size": 341,
+   "sha256": "2d529961b0527b6e39f6b47a94a7c5158d52c1a77ab5d95e6db57c7e5ed35174"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/mayanGodFight/characters/fourarms.xml",
+   "size": 2109,
+   "sha256": "db6add5f7dd395df095ab2e615233b48c9f239e16ef35e07f2a31a807a02e465"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/mayanGodFight/characters/mayanGod.xml",
+   "size": 2109,
+   "sha256": "4123eea032fbba14df884a75f96c10700c18c59a7a914ffa99f2d9f4ae298513"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/pyramidBones.xml",
+   "size": 4467,
+   "sha256": "c3f9dc81f96eadfa200963ddb12b257710fa032d82f9f2724dc730da8963c7b0"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/pyramidGameConfig.xml",
+   "size": 2475,
+   "sha256": "f2b1a38d57480a4d8eca33888529fe671955cd18db6b76a19d3c1851f21d33c5"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/minigames/pyramidParallaxes.xml",
+   "size": 913,
+   "sha256": "094e475fe961411bf97823f6419cd6ed083657cbafd1609fa2aa69ebfd05f95d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/data/sounds.xml",
+   "size": 3104,
+   "sha256": "ff48de8001562ecfef38b11fd4e7378451d938c72cf0e0f45f78a6e9a5230098"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/game.swf",
+   "size": 753008,
+   "sha256": "35b1743303f7bd1b984231890a35bf21bbcb8ab0489f7ef2dba70e32621cb28d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 570.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1051,
+    "packages": [
+     "com.mp.gameComponents",
+     "com.turner.dmtla",
+     "com.bush.Box2D",
+     "minigames.pyramidClimb.worldComponents",
+     "com.mp.configuration",
+     "com.mp.tileEngine",
+     "minigames.mayanGodFight.engine",
+     "com.mp.utilities",
+     "com.mp.dev",
+     "com.mp.fist",
+     "com.mp.assetmanager",
+     "entities.visualEntities.graphicEntities"
+    ],
+    "loaders": [
+     "FontLoader.as$30.SWFByteArray",
+     "adventure.UWWorldLoader",
+     "adventure.saverLoader.LoadGameParser",
+     "adventure.saverLoader.UWAreaData",
+     "adventure.saverLoader.UWSaveGame",
+     "adventure.saverLoader.UserDataSave",
+     "com.mp.assetmanager.events.LoaderEvent",
+     "com.mp.assetmanager.loader.AssetGroupLoader",
+     "com.mp.assetmanager.loader.AssetLoader",
+     "com.mp.assetmanager.loader.IAssetLoader",
+     "loadersParsers.LoadedEntityData",
+     "loadersParsers.WorldLoader",
+     "oldStuff.dynamicLoading.DynamicLoader",
+     "oldStuff.dynamicLoading.structures.SWFToLoad",
+     "oldStuff.dynamicLoading.structures.SWFsGroup",
+     "presets.SayFieldWorldLoader",
+     "ru.etcs.utils.FontLoader",
+     "saverLoader.ISaveGameProvider",
+     "saverLoader.SaveGame",
+     "saverLoader.SharedObjectSaveGameProvider"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/the-mystery-of-the-mayan-sword/serviceLocatorConfig.xml",
+   "size": 26208,
+   "sha256": "b211390c0dd82ff7c5540c07e5358bd1bbd72e6fbb654edcd13bec3c1c049653"
+  }
+ ]
+}

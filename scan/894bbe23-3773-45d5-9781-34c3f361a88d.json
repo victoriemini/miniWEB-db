@@ -1,0 +1,30 @@
+{
+ "id": "894bbe23-3773-45d5-9781-34c3f361a88d",
+ "title": "Prickles the Cactus",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/prep01.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/prep01.swf",
+   "size": 3162421,
+   "sha256": "bada6a8802ddd322811b936d9b8508c4ac07b13e8a1d3201a139db0e5ab92e8f",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 3166,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

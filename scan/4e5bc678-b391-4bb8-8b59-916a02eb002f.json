@@ -1,0 +1,50 @@
+{
+ "id": "4e5bc678-b391-4bb8-8b59-916a02eb002f",
+ "title": "Spider-Man 3 Latin American Microsite",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/work/sm3/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/work/sm3/index.html",
+   "size": 2192,
+   "sha256": "0c2922d62e1a372e119c820e7e0e9000cdcc7c7e1a9162b70776a9c3810d4ca8"
+  },
+  {
+   "path": "www.cemece.com.ar/work/sm3/Scripts/swfobject_modified.js",
+   "size": 21696,
+   "sha256": "7c8a959eb0a1e8625040565fa7907ba1131b210b87b85d357b0b9b5a534111aa"
+  },
+  {
+   "path": "www.cemece.com.ar/work/sm3/tools/media/sm3-spa.swf",
+   "size": 1914222,
+   "sha256": "817b2af1b0652705d63cf18d4aa5e238a3323801b874eefadc4f2265048eb688",
+   "swf": {
+    "version": 8,
+    "width": 750.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 100,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "stop para el preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/work/sm3/tools/xml/paths.xml",
+   "size": 797,
+   "sha256": "cb4f713db865ddeb513f5513f84a657aa93c970b7c267e9aeb9e414f2caa7b31"
+  }
+ ]
+}

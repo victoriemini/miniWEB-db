@@ -1,0 +1,130 @@
+{
+ "id": "1d68a3db-83f1-4aa3-b1dc-d3cb1e5020e1",
+ "title": "Turbo: ¿Qué Harías si Tuvieras Super Velocidad?",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/turbo/index_spa.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/turbo/index_por.html",
+   "size": 2118,
+   "sha256": "ae225cd6133611ae390ef41f807e83c3d05be7496fd8eb689c2782c24d33fdfa"
+  },
+  {
+   "path": "www.cemece.com.ar/turbo/index_spa.html",
+   "size": 2152,
+   "sha256": "46364799fdbd5b8b9add14868bcba716fd7360d4842fc2a2f1a414ea7cea1382",
+   "main": true
+  },
+  {
+   "path": "www.cemece.com.ar/turbo/promo_por.swf",
+   "size": 857204,
+   "sha256": "311222dab026c762a2306045254b5f73462d27dd20365f52e0e1b69be41d4352",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 148,
+    "as": 3,
+    "classes": 76,
+    "packages": [
+     "fl.controls",
+     "caurina.transitions",
+     "fl.managers",
+     "fl.events",
+     "promo_fla",
+     "fl.controls.listClasses",
+     "fl.core",
+     "fl.data",
+     "caurina.transitions.properties",
+     "fl.containers"
+    ],
+    "loaders": [
+     "Preload",
+     "promo_fla.preload_mh_1"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/turbo/promo_spa.swf",
+   "size": 857794,
+   "sha256": "688e5342113dd33215a79ecfb7d5707a0072d00f0e432abcc4790de57b4f5697",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 148,
+    "as": 3,
+    "classes": 76,
+    "packages": [
+     "fl.controls",
+     "caurina.transitions",
+     "fl.managers",
+     "fl.events",
+     "promo_fla",
+     "fl.controls.listClasses",
+     "fl.core",
+     "fl.data",
+     "caurina.transitions.properties",
+     "fl.containers"
+    ],
+    "loaders": [
+     "Preload",
+     "promo_fla.preload_mh_1"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  }
+ ]
+}

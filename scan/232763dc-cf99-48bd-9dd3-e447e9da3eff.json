@@ -1,0 +1,2510 @@
+{
+ "id": "232763dc-cf99-48bd-9dd3-e447e9da3eff",
+ "title": "Pokémon: Pokébios",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/pokemon/pokebio.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/pokebio.swf",
+   "size": 134754,
+   "sha256": "c53f0cde48e56d49da5437104a32959b6e58f015110058e31b718d5b35484478",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 474.0,
+    "height": 225.0,
+    "fps": 30.0,
+    "frames": 433,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_01.swf",
+   "size": 5638,
+   "sha256": "20c5d3b31057115b5ff44aef6d95893ac2b80ef502c21753ce147a81ddb114ec",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_02.swf",
+   "size": 11843,
+   "sha256": "6fd92bbf1bfaee2f4f516c68aabfb14d0b4b8e1cde3f2f6fa491213303c3136d",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_03.swf",
+   "size": 19409,
+   "sha256": "6483f51b21b0e262e73d2a33257c48e41dac5be0024f85f5f5246794efcd8ff3",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_04.swf",
+   "size": 9186,
+   "sha256": "ab9cb2166335cb79bbfa6ef2b8cea1308aef60e043185380a56a6921d90c754a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_05.swf",
+   "size": 11196,
+   "sha256": "21265a979bc34a2e39018d07cd150c9d6a6d71752068e4f0d97fa1fe699e0ab2",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_06.swf",
+   "size": 16679,
+   "sha256": "71c22bccc93ddca0922771cb3d90d89efcc6bc636766c3236a30d1f3a7e92220",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_07.swf",
+   "size": 5829,
+   "sha256": "b9cc95f74990c0630674203cb853210b27dcddb3d212794cea19265d65a01bd7",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_08.swf",
+   "size": 13949,
+   "sha256": "dc697e9dcb191f9708c056cb51c6314304e259ee3e6246f33b6079acd49687ad",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_09.swf",
+   "size": 14240,
+   "sha256": "1ae8da5de7e2a802df8eff7a9105269640fca61d73fde0e120b89eca218278f0",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_10.swf",
+   "size": 6900,
+   "sha256": "39e86cd59dba3b25da8b1ce941193c7b3c6c26b22ba619f46e9d57d772a04e71",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_11.swf",
+   "size": 5453,
+   "sha256": "05cf1209e6a45b84f6eb5955365c02fb76b1521e321f2f0dc75adfc7827b2354",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_12.swf",
+   "size": 10394,
+   "sha256": "5c630b4a75bbf5b49be7edc419e91af17ecc6eee45f26faa2a11ffef64c33249",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_13.swf",
+   "size": 6476,
+   "sha256": "9510efcace7aba771084c6aa37d2188d2fcf3089242c4b5289268cd7759ad0d2",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_14.swf",
+   "size": 5133,
+   "sha256": "10f80086778b1e9770b6569d1f39809ac75a731b8c8c159c5b0f4e3f3851af06",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_15.swf",
+   "size": 6995,
+   "sha256": "29ab19f0318f5e73db1627203448955efe3aaa09de9c2cd6279e62fdc5fe1b40",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_16.swf",
+   "size": 8515,
+   "sha256": "79f587d3bfe7ea3a76887c04305436c61f48b15534306d9ca4e301467043ff2d",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_17.swf",
+   "size": 10600,
+   "sha256": "9691d1b4e8949a65a90614161e429caf33878c4947848fdeff7872ee53711bcf",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_18.swf",
+   "size": 8365,
+   "sha256": "bf9a9952997313613177bb8d1403fd989d629dfc1a551d99a075a34b179f5970",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_19.swf",
+   "size": 4865,
+   "sha256": "dfab84990cd423784cfa87b85eb524d9631bc5142d6498670c42f0c64482de1a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_20.swf",
+   "size": 8795,
+   "sha256": "455f7ab611a268d27b6aee1136dabef03dc5e216ca69d1239d148de0aa652e5a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_21.swf",
+   "size": 7732,
+   "sha256": "59c8eb21bbabaaa75f98ac1be41597374e5ae539e96dcb93c4a9424462e490cb",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_22.swf",
+   "size": 9427,
+   "sha256": "fac96e9f40000f8f7e6d8fc9dae955cd48d2a21664df5f34fbf35dee7341b766",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_23.swf",
+   "size": 9265,
+   "sha256": "afb4b4723ca9dbba048812dda8b7f7826653cadee9349ff3cad0f81f58a5aca5",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_24.swf",
+   "size": 6525,
+   "sha256": "5a0f512b71ac54b6922cbd72eddbae1046d3c70afa26783e2ef2ff481741b211",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_25.swf",
+   "size": 6913,
+   "sha256": "c86b0659a446b2fa8ee83fc01504242a343574ca0a8632e6add37ddfa1a633e6",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_26.swf",
+   "size": 6953,
+   "sha256": "6f9124b3fecd14ac04796fc97a69b1a5e2e205911dc1bc84b7394eacf8d28070",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_27.swf",
+   "size": 9749,
+   "sha256": "888b711ce2fba784f1840ef198003972329248a58d5baea0a72f533d9bbfbf46",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_28.swf",
+   "size": 6179,
+   "sha256": "9127eeff4f2a7b72ee9ae050e2fa3cc310fd1db6f48872b28fcd5d1678066c3b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_29.swf",
+   "size": 8478,
+   "sha256": "d1b2f23e4b1284ac1519bfd40afd84052a89c8ef85d04c4df2af5d9ab8c4c48a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_30.swf",
+   "size": 6947,
+   "sha256": "e409ae58158ca8988a45361c229a41900e067c28b80da1a168a3225ebaa75e40",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_31.swf",
+   "size": 8968,
+   "sha256": "8ffe9a856f55d149dce853a4f420df57f9c41e94f353b5098c1ee38d5740481b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_32.swf",
+   "size": 8682,
+   "sha256": "5372c589844a86186befe1597f6c7aea46a4c710e200dda5d5c7de2d51d4597a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_33.swf",
+   "size": 8022,
+   "sha256": "cf3a60d6b460cae6619baeb2e0521ecc2d3e1d7467753c5424dc655cbe4e5e49",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_34.swf",
+   "size": 10558,
+   "sha256": "30fe0eb088368ad3f1ddacc444857168a19e35eaf89c84d44e2232ebbda04a7b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_35.swf",
+   "size": 8297,
+   "sha256": "4be505fe8966680634613efff282c28ac127c9fb22f8e99eda61102d8e17659b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_36.swf",
+   "size": 8710,
+   "sha256": "e52fcb9fcc1fcf94e133f3961253143325999220f2d2ed4f6f4be275322d87a2",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_37.swf",
+   "size": 10326,
+   "sha256": "ffde01cec976cbea24e741e97acce6da55f3041a827348abb8585ed9808f4462",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_38.swf",
+   "size": 9130,
+   "sha256": "0907556abb6df32ccf478e508e200a81538bfc5a45baf568b8d963372a84281b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_39.swf",
+   "size": 6836,
+   "sha256": "b2995c0eeff6f972a05ac7d5b00c8c59318e1108f9a4336b881ccf42d3158203",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_40.swf",
+   "size": 7394,
+   "sha256": "967e00358d2d66e2ace67d582d7380fbb0875dd6759a2fa5fa5c7030236bd503",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_41.swf",
+   "size": 6422,
+   "sha256": "353833ef7e8f2353c79c72a24a30de010009f88bf465925192ecf5a1dad30063",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_42.swf",
+   "size": 6726,
+   "sha256": "b003b630e8a6e162a2eb6baed33cf68fbc3086bf42422a9000c6db2e90af8bee",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_43.swf",
+   "size": 5869,
+   "sha256": "f67177e0e2f56391f6c7ff79489253ea65e3918d13e0c0e96cff736351026c43",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_44.swf",
+   "size": 7818,
+   "sha256": "c01033b15d65dad9408ce188c811474ab94762d3de1c43eec85ae52a8c582740",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_45.swf",
+   "size": 6114,
+   "sha256": "859d6cbdee720cb1acfe44f9bfbabcd906a6336570f2ee967c506930ca430ee8",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_46.swf",
+   "size": 9861,
+   "sha256": "f0afdd3676380ae04ccc8dbd965042c8ea508a936e8fb22ab090a906c2b2db77",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_47.swf",
+   "size": 8545,
+   "sha256": "d545a5b51d44f4583405caf93256d85b78bb99a7d7e4904fd7d68e38e6bf2aeb",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_48.swf",
+   "size": 8893,
+   "sha256": "6389fd0362a9560a1981f85a9d05cd37e77db9d3658ff1924428ed341156496a",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_49.swf",
+   "size": 8174,
+   "sha256": "2242959c51083999e44fb4f09466e17b6c4566d875136ca380b6ed1e9e201cc5",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_50.swf",
+   "size": 4984,
+   "sha256": "8c9be35acb0946823f0af348e4414fd258be63a2e84e780728aee84214f1cfcb",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_51.swf",
+   "size": 6389,
+   "sha256": "3ccd462f403bbe61e2cf63cb13dfa7805b811f8741922e1fd3341178a42772e7",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_52.swf",
+   "size": 8063,
+   "sha256": "21acfec7199ee2f75631d584c1b8c77ff3f0fb4be145f6490d26fb83d9701c32",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_53.swf",
+   "size": 8243,
+   "sha256": "af73dccce16cf3c23f1f5f63686984220c89f487aa2e53edb33c95ba26d6cc3f",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_54.swf",
+   "size": 7304,
+   "sha256": "3efcbec261c45ec01fae6446baeb3875571db4b49949c188e878ecc8024977ca",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_55.swf",
+   "size": 8655,
+   "sha256": "2583b90840228d7e75dff20a91072c68318bb5a8e416905ae9f5aea88410204b",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_56.swf",
+   "size": 6885,
+   "sha256": "034ebf1c7b9daf6c108e956abb13c9de9ba174cef5482521a23394f568f9856e",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_57.swf",
+   "size": 7461,
+   "sha256": "d3a2ff184717237429ee0324549940d2a74b64f0a6d7ca515f076792fe410213",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_ash.swf",
+   "size": 16005,
+   "sha256": "afc9dd1c5133a80d0ce62f1ba94ec1f674ff9c09bace603ac77a25d212355ba0",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_brock.swf",
+   "size": 7012,
+   "sha256": "ce7096bdc1349ba53c388708f50087d29df264a230341694cf6e03ab1eb7c7be",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_01.swf",
+   "size": 3109,
+   "sha256": "e5a94083d42c610f8bced639f0dabe06469ea94f71f4763d165f078117e55e5c",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_02.swf",
+   "size": 3404,
+   "sha256": "2ab9751ed28291b7bbf28d15c81ff6c1281a3bc9fd3c8e4b0e24b6fa722ed0df",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_03.swf",
+   "size": 3403,
+   "sha256": "ab48d23a9fd98d38f13781fea5878535c47309cef7de8413d986f5d7b400b854",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_04.swf",
+   "size": 3275,
+   "sha256": "801520879f74d49953cf3a024940dc2cb3ae09a9ebb2412079de548379ca6cb3",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_05.swf",
+   "size": 3422,
+   "sha256": "788959579d885ef8c8893bfda5f33ac11622b14f1fe69c11dfcc3823c5ae4b94",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_06.swf",
+   "size": 2785,
+   "sha256": "a094d2815f1e2366867a655a2366dd9861a3cbb08fb6e2a7590bad18ffa1b4fc",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_07.swf",
+   "size": 2999,
+   "sha256": "ab7eb7d1d0fed6e9ef22c2d0b9dd5958866d6df15033211a73b4735daafb61b3",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_08.swf",
+   "size": 3084,
+   "sha256": "9a73ecc3a3e29fcf1f5a2c531761902e8296302a9bd2a44aa668aaadeeb06a74",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_09.swf",
+   "size": 2900,
+   "sha256": "bd2e30b7e03eff8f91724bd5406bcc103ab6e75242933a7f3e9c7e8510480369",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_10.swf",
+   "size": 3091,
+   "sha256": "a8152d42f332a508f9f80e543ac8bd1a9f914a378997acbd9a906ba047c27980",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_11.swf",
+   "size": 2635,
+   "sha256": "6033b30d37b4fc3df4e93dafbf553be4338bdcb4bd2e018d93a01b62fa75f267",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_12.swf",
+   "size": 2457,
+   "sha256": "cd011d9fa913f084b00c5bf23804a0c08ec3c02908dcb00996ada254058adc6d",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_13.swf",
+   "size": 3203,
+   "sha256": "8dcb98fa187e5dae0c398b9defb97b0a9a8a4d0241dfa70f38cc308e607dd383",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_14.swf",
+   "size": 2301,
+   "sha256": "32aa6d6e4dedbed009647c5ef10b8bf4115e458bdaa2428c90a03c2e3929b2d1",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_15.swf",
+   "size": 2969,
+   "sha256": "ae220a742ca4657936b37c7de6e8c8ee464134ae8378673fba5136ba57b58bec",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_16.swf",
+   "size": 2937,
+   "sha256": "863dafe26f403b78e63b6db0e4acf35e0d1e344b435ce1780324f66c805420d9",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_17.swf",
+   "size": 2653,
+   "sha256": "2a417ecc00c2d0813d3fcbbc3afce54607a256f50011ff21a49198faf7e5082b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_18.swf",
+   "size": 2737,
+   "sha256": "c39ec9dd5057fa7ac3237bfb3096b1a50b30c575cfd25de35d14295a28e9c70d",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_19.swf",
+   "size": 2667,
+   "sha256": "0debbf10cad07fddd3be56a51f3c4b67e073fa89c810a18d5f8542e6535c35fa",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_20.swf",
+   "size": 2718,
+   "sha256": "83df1d4f5b8c888ad4bf9fd498ba70254e94132561d25e2852bee8d27b80ab8f",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_21.swf",
+   "size": 2789,
+   "sha256": "809074ea339fb466d58aeb6a5c4b1dd003d1267b559dd031ead8a253976267be",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_22.swf",
+   "size": 2779,
+   "sha256": "6992c21677295ebc4c04c3a2089b1ff2345142cb58203d05378f7252a6d43ed3",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_23.swf",
+   "size": 3064,
+   "sha256": "dc00be2a824b641f1eae0ae872fcd9058fbddae99393f75c21e17f109688e12c",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_24.swf",
+   "size": 2613,
+   "sha256": "bd76240201c5012b3d1a1080712e36a82a33ff3b75e7db51d34c634aeb206d19",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_25.swf",
+   "size": 3575,
+   "sha256": "6fbeb556d25015516418bd338b5d77095de223b5a93f204404ec653faa413ef0",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_26.swf",
+   "size": 2888,
+   "sha256": "21d01db96efa5762252a17fc54c436f28a20d4cdf2b5b3b4990bb794414c1e55",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_27.swf",
+   "size": 2698,
+   "sha256": "8681dfefb43d58b6e8aad368ebce05eec4d4bd53ae0edd699054583cda1aba3b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_28.swf",
+   "size": 3006,
+   "sha256": "e2cff8d6a4a45e4b04c8dd869381347a118f96f4afa509b7f884c2072c41c5f3",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_29.swf",
+   "size": 2492,
+   "sha256": "8989a318e4e06275828257eceb85f983e625c3b89dc25cf8d557da1fd906e09b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_30.swf",
+   "size": 2640,
+   "sha256": "cacf8e25275cfde10b326c5b5564a3c08eab32c495d46907e5dedd55ce230df0",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_31.swf",
+   "size": 2851,
+   "sha256": "d64f4ee6e7be42c9e39bd720ae15ee3d79e69ca84b7f93e48ee321349db13541",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_32.swf",
+   "size": 2708,
+   "sha256": "86b509bbad7ea3a97a675f99fe3fee39ba9ace545fb5b3d5c2e4d5a1d5be61d6",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_33.swf",
+   "size": 2702,
+   "sha256": "26892c4dfb69b70e439fc6c5d5bd3884d02cb239435539abf38818752c60863e",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_34.swf",
+   "size": 2054,
+   "sha256": "5ab49b8e81990d7ecd76f3116bb5de3738732e45da745fcc0410f4cd11b8ea5c",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_35.swf",
+   "size": 3480,
+   "sha256": "b51dffe9c46d2ad457262477e208a28202e91963c764b56fe7ac7ccdd2b31618",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_36.swf",
+   "size": 2884,
+   "sha256": "cb2693e9b7791ccb4884eae46108015a26627d66541ee43727b71c31eccf25c3",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_37.swf",
+   "size": 2817,
+   "sha256": "7d5d37a89b8ce9f39a497c3fd1ca86ada6d1984e755a305404148f87348eb858",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_38.swf",
+   "size": 3252,
+   "sha256": "b9b443283669dead495da5ada59c7cd3fed309650934328a3b26809356ffb96b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_39.swf",
+   "size": 2977,
+   "sha256": "b5eaa3b4172e82bd92183c9fd376abd42f553667677c339a74ff72c38689240e",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_40.swf",
+   "size": 2360,
+   "sha256": "abc2cee45ac0b099cd92adaa235c3d4005e4def56eff2e0b04a069435a0c65b5",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_41.swf",
+   "size": 3225,
+   "sha256": "db8d280af85262927616d2d725ddadec7fbca4acef73d8fc160b51d3204a5702",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_42.swf",
+   "size": 3350,
+   "sha256": "a6a2c0d9e9f9250907e31d4608e158c7e311501eb66bcb17030bb3697e96f026",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_43.swf",
+   "size": 3376,
+   "sha256": "0ee65285ec2310615cc55bd515a686cde5b4fc40ff9c65637397f53fbb53f20a",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_44.swf",
+   "size": 3273,
+   "sha256": "24939ab87fb84f1115791c25576ad5c44176ab3d62f6c5737bf867794adb9b9e",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_45.swf",
+   "size": 2822,
+   "sha256": "e60bf8c2432c542d49f200177a42d66f95a5d33db012000d33c9c797fe603bf9",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_46.swf",
+   "size": 3524,
+   "sha256": "06bbcca2910a788bdc4788e49e78c442a1d48590dc21379bbe104ecd7231178b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_47.swf",
+   "size": 3247,
+   "sha256": "6bd80e548cb87124e0e00f4096cdf02f15cdda21d8454b380cda64c91fa45435",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_48.swf",
+   "size": 2384,
+   "sha256": "b8fb519c202aed77ecc58482286c08887d76ea146c40be8d55a4265230942561",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_49.swf",
+   "size": 2415,
+   "sha256": "3ffc505bee604ade9562941a2a96a66115e59c8730b28e762f222e77d53f147c",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_50.swf",
+   "size": 3001,
+   "sha256": "11ae8a0f48725eaddb1f349a62a503ba1647cb5084384354c58a39246518dd28",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_51.swf",
+   "size": 3319,
+   "sha256": "2eb3c63730eaf24e2f7f04846d5284a91927e8072424bae1e39d13fa07dae57b",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_52.swf",
+   "size": 3543,
+   "sha256": "7af40ec0d5383e136ca5b036c841137762f281899c7ee2732d3a2a3a4d347b73",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_53.swf",
+   "size": 2459,
+   "sha256": "a0c30a8b6159f73b1c0d3df513479735e2564480cfabd72c9a1cd7463189baef",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_54.swf",
+   "size": 3108,
+   "sha256": "86921f3a7c5d8284fe407c5ef5c29574b59cde301b34e6ec658caac9a41e6c15",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_55.swf",
+   "size": 2415,
+   "sha256": "14c254277272450479f8d59fe7515b1ebff6ba44a416997671c17f18a5e1e70a",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_56.swf",
+   "size": 2819,
+   "sha256": "6232fe2ede01fefc2de86c63ebd441b23f246cbfa6771db54ab85540c349d9fa",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_57.swf",
+   "size": 2529,
+   "sha256": "51a07a28af6defface5846077e91f95b4e3e0ff44fecca1b7cfc4c367e6dc556",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_ash.swf",
+   "size": 3972,
+   "sha256": "90d6bc15dafba71b9ec4772f46d14f87be7ebb19e2d5fa9884d5ec8757cd9312",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_brock.swf",
+   "size": 4334,
+   "sha256": "b79cddabd81c8bcb4900f338d9f3fbab87e32223f06a46371a64e4185332735e",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_misty.swf",
+   "size": 3770,
+   "sha256": "4da54f2e975525f91ea8247094e296c3139cb1868b59e79061d5489854c3aa5d",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_professor.swf",
+   "size": 3038,
+   "sha256": "f907c02bf7341a2ca3801f98f156cda06e35f1d51950ee20eaeda51f986221d4",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_desc_rocket.swf",
+   "size": 3175,
+   "sha256": "c388340a19f9832126f31b27e5f954368af1bbe208912b156a80b119ca5a6903",
+   "swf": {
+    "version": 4,
+    "width": 350.0,
+    "height": 110.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_misty.swf",
+   "size": 9921,
+   "sha256": "ab74c147b8759ccb435462f761ac7ff0daa7fbbdea08704eb4ecccc5d525b09f",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_professor_oak.swf",
+   "size": 6072,
+   "sha256": "f42c491f4e1d19a6cf5cb5329fd0853caa8cc1ba61029f174360282ad6979538",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/english/pokemon/swf/pokebio_char_rocket_team.swf",
+   "size": 15445,
+   "sha256": "af41ced4f9cfa5cc0b33f148271cb37399347ff4397b2d1762896e7c59668487",
+   "swf": {
+    "version": 4,
+    "width": 300.0,
+    "height": 140.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

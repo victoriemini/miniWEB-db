@@ -1,0 +1,54 @@
+{
+ "id": "1a12072f-e2a5-1e08-2d43-f83959055b56",
+ "title": "Dexter's Laboratory - Snapshot",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/dexter/cartoonsnapshot/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/dexter/cartoonsnapshot/game.swf",
+   "size": 254923,
+   "sha256": "e18f08379893e4fd6a6e826dc415392febdf4bdfea19b18d20099625ade457cc",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/dlcartoonsnapshot/dexterSnapshotIT.swf",
+   "size": 255888,
+   "sha256": "3000efa42b6d29bc9fad15fab2980e710611d2df7aa2407872bf3ccd80c57abd",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "ac7bc7cc-fb01-4fd6-a9e3-097f0189d3d8",
+ "title": "Dexter's Laser Lab",
+ "platform": "Shockwave",
+ "url": "http://www.freeaddictinggames.com/games/dexter-s-laser-lab/dexter-s-laser-lab.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/laser_lab/game.dcr",
+   "size": 610704,
+   "sha256": "140c419f8c820a0ad1c2805b300d0c616edab09fe8c64989c3837a2584da4285"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/laserlab/DexterLaserLab_It.dcr",
+   "size": 963104,
+   "sha256": "33f891d068d7b8374d38a8494b047927092e248070bd07565abca729255d9cba"
+  },
+  {
+   "path": "www.freeaddictinggames.com/games/dexter-s-laser-lab/dexter-s-laser-lab.dcr",
+   "size": 501185,
+   "sha256": "71e58b518ccc997d7bc9793bcc1cb68a92787777a31758288a3e9046bf8df428",
+   "main": true
+  }
+ ]
+}

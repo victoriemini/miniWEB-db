@@ -1,0 +1,32 @@
+{
+ "id": "c3cc6c2e-351d-4e8f-9f19-483443e2ebb8",
+ "title": "The Powerpuff Girls: Cartoon Snapshot 2",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/ppg_snapshot_2/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/ppg_snapshot_2/game.swf",
+   "size": 261155,
+   "sha256": "c19d527a0b14138791511f864ab383f47b00928e2b31b2292155aaeabb4ac506",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

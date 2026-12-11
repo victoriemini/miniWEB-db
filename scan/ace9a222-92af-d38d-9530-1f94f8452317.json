@@ -1,0 +1,40 @@
+{
+ "id": "ace9a222-92af-d38d-9530-1f94f8452317",
+ "title": "Scooby-Doo! Downhill Dash",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/downhill-dash/english/scoobydownhill-BM.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/downhill-dash/english/scoobydownhill-BM.swf",
+   "size": 808496,
+   "sha256": "e0a0fdbe057da172392d88a0f761646b58358f19a8939143f9fe553391cd0fed",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 100,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "loading",
+     "splash",
+     "storyintro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "0dfa3457-d5de-4d06-a55b-df0ba1c425dd",
+ "title": "Make a Calendar 2005",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/calendar/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/calendar/game.swf",
+   "size": 882277,
+   "sha256": "62fb335e184287661286f47412ae19424e00760dea145a3240d5175439fad24e",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

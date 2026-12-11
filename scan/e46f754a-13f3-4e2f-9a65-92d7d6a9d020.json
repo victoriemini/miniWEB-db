@@ -1,0 +1,133 @@
+{
+ "id": "e46f754a-13f3-4e2f-9a65-92d7d6a9d020",
+ "title": "The Haunted Mansion",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/scoobyHauntedMansion/ScoobyDoo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/scoobyHauntedMansion/config/config.xml",
+   "size": 8774,
+   "sha256": "2d5ded499e66ceed114ba741ce4f31bc7ae7528f361451501fc60e022046d2f8"
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyHauntedMansion/levels/Levels.swf",
+   "size": 382569,
+   "sha256": "ee9ecbc64f55689e9b4b9b3fcfc287e8afc5130137d3abd78bc034808d5dd4ce",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 102,
+    "packages": [
+     "Levels_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyHauntedMansion/ScoobyDoo.swf",
+   "size": 2506891,
+   "sha256": "20413acf20b2f308269cf4ae9879b594a25af33166216d03273f8988a966c155",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 466,
+    "packages": [
+     "ScoobyDoo_fla",
+     "model",
+     "assets",
+     "org.cove.ape",
+     "gs.plugins",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "config.ConfigLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyHauntedMansion/sounds.swf",
+   "size": 674846,
+   "sha256": "8f01551046e94d71c3c100dd6954002d11b0a3fe0d66a6c2e6313769d4cdbdc7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 36,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/scoobyHauntedMansion/texts/texts-en.xml",
+   "size": 7018,
+   "sha256": "e455d942a7378e5660bb62565bbc8ce0a5864329ee27b3538a6f503045910858"
+  }
+ ]
+}

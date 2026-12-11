@@ -1,0 +1,32 @@
+{
+ "id": "9f226a34-a858-f9ed-19e4-4cf838e7b681",
+ "title": "Solar Wind",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/billymandy/solarwind/solarwind.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/solarwind/solarwind.swf",
+   "size": 594127,
+   "sha256": "acff8a0bdf43dba4152fd9fa0fd8ab90c219801c906790eecf7b7cc607e1ec20",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 88,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

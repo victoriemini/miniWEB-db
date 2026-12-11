@@ -1,0 +1,46 @@
+{
+ "id": "cc15ab8a-bbd8-445f-83f7-626ab00bcd68",
+ "title": "Mr. Bean Balloon Dodge Dash",
+ "platform": "Flash",
+ "url": "http://www.boomeranghq.net/dynamic/web_game/00000001/1478/desktop_game/BalloonDodgeDash.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.boomeranghq.net/dynamic/web_game/00000001/1478/desktop_game/BalloonDodgeDash.swf",
+   "size": 629586,
+   "sha256": "30497735469c54c0a33152805781633b0ee9fa9aa2d70ee499cf87ffb06bf08d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 700.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "BalloonDodgeDash_fla",
+     "birdsound",
+     "toolsound"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

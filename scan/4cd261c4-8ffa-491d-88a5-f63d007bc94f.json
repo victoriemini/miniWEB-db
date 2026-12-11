@@ -1,0 +1,30 @@
+{
+ "id": "4cd261c4-8ffa-491d-88a5-f63d007bc94f",
+ "title": "Scooby-Doo and the Hollywood Horror Episode 1",
+ "platform": "Shockwave",
+ "url": "http://localsw/ScoobyDooAndTheHollywoodHorror/English/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/ital_hollyhorse_ep1.dcr",
+   "size": 654850,
+   "sha256": "0fddbcefbee3335adfd0928513c2fa9d1acf65b20ae1b3b727f2a3936b166b12"
+  },
+  {
+   "path": "localsw/ScoobyDooAndTheHollywoodHorror/English/game.dcr",
+   "size": 458914,
+   "sha256": "f9375a4d5e54bcaae5d85aef5273f95a6ca994844efa2128c49c57b263a21229",
+   "main": true
+  },
+  {
+   "path": "localsw/ScoobyDooAndTheHollywoodHorror/Spanish/game.dcr",
+   "size": 530846,
+   "sha256": "507b6c035058047b9d97df4b662354386754bde82374b9d86a971c8a2d2097cb"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/hollywood_horror/game.dcr",
+   "size": 530576,
+   "sha256": "8d8eb858f0072a186d45efc452768e259333df39ec4ab178ebec9e719d3c14bf"
+  }
+ ]
+}

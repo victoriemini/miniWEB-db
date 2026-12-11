@@ -1,0 +1,500 @@
+{
+ "id": "47cc85e7-d252-49aa-a778-d57c831b8234",
+ "title": "Ben 10 Alien Force: Alien Attack",
+ "platform": "Flash",
+ "url": "http://alienjogos.com.br/ben10/alien-attack/alienattack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/alienattack.swf",
+   "size": 806796,
+   "sha256": "c6acc411b2b28707bf6cc1c2c4b6264859272931eed45d77ad84af45751821b5",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/alienattackgame.swf",
+   "size": 30807,
+   "sha256": "d69030f5fdcb16de239efbb731363e76f0956c132fc29903c4933c6dd016dd41",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/alienattackgame.xml",
+   "size": 32902,
+   "sha256": "75b7a80239e7105cfa7f5bd1822dbae3e093a6c4254e2bebf406b1eebb49bd50"
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission1.swf",
+   "size": 1038144,
+   "sha256": "e8f7b5b8d8297365b27994717f99ae8ca5cdb7ce21c9c7cc6c0dcd3b26fb4444",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission10.swf",
+   "size": 1241262,
+   "sha256": "6ceff30db39bfb1133b89e2c39776b6faee35feebf672bf500e3054dac3b7a76",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission10showdown.swf",
+   "size": 634830,
+   "sha256": "6fe4f1e4c57a89a452ced6342785183cd335e80d4d570f2f0f17dc1d4f4f1700",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission11.swf",
+   "size": 36120,
+   "sha256": "6e22ba36d93b241037beaa80512d6e3a35867c5a4542497b5900373b232f6dfa",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission11showdown.swf",
+   "size": 282607,
+   "sha256": "11e71a7a4633dc38f49881373c7d29932b0f97511594b314057b5a423a2531c9",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission1showdown.swf",
+   "size": 289400,
+   "sha256": "c31f4001dd5b1747029abb65168f3aa409ca663042d5e5b9e22b6397c3ba1a0e",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission2.swf",
+   "size": 656210,
+   "sha256": "fa3130765e50515555207f0f6115a5aa9efacc3a78457ef36044d37b4bf8f41f",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission2showdown.swf",
+   "size": 468663,
+   "sha256": "dccf3489997840e848fd86c68cd4b2a8a13c6d181798637fa49c59a521c4b526",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission3.swf",
+   "size": 1207925,
+   "sha256": "20a06928d1df5db73423c836a1fb2ef42c6fd5357c7e159ad388580e1c10ced7",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission3showdown.swf",
+   "size": 358782,
+   "sha256": "effb9adcf04f765cb3d4a01e9a4878e00853843334b93561453d231105b97f84",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission4.swf",
+   "size": 1004037,
+   "sha256": "8fd0966a872860e94c6047a81383c7e4a62a5ea0d1b4e13e1ed2a6341d068e59",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission4showdown.swf",
+   "size": 373955,
+   "sha256": "3cb907dd7c488b5f53910d5b2d8dbdb91921f09b9e9c3b3c9d32159b1ed4dc98",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission5.swf",
+   "size": 1039644,
+   "sha256": "7e51fc6416218f43b49260c43453c098752ed161e28943621ea29c6bac78427b",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission5showdown.swf",
+   "size": 989403,
+   "sha256": "eb1ad22729c32a03ec70a151486f003d4eb34fcc123ae0c9d833acf71538296a",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission6.swf",
+   "size": 818254,
+   "sha256": "a8bd0f96ced9b8b4867a6a11b53849136a0ffb3e1dd3e8778dd9df24eb7670f5",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission6showdown.swf",
+   "size": 240715,
+   "sha256": "b32beb57f9d8b4119f7e6ab4abd1a1275339354a64b30691f5a085dd05e8b5ab",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission7.swf",
+   "size": 1140993,
+   "sha256": "a97f64e0771dc18f4f15b88cada3d5aa35aa9cf4627f83fc316d78480d6d347b",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission7showdown.swf",
+   "size": 210816,
+   "sha256": "8870f77507d81614056771cca3dede7369105a142be37a9262ae889d38e8b85b",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission8.swf",
+   "size": 891741,
+   "sha256": "381a537e67daa29c3f7b5d9b36e556246f41efa547cfb97d541a86dc1df099c0",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission8showdown.swf",
+   "size": 452262,
+   "sha256": "9f26d20a2a599020652514b9d59554c87fb7322711a2f0e31b05a4b446bfdef2",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission9.swf",
+   "size": 1192277,
+   "sha256": "cd84b60c850883800078f2bd4b3d0df4182e1ba356b84a929238c7a34b8b1488",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "alienjogos.com.br/ben10/alien-attack/mission9showdown.swf",
+   "size": 250180,
+   "sha256": "feea97a065c4dbf7174a2d07b4b788c83266421086b415459f6ffada521af2ff",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 475.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

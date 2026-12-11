@@ -1,0 +1,30 @@
+{
+ "id": "44115b19-17ac-4083-bc4d-ad696ef316fe",
+ "title": "Avery: Cargo.Zip Click-N-Match",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.com/promotion/200107.avery/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/promotion/200107.avery/game.swf",
+   "size": 114312,
+   "sha256": "9621b93a823fe75e7468f903d642671a541e77f416bb6f1d0489ddbd62eaf3b0",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 124,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

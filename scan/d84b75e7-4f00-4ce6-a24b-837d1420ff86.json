@@ -1,0 +1,30 @@
+{
+ "id": "d84b75e7-4f00-4ce6-a24b-837d1420ff86",
+ "title": "Courage in Creep TV",
+ "platform": "Shockwave",
+ "url": "http://staging.cartoonnetwork.ca/games/courage/creep-tv/index.htm",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "staging.cartoonnetwork.ca/games/courage/creep-tv/game.dcr",
+   "size": 905845,
+   "sha256": "61e6cc9a74cf0887d3c5691339ff414d278bfbe7e1e0dea16b4749bcce6a85d8"
+  },
+  {
+   "path": "staging.cartoonnetwork.ca/games/courage/creep-tv/index.htm",
+   "size": 1066,
+   "sha256": "d3746f7476e835d9b2324de1590505d0a6a580c42134c33e666edc17af3c32f8",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/creep_tv/game.dcr",
+   "size": 1039870,
+   "sha256": "130108acf6a77e6714588beb72b53291eeb2ca7bb1743930c9d9355f056728cb"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/creep_tv/index.htm",
+   "size": 1066,
+   "sha256": "133db3b222a7da0e60c853bd17c573490e71c186887d0cfe970f7917d7a14324"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "86020660-81d2-4322-861c-0e85aa6362df",
+ "title": "Pink Donkey and the Fly Episode 4: Looking Good",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/pdep04.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/pdep04.swf",
+   "size": 2562321,
+   "sha256": "8c70ffac4602b71cfc32a77db7194ca5751f6007199327ca5317b10802e2c324",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 4077,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

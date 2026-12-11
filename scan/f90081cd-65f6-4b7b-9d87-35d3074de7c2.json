@@ -1,0 +1,124 @@
+{
+ "id": "f90081cd-65f6-4b7b-9d87-35d3074de7c2",
+ "title": "Teen Titans Go! Grab that Grub",
+ "platform": "Flash",
+ "url": "http://www.havana24.net/flash/teen_titans_go_grab_that_grub_cartoon_network_havana24.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apifiles.ngfiles.com/crossdomain.xml",
+   "size": 137,
+   "sha256": "7944e91f4c6533eea3a44f86f78c22a49b86db84377e69922cd03926ca7d29e3"
+  },
+  {
+   "path": "static.nickjr.com/game/assets/niha_paper_lanterns/NiHaoKL_Promo.swf",
+   "size": 1942778,
+   "sha256": "27d2a6b46fbc9f4dcf2988f3c82b9f16597745b9b70b4388dd8fb713a251485c",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 109,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "AnimToIntro",
+     "Intro",
+     "IntroToGame",
+     "Loading"
+    ]
+   }
+  },
+  {
+   "path": "www.havana24.net/flash/teen_titans_go_grab_that_grub_cartoon_network_havana24.swf",
+   "size": 8314501,
+   "sha256": "bcc747e5ae58c2df94da6eee25dcfbed00e0ee634ab82a2974ea766240f561c9",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 640.0,
+    "height": 384.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 1383,
+    "packages": [
+     "scripts",
+     "cmodule.Box2D",
+     "stencyl.api.engine",
+     "org.flixel",
+     "org.flixel.data",
+     "Box2DAS.Dynamics.Joints",
+     "com.newgrounds",
+     "Box2DAS.Dynamics",
+     "Box2DAS.Common",
+     "Box2DAS.Collision",
+     "mochi.as3",
+     "mx.core"
+    ],
+    "loaders": [
+     "cmodule.Box2D.FSM__ZSt16__introsort_loopIP6b2PairiPFbRKS0_S3_EEvT_S6_T0_T1_",
+     "com.newgrounds.BitmapLoader",
+     "org.flixel.FlxPreloader",
+     "org.flixel.FlxPreloader_CloseButton",
+     "org.flixel.FlxPreloader_ImgLogo",
+     "org.flixel.FlxPreloader_ImgLogoLight",
+     "org.flixel.FlxPreloader_banner1",
+     "org.flixel.FlxPreloader_banner2",
+     "org.flixel.FlxPreloader_banner3",
+     "scripts.Design_217_217_BugongoIntrobehavior",
+     "scripts.Design_347_347_IntroBehavior",
+     "scripts.Preloader",
+     "scripts.Preloader_bg",
+     "stencyl.api.data.AssetLoader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loading",
+     "scripts_Preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.ngads.com/crossdomain.xml",
+   "size": 137,
+   "sha256": "7944e91f4c6533eea3a44f86f78c22a49b86db84377e69922cd03926ca7d29e3"
+  }
+ ]
+}

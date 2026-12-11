@@ -1,0 +1,642 @@
+{
+ "id": "b5044740-972d-4124-a4fc-575f7cb21e59",
+ "title": "Adventure Time: Righteous Quest",
+ "platform": "Flash",
+ "url": "http://sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf",
+   "size": 3736,
+   "sha256": "f9c24f9445b844dd57130574e7542887b1d47857453fc7d5021063e855246b6c",
+   "swf": {
+    "version": 79,
+    "width": 5.25,
+    "height": -6.45,
+    "fps": 62.42,
+    "frames": 2573,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/config_app.xml",
+   "size": 451,
+   "sha256": "9c72315c5d2b1ca6a01dc183bed35b058afd40039f23f1ee920648656445cb07"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/game.swf",
+   "size": 167309,
+   "sha256": "f1b0d7681620ea6df0a13c0d30a50ee205459b29b549d3ebd23fe7ba15a7128e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 136,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "be.boulevart.as3",
+     "com.omniture",
+     "com.cartoonnetwork.util"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiIntroLevel",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/AssetLibrary.swf",
+   "size": 1800640,
+   "sha256": "c8d706bd8a2ff8de222d9dde803787971c6f651c0333095a62c2e818068d4f0e",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 443,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [
+     "mcGuiIntroLevel01",
+     "mcGuiIntroLevel02",
+     "mcGuiIntroLevel03"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/bossStates.xml",
+   "size": 16145,
+   "sha256": "a8748a6978665918fef900fe4754bcc3d9a8edc69b86c8ccd0a44bd242f300be"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/general.xml",
+   "size": 2272,
+   "sha256": "7baf6e488a1bd8618a334fc9cfb6d5263d9a4b637849f9f82afd999a91d90126"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/general02.xml",
+   "size": 2556,
+   "sha256": "1ec67b984098d834c1337f3811daa8f129b7cee108f1e671211ae1b86d7183a8"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/general03.xml",
+   "size": 2462,
+   "sha256": "723aa7a2012b0bcfbba4fca58fb12ddf4b05c7db2cf128c09fe15c3ee1dbeee7"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/general04.xml",
+   "size": 2498,
+   "sha256": "4138c8daeeee444f8afa8bcee6faf80a7479cb89745f8cd140c94f5ec007195d"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/lvl01.xml",
+   "size": 14541,
+   "sha256": "9df30e0c41a09943795e6084aa655d38fa5adc9388f430bd6db98b38217203ed"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/lvl02.xml",
+   "size": 27975,
+   "sha256": "6b8a8dc87e3177a9502f4d989dcaccde0be778a7a3db2f19767c2b1b2c6a8f30"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/lvl03.xml",
+   "size": 35099,
+   "sha256": "39714a7702db82f88bfd853b8a7bb98031ff5cbf6c6012e0f0edb413ebce381b"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/demoGame/lvl04.xml",
+   "size": 4239,
+   "sha256": "26464472cbce92576ede3e047c5da5c56e975ff5c4afbeeee8f8a2595c515d48"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/gui/guiGame.xml",
+   "size": 1816,
+   "sha256": "6d9ac4a5912714d3b1e0ad9523e367691b6aaa8ed3074e2ca089412d7ba9fe36"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/gui/guiMainMenu.xml",
+   "size": 926,
+   "sha256": "1456e27dcd001fd90a7be4b6dfda9f69b2e7f05ffc66c8d422cec8bf4bdddd56"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/sounds.xml",
+   "size": 4571,
+   "sha256": "eaf94effb8a60ac86aca9f4666e08e2be8728568f4baabf45e99350ed31c6efb"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/global/urls.xml",
+   "size": 1696,
+   "sha256": "a3740eb05483addfc11cda06a10d90aa9e717d845f691f25025c1da1b29f703b"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/Loader.swf",
+   "size": 12886,
+   "sha256": "17f5bf58fbbc9f12b63c7569ff07f2b48591d0f2b9e59b4a716c36033291862b",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.MainTimeline",
+     "Loader_fla.loaderingbar2copy_2",
+     "Loader_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/localized/en-US/texts.xml",
+   "size": 401,
+   "sha256": "99b8f983dec74d9ca2a131267e76564d64fac3156a46727f924292e964c5116c"
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/root/SoundLibrary.swf",
+   "size": 734154,
+   "sha256": "c3380d2351fff1f1bf295de5bd9cb2432b24df4970bf4cff6c97dcff75d26d9e",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 72,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120921/100/settings.xml",
+   "size": 116,
+   "sha256": "6fabb8d4d88206c14d905a2864d3a9c8bf4e42ce46e1cce1fd8f369aa161f40f"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/config_app.xml",
+   "size": 454,
+   "sha256": "b22e64e30d475add4563f853e85ee03231b414feea567ff21598a4df0db15be3"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/game.swf",
+   "size": 129435,
+   "sha256": "6d18c5ff87101e0d28ec5ba85bb9e36de706f7aec9064b542d7d406ce5dcf12f",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 120,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiIntroLevel",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/AssetLibrary.swf",
+   "size": 1615503,
+   "sha256": "a7e200c38d2c0c4d7ba3fab2699e98a5221edea2c73d2a56c7bd9d3d117b26a6",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 443,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [
+     "mcGuiIntroLevel01",
+     "mcGuiIntroLevel02",
+     "mcGuiIntroLevel03"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/bossStates.xml",
+   "size": 16145,
+   "sha256": "a8748a6978665918fef900fe4754bcc3d9a8edc69b86c8ccd0a44bd242f300be"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/general.xml",
+   "size": 2272,
+   "sha256": "7baf6e488a1bd8618a334fc9cfb6d5263d9a4b637849f9f82afd999a91d90126"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/general02.xml",
+   "size": 2556,
+   "sha256": "1ec67b984098d834c1337f3811daa8f129b7cee108f1e671211ae1b86d7183a8"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/general03.xml",
+   "size": 2462,
+   "sha256": "723aa7a2012b0bcfbba4fca58fb12ddf4b05c7db2cf128c09fe15c3ee1dbeee7"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/general04.xml",
+   "size": 2498,
+   "sha256": "4138c8daeeee444f8afa8bcee6faf80a7479cb89745f8cd140c94f5ec007195d"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/lvl01.xml",
+   "size": 14541,
+   "sha256": "9df30e0c41a09943795e6084aa655d38fa5adc9388f430bd6db98b38217203ed"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/lvl02.xml",
+   "size": 27975,
+   "sha256": "6b8a8dc87e3177a9502f4d989dcaccde0be778a7a3db2f19767c2b1b2c6a8f30"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/lvl03.xml",
+   "size": 35099,
+   "sha256": "39714a7702db82f88bfd853b8a7bb98031ff5cbf6c6012e0f0edb413ebce381b"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/demoGame/lvl04.xml",
+   "size": 4239,
+   "sha256": "26464472cbce92576ede3e047c5da5c56e975ff5c4afbeeee8f8a2595c515d48"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/gui/guiGame.xml",
+   "size": 1816,
+   "sha256": "6d9ac4a5912714d3b1e0ad9523e367691b6aaa8ed3074e2ca089412d7ba9fe36"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/gui/guiMainMenu.xml",
+   "size": 926,
+   "sha256": "1456e27dcd001fd90a7be4b6dfda9f69b2e7f05ffc66c8d422cec8bf4bdddd56"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/sounds.xml",
+   "size": 4571,
+   "sha256": "eaf94effb8a60ac86aca9f4666e08e2be8728568f4baabf45e99350ed31c6efb"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/stats.xml",
+   "size": 307,
+   "sha256": "795c1fb96efd31d8eb1e4dc73a7f76707452e61d01b5cee80def121acd067c5d"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/global/urls.xml",
+   "size": 1753,
+   "sha256": "b81f22fe610c28bc21809a2a987e326f9599ef6fdca1de480be3ce112d9d07b4"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/Loader.swf",
+   "size": 21408,
+   "sha256": "a7a84c5ce28fd85bcb2ec6241d018c3004ba97d11910c1325a7bc8b78d3da184",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.MainTimeline",
+     "Loader_fla.loaderingbar2copy_2",
+     "Loader_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/localized/en-US/texts.xml",
+   "size": 401,
+   "sha256": "99b8f983dec74d9ca2a131267e76564d64fac3156a46727f924292e964c5116c"
+  },
+  {
+   "path": "sxiao.4399.com/4399swf/upload_swf/ftp8/chenweihong/20120623/52/root/SoundLibrary.swf",
+   "size": 734099,
+   "sha256": "4cba2828821bed4bc8aaf8ad9444b3df5ca837535a4fea81c1189e78faadef60",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 72,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/config_app.xml",
+   "size": 451,
+   "sha256": "9c72315c5d2b1ca6a01dc183bed35b058afd40039f23f1ee920648656445cb07"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/Main.swf",
+   "size": 124951,
+   "sha256": "d2b9fdd500c8cacbb349b33458a5b678d368b9418b1d609a308d4f867d403e66",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 117,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiIntroLevel",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/AssetLibrary.swf",
+   "size": 1618714,
+   "sha256": "a7766684ed30fd1e19d6279c698e39bb9c1c0f2198eb7e144bf0cda3b2f3e95a",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 443,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [
+     "mcGuiIntroLevel01",
+     "mcGuiIntroLevel02",
+     "mcGuiIntroLevel03"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/bossStates.xml",
+   "size": 16145,
+   "sha256": "a8748a6978665918fef900fe4754bcc3d9a8edc69b86c8ccd0a44bd242f300be"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/general.xml",
+   "size": 2272,
+   "sha256": "7baf6e488a1bd8618a334fc9cfb6d5263d9a4b637849f9f82afd999a91d90126"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/general02.xml",
+   "size": 2556,
+   "sha256": "1ec67b984098d834c1337f3811daa8f129b7cee108f1e671211ae1b86d7183a8"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/general03.xml",
+   "size": 2462,
+   "sha256": "723aa7a2012b0bcfbba4fca58fb12ddf4b05c7db2cf128c09fe15c3ee1dbeee7"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/general04.xml",
+   "size": 2498,
+   "sha256": "4138c8daeeee444f8afa8bcee6faf80a7479cb89745f8cd140c94f5ec007195d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/lvl01.xml",
+   "size": 14541,
+   "sha256": "9df30e0c41a09943795e6084aa655d38fa5adc9388f430bd6db98b38217203ed"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/lvl02.xml",
+   "size": 27975,
+   "sha256": "6b8a8dc87e3177a9502f4d989dcaccde0be778a7a3db2f19767c2b1b2c6a8f30"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/lvl03.xml",
+   "size": 35099,
+   "sha256": "39714a7702db82f88bfd853b8a7bb98031ff5cbf6c6012e0f0edb413ebce381b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/demoGame/lvl04.xml",
+   "size": 4239,
+   "sha256": "26464472cbce92576ede3e047c5da5c56e975ff5c4afbeeee8f8a2595c515d48"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/gui/guiGame.xml",
+   "size": 1816,
+   "sha256": "6d9ac4a5912714d3b1e0ad9523e367691b6aaa8ed3074e2ca089412d7ba9fe36"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/gui/guiMainMenu.xml",
+   "size": 926,
+   "sha256": "1456e27dcd001fd90a7be4b6dfda9f69b2e7f05ffc66c8d422cec8bf4bdddd56"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/sounds.xml",
+   "size": 4571,
+   "sha256": "eaf94effb8a60ac86aca9f4666e08e2be8728568f4baabf45e99350ed31c6efb"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/global/urls.xml",
+   "size": 1696,
+   "sha256": "a3740eb05483addfc11cda06a10d90aa9e717d845f691f25025c1da1b29f703b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/Loader.swf",
+   "size": 31253,
+   "sha256": "f4214bb29c56a703fec1a152748122fd993b93e6fff361887aadf8c195f1f576",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Loader2_fla"
+    ],
+    "loaders": [
+     "Loader2_fla.MainTimeline",
+     "Loader2_fla.loaderingbar2copy_2",
+     "Loader2_fla.loading_5",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "LOADER"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/localized/en-US/texts.xml",
+   "size": 401,
+   "sha256": "99b8f983dec74d9ca2a131267e76564d64fac3156a46727f924292e964c5116c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/327/game/en-busca-de-la-justicia-1/es/adventure_time-righteous_quest-es/root/SoundLibrary.swf",
+   "size": 710184,
+   "sha256": "fc1f7856ca5d0de79e970409c422f04666b10e08a40d96e4fbbdbe361ab7508d",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 72,
+    "packages": [
+     "SoundLibrary2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

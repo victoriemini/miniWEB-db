@@ -1,0 +1,33 @@
+{
+ "id": "ddcc4c91-d225-364e-d6fe-3b0c56174d16",
+ "title": "Hi Hi Puffy AmiYumi: Dish It Out",
+ "platform": "Flash",
+ "url": "http://arcade.freakz.ro/swf/Hi-Hi-Puffy-AmiYumi-Dish-it-Out.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "arcade.freakz.ro/swf/Hi-Hi-Puffy-AmiYumi-Dish-it-Out.swf",
+   "size": 1795640,
+   "sha256": "9be145cdf2665dfc5f4110999212b8007f4a3472f66751ebc1018d6c740eaf9a",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 185,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro",
+     "loader"
+    ]
+   }
+  }
+ ]
+}

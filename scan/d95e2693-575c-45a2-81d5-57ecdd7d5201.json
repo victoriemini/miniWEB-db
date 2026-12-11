@@ -1,0 +1,219 @@
+{
+ "id": "d95e2693-575c-45a2-81d5-57ecdd7d5201",
+ "title": "Toon Cup 2013",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/toon_cup.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/assets/assets.xml",
+   "size": 8338,
+   "sha256": "fe11448a9fc1177345a3649482130b70734eb0d0b497d470f5467425fc6a5ba2"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/AIgeneral.xml",
+   "size": 3238,
+   "sha256": "4d8d5cbd769f54cac395a0c48da0d834ee9e9014672df8ade9f6710031395523"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/dtAchievements.xml",
+   "size": 332,
+   "sha256": "788591119d48814c28028cf9df516991cd6f2f3e5645aa07814ae93d334e23f1"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/dtCountries.xml",
+   "size": 3862,
+   "sha256": "bb00426a69314c6d84a3e0bf08651047d5061e48920b1309d89c8a4717a8ffbe"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/dtPlayers.xml",
+   "size": 3150,
+   "sha256": "94b45474a4cd66f93d769acbe9e3b55434444af38e70f87c692eb476877526f4"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/dtTeams.xml",
+   "size": 3476,
+   "sha256": "6e73a79167b28663a1ad5e94101e13a9e4e5f12fb0c6bd3132c6aebe9f15a808"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/data/dtTournament.xml",
+   "size": 211,
+   "sha256": "8bcdaaaea8b8bd3d5362669150eb5df8c7dc113919a99a7ac02b8f6d869074e5"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/game_config.xml",
+   "size": 1050,
+   "sha256": "f8fd3be27f405953839bfad3e314dc03f0f6adf617dbdd92a60c82687391b72f"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/games/map/flash.xml",
+   "size": 4421,
+   "sha256": "bc843891c1e5f17ee5149ad2174eb8e85b21fe48ce50ea63e777a0d37e4821ef"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/games/map/map.xml",
+   "size": 6381,
+   "sha256": "dce48302e57f92b820612d9730420a9c30402f87ee8ea7e745eeb7e0c76a82ff"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/settings.xml",
+   "size": 1091,
+   "sha256": "fbdbd292a339c1c9b6cf08337fec13f52e809b65e4ff581aa6a17f06da3e1862"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/sounds.xml",
+   "size": 3517,
+   "sha256": "9a985f5d9505de71bd2f48aa964a0f5d9fb5f36f5249397ab4135aa301e1a5d9"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/strings/strings.xml",
+   "size": 5559,
+   "sha256": "4e2eefba185d39be922a9ded556927a5166b19c843f8b5682f63322b1f54fcf3"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/toon_cup_content1.swf",
+   "size": 1102916,
+   "sha256": "a9c241782f2cec0a3d276f2eae84b355950d2cefb5652d970da77578c0671964",
+   "swf": {
+    "version": 10,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 123,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_content1_fla"
+    ],
+    "loaders": [
+     "com.framework.minigames.demo.movieclips.mcIntroGame",
+     "com.framework.minigames.demo.movieclips.mcLoader",
+     "com.framework.minigames.demo.movieclips.mcPopupIntro_01",
+     "com.framework.minigames.demo.movieclips.mcPopupIntro_02",
+     "toon_cup_content1_fla.LoadingProgress_360"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/toon_cup_content2.swf",
+   "size": 736476,
+   "sha256": "f4a6083f782b5fbfd5b6c8f3b79e2f3b0d8e5fef7b223c1085ccfd2fdd10d2ab",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 414,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_content2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/toon_cup_loader.swf",
+   "size": 66128,
+   "sha256": "768ae493e18b082179927aebe06de3a468230d10dc952b0dc323d3e289c45466",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "toon_cup_loader_fla"
+    ],
+    "loaders": [
+     "mcLoader",
+     "toon_cup_loader_fla.LoadingProgress_2",
+     "toon_cup_loader_fla.MainTimeline"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/toon_cup_sound.swf",
+   "size": 516220,
+   "sha256": "a7502a37fda273fb6687179d43ca637b849e549bb765ffd982f13e7138d799e1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 97,
+    "packages": [
+     "com.framework.minigames",
+     "toon_cup_sound_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/urls.xml",
+   "size": 1212,
+   "sha256": "878ce699c6bdd09c41fe9a06c1b77b677367766d2cd38c73aa6a71224dc248b5"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/global_config.xml",
+   "size": 642,
+   "sha256": "73a15c7b69b6b4c9b140318e0e42d7eb02e4c8e4482c09c60143436dc22628ec"
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/toon_cup.swf",
+   "size": 347372,
+   "sha256": "0a33a7c1c21af14611a5eb26d3d9b4354d02dbe4bddc96237e2b3e41a26aa5fd",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 720.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl"
+    ],
+    "loaders": [
+     "Main__LoadingAnimation__",
+     "Main__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/tracking.xml",
+   "size": 170,
+   "sha256": "3e486213ec388ddae81b92b077488c51c05d54a6e2b0ace4121587e15b0061ae"
+  }
+ ]
+}

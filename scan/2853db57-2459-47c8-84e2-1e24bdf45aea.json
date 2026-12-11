@@ -1,0 +1,40 @@
+{
+ "id": "2853db57-2459-47c8-84e2-1e24bdf45aea",
+ "title": "Ultimate Cricketer",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/cnos/ultimate_cricketer/ultimate_cricketer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/cnos/ultimate_cricketer/ultimate_cricketer.swf",
+   "size": 1364610,
+   "sha256": "e9dfc08b533faa9f0304c5ec630bf94597824d224df98319e2f059841891730d",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 52.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

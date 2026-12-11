@@ -1,0 +1,32 @@
+{
+ "id": "26c6c60a-e240-4e19-9fc5-0a8baa52ae2c",
+ "title": "Raven Mindteaser",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/raven.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/raven.swf",
+   "size": 230936,
+   "sha256": "5eaf867deda8a834a21172d17fb18da71b5c037daaf9a3fc389f805e7ed3accc",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 415.0,
+    "fps": 21.0,
+    "frames": 142,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "skipLoader"
+    ]
+   }
+  }
+ ]
+}

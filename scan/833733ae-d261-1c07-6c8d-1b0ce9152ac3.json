@@ -1,0 +1,62 @@
+{
+ "id": "833733ae-d261-1c07-6c8d-1b0ce9152ac3",
+ "title": "Operation: Tommy",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-2375/codename-kids-next-door-operation-tommy.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-2375/codename-kids-next-door-operation-tommy.swf",
+   "size": 544370,
+   "sha256": "586574d79f2b89e2fb3d16574e8e3cd352c47ab84b30bb88cc7699cb387ec1bd",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 15,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/operationtommy/op_tommy.swf",
+   "size": 554956,
+   "sha256": "b41b848ee0a552bc880da55eb32a98f16dca7f01119dee7503c75941fef341a0",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 15,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

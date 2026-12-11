@@ -1,0 +1,287 @@
+{
+ "id": "80b19b8d-083f-47e4-a0f7-4b5c8ce95836",
+ "title": "Cartoon Network / Hasbro Nerf N-Strike Blasters",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/flash/hail_fire_spin.swf",
+   "size": 649076,
+   "sha256": "66b429b1fa03b4cb0ddcd1046dcc7cabea1760f935860fd099f04a0e7f5801bb",
+   "swf": {
+    "version": 10,
+    "width": 200.0,
+    "height": 200.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "hail_fire_spin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/flash/rampage_spin.swf",
+   "size": 436229,
+   "sha256": "470633ce1cda57d06dc1c89c2a2737d5daa5021381a069209208698665d36863",
+   "swf": {
+    "version": 10,
+    "width": 200.0,
+    "height": 200.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "rampage_spin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/flash/retaliator_spin.swf",
+   "size": 502833,
+   "sha256": "9099173e2f9c33cc16e74cc120ce08b0703565317a03b7576f4d50cf82164976",
+   "swf": {
+    "version": 10,
+    "width": 200.0,
+    "height": 200.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "retaliator_spin_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/index.html",
+   "size": 5734,
+   "sha256": "009cf2eafd5cbcf1d6912449cdbacd8bc48da61ad736b830d67365e5a6c6d480",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/nerf.swf",
+   "size": 745317,
+   "sha256": "79bcaf2592f81bbddca03b77655ab290ba55bf064bb9cb2641e280332d6374e7",
+   "swf": {
+    "version": 10,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 23,
+    "as": 3,
+    "classes": 162,
+    "packages": [
+     "fl.motion",
+     "com.cartoonnetwork.nerf",
+     "com.toolbox9.components",
+     "com.greensock.loading",
+     "nerf_fla",
+     "com.omniture",
+     "com.greensock.core",
+     "com.toolbox9.events",
+     "fl.transitions.easing",
+     "com.toolbox9.sound",
+     "fl.transitions",
+     "com.greensock.events"
+    ],
+    "loaders": [
+     "com.greensock.events.LoaderEvent",
+     "com.greensock.loading.LoaderMax",
+     "com.greensock.loading.LoaderStatus",
+     "com.greensock.loading.SWFLoader",
+     "com.greensock.loading.core.DisplayObjectLoader",
+     "com.greensock.loading.core.LoaderCore",
+     "com.greensock.loading.core.LoaderItem",
+     "com.greensock.loading.display.ContentDisplay",
+     "gunpreloadclip",
+     "nerf_fla.preloadCircle_129"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/nerfLoader.swf",
+   "size": 35209,
+   "sha256": "b68acf8d55a12ce0677d53e329bf9c88657162f35b4be585995e0d6ab64bef99",
+   "swf": {
+    "version": 10,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 46,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "com.toolbox9.components",
+     "nerfLoader_fla",
+     "com.cartoonnetwork.nerf"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.nerf.mainloader.MainLoader",
+     "nerfLoader_fla.bottomSlice_3",
+     "nerfLoader_fla.topLeftSlice_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/metatags/total_games.html",
+   "size": 88,
+   "sha256": "fa2a24d24da5bbb3323404ffb7d3e5a4a01aff24010082273910af98cfdc9e07"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/navigation.xml",
+   "size": 8349,
+   "sha256": "a7dafe9074bcadc368229d90d92f5d52b575372d6c277e78354fbefcdd7778a2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/clickmap/ClickMapTracking_globalnav.js",
+   "size": 3351,
+   "sha256": "1d69f54880e04f1bfc748b98989fb86ee57f69865b8cd0df29c8dbec7f3aff4f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/CartoonMSIB.js",
+   "size": 9866,
+   "sha256": "1fb746762c8350738d43cbd6c818688d6f6ad9369a75c9c01410c0053d606569"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/data.js",
+   "size": 80917,
+   "sha256": "29b85fe08d4117eb7565c75302dd08d426382f372c78f6cbd7036569039a6548"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/globalnav.js",
+   "size": 10546,
+   "sha256": "ef525af634e65a481308d09dae22f4208f36aae3d29f67e0f676f4ca60a71a49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/login_module.js",
+   "size": 26,
+   "sha256": "0d515ba9fae1f44d28c2edf21bfef91a1dff8aaf1d318b0c50ef54d115bffe1c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jq.js",
+   "size": 69989,
+   "sha256": "9bb7215ec64011fa295930f1103687765f225f99230018ff046772306f196476"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.cookie.js",
+   "size": 4246,
+   "sha256": "4f6a9c99d36c51fabdd3e290c6a7fafb8252e6f34627d37d133ee9381a7880e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.jcarousel.min.js",
+   "size": 15956,
+   "sha256": "5703c36189c512be91e612a8deb81a5d46fba2029e1bf98ea8d67801ab252c61"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/parseTime.js",
+   "size": 1611,
+   "sha256": "d27a7491eab2590cbe2fa325aba528c780d5f4e3fcdf581db94722cf585445dd"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/cn-global.js",
+   "size": 8178,
+   "sha256": "d0c3933e8a8b6556b6cb98372950ed62e51c9f2ee4e2e349c909730464080f67"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/EasePack.min.js",
+   "size": 5093,
+   "sha256": "02df591d57cf5382b03ed494f9749fc9048be38dafe3f9e2e5f8954930a9fcef"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/jquery-migrate.min.js",
+   "size": 7199,
+   "sha256": "1e67d8dbcca1f6fd94e077c85c2fb40fa1c2756c99238daa8da882144260a68d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/jquery.min.js",
+   "size": 92629,
+   "sha256": "c12f6098e641aaca96c60215800f18f5671039aecf812217fab3c0d152f6adb4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/modernizr.min.js",
+   "size": 16374,
+   "sha256": "d46e8fe2d0a670f624a7592715bcece6c265422bcd5735ea3908c7cba2b24315"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/ScrollToPlugin.min.js",
+   "size": 2285,
+   "sha256": "589e26806c946e12cb013d18fe4213b932140ee154be759251250515dc83c696"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/TweenMax.min.js",
+   "size": 94163,
+   "sha256": "71132abee3d24ecd993c27aa51cf6791a24e2e227d751a685f010d8e7fdd287b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/universal-nav/universal-nav.js",
+   "size": 18319,
+   "sha256": "79ad7c43b831fb2c0292f21675c748457efa4d5f06a5b1efc52e9723a91c6125"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  }
+ ]
+}

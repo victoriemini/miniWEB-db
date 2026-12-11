@@ -1,0 +1,20 @@
+{
+ "id": "c2a5e893-0f67-491d-9df8-d008b1e8b12c",
+ "title": "Cartoon Parade!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/cartoonparade/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/ital_cartoonparad.dcr",
+   "size": 360013,
+   "sha256": "4da654763f2dda7f1dcac7ec704e31405f4de23a237ee450ce90a5c06f5ed32e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/cartoonparade/game.dcr",
+   "size": 250407,
+   "sha256": "0039d169d0b549c226f4efd903a9244c3f530980215d69e1244dbb67698c93d5",
+   "main": true
+  }
+ ]
+}

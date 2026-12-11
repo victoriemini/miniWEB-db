@@ -1,0 +1,246 @@
+{
+ "id": "bf34ddcd-bf65-4e40-ade7-4ee9558ab710",
+ "title": "Roller Coaster of Horrors",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/RollerCoaster.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/dataTracks.xml",
+   "size": 7370,
+   "sha256": "47a417eefacab14e048c5798274a1bd21d0225d267fdfe42bafc1d6279d25741"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/HeadEntity.xml",
+   "size": 6025,
+   "sha256": "efa1a62cf56fa3570cc2a89d52dce13f205a950858eeee770efbe96c83fcebe0"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_boss_layer.xml",
+   "size": 1807,
+   "sha256": "06e5a66e32b5f9d29e43e505d30c1fe21465085cf0a0a20d53f615ce3f5c234b"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_boss_track.xml",
+   "size": 444,
+   "sha256": "b54d0f403fd3bde6a9e6eb89473a604f58b9561191ae7162ff5c4450b2be4287"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_boss_vars.xml",
+   "size": 4102,
+   "sha256": "89fcd0f344054ff80c7f797aa3f32d4609f77e052669c31a963692c1a688d6f2"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_route_entity.xml",
+   "size": 15879,
+   "sha256": "483feb935f8176a277536fc6e2466b4e6c2fd1993697461c13be8576dd647742"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_route_layer.xml",
+   "size": 5140,
+   "sha256": "cda54650d07e599d3794a641878835abc1f3d8cd7604ae954ee5ddf8cb196565"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level1/level1_route_track.xml",
+   "size": 27390,
+   "sha256": "3433b70b7c5c4faf415fb8458ba8e433271afa3826e7f4a2dbbd0cd8e72f6a21"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_boss_layer.xml",
+   "size": 1807,
+   "sha256": "66d88ddcc3a7ebf8bd71e7d98e36565f454638f9a27cb379c2e5ce2403343a93"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_boss_track.xml",
+   "size": 444,
+   "sha256": "b54d0f403fd3bde6a9e6eb89473a604f58b9561191ae7162ff5c4450b2be4287"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_boss_vars.xml",
+   "size": 853,
+   "sha256": "aa5e8871b5fd9574d963628fe646bbb24aa5b9b14ec96888b3933be7f59a5dcd"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_route_entity.xml",
+   "size": 21864,
+   "sha256": "4c14d7dbc16dc82bcc6ae0767366dbeac3c9f179ff0ada55583bdecd4d93dbfd"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_route_layer.xml",
+   "size": 6424,
+   "sha256": "a05a0388064b599528e86422fc1fff1487b38f5c05afe2862b3614bdc7992396"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level2/level2_route_track.xml",
+   "size": 37991,
+   "sha256": "120e4ed5aa607ada644dd67bdb7656c61fa20f06e9b41db75155c28b392906aa"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_boss_layer.xml",
+   "size": 1814,
+   "sha256": "b88cc5b083921d6fb4a25ca6749d4127b449c9c3cb4c78d453c843918efca25f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_boss_track.xml",
+   "size": 444,
+   "sha256": "b54d0f403fd3bde6a9e6eb89473a604f58b9561191ae7162ff5c4450b2be4287"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_boss_vars.xml",
+   "size": 1097,
+   "sha256": "e63e62c4f0fbf8105d4408d6d8492a7af7d70156738a03f4ee14d104fe2c9003"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_route_entity.xml",
+   "size": 27359,
+   "sha256": "d74b9d1bfca4f21ccf7b68621e58fefe146766c0749581e5c2df4ab49011c8fc"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_route_layer.xml",
+   "size": 7107,
+   "sha256": "33c8d7d1f6573c150111454486a4b70db5857d7cb8dc0cb0fa052f1b387aea16"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level3/level3_route_track.xml",
+   "size": 59328,
+   "sha256": "e92b225273c2ecc1889de0c11ea33fa04cad7080cf23ebeafdff04f2a3154252"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_cyclops_layer.xml",
+   "size": 1773,
+   "sha256": "258708e2a59d1b3d3cf636950fa7c348c7744f6b3edcfe395093e71567d054df"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_cyclops_vars.xml",
+   "size": 1182,
+   "sha256": "f2c0d5c255fd8fa86a874ae7476e824ad0059687642d832aa3ea25eb4a7a0310"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_mrfear_layer.xml",
+   "size": 1766,
+   "sha256": "f67c69edb00bae42ccc6f8ac257f0ba89f2c2fddfec5f3251bf5a8b8270a919a"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_mrfear_vars.xml",
+   "size": 4093,
+   "sha256": "5a46cc312eb6c209b4cde52c079ddb4aff904acaf90dbcab46187992012e0400"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_nergal_layer.xml",
+   "size": 1779,
+   "sha256": "77913d6c3bda56def7697904262cd611d7decdc43dd233aca1fa591c747ba961"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_nergal_vars.xml",
+   "size": 915,
+   "sha256": "e2878c706bf7e07e307138153dac7bdd2e9ab193d8bf9c3fcf5b117fa4f1441d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_boss_track.xml",
+   "size": 444,
+   "sha256": "b54d0f403fd3bde6a9e6eb89473a604f58b9561191ae7162ff5c4450b2be4287"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_route_entity.xml",
+   "size": 31767,
+   "sha256": "566a9e76d4d7ed458364d40ecef60fcf8f0882a067cabc922d00574140234410"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_route_layer.xml",
+   "size": 8006,
+   "sha256": "389bdf5cbb356d80b93ed39f01b5d7c9783d3c0361613c6998ae124d8b8bf39f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level4/level4_route_track.xml",
+   "size": 64022,
+   "sha256": "bd5cf33cdd0115e2fa427c0cbf224dcfe54fd3c03e178e1228d433822064e2b5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level_custom0.xml",
+   "size": 1891,
+   "sha256": "638f0a4128ab4fc04422acf125a69f591575ab09d02ed5e4e4141119685a2411"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level_custom1.xml",
+   "size": 1935,
+   "sha256": "dda27ab4dde94dd602fbc5078525f6fd0fe183e409b6293135d2ff93f3c4e2f2"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level_custom2.xml",
+   "size": 1944,
+   "sha256": "f7f03ad960c33faee4d714f192ec6f5ee00ac57b7f81718ee63172288d55e3a6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level_custom3.xml",
+   "size": 1944,
+   "sha256": "5c08c1fdf6a572a503a312c0c054e06eec98ab9248f355afd35e17ab82cb1307"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/level_entity_custom.xml",
+   "size": 494,
+   "sha256": "ae0f9df46abbc64707f608f7a59dd9cbf59b4273d64b7da129a6abbc76aba6a9"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/RollerCoaster.swf",
+   "size": 3042496,
+   "sha256": "66c50d30a103b16c009332ea94f8d7cee42979b116dbbea0a21434525780bffd",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 191,
+    "as": 3,
+    "classes": 541,
+    "packages": [
+     "RollerCoaster_fla",
+     "com.rollercoaster.gui",
+     "com.rollercoaster.objects",
+     "com.rollercoaster",
+     "com.rollercoaster.data",
+     "com.utils",
+     "com.tileengine",
+     "com.rollercoaster.managers"
+    ],
+    "loaders": [
+     "RollerCoaster_fla.LOADER_1",
+     "RollerCoaster_fla.RC_intro_cut3_675",
+     "RollerCoaster_fla.RC_intro_cut6_690",
+     "RollerCoaster_fla.loaderingbar2copy_2",
+     "RollerCoaster_fla.loading_5",
+     "com.utils.xmlLoader"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/settings.xml",
+   "size": 8152,
+   "sha256": "47d37018b208b97ed4e94296a56a2181da389977cd63262cc2b99391a16a0f12"
+  }
+ ]
+}

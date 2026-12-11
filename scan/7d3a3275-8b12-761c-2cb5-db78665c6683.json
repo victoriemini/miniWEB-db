@@ -1,0 +1,88 @@
+{
+ "id": "7d3a3275-8b12-761c-2cb5-db78665c6683",
+ "title": "Mold Rush",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/chowder/moldrush/MoldRush.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/moldrush/Constants.xml",
+   "size": 8324,
+   "sha256": "041eb0adf74c64f2954d656f3f8122dcf96de701100861bfd1e79f0f5f86672b"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/moldrush/MoldRush.swf",
+   "size": 1845096,
+   "sha256": "afaece3bcb27bf3fdc99a54f65b41eb098096c2516c7618963ff68e6481e8861",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 6,
+    "as": 3,
+    "classes": 140,
+    "packages": [
+     "MoldRush_fla",
+     "game.scenes",
+     "game.buttons",
+     "game.logic",
+     "game.extras",
+     "core.systems",
+     "core.utilities",
+     "game.data",
+     "core.extensions",
+     "game.chars",
+     "com.cartoonnetwork",
+     "Tracker"
+    ],
+    "loaders": [
+     "INTRO_INTRO",
+     "INTRO_LOOP",
+     "MoldRush_fla.loaderingbar2copy_2",
+     "MoldRush_fla.loading_5",
+     "PreloaderHolder",
+     "game.scenes.CNPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/moldrush/tracker.swf",
+   "size": 20222,
+   "sha256": "10071760cde403783e4d952c5a9537484c98bd34d6731853b4f50b0fe9ffeb59",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

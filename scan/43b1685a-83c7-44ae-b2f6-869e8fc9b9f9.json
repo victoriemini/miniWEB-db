@@ -1,0 +1,20 @@
+{
+ "id": "43b1685a-83c7-44ae-b2f6-869e8fc9b9f9",
+ "title": "Cerebral Challenge!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/cerebral_challenge/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/cerebral_challenge/game.dcr",
+   "size": 481305,
+   "sha256": "017b81c064a55c11f4154e298767a3b3a06559231e635e05d3b41a6219aaacf5"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/cerebral_challenge/game.dcr",
+   "size": 479276,
+   "sha256": "14d4b952a126b22de26eb0644d01925cbc021750b37172404a10b64cfba42000",
+   "main": true
+  }
+ ]
+}

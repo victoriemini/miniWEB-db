@@ -1,0 +1,204 @@
+{
+ "id": "fb320123-b393-011c-827f-ce6084d844e7",
+ "title": "Naruto: Chunin Showdown",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/naruto/chuninshowdown/preload.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/naruto/chuninshowdown/game.swf",
+   "size": 437670,
+   "sha256": "27e621f68305b2a51a6444822de5f2238ff3421c0c108a35bc0d15a5277145cb",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 205,
+    "packages": [
+     "game_fla",
+     "net.yamago.naruto",
+     "net.yamago.event",
+     "InGame",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "garbage.blue",
+     "garbage.rouge",
+     "garbage.vert",
+     "garbage.violet",
+     "net.yamago.effects",
+     "blue.bomb"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/naruto/chuninshowdown/main.swf",
+   "size": 1122524,
+   "sha256": "0ae086602927dd290fac0e6411125a45c9cf04e3eed29428895921d5be39af6e",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 283,
+    "packages": [
+     "main_fla",
+     "net.yamago.naruto",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "garbage.blue",
+     "garbage.rouge",
+     "garbage.vert",
+     "garbage.violet",
+     "blue.bomb",
+     "blue.flamme.normal"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/naruto/chuninshowdown/preload.swf",
+   "size": 47965,
+   "sha256": "d24284693cd530a2bc6170894a7bff3da7b8dcfe141e957f2fa9917ba53e0557",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 74,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.naruto",
+     "preload_fla",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "LOADER",
+     "Preload",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.naruto.main.PreloadSWF",
+     "preload_fla.loaderingbar2copy_2",
+     "preload_fla.loading_5"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/naruto/chuninshowdown/sound.swf",
+   "size": 451130,
+   "sha256": "21a82ca498661d990605545d126df6dff037020f49445241348d8159a966b9ec",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "sound"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/naruto/chuninshowdown/sound.xml",
+   "size": 1041,
+   "sha256": "8c8843f6035dfb49a6d34ba49166473e6506033a42fd7d5bf60a4ec85c575013"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/chuninshowdown/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

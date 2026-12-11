@@ -1,0 +1,305 @@
+{
+ "id": "87f3ec5d-a815-b011-0271-c7b2a8dd2bc5",
+ "title": "Naruto: Star Students - Ninja Survival",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/naruto/ninjasurvival/intro_screens.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/bg/bg_01.swf",
+   "size": 278988,
+   "sha256": "091db17c1e5ecc1dc6047c32b7ce283b61ac7f067bdf357a2391f396d3a66c7e",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/bg/bg_02.swf",
+   "size": 327477,
+   "sha256": "f5a53d9972a083edec24d7237003878e23965e08d2cf1a9903e2d07b93ad00a4",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/bg/bg_03.swf",
+   "size": 177230,
+   "sha256": "e92794d3d0709b0469ea8dd411636bd66060df3dd4b5695364485f52d8bf3f40",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/boss_clones.swf",
+   "size": 75006,
+   "sha256": "29d91c35b7de82b9fe894bfefc8afa8e1d22124715169cd6dce65dee1319cdc4",
+   "swf": {
+    "version": 9,
+    "width": 720.0,
+    "height": 576.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/boss_dosu.swf",
+   "size": 57935,
+   "sha256": "a3f6ad453b43631f64a1e8915498a00600f1d8e5b3b6a9f6b76d586eeed86639",
+   "swf": {
+    "version": 8,
+    "width": 720.0,
+    "height": 576.0,
+    "fps": 25.0,
+    "frames": 105,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/boss_orochimaru.swf",
+   "size": 189667,
+   "sha256": "e3422d34df7a0fdf0f37bd3e0a2724aa2bcae2cae0ae25538e16b1881614417a",
+   "swf": {
+    "version": 8,
+    "width": 720.0,
+    "height": 576.0,
+    "fps": 25.0,
+    "frames": 210,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/char_select.swf",
+   "size": 243134,
+   "sha256": "3e22e0be584ef594126eae7c5a01e85c514909d1a238351b423547de5c1cc926",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 405.0,
+    "fps": 25.0,
+    "frames": 140,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/enemies.swf",
+   "size": 437039,
+   "sha256": "1f443602f34660779200166951a8b9182e468af66434e506c405e55013d1011d",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/intro_screens.swf",
+   "size": 608044,
+   "sha256": "6013e6fc00060ff52c31a09c54bd05663b0834aa85fd7635975827e306eccd72",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 36.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/level_designs.swf",
+   "size": 371,
+   "sha256": "f3861f34085f783b63304b6fec54416f098c5d6d67db61925f3c28397f46347b",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/levels.xml",
+   "size": 9729,
+   "sha256": "ea2c43e9e989dfead960164926441a59fc3fc62478c1b85aabd9f97e0f7edff6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/Naruto_sfx.swf",
+   "size": 87918,
+   "sha256": "eece10c3dd3d947218504c2c5b50a2e4e6fbb830d5c61a436249c1333a7a2acc",
+   "swf": {
+    "version": 8,
+    "width": 100.0,
+    "height": 100.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/scroll_messaging.swf",
+   "size": 144189,
+   "sha256": "1c5ae2f7678566305e9e878c58bda210c4ef3fdc4d9eeb9dfe9b75dc2673c1f8",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 4510,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/win.swf",
+   "size": 192325,
+   "sha256": "dd89ffc7754ba8efa5113da19429ec80a1b72defd2a14b9280d2109246cb9563",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

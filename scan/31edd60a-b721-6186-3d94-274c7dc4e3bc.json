@@ -1,0 +1,30 @@
+{
+ "id": "31edd60a-b721-6186-3d94-274c7dc4e3bc",
+ "title": "Xiaolin Showdown: Xiaolin Switcheroo",
+ "platform": "Flash",
+ "url": "http://www.gametur.com/games/XiaolinConcentration.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.gametur.com/games/XiaolinConcentration.swf",
+   "size": 257748,
+   "sha256": "7ce26c0ac153e2e1f7fd86856ab2b30100be0fc40346acd8abb0044aa9c8cb5f",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 390,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

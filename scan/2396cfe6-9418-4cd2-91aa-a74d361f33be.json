@@ -1,0 +1,50 @@
+{
+ "id": "2396cfe6-9418-4cd2-91aa-a74d361f33be",
+ "title": "Grandpa's Limbo Logic",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/matt-hatter-chronicles/limbo-logic/limbo_logic.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/matt-hatter-chronicles/limbo-logic/limbo_logic.swf",
+   "size": 610014,
+   "sha256": "f84775776b9d6b3b5eea501af40bbd7b31ed5d66c10054d76bd5f250c363cb0e",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 75,
+    "packages": [
+     "Engine.Tools",
+     "Engine.Sound",
+     "fl.transitions",
+     "Engine.Particles",
+     "Game",
+     "Game.UI",
+     "fl.transitions.easing",
+     "fl.motion.easing",
+     "Puzzle_CS5_fla",
+     "Engine.UI",
+     "Game.Sound",
+     "fl.motion"
+    ],
+    "loaders": [
+     "Loading"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

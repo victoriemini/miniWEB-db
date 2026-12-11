@@ -1,0 +1,44 @@
+{
+ "id": "b45c6cd3-b87e-48d0-8c62-db389d06b256",
+ "title": "Baby Looney Tunes: Paint a Picture",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/BabyLooneyTunes-PaintAPicture.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/BabyLooneyTunes-PaintAPicture.swf",
+   "size": 220281,
+   "sha256": "93d8477fb78fc60f89eab5b0fd6359697a30023d1482712c9d0961fc2f62f185",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "caurina.transitions",
+     "eng_small_PaintLooneyv2_fla",
+     "src"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Intro"
+    ]
+   }
+  }
+ ]
+}

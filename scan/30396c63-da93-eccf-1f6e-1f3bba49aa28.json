@@ -1,0 +1,25 @@
+{
+ "id": "30396c63-da93-eccf-1f6e-1f3bba49aa28",
+ "title": "The Powerpuff Girls in \"Hot Air Buffoon\"",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/ppg_hotairbuffoon/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/powerpuff/games/airbaff.dcr",
+   "size": 352096,
+   "sha256": "52527d5b78fc062df511f3d09d654723d56e45c73ac07e7a169e893ba0b93924"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/hot_air_baffoon/game.dcr",
+   "size": 291291,
+   "sha256": "f081c532de4a61abfd2c5c0ab1268aa75f29e56eb8e7f0e4c8da9b4fc8fb012e"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/ppg_hotairbuffoon/game.dcr",
+   "size": 404417,
+   "sha256": "24e4c8a4f1f0903a9f1b8faffbdabc0113a028c5dd8ae4efbf49c2ebb0f94ae8",
+   "main": true
+  }
+ ]
+}

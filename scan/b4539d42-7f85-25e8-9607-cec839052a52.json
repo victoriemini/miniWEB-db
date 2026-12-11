@@ -1,0 +1,38 @@
+{
+ "id": "b4539d42-7f85-25e8-9607-cec839052a52",
+ "title": "Foster's Home for Imaginary Friends: Jump-n-Grind REMIX",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/jumpngrind/FostersJumpGrind.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/jumpngrind/FostersJumpGrind.swf",
+   "size": 525782,
+   "sha256": "4408e217991abe9bfef8ab9bf6b7fb24f18d871e57585d0e8d1604ceab8eb062",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 338,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

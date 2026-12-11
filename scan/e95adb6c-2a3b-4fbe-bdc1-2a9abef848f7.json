@@ -1,0 +1,70 @@
+{
+ "id": "e95adb6c-2a3b-4fbe-bdc1-2a9abef848f7",
+ "title": "The Powerpuff Girls: Target Slammin' Action",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/target_slammin_action/PPF_Target_Slammin_Action_hack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/target_slammin_action/PPF_Target_Slammin_Action.swf",
+   "size": 1445352,
+   "sha256": "58f2cd12f84f626fcd89b68a2ad1da2f4a1626a855fe73add32a98871c6263dc",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 28,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/target_slammin_action/PPF_Target_Slammin_Action_hack.swf",
+   "size": 1445657,
+   "sha256": "8e0b78f2b862d11669616844f3990d3f13a84bc73957d1670040374b28213474",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 28,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

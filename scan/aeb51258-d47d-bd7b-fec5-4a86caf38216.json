@@ -1,0 +1,58 @@
+{
+ "id": "aeb51258-d47d-bd7b-fec5-4a86caf38216",
+ "title": "Cryptid Lab",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/secretsaturdays/cryptidlab/secretSaturday_loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/games/secretsaturdays/cryptidlab/secretSaturday.swf",
+   "size": 1457475,
+   "sha256": "27f8fd5c6451db498164df5cc09ecadf1ea39c85ac05193c0c8adf038faf2680",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 13,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/secretsaturdays/cryptidlab/secretSaturday_loader.swf",
+   "size": 85395,
+   "sha256": "b3a5f61999988fa8689fd733421b9bfb8fcf97c9be4d3a0f32e6f528e916431f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "3d642c2a-52f4-4a4d-bb6b-2d0363d5eaf2",
+ "title": "Blind Finned 2",
+ "platform": "Flash",
+ "url": "http://static2.cartoonnetwork.asia/game/en/adventure_time/blind-finned2/blindfinned2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 13312,
+   "sha256": "3f46245c23e7b4c514cba7b330f48a07d24cf2514e04b5f0430b1689d6099dd6"
+  },
+  {
+   "path": "static2.cartoonnetwork.asia/game/en/adventure_time/blind-finned2/blindfinned2.swf",
+   "size": 14450675,
+   "sha256": "6f52473e892f2793b2d6554deef6c263adb34576c4087922ec83b9be90982238",
+   "main": true,
+   "swf": {
+    "version": 13,
+    "width": 1300.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 634,
+    "packages": [
+     "com.eclecticdesignstudio.motion",
+     "config.spritesConfig.enemies",
+     "lib.panels.windows",
+     "lib.panels",
+     "haxe.macro",
+     "lib",
+     "config.spritesConfig.friends",
+     "haxe",
+     "chx.lang",
+     "config",
+     "com.indigoEntertainment.utils",
+     "config.spritesConfig"
+    ],
+    "loaders": [
+     "CustomPreloader",
+     "NMEPreloader",
+     "NME_img_hd_screens_preloader_bf2_xhd_ui_07_png",
+     "NME_img_hd_screens_preloader_bf2_xhd_ui_08_png",
+     "NME_img_hd_screens_preloader_bf2_xhd_ui_09_png",
+     "NME_img_hd_screens_preloader_bf2_xhd_ui_10_png",
+     "NME_img_hd_screens_preloader_gameloaderbg_png",
+     "NME_img_hd_screens_preloader_stageloaderbg_png",
+     "NME_img_hd_screens_windows_loading_png",
+     "NME_img_hd_screens_windows_loadingerror_png",
+     "NME_img_hd_screens_windows_serverloading_png",
+     "NME_img_hd_screens_windows_stageintro_png",
+     "lib.panels.PreloaderScreen"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

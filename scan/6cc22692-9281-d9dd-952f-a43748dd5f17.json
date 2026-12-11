@@ -1,0 +1,30 @@
+{
+ "id": "6cc22692-9281-d9dd-952f-a43748dd5f17",
+ "title": "Operation C.A.K.E.D. F.O.U.R.",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/103/game/operation-caked-four/english/cakedfour/gomones.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/103/game/operation-caked-four/english/cakedfour/gomones.swf",
+   "size": 26089,
+   "sha256": "3410928b74b3c7bf55003942bb279d04e46663c809297041ea333ab4594928fb",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

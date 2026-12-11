@@ -1,0 +1,35 @@
+{
+ "id": "b23d3cc0-8504-446c-92e1-20e60d0954c3",
+ "title": "Leapin' Ladybugs",
+ "platform": "Flash",
+ "url": "http://img.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/5305/original/leapin_ladybugs.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/5305/original/leapin_ladybugs.swf",
+   "size": 807650,
+   "sha256": "094fe7a95c304df3def8d577492663a6b244edb3d8cc919fcb5a952cce27aaaa",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 32.0,
+    "frames": 32,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "4a2c4562-1c95-491a-8a84-d7026e57a9de",
+ "title": "The Great Gazoo's Guessing Gizmo",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/GuessingGizmo/Jetsons%20-%20Gazoos%20Guessing%20Gizmo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/GuessingGizmo/Jetsons - Gazoos Guessing Gizmo.swf",
+   "size": 69930,
+   "sha256": "c3b0bd9352aa64f24d14159c87ef38d31f7846175f8924efc3f8a528ad1884e7",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 215,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

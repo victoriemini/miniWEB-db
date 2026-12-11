@@ -1,0 +1,74 @@
+{
+ "id": "d1525b40-528c-4618-a87a-fbb7ac30a63a",
+ "title": "Team Work",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/teamwork/foster-maingame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/teamwork/foster-maingame.swf",
+   "size": 1229064,
+   "sha256": "d72b8961712502671dde70abfe1ab567343d9f60ecfd15d8a3defce019c944f8",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 33.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/teamwork/foster-maingame_hacked.swf",
+   "size": 1229072,
+   "sha256": "3700dba9eeef139ce9d12f86a3f6adf480a389164ec7686604cb55cdd595321b",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 33.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

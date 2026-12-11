@@ -1,0 +1,112 @@
+{
+ "id": "daec3d9e-dd62-15b0-71c7-b332a8defa1d",
+ "title": "Meat the Mayor",
+ "platform": "Flash",
+ "url": "http://localflash/meatmayor/ppg_rev.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/meatmayor/ppg_rev.swf",
+   "size": 169320,
+   "sha256": "a44974033f489adbf4ac7b14fc7dd8d77db7900384998651bc208e0a665ac445",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 57,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "introduction"
+    ]
+   }
+  },
+  {
+   "path": "s.yimg.jp/images/kids/games/swf/cartoonnetwork/ppg_mayer.swf",
+   "size": 174619,
+   "sha256": "541f3d2cbb429519438dfbc2e683123e5c356194156788dd7279c62e0d1d2a35",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 56,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/meat_the_mayor/game.swf",
+   "size": 168459,
+   "sha256": "474620019f50e38f938441d47c1f9decaa0a6b4191d3c8160b3b548d72432fd8",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 56,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/meatthemayor/ppgrev.swf",
+   "size": 168213,
+   "sha256": "7cdeb9880b06661de2be1a890977c5650bd02d264a7b5eeac564f6d51b38bf78",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 56,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/ppg/meatthemayor/meat_the_mayor_kr.swf",
+   "size": 172226,
+   "sha256": "0de613a1eefd2f743922b95b86ca00aff09d553466cda9fd813a7cf3926e80d2",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 56,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

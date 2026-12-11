@@ -1,0 +1,35 @@
+{
+ "id": "2cda0f79-adbb-477a-975d-ac8ffed90463",
+ "title": "Teen Titans Fan Club: Which Teen Titan Are You?",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/beastboy.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/beastboy.swf",
+   "size": 218290,
+   "sha256": "0feaed34793295f72bc37bafb0e5c21e5c2b6b94905c00633771177c06efc40f",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 415.0,
+    "fps": 21.0,
+    "frames": 172,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro",
+     "skipLoader"
+    ]
+   }
+  }
+ ]
+}

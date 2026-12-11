@@ -1,0 +1,317 @@
+{
+ "id": "8db0523a-fef0-4182-ab87-349aaf936b84",
+ "title": "Batman: The Brave and the Bold - In the Heat of the Night",
+ "platform": "Flash",
+ "url": "http://igrezadecu.com/batman/batman-heat.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "igrezadecu.com/batman/batman-heat.html",
+   "size": 359,
+   "sha256": "ecce21c5f6efca5a6b3cd4f4168b580eeed6c78679b4e46964e1460f5a83908d",
+   "main": true
+  },
+  {
+   "path": "igrezadecu.com/batman/batman-heat.swf",
+   "size": 1797002,
+   "sha256": "0ea4f86c6b20808f3ef3afc74375a15dd4a6ea8d2daa4a13b68c165bc7f97a84",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 152,
+    "packages": [
+     "batmanGame_fla",
+     "com",
+     "gs.plugins",
+     "mochi.as3",
+     "gs.utils.tween",
+     "gs",
+     "ws.tink.display"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L1a.swf",
+   "size": 48751,
+   "sha256": "1ec145f3b57bad5660c5aa2db11d564da17b0b3d268a16540b5a456c7aeaba41",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 235,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens1a_04_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L1b.swf",
+   "size": 61117,
+   "sha256": "595d93bef3c7dbd7dcb92e3f21a7f6e7687755677773e385d0f3345766eeb97b",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 410,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens1b_05_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L1c.swf",
+   "size": 88054,
+   "sha256": "28ef03de956582074d352f8e4575e1c6f9fdd17727c3f9545b8711e70a6a4ac9",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 520,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens1e_04_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L1d.swf",
+   "size": 62125,
+   "sha256": "f392f4c0217ac5c2361f7f56086cdbb16944dac54cca5979da452ef23730c722",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 231,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens1f_04_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L2a.swf",
+   "size": 101035,
+   "sha256": "bcc2d21854474e359374767db99af6ad313c7d2e8cf6a1e7854b67cfc66565d0",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 204,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens2a_02_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L2b.swf",
+   "size": 90728,
+   "sha256": "cdefaee3d6d8ae6be04fe08e0f22b0a9b49cc5320e260f115d8810c3d46e0418",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 354,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens2c_01cV2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L2c.swf",
+   "size": 101549,
+   "sha256": "3a00208ef27031cbbdb5e73e8aacc30675c2c5c56f9ef80e877607930450e1b7",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 143,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "BatmanGameScreens2e_01_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L3a.swf",
+   "size": 57184,
+   "sha256": "66d6a079e4ab2471dc1626e3f233923a3341ce105a2f3344ab166fcb366e87ad",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 151,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "BatmanGameScreens3a_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/L3b.swf",
+   "size": 132367,
+   "sha256": "10725852fc8e127ee8236ec197f95a134a7dfbd1199afb5b2ff8a8c55bcf62c8",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 322,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "BatmanGameScreens3b_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/levelPuzzle_1.swf",
+   "size": 37684,
+   "sha256": "06ec0ce2ca9ddc11c4f3d3bc9c3196fd13f1cb616f305a4e9039dc115427b7bd",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "gs.plugins",
+     "rescueMission_fla",
+     "com",
+     "gs.easing",
+     "gs.utils.tween",
+     "gs"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "igrezadecu.com/batman/levelPuzzle_2.swf",
+   "size": 122434,
+   "sha256": "779c0995f7e29cc2eed492e48531cbb8003530f2dec4b2863833c503ab2555c2",
+   "swf": {
+    "version": 10,
+    "width": 740.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 44,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "simonsayspuzzle_v4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "52c59e4f-9250-47d5-9cc0-8e840d4b4694",
+ "title": "Kabobulator",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/mainLoader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/loopd.swf",
+   "size": 560493,
+   "sha256": "1a78233a2b7c6ec66d42df839a92bc0ef050a145df3e103ade9a5e18b74a496c",
+   "swf": {
+    "version": 17,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 32.0,
+    "frames": 29,
+    "as": 3,
+    "classes": 127,
+    "packages": [
+     "com.greensock.plugins",
+     "com.cartoonnetwork.loopd",
+     "com.toolbox9.components",
+     "com.greensock.loading",
+     "com.omniture",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.toolbox9.sound",
+     "com.greensock",
+     "com.toolbox9.events",
+     "com.toolbox9.utils",
+     "fl.transitions"
+    ],
+    "loaders": [
+     "com.greensock.events.LoaderEvent",
+     "com.greensock.loading.DataLoader",
+     "com.greensock.loading.LoaderMax",
+     "com.greensock.loading.LoaderStatus",
+     "com.greensock.loading.SWFLoader",
+     "com.greensock.loading.XMLLoader",
+     "com.greensock.loading.core.DisplayObjectLoader",
+     "com.greensock.loading.core.LoaderCore",
+     "com.greensock.loading.core.LoaderItem",
+     "com.greensock.loading.display.ContentDisplay",
+     "loadingOverlay"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/loops/reg_show.swf",
+   "size": 10965046,
+   "sha256": "ad3c57d299c712100aa378af6f11644b2e7a4cca7e6cc9533470211dda98451f",
+   "swf": {
+    "version": 12,
+    "width": 600.0,
+    "height": 338.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/loops/steven_universe.swf",
+   "size": 6780862,
+   "sha256": "0e2db2ba00f01bdc6d54c9bc0c8ff34bf0fe3385ade100eea9c44265b721fb32",
+   "swf": {
+    "version": 12,
+    "width": 600.0,
+    "height": 338.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/loops/video-grandpa.swf",
+   "size": 3569386,
+   "sha256": "322f5224e339f7c1d7a2194014fb326e3284a830995560d343dbea7e523a9fa4",
+   "swf": {
+    "version": 17,
+    "width": 600.0,
+    "height": 338.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/mainLoader.swf",
+   "size": 42945,
+   "sha256": "010c11ad668efb2a766f33077dbdd999f17e9a089b5702011fd2a35f7a56d116",
+   "main": true,
+   "swf": {
+    "version": 17,
+    "width": 950.0,
+    "height": 750.0,
+    "fps": 31.0,
+    "frames": 36,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "com.greensock.loading",
+     "com.toolbox9.components",
+     "com.greensock.events",
+     "com.cartoonnetwork.loopd"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.loopd.mainloader.MainLoader",
+     "com.greensock.events.LoaderEvent",
+     "com.greensock.loading.LoaderMax",
+     "com.greensock.loading.LoaderStatus",
+     "com.greensock.loading.SWFLoader",
+     "com.greensock.loading.core.DisplayObjectLoader",
+     "com.greensock.loading.core.LoaderCore",
+     "com.greensock.loading.core.LoaderItem",
+     "com.greensock.loading.display.ContentDisplay"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/xml/grandpa.xml",
+   "size": 537,
+   "sha256": "7b0cb71cebd86e0d5075586d0a86b6cf5a9032bb5ae7535e22f4217e1e78b338"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/xml/regular.xml",
+   "size": 200,
+   "sha256": "6600c91eaab7e9565cdf37c83fefb9e8adc69bb69728e35808ddb40f743b36a5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/xml/steven.xml",
+   "size": 202,
+   "sha256": "162a754703e748fae7df048b3f82550e0acb8f8d71b84c1fcf3134beea9eab1a"
+  }
+ ]
+}

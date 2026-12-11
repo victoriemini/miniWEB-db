@@ -1,0 +1,33 @@
+{
+ "id": "c0ee7c43-d882-4022-bdc0-492ae398c18c",
+ "title": "Os Jetsons: Voando Para Casa",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Jetsons-FlyingHome.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Jetsons-FlyingHome.swf",
+   "size": 126776,
+   "sha256": "963aab3256bb691d61703dbc0c48a4f32d4575547a9bd848cf5452d677df7705",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro",
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

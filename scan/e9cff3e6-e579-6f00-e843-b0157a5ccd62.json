@@ -1,0 +1,235 @@
+{
+ "id": "e9cff3e6-e579-6f00-e843-b0157a5ccd62",
+ "title": "Scooby Trap",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/scooby.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/back1.swf",
+   "size": 118098,
+   "sha256": "c42f6a3629714cf2bc10927fc9e1bedc869e2cd634c3f22f674c4705565101eb",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/back2.swf",
+   "size": 80891,
+   "sha256": "7b0e21018277c2a9de1d4d768a241bcc8aed0d46f4ce39c3c8fc481cfc91acd9",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/back3.swf",
+   "size": 120752,
+   "sha256": "9f277a66cedf3a8b177cab4f76fc0ee90eb377b686478416d1b2cdcd13de19d2",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/back4.swf",
+   "size": 95402,
+   "sha256": "213b1a5801d874f4447c52bdb17824e7bd0cae277590866256253f562fa173fd",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/back5.swf",
+   "size": 136694,
+   "sha256": "c3ac3c742308d3eb624f31240dd8404f44a6e597f434853562c1160064e747e8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/fore1.swf",
+   "size": 8866,
+   "sha256": "ec4139ef0aad09e0bd01b85571bafbf90294d87de0bf4670c290cd696ec17376",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/fore2.swf",
+   "size": 8863,
+   "sha256": "2a9b8442647e524b6982f519adb1f368afc4e1d8d2523ef40a5d812fd81cdc0d",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/fore3.swf",
+   "size": 11913,
+   "sha256": "0841c12fc71f8cf34c90eee70f62c1a0ac144fd90b68b91f77fc2d24c7ad847e",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/fore4.swf",
+   "size": 9260,
+   "sha256": "084c3cf3917a3e69de1b592834c238000e96599082bbd1beab6b329c6adc2f76",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/include/fore5.swf",
+   "size": 9254,
+   "sha256": "2a7a2342b2bbc02d2406c591a75f1a158f3c5f0311cba02682590cd486ae9e45",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/scooby-trap/english/sd-Scooby-Trap/scooby.swf",
+   "size": 835166,
+   "sha256": "3d1a2484385e9ab52f553d558f66cb67393d0bc47e44e86efe6407dfea52ea83",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "introduction"
+    ]
+   }
+  }
+ ]
+}

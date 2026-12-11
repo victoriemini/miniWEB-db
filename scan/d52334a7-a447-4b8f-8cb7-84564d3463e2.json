@@ -1,0 +1,30 @@
+{
+ "id": "d52334a7-a447-4b8f-8cb7-84564d3463e2",
+ "title": "Cow and Chicken: Red Guy Toonamajig",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/CowChicken-Toonamajig.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/CowChicken-Toonamajig.swf",
+   "size": 84794,
+   "sha256": "a729e24e78ed5f422d103641a190acc03337ba8d016eec6f824b263a04f8bc60",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 318.0,
+    "height": 548.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

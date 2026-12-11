@@ -1,0 +1,16 @@
+{
+ "id": "f3e27f10-0e33-4e64-80b8-1580d7e5832b",
+ "title": "Frogg Rocket",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/LeagueOfSuperEvil-FroggRocket.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/LeagueOfSuperEvil-FroggRocket.swf",
+   "size": 1263691,
+   "sha256": "a09b986e551f0a5588c4f32d0aa89c6d3f246325517cb6b74c2e8e7336700e20",
+   "main": true,
+   "swf_error": "IndexError('index out of range')"
+  }
+ ]
+}

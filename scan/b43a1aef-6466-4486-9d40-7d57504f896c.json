@@ -1,0 +1,444 @@
+{
+ "id": "b43a1aef-6466-4486-9d40-7d57504f896c",
+ "title": "Class Spirits",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/CN_Gumball_ClassSpirits.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/assets.xml",
+   "size": 12011,
+   "sha256": "b4f48a0bad2031cf2b10b24d1c5b84ff06a994fa70667f8b1fd5093c2a37089a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/characters.swf",
+   "size": 123291,
+   "sha256": "23fb9ae73cf6ca44caa7005435b1bc4f65e0b9ffb6aca8e106073d643d22d9cd",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "net.yamago.templates",
+     "com.CN_Gumball"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/CN_Gumball_ClassSpirits.swf",
+   "size": 745546,
+   "sha256": "60e951a9f1848fb7417c00a804fefa5ef460671a89207323ee15c6e90e3a3bd7",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 470,
+    "packages": [
+     "com.CN_Gumball.game",
+     "com.CN_Gumball.gui",
+     "flashx.textLayout.elements",
+     "net.yamago.gui",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.shell",
+     "flashx.textLayout.events"
+    ],
+    "loaders": [
+     "com.CN_Gumball.gui.PreloadScreen",
+     "com.CN_Gumball.gui.PreloadScreenInterS",
+     "com.CN_Gumball.gui.ScreenIntro",
+     "com.CN_Gumball.gui.ScreenIntroInterS",
+     "com.CN_Gumball.shell.MyPreload",
+     "net.yamago.cn.GraphicLoaderCNScreen",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderScreen",
+     "net.yamago.loader.GraphicLoaderScreenInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/config.xml",
+   "size": 2356,
+   "sha256": "32d8bbabe8d8bc44d497ab3b28b45cb2112567b7375d4ace4a7931b3f0e50029"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/GUI_assets.xml",
+   "size": 39262,
+   "sha256": "9e2320ca85cb8e37d3b86f405d6ddaba8fe91886a62a04c71099218e9cd7ebe2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/GUI_structure.xml",
+   "size": 79942,
+   "sha256": "0fdadf9f9841830820413e1f7218339c18dace6954fd2fa79c936ec88a12dd79"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/hud.swf",
+   "size": 41665,
+   "sha256": "8d0705e5934f776a51a046d244b4032cf204c2c058bcd44f808ebe6bf3dfb0e8",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 106,
+    "packages": [
+     "net.yamago.event",
+     "deng.fzip",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/lang/en/Cooper Std Black.swf",
+   "size": 23102,
+   "sha256": "9a1ae71227edc446c1444f83c691146936dedf3804cf94de9932e15eb7328132",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "CooperStdBlack_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/lang/en/GumballRounded.swf",
+   "size": 22861,
+   "sha256": "c2a230cc100bc7113bd374d5cdc3cc6949fdf41b0d81db46f4fd6ae134d9aff8",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "GumballRounded_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/lang/en/main_en.xml",
+   "size": 11410,
+   "sha256": "25476ed12bdb859cf610d0cc85f68d4c11c51cccae624b2b21af8f16a46d90fd"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/lang/en/Penumbra Sans Std Bold.swf",
+   "size": 17855,
+   "sha256": "cae182de0aacfb1708f5380b16edb8171b76c5801948ab1e8271bb5da806a04b",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "PenumbraSansStdBold_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/lvld.xml",
+   "size": 22259,
+   "sha256": "5739395522ace7da3827323083e4aed8464336fd392d15a9354e9383bba053f7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/main.swf",
+   "size": 2470414,
+   "sha256": "8ea4c8959a6612696c4fcfee33805b396bdf4c6f680cff715f0fcd3dd550d511",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 456,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools",
+     "net.yamago.system",
+     "net.yamago.math",
+     "deng.utils"
+    ],
+    "loaders": [
+     "ScreenIntro",
+     "ScreenIntroInterSAnim",
+     "ScreenIntroInterSAnim_Txt1_txt$STORY_TXT1$0$0$C$0$0$0$0$0$1",
+     "ScreenIntroInterSAnim_Txt2_txt$STORY_TXT2$0$0$C$0$0$0$0$0$1",
+     "ScreenIntroInterSAnim_Txt3_txt$STORY_TXT3$0$0$C$0$0$undefined$0$0$1",
+     "ScreenIntroInterSAnim_Txt4_txt$STORY_TXT4$0$0$C$0$0$undefined$0$0$1",
+     "ScreenIntro_OpenS_content",
+     "ScreenIntro_close",
+     "ScreenIntro_closeS_content",
+     "ScreenIntro_inter",
+     "ScreenIntro_open",
+     "ScreenTCLevel_inter_levelLoader_play",
+     "ScreenTCLevel_inter_levelLoader_play_disable",
+     "ScreenTCLevel_inter_levelLoader_play_down",
+     "ScreenTCLevel_inter_levelLoader_play_over",
+     "ScreenTCLevel_inter_levelLoader_play_up",
+     "_ScreenTCLevel_inter_levelLoader_play_Txt_txt$PLAY$0$0$C$0$0$0$0$0$1",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/preload.swf",
+   "size": 25850,
+   "sha256": "28e534f417d03081bc76c1a3f6620ec5ce8d9655c04024c2ce14c741d1341073",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "LoadingProgress",
+     "PreloadScreen",
+     "PreloadScreen_close",
+     "PreloadScreen_close_content",
+     "PreloadScreen_inter",
+     "PreloadScreen_open",
+     "PreloadScreen_open_content",
+     "loadingBarInterS_bg",
+     "preload"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/sound.xml",
+   "size": 743,
+   "sha256": "ad744524f30027f2fa8ede10ab8fb40fec488f4da991c70e619772c88caa1ee0"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/sounds.swf",
+   "size": 349660,
+   "sha256": "e25047403790a50d772a25bbf7330aa7fb036468b0adf2771d771ee22828e545",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/sprites.swf",
+   "size": 191966,
+   "sha256": "c00d950bae086cfe4588e791f75685f29c20d108f755c33dfb27712b38d39b01",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 91,
+    "packages": [
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.system",
+     "net.yamago.math",
+     "net.yamago.event",
+     "sprites_fla",
+     "com.CN_Gumball"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/templates.swf",
+   "size": 6387,
+   "sha256": "4324e0111948c054ee553f677f986d07cac6f266f4f721b2553cb43cd58638cd",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "net.yamago.templates",
+     "com.CN_Gumball"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/20/game/class-spirits/za/tuto_0/tuto.swf",
+   "size": 26563,
+   "sha256": "e1615d94bf2760e18d23c4c4e9362e22f7276b57345bed2808a23473ae9f7d8a",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "com.CN_Gumball.game",
+     "net.yamago.utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

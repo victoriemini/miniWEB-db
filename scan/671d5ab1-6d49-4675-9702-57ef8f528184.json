@@ -1,0 +1,104 @@
+{
+ "id": "671d5ab1-6d49-4675-9702-57ef8f528184",
+ "title": "Ben 10 Alien Swarm: Swarm Smash",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/swarm-smash/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/swarm-smash/achieveGame.swf",
+   "size": 5672244,
+   "sha256": "488c1d26ca642dd2b2628787a8b776aa9312d1af20661483729edcd02939b80c",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 60.0,
+    "frames": 115,
+    "as": 3,
+    "classes": 199,
+    "packages": [
+     "Game.AIStates",
+     "achieveGame_fla",
+     "Base",
+     "Game",
+     "Game.GameStates",
+     "fl.managers",
+     "fl.controls",
+     "fl.core",
+     "UI",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "code"
+    ],
+    "loaders": [
+     "Game.GameStates.G_Intro",
+     "achieveGame_fla.loaderingbar2copy_2",
+     "achieveGame_fla.loading_5",
+     "achieveGame_fla.preloader_1"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "belly splash"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/swarm-smash/tracker_AS3.swf",
+   "size": 14859,
+   "sha256": "32d4ed8b333662b44e3c61fec32d1daecb992346b0f329d616822e218dbae4c0",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.omniture"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/swarm-smash/xml/levelData.xml",
+   "size": 12274,
+   "sha256": "32a0ed87bfe2c634044d27e26e8907f8d80ac00266709d0b4e113dbd2ab98111"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/swarm-smash/xml/scoreData_endLevelBonus.xml",
+   "size": 8252,
+   "sha256": "bf81e20ac0842fecfffe1303e0a8fcca796563233cc09f9d26fbd395b685c548"
+  }
+ ]
+}

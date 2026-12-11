@@ -1,0 +1,78 @@
+{
+ "id": "1d3a3582-3f1d-4989-83ee-888d7dda67a8",
+ "title": "Dexter's Labyrinth",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/adventure/dexter_dexterslabyrinth/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/dexters_labyrinth/config/instructions.swf",
+   "size": 56426,
+   "sha256": "f89a3ebadde2bea2e8182e0e89a09e1c759fd6077a995c36a973b8ef90307b49",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/dexters_labyrinth/config/logomovie.swf",
+   "size": 68863,
+   "sha256": "f2820ceadf14add1d1bc5dc51f46e7adab843fa45df223563a8ef80932ad9c0b",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 24.0,
+    "frames": 200,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/dexters_labyrinth/pop.dir",
+   "size": 930796,
+   "sha256": "06aa42554b04aa57c17cb5f32512d7c60fba733b5eddab6a903a16f2023636f0"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/dexters_labyrinth/powerplayAA8.dcr",
+   "size": 417387,
+   "sha256": "f1d3ab16dd4f0812e5880c004b478d857fd979a50c6fdbff5523d683b6c4e67b"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/dexter_labyrinth/game.dcr",
+   "size": 665088,
+   "sha256": "509b1de5bb52c292578218afdb42bce99e0cc6158304aaeef8d73bddb171006c"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/adventure/dexter_dexterslabyrinth/game.dcr",
+   "size": 723266,
+   "sha256": "c695578bfe22f51cc1584130d2d02cbe1118ea341f3f5f5a9ab45bbdd8371e44",
+   "main": true
+  },
+  {
+   "path": "www.jugargratis.org/files/habilidad/739.73.38.679.dir",
+   "size": 658057,
+   "sha256": "e25f626bb0981234bad0175448f357fb473c8940c37d6de1c8cf14f6c2884f3c"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "c3a103f8-8851-4c2f-ba25-93318024b46e",
+ "title": "The Powerpuff Girls: Rock and Roll",
+ "platform": "Shockwave",
+ "url": "http://www.cartoon-network.co.uk/play/content/uk/ppg_rockandroll/ppg_rockandroll.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/content/it/ppg_rockandroll/ppgtocknrollital.dcr",
+   "size": 688932,
+   "sha256": "04bff0991e88bfd765ac87e0cf8b4eb511141571bcf8cb774f3bf2b531d7c81a"
+  },
+  {
+   "path": "www.cartoon-network.co.uk/play/content/uk/ppg_rockandroll/ppg_rockandroll.dcr",
+   "size": 614274,
+   "sha256": "3485ccc75ba88026ab6c666bd6890dae11c781083d51fcf8efa1166927729c72",
+   "main": true
+  }
+ ]
+}

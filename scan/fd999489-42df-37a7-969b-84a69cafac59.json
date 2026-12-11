@@ -1,0 +1,24 @@
+{
+ "id": "fd999489-42df-37a7-969b-84a69cafac59",
+ "title": "Grim Ball",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/billymandy/grimball/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/events/dapaura/grimballgame.dcr",
+   "size": 356232,
+   "sha256": "a1213b3ea265522d986f946d66469098530eed0cb2a3627cd58524360281f76e"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/billymandy/grimball/game.dcr",
+   "size": 207353,
+   "sha256": "c0a050a28813ed3c6eae885d81cf7339e5032a2f7db8801d76185875377da09f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/grim_ball/game.dcr",
+   "size": 251725,
+   "sha256": "c7b8a11f9cbf3a380ca7d472c8e3f0467788f334488fe066ef6938a23f205128"
+  }
+ ]
+}

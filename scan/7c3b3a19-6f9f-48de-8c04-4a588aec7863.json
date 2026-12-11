@@ -1,0 +1,115 @@
+{
+ "id": "7c3b3a19-6f9f-48de-8c04-4a588aec7863",
+ "title": "The Gumball Games",
+ "platform": "Flash",
+ "url": "http://gumball-game.dmti.cloud/en/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "gumball-game.dmti.cloud/en/assets.swf",
+   "size": 3134586,
+   "sha256": "a285b6f51709cb887e96d863dd5009c165f422a9bb7bb467a3de316aa3193b79",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 98,
+    "packages": [
+     "assets_fla"
+    ],
+    "loaders": [
+     "assets_fla.leaderboard_loading_240"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "gumball-game.dmti.cloud/en/main.swf",
+   "size": 56002,
+   "sha256": "716413e1e163d0f9ab445c909ffadc8765ba2e3ed199ee1ba1e4a0cf8c53f49d",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 84,
+    "packages": [
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "bonus",
+     "cb.media",
+     "cb.data",
+     "cb.utils",
+     "cb.display",
+     "com.adobe.crypto",
+     "cb.signals",
+     "bonus.events",
+     "com.adobe.utils"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "gumball-game.dmti.cloud/en/preloader.swf",
+   "size": 23038,
+   "sha256": "d3be10c400f4c55f0782950ba9751c0fce9623d5a5238fa396a43e37e41d0fa6",
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "preloader_fla.CNGamesAnimation_6",
+     "preloader_fla.LoadingProgress_2",
+     "preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

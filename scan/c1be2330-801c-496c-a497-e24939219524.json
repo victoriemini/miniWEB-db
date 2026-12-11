@@ -1,0 +1,60 @@
+{
+ "id": "c1be2330-801c-496c-a497-e24939219524",
+ "title": "Tower Lockdown",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-1729/teen-titans-go-games-tower-lockdown.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-1729/teen-titans-go-games-tower-lockdown.swf",
+   "size": 6213282,
+   "sha256": "db86d562373c989e7e3245a5858774f83406f9c069ef5588c5c1f387434b1819",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 39,
+    "as": 3,
+    "classes": 265,
+    "packages": [
+     "Objects",
+     "TeensGo_fla",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "Preloader",
+     "TeensGo_fla.LoadingProgress_3",
+     "TeensGo_fla.PreLoaderOut_7",
+     "TeensGo_fla.preloader_2"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

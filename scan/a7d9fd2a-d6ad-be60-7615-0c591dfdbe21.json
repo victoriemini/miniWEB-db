@@ -1,0 +1,24 @@
+{
+ "id": "a7d9fd2a-d6ad-be60-7615-0c591dfdbe21",
+ "title": "Pipeline Panic",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/pipelinepanic/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/events/ppg_movie/game/utonium.dcr",
+   "size": 930422,
+   "sha256": "304586f333f52212be82a113401829183016c6ec777131a1894eaec825f28e4d"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/pipelinepanic/game.dcr",
+   "size": 690895,
+   "sha256": "06f53943f4aec8e57a9eeb52d15d3ab28378eb7a2b5413d1d704015898baf964"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/pipeline_panic/game.dcr",
+   "size": 784889,
+   "sha256": "67bb6fab21213c336e67a55dc5ca23d9b466ae983331e4ee93b5168aa5b8d1fe"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "9ad879e2-3afb-885b-0cf8-728e35879ce3",
+ "title": "Chowder: Give Trees a Chance",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/games/chowder/givetreesachance/chowder.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "socnhi3.vcmedia.vn/game/7/3/the_gioi_xanh.swf",
+   "size": 574430,
+   "sha256": "c4f0edfa0c3a413cfde52fc811d1e8a6a3acb19de403925137f0db7f8c563bed",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/48/game/una-oportunidad-para-los-arboles/spanish/cho.game.givetreesachance.2.ES/chowder_ESP.swf",
+   "size": 1251507,
+   "sha256": "bdee6b6a29212295655fbd649dd869cccf3275d8c68fcc3843275c628c60f65f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/chowder/givetreesachance/chowder.swf",
+   "size": 1125282,
+   "sha256": "d34b1ca0478d97b197d5cc413833420d84c5cb199ebfdd81a5347bc77a235eac",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.es/sites/www.cartoonnetwork.es/files/games/1792/chowder.swf",
+   "size": 1241820,
+   "sha256": "98693ad0cd1c3b1fea29c7137a68498b29e603b2681339f2efe2a8cce815afd9",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0095/chowder.swf",
+   "size": 1150674,
+   "sha256": "9e549289f30ba20394c7a274c3a86dee7ce37a24e2ccaeef1e11b8dea3a6c175",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/chowder/tree/game.swf",
+   "size": 1180943,
+   "sha256": "4cd7a3e4867128ca7e4e7eb5623cc0564d1d8317f961d52201ee4bedc9624da3",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

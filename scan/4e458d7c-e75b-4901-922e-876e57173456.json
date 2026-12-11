@@ -1,0 +1,94 @@
+{
+ "id": "4e458d7c-e75b-4901-922e-876e57173456",
+ "title": "Bufo's Epic Race",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toon/promos/201305_epic/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201305_epic/AchieveDisplay.swf",
+   "size": 2976,
+   "sha256": "affca943c6d86a5c9b05f6b160ae5cb8e12e5f5798e095f45482ea9b887e80d4",
+   "swf": {
+    "version": 10,
+    "width": 200.0,
+    "height": 80.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201305_epic/achieveGame.swf",
+   "size": 10381524,
+   "sha256": "6041f8445335b217814c3146b4c303cb5413b8cb5724f297e12d6be918d475ca",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 641,
+    "packages": [
+     "gamescreen",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "com.greensock.plugins",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "fl.motion",
+     "fl.text",
+     "away3d.materials.methods"
+    ],
+    "loaders": [
+     "MyPreloader",
+     "Preloader",
+     "SplashScreenArt"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

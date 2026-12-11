@@ -1,0 +1,32 @@
+{
+ "id": "270df113-7ee4-c6c8-5291-529f91581ed3",
+ "title": "Scooby Snapshot",
+ "platform": "Flash",
+ "url": "http://localflash/scoobysnapshot/snapshot.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/scoobysnapshot/snapshot.swf",
+   "size": 378846,
+   "sha256": "5305c9fadbd1af260f58fedc2abfa988b6181dca9a597f094101e4727aaee7da",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

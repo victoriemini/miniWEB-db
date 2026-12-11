@@ -1,0 +1,1692 @@
+{
+ "id": "1ed8284b-83f0-4f43-b0f9-cbb41040dc3b",
+ "title": "Calling All Titans!",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/GameContainer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/game.swf",
+   "size": 7821224,
+   "sha256": "3c1dff9d1e21e67edd293dec4dd9ff933dea060f681526a8d77a1596b7013e7a",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/GameContainer.swf",
+   "size": 10649,
+   "sha256": "dfcaec4a46bea6f3208fdb83da19024ea127691962dbbc249375c2ac92d93d3b",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/instructions.swf",
+   "size": 87627,
+   "sha256": "7a0667c4f620c54aa2bae2c1e4e88891007f433225e9ed32af5b31af5646207a",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/cinderblock.swf",
+   "size": 322414,
+   "sha256": "e88bb4a0631ddd32622a9da6de6bcbdf76dbd5904f19f5539fd797814af55914",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/crane.swf",
+   "size": 9876,
+   "sha256": "e807cefffcc7cce54ac742789c48242005d34b47790fe493f9efad8ca9f10ce7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/domination.swf",
+   "size": 44942,
+   "sha256": "8ce090a5464ebca65bf5cd083166d47828aaed2aac208ff71fc3077ca9b7149e",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/drive.swf",
+   "size": 29242,
+   "sha256": "578bbe8b220d8e82189c6e4220672b82743487ba6b146e57476af36bb708dbda",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/fallout.swf",
+   "size": 65435,
+   "sha256": "78cb53ba4eb2556ecb2fce056123861e0af4ad840321268b9c401dc3fe3bf7c2",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/find.swf",
+   "size": 10536,
+   "sha256": "f236f7d92d3e5749ac4ee27da1acdab35579385fff3290512650033f9641beb7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/getaway.swf",
+   "size": 13487,
+   "sha256": "e37899025c4d8bb0acaf9329f690e0be0fc28dfe42a5c474dfbf4197e473be7c",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/invasion.swf",
+   "size": 126716,
+   "sha256": "5e04cac35b8b692ca063112e93c18d95f37193fada4bd4c4a37241c0cf15261b",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/invasion2.swf",
+   "size": 102357,
+   "sha256": "7af16e7806cca5e729ecd8479d0002035e5811df2a6f32272b6177d0d57509da",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/jump.swf",
+   "size": 53365,
+   "sha256": "fca3f89fbaced00527d89d418cc486ff3778c6824199f95a5f7dbdece12d01d2",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/lander.swf",
+   "size": 60109,
+   "sha256": "0d6a7729e5f25ef98765f7e5b8238e1be1b3bfa8c8f670f8e01be0d4a493a9ba",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/madmod.swf",
+   "size": 289587,
+   "sha256": "6c95ac470edaeb10cf3c5feba44e9b42da81ee67cce83199c22a4fd2666459c9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/neoplasmus.swf",
+   "size": 331155,
+   "sha256": "81d79d6c280c3c553c7cec145e61c4b40dca6e0dd7f60e00eb739ad20276a6b6",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/overload.swf",
+   "size": 390712,
+   "sha256": "2f8be76018d23289f5db38cafc229b44e5aca4cc03c3ef7e85bd54633626779a",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/plasmus.swf",
+   "size": 366985,
+   "sha256": "70c3c5cbb1a50644ccb97189b6864d400207bb95a12bcf7a664240a3015c0fb4",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/shield.swf",
+   "size": 56979,
+   "sha256": "d2300f1d50ddec789ce4eb05968204c9fa55d69db6c3362ec7d09edfd89ad581",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/slade.swf",
+   "size": 343439,
+   "sha256": "b8dd519b7314c519e48e16c2d85c0ea8c51ba9a870e09450f9a68e1786e1245a",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/spin.swf",
+   "size": 50703,
+   "sha256": "9bb43fc847a72271d1a9249d36c4dda1ce31bcedf59a23ada19f29fedf1076b7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/mini_games/swimmer.swf",
+   "size": 41591,
+   "sha256": "33fdbb65bcaa4ad7f5d2e9357768e2e6874740544d00b96f282f8a079c977878",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/preloader.swf",
+   "size": 10308,
+   "sha256": "cb6f6e93297a7b55697d645b19d7caf7427da56ee5393fb161e12d7aa3004cf7",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles1.swf",
+   "size": 639955,
+   "sha256": "cfc8e17323ceec0c92f31d6f22b98a4c8cc1ff2ec2193e29dc20dd1f004fea82",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles10.swf",
+   "size": 4227,
+   "sha256": "095c78f885c1dd8962e9790db1936b073c4bffb913eccb4705293191a109ecda",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles11.swf",
+   "size": 429605,
+   "sha256": "08bcd4e463652309d14f9a093f6a68e9fb5b8f45ce43ee1e9be1dbf17e7f6917",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles12.swf",
+   "size": 322294,
+   "sha256": "531c70b87f8a0212f2e869e51c230b571750763f9721cd91f679654b7dc8fba9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles13.swf",
+   "size": 345849,
+   "sha256": "b39b19b643d98dc8083cc00624571e504ea39b284c52a4c4d30f409643a1a51d",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles14.swf",
+   "size": 701448,
+   "sha256": "8a772d5723e6b840c7f03c6065f129286de6be0cea7347299b11e8a34f1e8169",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles15.swf",
+   "size": 122411,
+   "sha256": "65723e2ee13a487d6a831af49e124c7b2804af2e7542f49114a0258083066734",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles2.swf",
+   "size": 596940,
+   "sha256": "c724a6191d7bc7ffb9988de9a149e3859ff40cf1c69c6b54b1a5cf8ebadd0df7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles3.swf",
+   "size": 217467,
+   "sha256": "aa486afeeed56ca7bc301e13dd64d9482162755b22e6dde8cdfcd1e508a024a3",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles4.swf",
+   "size": 333186,
+   "sha256": "59a6552a109c0270253a3d46fe588a383e40e520abbe4f47e4b05e0605130b36",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles5.swf",
+   "size": 498815,
+   "sha256": "daa63098492da4e188df91bfde9679b5ac9b93dd60c5ef446d7d7a849b878ddc",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles6.swf",
+   "size": 197167,
+   "sha256": "181012f91459d15edbc34f00522fca19f9cb5f4b70e6fc51fc8ccb0ed65716ed",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles7.swf",
+   "size": 175058,
+   "sha256": "a3def0fba90200c077077e338577a9b67de2303317bf318fe6aace25f81049c9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles8.swf",
+   "size": 233791,
+   "sha256": "3203ccafadd2e176c34f730c448c8f7ae3617b33c3c2642bb1ccf46bf8d99216",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/tiles/tiles9.swf",
+   "size": 213327,
+   "sha256": "4417712c4eb07b78814bf996f22556c4e82c062127ae7803d23a54f5a6006895",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/config/Instructions.swf",
+   "size": 93619,
+   "sha256": "fc318258a37f6862456cab05cab1bd764cc18db38f02aeca9ecd0352a1eaa2db",
+   "swf": {
+    "version": 6,
+    "width": 302.0,
+    "height": 252.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/config/LogoMovie.swf",
+   "size": 107464,
+   "sha256": "853eb88690785194164ed6a3e2095c2c2ef02888a7a3aea443b2aad7cbb41665",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 200,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/cinderblock.swf",
+   "size": 322414,
+   "sha256": "e88bb4a0631ddd32622a9da6de6bcbdf76dbd5904f19f5539fd797814af55914",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/crane.swf",
+   "size": 9876,
+   "sha256": "e807cefffcc7cce54ac742789c48242005d34b47790fe493f9efad8ca9f10ce7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/domination.swf",
+   "size": 44942,
+   "sha256": "8ce090a5464ebca65bf5cd083166d47828aaed2aac208ff71fc3077ca9b7149e",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/drive.swf",
+   "size": 29242,
+   "sha256": "578bbe8b220d8e82189c6e4220672b82743487ba6b146e57476af36bb708dbda",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/fallout.swf",
+   "size": 65435,
+   "sha256": "78cb53ba4eb2556ecb2fce056123861e0af4ad840321268b9c401dc3fe3bf7c2",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/find.swf",
+   "size": 10536,
+   "sha256": "f236f7d92d3e5749ac4ee27da1acdab35579385fff3290512650033f9641beb7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/getaway.swf",
+   "size": 13487,
+   "sha256": "e37899025c4d8bb0acaf9329f690e0be0fc28dfe42a5c474dfbf4197e473be7c",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/invasion.swf",
+   "size": 126716,
+   "sha256": "5e04cac35b8b692ca063112e93c18d95f37193fada4bd4c4a37241c0cf15261b",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/invasion2.swf",
+   "size": 102357,
+   "sha256": "7af16e7806cca5e729ecd8479d0002035e5811df2a6f32272b6177d0d57509da",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/jump.swf",
+   "size": 53365,
+   "sha256": "fca3f89fbaced00527d89d418cc486ff3778c6824199f95a5f7dbdece12d01d2",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/lander.swf",
+   "size": 60109,
+   "sha256": "0d6a7729e5f25ef98765f7e5b8238e1be1b3bfa8c8f670f8e01be0d4a493a9ba",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/madmod.swf",
+   "size": 289587,
+   "sha256": "6c95ac470edaeb10cf3c5feba44e9b42da81ee67cce83199c22a4fd2666459c9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/neoplasmus.swf",
+   "size": 331155,
+   "sha256": "81d79d6c280c3c553c7cec145e61c4b40dca6e0dd7f60e00eb739ad20276a6b6",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/overload.swf",
+   "size": 390712,
+   "sha256": "2f8be76018d23289f5db38cafc229b44e5aca4cc03c3ef7e85bd54633626779a",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/plasmus.swf",
+   "size": 366985,
+   "sha256": "70c3c5cbb1a50644ccb97189b6864d400207bb95a12bcf7a664240a3015c0fb4",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/shield.swf",
+   "size": 56979,
+   "sha256": "d2300f1d50ddec789ce4eb05968204c9fa55d69db6c3362ec7d09edfd89ad581",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/slade.swf",
+   "size": 343439,
+   "sha256": "b8dd519b7314c519e48e16c2d85c0ea8c51ba9a870e09450f9a68e1786e1245a",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/spin.swf",
+   "size": 50703,
+   "sha256": "9bb43fc847a72271d1a9249d36c4dda1ce31bcedf59a23ada19f29fedf1076b7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/mini_games/swimmer.swf",
+   "size": 41591,
+   "sha256": "33fdbb65bcaa4ad7f5d2e9357768e2e6874740544d00b96f282f8a079c977878",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/pop.dcr",
+   "size": 7477,
+   "sha256": "9f5bda931bc1bc265f88a8500106a9fc58074284f2ee3ce5b9cbf65e34bdaecd"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/popflash.swf",
+   "size": 7797060,
+   "sha256": "346e80c58ea92fc1a39cc64c7167d8c4be2a25086acc91850d5ae24f89587ca1",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/powerplay_wrapper.dir",
+   "size": 1039244,
+   "sha256": "750c86b7a54eb13f4020c9695d1c48707becb01b98194b78c5c8598a79481d00"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/powerplay_wrapper.dxr",
+   "size": 1044546,
+   "sha256": "1da7adbd732aa8bea603cdd6c3bdd5098c5632b9d0f85a2e428036061b07bb19"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/powerplayAA8.dir",
+   "size": 417391,
+   "sha256": "167aff7495d588dc93251a205ac913fa9041397970609cbbb51cc476ec7817a3"
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles1.swf",
+   "size": 639955,
+   "sha256": "cfc8e17323ceec0c92f31d6f22b98a4c8cc1ff2ec2193e29dc20dd1f004fea82",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles10.swf",
+   "size": 4227,
+   "sha256": "095c78f885c1dd8962e9790db1936b073c4bffb913eccb4705293191a109ecda",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles11.swf",
+   "size": 429605,
+   "sha256": "08bcd4e463652309d14f9a093f6a68e9fb5b8f45ce43ee1e9be1dbf17e7f6917",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles12.swf",
+   "size": 322294,
+   "sha256": "531c70b87f8a0212f2e869e51c230b571750763f9721cd91f679654b7dc8fba9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles13.swf",
+   "size": 345849,
+   "sha256": "b39b19b643d98dc8083cc00624571e504ea39b284c52a4c4d30f409643a1a51d",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles14.swf",
+   "size": 701448,
+   "sha256": "8a772d5723e6b840c7f03c6065f129286de6be0cea7347299b11e8a34f1e8169",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles15.swf",
+   "size": 122411,
+   "sha256": "65723e2ee13a487d6a831af49e124c7b2804af2e7542f49114a0258083066734",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles2.swf",
+   "size": 596940,
+   "sha256": "c724a6191d7bc7ffb9988de9a149e3859ff40cf1c69c6b54b1a5cf8ebadd0df7",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles3.swf",
+   "size": 217467,
+   "sha256": "aa486afeeed56ca7bc301e13dd64d9482162755b22e6dde8cdfcd1e508a024a3",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles4.swf",
+   "size": 333186,
+   "sha256": "59a6552a109c0270253a3d46fe588a383e40e520abbe4f47e4b05e0605130b36",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles5.swf",
+   "size": 498815,
+   "sha256": "daa63098492da4e188df91bfde9679b5ac9b93dd60c5ef446d7d7a849b878ddc",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles6.swf",
+   "size": 197167,
+   "sha256": "181012f91459d15edbc34f00522fca19f9cb5f4b70e6fc51fc8ccb0ed65716ed",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles7.swf",
+   "size": 175058,
+   "sha256": "a3def0fba90200c077077e338577a9b67de2303317bf318fe6aace25f81049c9",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles8.swf",
+   "size": 233791,
+   "sha256": "3203ccafadd2e176c34f730c448c8f7ae3617b33c3c2642bb1ccf46bf8d99216",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/toon/games/powerplay/callingalltitans/tiles/tiles9.swf",
+   "size": 213327,
+   "sha256": "4417712c4eb07b78814bf996f22556c4e82c062127ae7803d23a54f5a6006895",
+   "swf": {
+    "version": 6,
+    "width": 340.0,
+    "height": 260.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

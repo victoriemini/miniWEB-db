@@ -1,0 +1,69 @@
+{
+ "id": "b87fe3df-22e3-43dc-bb1c-56c7e4be7c4f",
+ "title": "Powerpuff Girls Z: Memory Game",
+ "platform": "Flash",
+ "url": "http://static0.cartoonnetwork.asia/game/en/ppgz/memory_game/memory_hack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ppgz/memory_game/memory.swf",
+   "size": 591029,
+   "sha256": "531712afd883341b1e625b943aee8a8c4c8fb289a2f6b9a35e570c3c58504a28",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ppgz/memory_game/memory_hack.swf",
+   "size": 591027,
+   "sha256": "0b8e3ca10765b85697887b0dff8c9d9fa1f33f111eed267dc054b16accb300d4",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ppgz/memory_game/settings.xml",
+   "size": 109,
+   "sha256": "52a743d06e5037dd1ebef8d2debf97044e9b6ed4a1a8d403185ffab242594369"
+  }
+ ]
+}

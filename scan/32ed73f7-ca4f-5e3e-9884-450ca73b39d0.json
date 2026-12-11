@@ -1,0 +1,14 @@
+{
+ "id": "32ed73f7-ca4f-5e3e-9884-450ca73b39d0",
+ "title": "Snowfort Game",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/eds_snowfort/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/eds_snowfort/game.dcr",
+   "size": 158403,
+   "sha256": "06399b805aec120acb51b17684fb7832be0602e6095b930a0551294d8a7f0380"
+  }
+ ]
+}

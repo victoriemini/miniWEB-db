@@ -1,0 +1,25 @@
+{
+ "id": "3dadc56f-963e-49f7-9bd1-5dfd1b5ba8c3",
+ "title": "Bedrock Jackpot",
+ "platform": "Shockwave",
+ "url": "http://www.adultswim.com/games/bedrock/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/italybedrock.dcr",
+   "size": 464318,
+   "sha256": "2c28a6edf79c1aac0e2273dd4aefbcaacf187c85495bc93f99a6d27970237064"
+  },
+  {
+   "path": "www.adultswim.com/games/bedrock/game.dcr",
+   "size": 370793,
+   "sha256": "068ada2dfaa7fb008fbd40d29726658de390591b895a2e5aaf9c3023c2fa6a19",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bedrock/game.dcr",
+   "size": 455544,
+   "sha256": "07d89fce15e7475df32e22c9f3b0a653982d463fe5f86f5011bd4c518b9e2a30"
+  }
+ ]
+}

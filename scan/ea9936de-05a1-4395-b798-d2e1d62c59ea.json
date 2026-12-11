@@ -1,0 +1,154 @@
+{
+ "id": "ea9936de-05a1-4395-b798-d2e1d62c59ea",
+ "title": "Cartoon Network / Hasbro Star Wars: The Clone Wars Toy Blasters Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/index.html",
+   "size": 3953,
+   "sha256": "a70d6974a5ceb7f30b3622c9363156ef557df7ee900e24e9dcf8376e94255ffb",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/Preloader.swf",
+   "size": 10715,
+   "sha256": "48b97928ea0dedd71eb259f59888e06701610b50f6b5715601b722a9ea07e358",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 800.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "mx.core",
+     "mx.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "Preloader_LoaderRing",
+     "Preloader_LoaderRing_dataClass",
+     "mx.core.MovieClipLoaderAsset"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/swcw-hasbro-site.swf",
+   "size": 2745810,
+   "sha256": "f12f31fdd2fa5723ff5314425d31213e986303069390a61c9819f16a5e24acce",
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 800.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 167,
+    "packages": [
+     "org.puremvc.as3",
+     "com.greensock.plugins",
+     "thrust.games.view",
+     "thrust.games.controller",
+     "thrust.games.model",
+     "com.greensock",
+     "com.greensock.core",
+     "com.omniture",
+     "com.greensock.easing",
+     "thrust.flash.media",
+     "mx.core",
+     "thrust.games"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/includes/cmagen/navigation.xml",
+   "size": 8349,
+   "sha256": "a7dafe9074bcadc368229d90d92f5d52b575372d6c277e78354fbefcdd7778a2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flash_detect_min.js",
+   "size": 3063,
+   "sha256": "e540dd17883b5158753b580d03f9b1b5d3e1f275800c482933dc562ec006ff7b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/globalnav.js",
+   "size": 10546,
+   "sha256": "ef525af634e65a481308d09dae22f4208f36aae3d29f67e0f676f4ca60a71a49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/global/login_module.js",
+   "size": 26,
+   "sha256": "0d515ba9fae1f44d28c2edf21bfef91a1dff8aaf1d318b0c50ef54d115bffe1c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jq.js",
+   "size": 69989,
+   "sha256": "9bb7215ec64011fa295930f1103687765f225f99230018ff046772306f196476"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.cookie.js",
+   "size": 4246,
+   "sha256": "4f6a9c99d36c51fabdd3e290c6a7fafb8252e6f34627d37d133ee9381a7880e5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.jcarousel.min.js",
+   "size": 15956,
+   "sha256": "5703c36189c512be91e612a8deb81a5d46fba2029e1bf98ea8d67801ab252c61"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/jquery/jquery.tools.min.js",
+   "size": 3701,
+   "sha256": "99506df99c1ab26b564924771c5074b375b778e20fb5cbc4db3f8314f0cbac83"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  }
+ ]
+}

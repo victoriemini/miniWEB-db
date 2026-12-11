@@ -1,0 +1,3911 @@
+{
+ "id": "13e608b7-75c4-4f82-97f2-4e09efc768bc",
+ "title": "Galactic Champions",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/aracnochimpance.swf",
+   "size": 482248,
+   "sha256": "d75c59539558cb3541268c762b556d66613be821723779d519726d95853201a9",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "aracnochimpance_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/conductoid.swf",
+   "size": 455517,
+   "sha256": "2d56c2b2eeaa508553c171d2ca4fca215115a6cadc8c6acb07650badfd711dbc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "conductoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/gourmand.swf",
+   "size": 162735,
+   "sha256": "fd1d93a164b577efa5d90f83f3c40e4ed8965f310177aa6ef021e1d1423ee119",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "gourmand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/insectoid.swf",
+   "size": 189436,
+   "sha256": "defd332aed8ebb171d4f738043729c4e82697fcdc5fe2ab846c6a3cb6c221e2c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "insectoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/necrofriggiano.swf",
+   "size": 289951,
+   "sha256": "7fa09b5c8b39541307a686b16ed74b79b76a02a5486d1c0c88e4afce0fbbf40b",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "necrofriggiano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/nosedeenian.swf",
+   "size": 298820,
+   "sha256": "145d20fbd6ba282e334e895c2b7975ab0ce770d874cd77b9252294c86b39f246",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "nosedeenian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/pyronite.swf",
+   "size": 222155,
+   "sha256": "a074e04284b82e01f13a78b51223db15c0e91c56451292afa7860f3bdec5cf35",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "pyronite_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/splixson.swf",
+   "size": 241438,
+   "sha256": "273cbf00c4b44d36ffc2cdf8b52e76831cd32cddb940247e478fe62948c37525",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "splixson_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/tetramand.swf",
+   "size": 332505,
+   "sha256": "ea61055ac05a07ef1ee268f5364a5444f0acf7046734882d852ddc4b5c5a78cf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "tetramand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/transylian.swf",
+   "size": 501180,
+   "sha256": "feba51a05fd410ed55bbf902aa57e66ac630440d2c4d548f63b8aae3e2c4c75f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "transylian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/aliens/vaxasauriano.swf",
+   "size": 284387,
+   "sha256": "2c73d83ebd818f6dfb92dfb32947e848e634b798b14f21e2999f262567523430",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "vaxasauriano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/background1.swf",
+   "size": 785436,
+   "sha256": "55460af604970232787abd950c4d12c9a6483ccc290b0ce0c9b2742f8ce3aca4",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/background2.swf",
+   "size": 1782285,
+   "sha256": "3cdca6468dfb30a609c225f183de4d4b08d88e0b30bfc82ac7683162298c296f",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/background3.swf",
+   "size": 2920417,
+   "sha256": "40ae5e2861e9e6d816898697cb2ae2d722bd2673a9b0ed0db03aa85413ec5549",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/battlehud.swf",
+   "size": 1697278,
+   "sha256": "fb99d773de7e0267400d64a7cd4cfd89761bd727b882a8e522194e5ea3fb56d8",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "battlehud_fla",
+     "utils",
+     "txt"
+    ],
+    "loaders": [
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/battlelostscreen.swf",
+   "size": 447516,
+   "sha256": "f653e907dcd3af52ca2e7f12d211f834ad29288fcb8d5dac17531db2f06fd4fb",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "battlelostscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/battlewonscreen.swf",
+   "size": 1131610,
+   "sha256": "5680d05a56dd468b39d5a134601d0bed90fda2b6ba9365154e2fb40cc01f9d18",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "battlewonscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/buyscreen.swf",
+   "size": 469459,
+   "sha256": "00f470b4d077f90b7bc84b6cfae2875704d789f460712a9a3a2a036538ea6c6e",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "buyscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/codescreen.swf",
+   "size": 383488,
+   "sha256": "a484a2d60aa1cf587fdeae2a719bd8997ddaa85cc55cdac013505835523f0bd0",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "codescreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/config/config.xml",
+   "size": 9874,
+   "sha256": "924f72cd3034d13416e55603cb557f8131e41a9d5eac79b83f45711fc7233060"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/exit.swf",
+   "size": 329232,
+   "sha256": "2b08ad5e46d8512b8c29c920dfb1be8efd3684ed7456a265016abf288f9b5fdb",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 33,
+    "packages": [
+     "exit_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/firstalienconfirmation.swf",
+   "size": 587623,
+   "sha256": "796555a9741a13af5784745525d50c4b56b74d620a56c9b87d38eb6db7db4288",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "firstalienconfirmation_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/firstalienscreen.swf",
+   "size": 632168,
+   "sha256": "393fce9944ac8d3b603883863373431194e45bd8ce64665694972b57d87761f5",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 55,
+    "packages": [
+     "firstalienscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/game.swf",
+   "size": 212122,
+   "sha256": "359d36157855fa13800e826e54947d9b3210584fb257f3632d5b185b6d114bd2",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 174,
+    "packages": [
+     "ui",
+     "players.effects",
+     "com.greensock.plugins",
+     "battle",
+     "players.aliens",
+     "com.adobe.serialization",
+     "utils",
+     "ui.battle",
+     "players",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "JasonConfigLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "battle.BattleState_Intro",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/hud.swf",
+   "size": 51425,
+   "sha256": "c9b9b5a2330ec840b0d1735cf5ac36dfb56433e1ce691209c8b6e9241f55aa78",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/map.swf",
+   "size": 2099490,
+   "sha256": "1f54bdd720c828df47cf7fe2c9b57372bcdd0e35b9017fb227dea1ff176b0f6f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "map_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "intro2"
+    ]
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/mapreward.swf",
+   "size": 830099,
+   "sha256": "f007555282b741a197ac24364269c3d6cb8f96c5439df36b83707ba74c0eb024",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "mapreward_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/newgamewarningscreen.swf",
+   "size": 372076,
+   "sha256": "05b2226005c6da9f185d18edccfc1a0a5699b8863852c3ce91d6fd7b34902f46",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "newgamewarningscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/nogoldscreen.swf",
+   "size": 365718,
+   "sha256": "0b9c755770df718dba080da662919331e4b095d625fefdd92224f88760ab71d1",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "nogoldscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/shopscreen.swf",
+   "size": 534810,
+   "sha256": "0905f70b16c8c8cffa5482622fccdb99583680e07bb5791cdb437a3f382f6c05",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "shopscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/sounds.swf",
+   "size": 2028583,
+   "sha256": "df8f92db2b6bb1aa57c318f4701cf6ce84e125c862098a437ddb3701e648581e",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 105,
+    "packages": [],
+    "loaders": [
+     "IntroSplash",
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/splash.swf",
+   "size": 2057982,
+   "sha256": "a2fa79330339bf741e44aeabc401cba814f966f3f377bd69efb38e2efb4ba408",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "splash_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "splash_fla._Down_15",
+     "splash_fla._Down_22",
+     "splash_fla._Down_5",
+     "splash_fla._Out_13",
+     "splash_fla._Out_20",
+     "splash_fla._Out_4",
+     "splash_fla._Over_16",
+     "splash_fla._Over_23",
+     "splash_fla._Over_6",
+     "splash_fla.__Down_30",
+     "splash_fla.__Out_28",
+     "splash_fla.__Over_31",
+     "splash_fla.cosasenlamesa_44",
+     "splash_fla.galacticosesp_37"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/teamselectionscreen.swf",
+   "size": 1077510,
+   "sha256": "8ec84e698c7b36a6784a712b1db2bbdda6d23c592c405093adfa9ed703c1e3fc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 62,
+    "packages": [
+     "teamselectionscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/texts/texts-eng.xml",
+   "size": 16545,
+   "sha256": "7166528ab6be304b7d2d25342900ad2747087a070eb682aae8d7908a418df2b7"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/tournamentcardsscreen.swf",
+   "size": 909283,
+   "sha256": "49265d7f9f896e279a345960727a9dd8f0e54df1a55a71835aaa00d4f9d7dedd",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "tournamentcardsscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/tournamentfixture.swf",
+   "size": 1634231,
+   "sha256": "9726691a5dc5a12c024515251e1fa53411a897e4a7aad8aa3d69bab326aed041",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "tournamentfixture_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/tournamentselection.swf",
+   "size": 1867619,
+   "sha256": "7eba041031d29249bfb5cdd98c1986425690f6717aaaac6ae280cef6b4977baf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "tournamentselection_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/trainaliensscreen.swf",
+   "size": 1085288,
+   "sha256": "a2b954eae408bb8a123e47d77c6f38fbd2a4f56511ead7677713feb4a43a5c12",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "trainaliensscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/transitions.swf",
+   "size": 1275356,
+   "sha256": "bb78d95d06b7e4a3537f76c1bf53a7748ca6fd81915d193327636cd819b58fd3",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 55,
+    "packages": [
+     "transitions_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "BackTxtLoading",
+     "ConfigLoader",
+     "ContinueTxtLoading",
+     "ExternalLoader",
+     "LevelLoadingTransitionAsset",
+     "LoaderExternalInfo",
+     "LoadingContinueBtn",
+     "LoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/tutorial.swf",
+   "size": 395395,
+   "sha256": "eaa7d2c29de0dc1199fc1965530a4a7a4d89eba1d21cfd73142fc968c45a358d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "tutorial_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "FightIntroText",
+     "LoaderExternalInfo",
+     "TournamentIntroText",
+     "TrainingIntroText",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "tutorialTextIntro",
+     "tutorialTextWatchIntro",
+     "tutorial_fla.AlienSelectionIntro_23",
+     "tutorial_fla.FightIntro_25",
+     "tutorial_fla.TournamentIntro_32",
+     "tutorial_fla.TrainingIntro_29",
+     "tutorial_fla.TutorialStepIntro_17",
+     "tutorial_fla.WatchIntro_21",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/galactic-champions/uk/galactic-champions-100615/watchselectionscreen.swf",
+   "size": 915493,
+   "sha256": "5b042f0bb049b281799978845c3706a817a80a416d201ea3606b4c4b52b13613",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "watchselectionscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "LoadingContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/aracnochimpance.swf",
+   "size": 482248,
+   "sha256": "d75c59539558cb3541268c762b556d66613be821723779d519726d95853201a9",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "aracnochimpance_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/conductoid.swf",
+   "size": 455517,
+   "sha256": "2d56c2b2eeaa508553c171d2ca4fca215115a6cadc8c6acb07650badfd711dbc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "conductoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/gourmand.swf",
+   "size": 162735,
+   "sha256": "fd1d93a164b577efa5d90f83f3c40e4ed8965f310177aa6ef021e1d1423ee119",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "gourmand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/insectoid.swf",
+   "size": 189436,
+   "sha256": "defd332aed8ebb171d4f738043729c4e82697fcdc5fe2ab846c6a3cb6c221e2c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "insectoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/necrofriggiano.swf",
+   "size": 289951,
+   "sha256": "7fa09b5c8b39541307a686b16ed74b79b76a02a5486d1c0c88e4afce0fbbf40b",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "necrofriggiano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/nosedeenian.swf",
+   "size": 298820,
+   "sha256": "145d20fbd6ba282e334e895c2b7975ab0ce770d874cd77b9252294c86b39f246",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "nosedeenian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/pyronite.swf",
+   "size": 222155,
+   "sha256": "a074e04284b82e01f13a78b51223db15c0e91c56451292afa7860f3bdec5cf35",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "pyronite_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/splixson.swf",
+   "size": 241438,
+   "sha256": "273cbf00c4b44d36ffc2cdf8b52e76831cd32cddb940247e478fe62948c37525",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "splixson_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/tetramand.swf",
+   "size": 332505,
+   "sha256": "ea61055ac05a07ef1ee268f5364a5444f0acf7046734882d852ddc4b5c5a78cf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "tetramand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/transylian.swf",
+   "size": 501180,
+   "sha256": "feba51a05fd410ed55bbf902aa57e66ac630440d2c4d548f63b8aae3e2c4c75f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "transylian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/aliens/vaxasauriano.swf",
+   "size": 284387,
+   "sha256": "2c73d83ebd818f6dfb92dfb32947e848e634b798b14f21e2999f262567523430",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "vaxasauriano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/background1.swf",
+   "size": 785436,
+   "sha256": "55460af604970232787abd950c4d12c9a6483ccc290b0ce0c9b2742f8ce3aca4",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/background2.swf",
+   "size": 1782285,
+   "sha256": "3cdca6468dfb30a609c225f183de4d4b08d88e0b30bfc82ac7683162298c296f",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/background3.swf",
+   "size": 2920417,
+   "sha256": "40ae5e2861e9e6d816898697cb2ae2d722bd2673a9b0ed0db03aa85413ec5549",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/battlehud.swf",
+   "size": 1893843,
+   "sha256": "14a6ab5df85e47a75a8acff0cb657ea2e8ee44fff84954337bdb98edafc82b66",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "battlehud_fla"
+    ],
+    "loaders": [
+     "battlehud_fla.MainTimeline__LoadingAnimation__",
+     "battlehud_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/battlelostscreen.swf",
+   "size": 276011,
+   "sha256": "34da68b90b6effa27ff66116291bcc51f286cca9f486ce1eb82da02cfad4ab2d",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "battlelostscreen_fla"
+    ],
+    "loaders": [
+     "battlelostscreen_fla.MainTimeline__LoadingAnimation__",
+     "battlelostscreen_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/battlewonscreen.swf",
+   "size": 1020540,
+   "sha256": "510d7efcfcfc0d9048e3ec3338361bf5efdb0dea5e4f94949fb7f57059aac11a",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "battlewonscreen_fla"
+    ],
+    "loaders": [
+     "battlewonscreen_fla.MainTimeline__LoadingAnimation__",
+     "battlewonscreen_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/buyscreen.swf",
+   "size": 359889,
+   "sha256": "446003a12266624febf5bbbbc037a414767f893aca549bbca7918315e482ad63",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "buyscreen_fla"
+    ],
+    "loaders": [
+     "buyscreen_fla.MainTimeline__LoadingAnimation__",
+     "buyscreen_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/codescreen.swf",
+   "size": 561278,
+   "sha256": "d6d1d02577f6be12517ac084762f092e3dcefa78be2b3429213df7f9e97f492c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "codescreen_fla"
+    ],
+    "loaders": [
+     "codescreen_fla.MainTimeline__LoadingAnimation__",
+     "codescreen_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/config/config.xml",
+   "size": 9873,
+   "sha256": "3628e72ce1f8411b3588c1619548894ec12f0b15e32bdf026df5f58e773920b5"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/exit.swf",
+   "size": 188025,
+   "sha256": "e4f26a834745f2e25cab85391ae27a2b45e2a1c44d823ceaab915aa3ed49729c",
+   "swf": {
+    "version": 15,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "exit_fla"
+    ],
+    "loaders": [
+     "exit_fla.MainTimeline__LoadingAnimation__",
+     "exit_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/firstalienconfirmation.swf",
+   "size": 628882,
+   "sha256": "e2bff5b3487138eda5199eddb02b4cc8109cc1847efa17e49a2abfdc5c38a4e4",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "firstalienconfirmation_fla"
+    ],
+    "loaders": [
+     "firstalienconfirmation_fla.MainTimeline__LoadingAnimation__",
+     "firstalienconfirmation_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/firstalienscreen.swf",
+   "size": 499383,
+   "sha256": "5c4f4ff5b736c49ba6bef7c8e66b4473e6d985bf574121bd9feae5961131bef7",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "firstalienscreen_fla"
+    ],
+    "loaders": [
+     "firstalienscreen_fla.MainTimeline__LoadingAnimation__",
+     "firstalienscreen_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/game.swf",
+   "size": 252520,
+   "sha256": "e9681c0a87a264fda800555524acb16b268f997313555115100a3e4f1b529117",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl"
+    ],
+    "loaders": [
+     "MainApp__LoadingAnimation__",
+     "MainApp__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/hud.swf",
+   "size": 51425,
+   "sha256": "c9b9b5a2330ec840b0d1735cf5ac36dfb56433e1ce691209c8b6e9241f55aa78",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/map.swf",
+   "size": 2242907,
+   "sha256": "c9d6e153549f8b785ced9633893839ff1834499613da9a73e9ac60fc069402f6",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "map_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "map_fla.MainTimeline__LoadingAnimation__",
+     "map_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/mapreward.swf",
+   "size": 729720,
+   "sha256": "54265063f909c597740cd5bf424cd91163437350c9489e2d2271f3ca0c96ab9e",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "mapreward_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "mapreward_fla.MainTimeline__LoadingAnimation__",
+     "mapreward_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/newgamewarningscreen.swf",
+   "size": 316183,
+   "sha256": "b90b18202a9637c8bf81d6f19a5b2874d276d26a3e6e2fc149e3b2a4f71040e0",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "newgamewarningscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "newgamewarningscreen_fla.MainTimeline__LoadingAnimation__",
+     "newgamewarningscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/nogoldscreen.swf",
+   "size": 215531,
+   "sha256": "6089ac10556c0fa25ce7a527a51561fa608b56d67f4c760141e8eea2cc64053f",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "nogoldscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "nogoldscreen_fla.MainTimeline__LoadingAnimation__",
+     "nogoldscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/shopscreen.swf",
+   "size": 414426,
+   "sha256": "1cde863a30d2c82a5888db6b3ccc6883e2812c98f314656ca10dabbc9f28609b",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "shopscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "shopscreen_fla.MainTimeline__LoadingAnimation__",
+     "shopscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/sounds.swf",
+   "size": 2056169,
+   "sha256": "0872659a69ea769db14f42d4ad2c71cc8d9e804f7fb437b02ec5f054456f8c95",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 105,
+    "packages": [],
+    "loaders": [
+     "IntroSplash",
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/splash.swf",
+   "size": 2010950,
+   "sha256": "24cb57521d1567f65a53eb56260e88c0653e62d15e1da95672ba82881466135c",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "splash_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "splash_fla.MainTimeline__Content__",
+     "splash_fla.MainTimeline__LoadingAnimation__",
+     "splash_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/teamselectionscreen.swf",
+   "size": 1040803,
+   "sha256": "a419876eacf994fd4cae9abce6a638fa3e2649dffa70438257a55e1fbf2f71b1",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "teamselectionscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "teamselectionscreen_fla.MainTimeline__LoadingAnimation__",
+     "teamselectionscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/texts/texts-eng.xml",
+   "size": 18784,
+   "sha256": "b69d5c5d9d23593c799af649e483d955b939435a8f4bc04ea812ef97a52bf8d8"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/tournamentcardsscreen.swf",
+   "size": 951747,
+   "sha256": "f69085de9d5413c74546a24cd067883b69fc65e4818eae37753251e4a1dd8178",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "tournamentcardsscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "tournamentcardsscreen_fla.MainTimeline__LoadingAnimation__",
+     "tournamentcardsscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/tournamentfixture.swf",
+   "size": 1720550,
+   "sha256": "a31e8060539152688ae225a6e9fc339a14fcefd5cd119b4171ed77276c9b0d8b",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "tournamentfixture_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "tournamentfixture_fla.MainTimeline__LoadingAnimation__",
+     "tournamentfixture_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/tournamentselection.swf",
+   "size": 1886906,
+   "sha256": "646842c27761f4841e3ad7bfccd5c6e9e270b674b3d8fea0b2e55c294586a393",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "tournamentselection_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "tournamentselection_fla.MainTimeline__LoadingAnimation__",
+     "tournamentselection_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/trainaliensscreen.swf",
+   "size": 1019541,
+   "sha256": "0692e037bcb793e3ce1d61b1eddce323591e38f3e69848dfc745ce23c33b5dca",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "trainaliensscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "trainaliensscreen_fla.MainTimeline__LoadingAnimation__",
+     "trainaliensscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/transitions.swf",
+   "size": 1304721,
+   "sha256": "ce8f49d83a0d16db7a733adb31438c2b69d97891b4b6b7128489d93330a596ab",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "transitions_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "transitions_fla.MainTimeline__LoadingAnimation__",
+     "transitions_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/tutorial.swf",
+   "size": 497566,
+   "sha256": "6d911a4ab6fa693a4d199d3f46ba7c1fb18919c6806290002178abe508c94dae",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "tutorial_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "tutorial_fla.MainTimeline__LoadingAnimation__",
+     "tutorial_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/575/game/أبطال-المجرة/ab/galactic-champions-ar/watchselectionscreen.swf",
+   "size": 1045776,
+   "sha256": "dfafa8753d81c9392dc92478d19220d626b1212a3cf68cec2780ed6959fa3059",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "watchselectionscreen_fla"
+    ],
+    "loaders": [
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader",
+     "watchselectionscreen_fla.MainTimeline__LoadingAnimation__",
+     "watchselectionscreen_fla.MainTimeline__Preloader__"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "fpdownload.adobe.com/crossdomain.xml",
+   "size": 141,
+   "sha256": "b021b575534b425764439c6ac8b823ea654d683b74cdf03abe9fdfdacc9ade1b"
+  },
+  {
+   "path": "fpdownload.adobe.com/pub/swz/crossdomain.xml",
+   "size": 209,
+   "sha256": "864f23024bb6ad57c1a423c69832e12b7beeb6863be3c7dacad9279c14e6d2f4"
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/aracnochimpance.swf",
+   "size": 482248,
+   "sha256": "d75c59539558cb3541268c762b556d66613be821723779d519726d95853201a9",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "aracnochimpance_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/conductoid.swf",
+   "size": 455517,
+   "sha256": "2d56c2b2eeaa508553c171d2ca4fca215115a6cadc8c6acb07650badfd711dbc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "conductoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/gourmand.swf",
+   "size": 162735,
+   "sha256": "fd1d93a164b577efa5d90f83f3c40e4ed8965f310177aa6ef021e1d1423ee119",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "gourmand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/insectoid.swf",
+   "size": 189436,
+   "sha256": "defd332aed8ebb171d4f738043729c4e82697fcdc5fe2ab846c6a3cb6c221e2c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "insectoid_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/necrofriggiano.swf",
+   "size": 289951,
+   "sha256": "7fa09b5c8b39541307a686b16ed74b79b76a02a5486d1c0c88e4afce0fbbf40b",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "necrofriggiano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/nosedeenian.swf",
+   "size": 298820,
+   "sha256": "145d20fbd6ba282e334e895c2b7975ab0ce770d874cd77b9252294c86b39f246",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "nosedeenian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/pyronite.swf",
+   "size": 222155,
+   "sha256": "a074e04284b82e01f13a78b51223db15c0e91c56451292afa7860f3bdec5cf35",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "pyronite_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/splixson.swf",
+   "size": 241438,
+   "sha256": "273cbf00c4b44d36ffc2cdf8b52e76831cd32cddb940247e478fe62948c37525",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "splixson_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/tetramand.swf",
+   "size": 332505,
+   "sha256": "ea61055ac05a07ef1ee268f5364a5444f0acf7046734882d852ddc4b5c5a78cf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 19,
+    "packages": [
+     "tetramand_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/transylian.swf",
+   "size": 501180,
+   "sha256": "feba51a05fd410ed55bbf902aa57e66ac630440d2c4d548f63b8aae3e2c4c75f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "transylian_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/aliens/vaxasauriano.swf",
+   "size": 284387,
+   "sha256": "2c73d83ebd818f6dfb92dfb32947e848e634b798b14f21e2999f262567523430",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "vaxasauriano_fla",
+     "players.aliens"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/background1.swf",
+   "size": 785436,
+   "sha256": "55460af604970232787abd950c4d12c9a6483ccc290b0ce0c9b2742f8ce3aca4",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/background2.swf",
+   "size": 1782285,
+   "sha256": "3cdca6468dfb30a609c225f183de4d4b08d88e0b30bfc82ac7683162298c296f",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/background3.swf",
+   "size": 2920417,
+   "sha256": "40ae5e2861e9e6d816898697cb2ae2d722bd2673a9b0ed0db03aa85413ec5549",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/battlehud.swf",
+   "size": 1697278,
+   "sha256": "fb99d773de7e0267400d64a7cd4cfd89761bd727b882a8e522194e5ea3fb56d8",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "battlehud_fla",
+     "utils",
+     "txt"
+    ],
+    "loaders": [
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/battlelostscreen.swf",
+   "size": 447516,
+   "sha256": "f653e907dcd3af52ca2e7f12d211f834ad29288fcb8d5dac17531db2f06fd4fb",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "battlelostscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/battlewonscreen.swf",
+   "size": 1131610,
+   "sha256": "5680d05a56dd468b39d5a134601d0bed90fda2b6ba9365154e2fb40cc01f9d18",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "battlewonscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/buyscreen.swf",
+   "size": 469459,
+   "sha256": "00f470b4d077f90b7bc84b6cfae2875704d789f460712a9a3a2a036538ea6c6e",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "buyscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/codescreen.swf",
+   "size": 383488,
+   "sha256": "a484a2d60aa1cf587fdeae2a719bd8997ddaa85cc55cdac013505835523f0bd0",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "codescreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/config/config.xml",
+   "size": 9874,
+   "sha256": "a821b2cb354f3da94a0b363cf162163b16763e386b36a9d1e6d97ad913860252"
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/exit.swf",
+   "size": 329232,
+   "sha256": "2b08ad5e46d8512b8c29c920dfb1be8efd3684ed7456a265016abf288f9b5fdb",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 33,
+    "packages": [
+     "exit_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/firstalienconfirmation.swf",
+   "size": 587623,
+   "sha256": "796555a9741a13af5784745525d50c4b56b74d620a56c9b87d38eb6db7db4288",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "firstalienconfirmation_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/firstalienscreen.swf",
+   "size": 632168,
+   "sha256": "393fce9944ac8d3b603883863373431194e45bd8ce64665694972b57d87761f5",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 55,
+    "packages": [
+     "firstalienscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/game.swf",
+   "size": 212122,
+   "sha256": "359d36157855fa13800e826e54947d9b3210584fb257f3632d5b185b6d114bd2",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 174,
+    "packages": [
+     "ui",
+     "players.effects",
+     "com.greensock.plugins",
+     "battle",
+     "players.aliens",
+     "com.adobe.serialization",
+     "utils",
+     "ui.battle",
+     "players",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "JasonConfigLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "battle.BattleState_Intro",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/hud.swf",
+   "size": 51425,
+   "sha256": "c9b9b5a2330ec840b0d1735cf5ac36dfb56433e1ce691209c8b6e9241f55aa78",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/map.swf",
+   "size": 2099490,
+   "sha256": "1f54bdd720c828df47cf7fe2c9b57372bcdd0e35b9017fb227dea1ff176b0f6f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "map_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "intro2"
+    ]
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/mapreward.swf",
+   "size": 830099,
+   "sha256": "f007555282b741a197ac24364269c3d6cb8f96c5439df36b83707ba74c0eb024",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "mapreward_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/newgamewarningscreen.swf",
+   "size": 372076,
+   "sha256": "05b2226005c6da9f185d18edccfc1a0a5699b8863852c3ce91d6fd7b34902f46",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "newgamewarningscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/nogoldscreen.swf",
+   "size": 365718,
+   "sha256": "0b9c755770df718dba080da662919331e4b095d625fefdd92224f88760ab71d1",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "nogoldscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/shopscreen.swf",
+   "size": 534810,
+   "sha256": "0905f70b16c8c8cffa5482622fccdb99583680e07bb5791cdb437a3f382f6c05",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "shopscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/sounds.swf",
+   "size": 2028583,
+   "sha256": "df8f92db2b6bb1aa57c318f4701cf6ce84e125c862098a437ddb3701e648581e",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 105,
+    "packages": [],
+    "loaders": [
+     "IntroSplash",
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/splash.swf",
+   "size": 2057982,
+   "sha256": "a2fa79330339bf741e44aeabc401cba814f966f3f377bd69efb38e2efb4ba408",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "splash_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "splash_fla._Down_15",
+     "splash_fla._Down_22",
+     "splash_fla._Down_5",
+     "splash_fla._Out_13",
+     "splash_fla._Out_20",
+     "splash_fla._Out_4",
+     "splash_fla._Over_16",
+     "splash_fla._Over_23",
+     "splash_fla._Over_6",
+     "splash_fla.__Down_30",
+     "splash_fla.__Out_28",
+     "splash_fla.__Over_31",
+     "splash_fla.cosasenlamesa_44",
+     "splash_fla.galacticosesp_37"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/teamselectionscreen.swf",
+   "size": 1077510,
+   "sha256": "8ec84e698c7b36a6784a712b1db2bbdda6d23c592c405093adfa9ed703c1e3fc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 62,
+    "packages": [
+     "teamselectionscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/texts/texts-esp.xml",
+   "size": 16925,
+   "sha256": "5e4d0a72b66c5ba11e2adbb568e5a60812eb6db1834617d1d1fe06dbdc583793"
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/tournamentcardsscreen.swf",
+   "size": 909283,
+   "sha256": "49265d7f9f896e279a345960727a9dd8f0e54df1a55a71835aaa00d4f9d7dedd",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 45,
+    "packages": [
+     "tournamentcardsscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/tournamentfixture.swf",
+   "size": 1634231,
+   "sha256": "9726691a5dc5a12c024515251e1fa53411a897e4a7aad8aa3d69bab326aed041",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "tournamentfixture_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/tournamentselection.swf",
+   "size": 1867619,
+   "sha256": "7eba041031d29249bfb5cdd98c1986425690f6717aaaac6ae280cef6b4977baf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "tournamentselection_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/trainaliensscreen.swf",
+   "size": 1085288,
+   "sha256": "a2b954eae408bb8a123e47d77c6f38fbd2a4f56511ead7677713feb4a43a5c12",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "trainaliensscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/transitions.swf",
+   "size": 1275356,
+   "sha256": "bb78d95d06b7e4a3537f76c1bf53a7748ca6fd81915d193327636cd819b58fd3",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 55,
+    "packages": [
+     "transitions_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "players.aliens",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "BackTxtLoading",
+     "ConfigLoader",
+     "ContinueTxtLoading",
+     "ExternalLoader",
+     "LevelLoadingTransitionAsset",
+     "LoaderExternalInfo",
+     "LoadingContinueBtn",
+     "LoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/tutorial.swf",
+   "size": 395395,
+   "sha256": "eaa7d2c29de0dc1199fc1965530a4a7a4d89eba1d21cfd73142fc968c45a358d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "tutorial_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "FightIntroText",
+     "LoaderExternalInfo",
+     "TournamentIntroText",
+     "TrainingIntroText",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "tutorialTextIntro",
+     "tutorialTextWatchIntro",
+     "tutorial_fla.AlienSelectionIntro_23",
+     "tutorial_fla.FightIntro_25",
+     "tutorial_fla.TournamentIntro_32",
+     "tutorial_fla.TrainingIntro_29",
+     "tutorial_fla.TutorialStepIntro_17",
+     "tutorial_fla.WatchIntro_21",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/galactic-champions/es/galactic-champions-100615/watchselectionscreen.swf",
+   "size": 915493,
+   "sha256": "5b042f0bb049b281799978845c3706a817a80a416d201ea3606b4c4b52b13613",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "watchselectionscreen_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "LoadingContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

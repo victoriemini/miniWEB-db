@@ -1,0 +1,25 @@
+{
+ "id": "59c809ec-b69c-a244-eef0-4521b6b3ad57",
+ "title": "Laser Cha-Cha with Mojo Jojo",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/arcade/ppg_mojolaser/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/mojolaser_it.dcr",
+   "size": 449396,
+   "sha256": "e0957e2d28a2abec20323c234f571f20f3e0e5c1b7dea7fb2f3902d2a1b15abe"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/mojo_jojo/game.dcr",
+   "size": 450979,
+   "sha256": "d07b2b55a2474ae56a822b858e5f1833beb218580141ff6be4f63af693137c78"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/ppg_mojolaser/game.dcr",
+   "size": 379677,
+   "sha256": "be102904ed2057359ae5dd64aeb8f9c79e123bbc224771cc505244ff003d072d",
+   "main": true
+  }
+ ]
+}

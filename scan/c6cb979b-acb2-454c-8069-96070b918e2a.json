@@ -1,0 +1,34 @@
+{
+ "id": "c6cb979b-acb2-454c-8069-96070b918e2a",
+ "title": "Duck Dodgers Microsite",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/duckdodgers/site.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/duckdodgers/site.swf",
+   "size": 721116,
+   "sha256": "691899c76d5fae78255523aa8d43229e4e6d463517072237dd8f6e97e608e8f1",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 780.0,
+    "height": 540.0,
+    "fps": 21.0,
+    "frames": 112,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "introPage",
+     "loading",
+     "loadingGame"
+    ]
+   }
+  }
+ ]
+}

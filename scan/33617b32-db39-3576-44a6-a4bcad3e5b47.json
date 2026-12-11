@@ -1,0 +1,36 @@
+{
+ "id": "33617b32-db39-3576-44a6-a4bcad3e5b47",
+ "title": "Codename: Kids Next Door - Flight of the Hamsters",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/FlightHamsters/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/FlightHamsters/game.swf",
+   "size": 1224492,
+   "sha256": "b5556765553af4c4db5a6089ea7fcd3d6be133fc7f1c8acf49040d62a9732fd1",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 19.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

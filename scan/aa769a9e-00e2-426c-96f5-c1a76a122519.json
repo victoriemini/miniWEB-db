@@ -1,0 +1,91 @@
+{
+ "id": "aa769a9e-00e2-426c-96f5-c1a76a122519",
+ "title": "Cartoon Network Puzzles: The Marvelous Misadventures of Flapjack",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/yay_we_win.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/globalsettings.xml",
+   "size": 805,
+   "sha256": "91cc4918900df4f57905d3073b224ab0c69276a37134b2f387905b76b82fae17"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings1.xml",
+   "size": 191,
+   "sha256": "30c32c2358b8639236fcb7fb844d236c3ec140312f043242d48388ed98574871"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings2.xml",
+   "size": 191,
+   "sha256": "4b34dca23845ffa11442c20f18d09af8f277604dbcf9c1e6b37926b69ce0682d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings3.xml",
+   "size": 191,
+   "sha256": "0ed7a2da43648e2ca7df41469a156553d428c8e4374e9818c4a0e2f176c56a6b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings4.xml",
+   "size": 191,
+   "sha256": "0cf768e98e16a9cc6a07c536b6791a5e5c6f48c29402631b446f1d72870dd77f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings5.xml",
+   "size": 191,
+   "sha256": "34d67e1b475618caff396c3a5cae1b1d492cacc4a01f11f97ffc40002660efdb"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/settings6.xml",
+   "size": 191,
+   "sha256": "9746517ee7e870f970a3f5faf7088aa3523ac7de66d49f17a6b29e8e90c09ef2"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/383/game/flapjack-puzzle/uk/flapjack-puzzle-uk/yay_we_win.swf",
+   "size": 164354,
+   "sha256": "3ae285c097b6b811cfdf714c4424bca2f25ee988ef954c9a041dda846ff27e57",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 670.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "yay_we_win_fla",
+     "fl.managers",
+     "fl.controls",
+     "fl.core",
+     "com.kodemonki",
+     "com.puzzle",
+     "fl.events",
+     "fl.containers"
+    ],
+    "loaders": [
+     "fl.containers.UILoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

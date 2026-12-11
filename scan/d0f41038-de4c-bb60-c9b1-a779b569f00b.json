@@ -1,0 +1,79 @@
+{
+ "id": "d0f41038-de4c-bb60-c9b1-a779b569f00b",
+ "title": "I Am Weasel: Beat the Heat",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/play/arcade/weasel_beattheheat/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/beat_the_heat/game.swf",
+   "size": 374782,
+   "sha256": "4b0cf9031f3d81d7734074abaab21cf24c64a2a7c1fc7fb4146792f7660b83e5",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 33,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Weasel Intro",
+     "Weasel Intro 2"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/arcade/weasel_beattheheat/game.swf",
+   "size": 342835,
+   "sha256": "3185cedf8d68c5b531be227aa8402936293509dbfd190c3ff524a9d0e79b2b87",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 33,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Weasel Intro",
+     "Weasel Intro 2"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/beattheheat/FINALGAMEWITHOUTADITALIA.SWF",
+   "size": 286926,
+   "sha256": "0730f3887be39e9808760c33835c725c7a0179326ab4d0bd9731a8bb45274eb8",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 33,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Weasel Intro",
+     "Weasel Intro 2"
+    ]
+   }
+  }
+ ]
+}

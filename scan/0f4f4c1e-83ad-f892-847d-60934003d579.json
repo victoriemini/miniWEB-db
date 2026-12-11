@@ -1,0 +1,99 @@
+{
+ "id": "0f4f4c1e-83ad-f892-847d-60934003d579",
+ "title": "Critical Impact",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/criticalimpact/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/criticalimpact/achieveGame.swf",
+   "size": 928465,
+   "sha256": "33caf75902ce0aed030b7ec5929582bcd846a31718071554e5127c9cd0e976eb",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_critical_impact/critical_pt.swf",
+   "size": 914144,
+   "sha256": "6cd063c9c67493120ccdf0ecdf2b37158f63fadf6e367810c452236308e8b76d",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_critical_impact/game.swf",
+   "size": 4552,
+   "sha256": "bde4e0416cd85bde33942e2c72665a137352148c5ed85cabfacbccbc348db560",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0003/ben.swf",
+   "size": 940831,
+   "sha256": "322c1b56d188fcbbd03a1118278319576d8213e73f2db07c8b137dd1b4e24469",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

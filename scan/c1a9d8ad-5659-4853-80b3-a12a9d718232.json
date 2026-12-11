@@ -1,0 +1,459 @@
+{
+ "id": "c1a9d8ad-5659-4853-80b3-a12a9d718232",
+ "title": "Adventure Time: Break the Worm",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-364/adventure-time-games-break-the-worm.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/adventure-time-games-break-the-worm.swf",
+   "size": 194770,
+   "sha256": "ac1569a2f9ecf3b5a98c27f7cb0dae4dab659e66532d516d9cb95690691943a1",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 199,
+    "packages": [
+     "com.bamtang.project",
+     "com.bamtang.soul",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.cartoonnetwork.tracking"
+    ],
+    "loaders": [
+     "com.bamtang.project.gui.GuiLoader",
+     "com.bamtang.soul.core.LoaderManager",
+     "com.bamtang.soul.core.PostLoader",
+     "com.bamtang.soul.core.PostLoaderManager",
+     "com.bamtang.soul.gui.handler.HandlerPointRotation",
+     "com.bamtang.soul.modules.AssetLoader",
+     "com.bamtang.soul.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/assets/assets.xml",
+   "size": 279,
+   "sha256": "063fb3271909898cd56a5e8e5e00eef589b6e2801338d6429b434588f2e983c3"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/bossData/dtBoss.xml",
+   "size": 3737,
+   "sha256": "e04d0dc52a219bd84753732cf7c10ce940a3d35ad73a92742d6d485c31bfdf7f"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/bossData/dtBoss2.xml",
+   "size": 3827,
+   "sha256": "86e4a4cfe69de4d945518992e006520a55d68a9f3a1364d0a04900aa3d0a84db"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/debugVars.xml",
+   "size": 229,
+   "sha256": "f79347b347ebf1d3ebe6e69fc4cd4b3ee2e98c9308a66db3495926c4f624b007"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_content.swf",
+   "size": 204726,
+   "sha256": "641daee66579fd551ca200d66f8b7bc108df34562a3b87be46bc35a0893ae11f",
+   "swf": {
+    "version": 10,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 35,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [
+     "com.framework.minigames.demo.movieclips.mcGuiScreensLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_enemies.swf",
+   "size": 406312,
+   "sha256": "fc96e10bebc3bb80858a1b571d80faedd904f41dd1a23850b6ffa3a097360584",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 191,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_fonts.swf",
+   "size": 297792,
+   "sha256": "9b0105ea0afe88a4cf7b6a6bc8d0ad894d8eac3f31aed1637d60f0de5862a074",
+   "swf": {
+    "version": 11,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "com.fonts"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_gameplay.swf",
+   "size": 2881,
+   "sha256": "52239b0bca62b7fdb519fc87764d3841f05d604409e89fd39998311dec9af420",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_gameplay_brawler.swf",
+   "size": 213485,
+   "sha256": "17a6baf1a4ec1147237931697fdb2db1df5bd110df794cbef67da5418fd4ea54",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.events",
+     "fl.rsl",
+     "demo_minigame_gameplay_brawler_fla"
+    ],
+    "loaders": [
+     "demo_minigame_gameplay_brawler_fla.MainTimeline__LoadingAnimation__",
+     "demo_minigame_gameplay_brawler_fla.MainTimeline__Preloader__",
+     "fl.events.ProLoaderRSLPreloaderSandboxEvent",
+     "fl.rsl.RSLPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_gui.swf",
+   "size": 1348568,
+   "sha256": "3871bb725f5ba37485d1056f67f5ced8f6474affdb923b3f95031d0cd4aba536",
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 157,
+    "packages": [
+     "com.framework.minigames",
+     "demo_minigame_gui_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_loader.swf",
+   "size": 24564,
+   "sha256": "50abdee1881b19f21379109e069be29dfd232d299b3f3aa38202a34e9107c3d8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "demo_minigame_loader_fla"
+    ],
+    "loaders": [
+     "demo_minigame_loader_fla.LoadingProgress_2",
+     "demo_minigame_loader_fla.PreLoaderOut_6",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_player.swf",
+   "size": 126315,
+   "sha256": "c9039cf3192865303b8a7151438b1cbd32aee60d82e525a71e066abd516c65a8",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [
+     "com.framework.minigames.demo.movieclips.mc_player_one_special_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_sounds.swf",
+   "size": 340606,
+   "sha256": "ef7d59ce001b28f7bbc7fca9ea409839b3fd23fb6072e728c10a3e43c57f3de4",
+   "swf": {
+    "version": 11,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_world_brawler.swf",
+   "size": 455396,
+   "sha256": "481d5c40dfb46a8e0e0c2fd76def0a06ea15e1a946b5f7622220e34108571fe6",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 108,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_world_brawler_2.swf",
+   "size": 346449,
+   "sha256": "2e519aa79a8e26b31ca752f40a58644c2d41bd722da7426eb997c74d03519dee",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 85,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/demo_minigame_world_brawler_3.swf",
+   "size": 590293,
+   "sha256": "9e77b06befb58bec94f4b395297f2b933c95d3c215e1bdf7b5884ce09aede675",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level01/brw_lvl01.xml",
+   "size": 39119,
+   "sha256": "65bf0f3fc8f33b9354791f51ace73bd70fc895272f6d0de2d93ea006a1fd9402"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level01/general.xml",
+   "size": 8340,
+   "sha256": "43c323739e69008712ec3f8c3a8c344ddc506533b1b64784ccec049f62b2d196"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level01_hard/brw_lvl01.xml",
+   "size": 36819,
+   "sha256": "2c3d166dc25a361623b703a936bafb9c1aab4ca880f0f6ae28f5e7e7ca322da7"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level01_hard/general.xml",
+   "size": 8188,
+   "sha256": "9c9d063317a5262a467c01298acc37695e6d46dd1b9f59dcb5bfdd02cdf96ea6"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level02/brw_lvl02.xml",
+   "size": 42523,
+   "sha256": "827aec7bff56adc49e55d41becaec15f82445a8f5c6ea984242883c461bb2048"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level02/general.xml",
+   "size": 8192,
+   "sha256": "86fcd9bd4ffbc6cb2a1fbf0630a17bbce48b499fb26e9b8a248e27b2038c897d"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level02_hard/brw_lvl02.xml",
+   "size": 38714,
+   "sha256": "c7448612859c81752ba204e8aa017453a49303f45ad2a232c20126ff950cce76"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level02_hard/general.xml",
+   "size": 8190,
+   "sha256": "925bbd2b44b0a211be8cf2026fc0aef76d4c7d4bd6ea2f978e2b695d6664265c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level03/brw_lvl03.xml",
+   "size": 42720,
+   "sha256": "9f2edad44f689d146cd61fa708e61ebf1b78ae2524a47b503a7d7a59ce5c76ae"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level03/general.xml",
+   "size": 8191,
+   "sha256": "d274d990ef026a353bcafb0dcab29b447226a5613383bfa6d96cab2afb1c6a9a"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level03_hard/brw_lvl03.xml",
+   "size": 40554,
+   "sha256": "203fb7b2882dcc416d895c58b8f8b20048f1be847f95f447ffefaa69da4fd1d7"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/gamesData/gameBrawler/level03_hard/general.xml",
+   "size": 8190,
+   "sha256": "925bbd2b44b0a211be8cf2026fc0aef76d4c7d4bd6ea2f978e2b695d6664265c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/global_config.xml",
+   "size": 713,
+   "sha256": "02808dbafd1ce99ed1ee320787e9c316ea529857e622bed6f796935857e02600"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/postUrls.xml",
+   "size": 1401,
+   "sha256": "a13e67efa92f677c30a2740cdab854bbf4bc9e0e6a3383c6fdc23487796c594c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/screens/screens.xml",
+   "size": 80669,
+   "sha256": "5c374fbb4768ce9125c235a41e16f925eda411bd4edea3ec38d0da37b667c7e0"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/settings.xml",
+   "size": 1107,
+   "sha256": "f2ae7875f57f73bbcabadcd2fc70ad4139472a963213d4775364b87507c5f566"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/sounds.xml",
+   "size": 6432,
+   "sha256": "909fb55238669d642e9fbc6192a4a4184333256b0dca29bb8db6cb0b75aef1cd"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/strings/strings.xml",
+   "size": 8928,
+   "sha256": "0091f929495aa3cc62f0d5f0d946d535b3a5874579aa863ca9aeb746a6e162d4"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-364/demo_minigame/urls.xml",
+   "size": 2699,
+   "sha256": "540e72cfe945f3907eed6b24fe119854a2d727c45a9b3c229655912c031924c2"
+  }
+ ]
+}

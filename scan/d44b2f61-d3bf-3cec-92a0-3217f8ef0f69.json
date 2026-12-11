@@ -1,0 +1,38 @@
+{
+ "id": "d44b2f61-d3bf-3cec-92a0-3217f8ef0f69",
+ "title": "Codename: Kids Next Door - Operation G.R.A.D.U.A.T.E.S.",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-g.r.a.d.u.a.t.e.s/au/operation_graduates/mygame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-g.r.a.d.u.a.t.e.s/au/operation_graduates/mygame.swf",
+   "size": 1947094,
+   "sha256": "4cc2a397aec87ef3d22f1f7c08c8a3844000c60bb86f40a1abfd00453a62fd0c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 41,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

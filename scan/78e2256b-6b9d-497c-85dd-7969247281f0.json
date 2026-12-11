@@ -1,0 +1,39 @@
+{
+ "id": "78e2256b-6b9d-497c-85dd-7969247281f0",
+ "title": "Roller Ghoster Ride",
+ "platform": "Flash",
+ "url": "http://localflash/rollerghosterride/rollerghosterride.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/rollerghosterride/rollerghosterride.swf",
+   "size": 2705290,
+   "sha256": "2f8a2364caf7234626dc8e1b030aeec43c99e360e7ea62e646f887b4adf4827d",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 40,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

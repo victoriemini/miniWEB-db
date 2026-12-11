@@ -1,0 +1,30 @@
+{
+ "id": "cb5f946e-98c4-45c3-b0fa-ca96ea203ba0",
+ "title": "Tickle-U Play Timer",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/tools/games_timer.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/tools/games_timer.swf",
+   "size": 16413,
+   "sha256": "c1c088249d8f6c88910554b4ad952c0200ef124d0702edbea86d578cc2f63689",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 117.0,
+    "height": 65.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

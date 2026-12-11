@@ -1,0 +1,73 @@
+{
+ "id": "def13d4b-3465-48ad-8c2f-775e301b64b9",
+ "title": "Lucky's Magic Map Adventure",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201409_luckycharms/luckyGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201409_luckycharms/luckyGame.swf",
+   "size": 2828530,
+   "sha256": "f1a3a0957513128fc6e501c982301abe9594ab6158f599fb7f47dd7d245c58ee",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 800.0,
+    "height": 828.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 257,
+    "packages": [
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "away3d.core.utils",
+     "luckyGame_fla",
+     "away3d.events",
+     "away3d.materials",
+     "away3d.core.base",
+     "away3d.core.geom",
+     "away3d.containers",
+     "away3d.primitives",
+     "com.as3dmod.core",
+     "com.as3dmod.plugins"
+    ],
+    "loaders": [
+     "IntroAnimation",
+     "IntroDialog",
+     "LoaderAndRequest",
+     "LoadingDialog",
+     "away3d.loaders.data.AnimationData",
+     "away3d.loaders.data.GeometryData",
+     "away3d.loaders.data.MaterialData",
+     "away3d.loaders.utils.AnimationLibrary",
+     "away3d.loaders.utils.GeometryLibrary",
+     "away3d.loaders.utils.MaterialLibrary",
+     "away3d.loaders.utils.TextureLoadQueue",
+     "away3d.loaders.utils.TextureLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

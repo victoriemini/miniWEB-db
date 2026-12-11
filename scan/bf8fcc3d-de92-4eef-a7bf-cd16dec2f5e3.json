@@ -1,0 +1,77 @@
+{
+ "id": "bf8fcc3d-de92-4eef-a7bf-cd16dec2f5e3",
+ "title": "Titans Most Wanted",
+ "platform": "Flash",
+ "url": "http://www.jocuri-funny.ro/files/swf/tinerii-titani-cautarea-dusmanilor_1403186948.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.jocuri-funny.ro/files/swf/tinerii-titani-cautarea-dusmanilor_1403186948.swf",
+   "size": 4369154,
+   "sha256": "3fcac78de91f954b6bd0c7171550da03146d332d0be21d0768dc4e7e9b4daadf",
+   "main": true,
+   "swf": {
+    "version": 17,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 26.0,
+    "frames": 88,
+    "as": 3,
+    "classes": 518,
+    "packages": [
+     "BattleQuest_fla",
+     "com.ussgames.teenTitansBattleQuest",
+     "com.brassmonkey.controls",
+     "com.ussgames.battleTactics",
+     "com.brassmonkey.externals",
+     "com.brassmonkey.devices",
+     "com.brassmonkey.io",
+     "com.ussgames.buttons",
+     "com.brassmonkey.net",
+     "com.brassmonkey.events",
+     "com.brassmonkey",
+     "com.ussgames.game"
+    ],
+    "loaders": [
+     "BattleQuest_fla.LoadingProgress_2",
+     "BattleQuest_fla.PreLoaderOut_6",
+     "LoaderClip",
+     "com.brassmonkey.io.ResourceLoader",
+     "com.ussgames.preLoader.PreLoader"
+    ],
+    "families": [
+     "uss-preloader",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  }
+ ]
+}

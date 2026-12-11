@@ -1,0 +1,307 @@
+{
+ "id": "c0adfc85-1f3b-4e17-962a-9c9a497b17da",
+ "title": "Slippery Disc",
+ "platform": "Flash",
+ "url": "http://swf3.gamegape.com/06b20d5d/06b20d5d.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf3.gamegape.com/06b20d5d/06b20d5d.swf",
+   "size": 3679885,
+   "sha256": "215ecab7a6499485386a55db4d688ade581a35dc200ff4c6fdef8fa9144eaff1",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 340,
+    "packages": [
+     "CNTejo_fla",
+     "Box2D.Collision",
+     "com.bourre.load",
+     "Box2D.Dynamics.Joints",
+     "game",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "Box2D.Collision.Shapes",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Ben10.swf",
+   "size": 35677,
+   "sha256": "89e81cc266ca481a407914d594d57da646e0cbceed1230b7f281c59c919418db",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "Ben10relleno_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Billy&Mandy.swf",
+   "size": 35424,
+   "sha256": "b01876c8449fcb87b73d9910ac0d57d29eb7e56965e697408669d1f2aa120567",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "Billy_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Chowder.swf",
+   "size": 155199,
+   "sha256": "2b211eb5556d205dc63833c46b09065a48f4b0976d2e438b96f71f15dae0f543",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "Chowderrelleno_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Dexter.swf",
+   "size": 42516,
+   "sha256": "90c54e1b8461fb6f840474808b708b654545c8b868aa3ecc7a684aae8bf81416",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "Dexterrelleno_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Echo.swf",
+   "size": 31802,
+   "sha256": "b48215d418ae2a5f20b6156d79bedd69684c326d808ce5678e9437f84a9c326f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "Echo_Resheno_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Flapjack.swf",
+   "size": 35614,
+   "sha256": "3baa4344d1bb6251a71771346b42780c6eb9295e4c58e08c611938158061706e",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "Flapjackrellenpo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/Foster.swf",
+   "size": 359751,
+   "sha256": "d08f3f2bcf761de5229ca8a7d250b92c1afc0cdafb9fbd3c397ff08168cd4432",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "Foster_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/characters/PpgZ.swf",
+   "size": 56679,
+   "sha256": "5f639835fb92a242ff6cb5f125a2bb4508da51417619411001b02089a7bf0e85",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "PpgZrelleno_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/config/config.xml",
+   "size": 8986,
+   "sha256": "9367d54b0c3a6954ab88aca27ee2ac5677cfada34de261badbbd1ac682bb903e"
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/levels/Levels.swf",
+   "size": 2165994,
+   "sha256": "3836cd48f1cc55c62aa69cbfd3b81c0f16a1b621ff616b37fd4865001aa7b6ad",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 94,
+    "packages": [
+     "Levels_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/sounds.swf",
+   "size": 277098,
+   "sha256": "c4e6106462b7ffd3a837e409b5e95c59000ccab0f841f81a73180735c34807d7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf3.gamegape.com/06b20d5d/texts/texts-eng.xml",
+   "size": 11384,
+   "sha256": "baa48a5152d8ab77e470eafc807afb1895084c49847dff13a100430686eb490d"
+  }
+ ]
+}

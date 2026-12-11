@@ -1,0 +1,20 @@
+{
+ "id": "2be7fb61-7eb0-4e10-a904-4f00b1eb4c84",
+ "title": "Justice League: Wrath of Mongul",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/jl_wrathofmongul/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/wrath_of_mongul/game.dcr",
+   "size": 613190,
+   "sha256": "5a7b0d1c9069f830629366a37b546e88563234163f6368a0d24cbe90cfcc09d5"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/jl_wrathofmongul/game.dcr",
+   "size": 641552,
+   "sha256": "c93fde736176df40145060113da1587778867e04c734d9164a5d566960323117",
+   "main": true
+  }
+ ]
+}

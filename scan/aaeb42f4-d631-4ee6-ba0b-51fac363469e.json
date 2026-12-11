@@ -1,0 +1,33 @@
+{
+ "id": "aaeb42f4-d631-4ee6-ba0b-51fac363469e",
+ "title": "The Grim Adventures of Billy & Mandy: The Grim Keeper",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/GrimKeeper.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/GrimKeeper.swf",
+   "size": 1196191,
+   "sha256": "af129140f56773476f1a8c51ec521dc2eb490c0b32ae6af6fdb3288bd190acc2",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 31,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

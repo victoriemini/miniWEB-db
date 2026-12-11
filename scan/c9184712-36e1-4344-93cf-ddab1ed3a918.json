@@ -1,0 +1,144 @@
+{
+ "id": "c9184712-36e1-4344-93cf-ddab1ed3a918",
+ "title": "Wild Beast Hunt",
+ "platform": "Flash",
+ "url": "http://apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/as3_preloader.swf?swf_filename=includes/media/games/as3/tdi_wildbeast_hunt.swf&omniture_country=fp",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/as3_preloader.swf",
+   "size": 13564,
+   "sha256": "cf3318e0d101121013f19a099826a00c18c1a264728782e90d9e9a5bd28bff01",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.classes.globalClasses"
+    ],
+    "loaders": [
+     "graphicLoader",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/includes/media/games/as3/as3_preloader.swf",
+   "size": 13564,
+   "sha256": "cf3318e0d101121013f19a099826a00c18c1a264728782e90d9e9a5bd28bff01",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 35.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "com.classes.globalClasses"
+    ],
+    "loaders": [
+     "graphicLoader",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/includes/media/games/as3/tdi_wildbeast_hunt.swf",
+   "size": 1002225,
+   "sha256": "ad24ae72b0a5fe9fbe20cb9588f6bb9e42a7cd692a4f1d1f5cb71fd5b70de883",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 102,
+    "packages": [
+     "com.tdi.islandTrapper",
+     "be.boulevart.as3",
+     "com.indigoEntertainment.utils",
+     "com.omniture",
+     "island_assets_fla",
+     "com.indigoEntertainment.interfaces",
+     "com.classes.globalClasses",
+     "com.cartoonnetwork.util",
+     "com.troy"
+    ],
+    "loaders": [
+     "LoaderImage"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/includes/media/games/domainSettings.xml",
+   "size": 81,
+   "sha256": "3a674ca5251181c0a166c80de74cc0caeb7a049aff01fb2a73b060a6bff4d22d"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/index.html",
+   "size": 1415,
+   "sha256": "d92354973c91d0d15d8517bdd31007b4d2408d9c2eb87e0bb51a309d2b529df5"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/settings.xml",
+   "size": 66,
+   "sha256": "3e4bea4a301fc90dc27fd7124054738548758b7a1ada12a96a8385727ea42b79"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/tracker_3_0.swf",
+   "size": 15964,
+   "sha256": "b349b84abfc0226d27036f1c72be23aae5a4fe1a90425d22d01ffa7ae6b76bcd",
+   "swf": {
+    "version": 9,
+    "width": 25.0,
+    "height": 25.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "org.phprpc.util",
+     "org.phprpc",
+     "tracker_3_0_fla"
+    ],
+    "loaders": [
+     "org.phprpc.ClassLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 82,
+   "sha256": "3f9ea97bf6f817bd07891a6ca7e940fec6ab34262dc445cb895a74e84f1de085"
+  }
+ ]
+}

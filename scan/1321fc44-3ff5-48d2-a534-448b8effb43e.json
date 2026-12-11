@@ -1,0 +1,34 @@
+{
+ "id": "1321fc44-3ff5-48d2-a534-448b8effb43e",
+ "title": "Firehouse Tales: Catch Me If You Can",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/firehouse/game/catchme/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/firehouse/game/catchme/game.swf",
+   "size": 462875,
+   "sha256": "dc5c83eb089a576cfe241118b0a8f29660636379d2c6fc56be89250abc5dc1b9",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "f9a87e46-95c3-41bf-a22c-5c44305f52dd",
+ "title": "Samurai Jack: Digi-Dojo",
+ "platform": "Flash",
+ "url": "http://www.v-ro.com/work/Digi_dojo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.v-ro.com/work/Digi_dojo.swf",
+   "size": 105779,
+   "sha256": "d7e326662da333c09b03db5656bbba38be1319be13d84dd4f59b8a31cba806e0",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 160.0,
+    "height": 160.0,
+    "fps": 12.0,
+    "frames": 143,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

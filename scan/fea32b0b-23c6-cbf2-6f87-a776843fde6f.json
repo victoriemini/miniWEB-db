@@ -1,0 +1,70 @@
+{
+ "id": "fea32b0b-23c6-cbf2-6f87-a776843fde6f",
+ "title": "Swami Shaggy",
+ "platform": "Flash",
+ "url": "http://localflash/swamishaggy/swamishaggy.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/scooby_swami_shaggy/game.swf",
+   "size": 126608,
+   "sha256": "9cdbde5c74e509141d36316f4f9ba112561d744c0b80c9b746f262c308f861f7",
+   "swf": {
+    "version": 4,
+    "width": 485.0,
+    "height": 350.0,
+    "fps": 12.0,
+    "frames": 117,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/swamishaggy/swamishaggy.swf",
+   "size": 113676,
+   "sha256": "4d3039dfd8b40b6f77463e8e0e8d9be694a3bcffeca2c9f9b17cb730cf612131",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 485.0,
+    "height": 350.0,
+    "fps": 12.0,
+    "frames": 117,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/askswamishaggy/SwamShaggy_IT.swf",
+   "size": 122996,
+   "sha256": "ff7de8f094aaed3a7fa2e1c0ffb0103b64c0bafb8fcf430e9e08b7e7eec0b982",
+   "swf": {
+    "version": 4,
+    "width": 485.0,
+    "height": 350.0,
+    "fps": 12.0,
+    "frames": 117,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

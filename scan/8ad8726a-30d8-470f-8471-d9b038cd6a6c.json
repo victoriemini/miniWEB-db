@@ -1,0 +1,65 @@
+{
+ "id": "8ad8726a-30d8-470f-8471-d9b038cd6a6c",
+ "title": "¡Lucha Caliente!",
+ "platform": "Shockwave",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/BuenaGirl.cct",
+   "size": 309250,
+   "sha256": "ba1e8f66509978c8777e38fc8b4e16b6db1e0e7be1ba8aaa60295a9064ccd53b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/game.dcr",
+   "size": 928715,
+   "sha256": "dec9ceda0ccfdf8afecffcdbe997d5d9464a48d6138a17c4d1e5bf55122b81b7"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/index.html",
+   "size": 804,
+   "sha256": "65a2db77994155ede4a4b05fd838e0a2ede08c9f64a747d970ddfdde5d8795ac",
+   "main": true
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/muchalucha.dcr",
+   "size": 927531,
+   "sha256": "e5e8e2a3faa5ee70557155e7842558ae8ddb15a47a0cbf85409570aa6136af1b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/Rikochet.cct",
+   "size": 355574,
+   "sha256": "1aef98a13411002087d45f4c4403088dd5e381386964d8ab12347456b0ae18b8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/muchalucha_lucha_caliente/TheFlea.cct",
+   "size": 346238,
+   "sha256": "5495fde48851a4231315a67739d43aad4f8ae4e1cd47ab9d55bcba93151f7182"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/muchalucha_lucha_caliente/BuenaGirl.cct",
+   "size": 309250,
+   "sha256": "ba1e8f66509978c8777e38fc8b4e16b6db1e0e7be1ba8aaa60295a9064ccd53b"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/muchalucha_lucha_caliente/game.dcr",
+   "size": 891289,
+   "sha256": "f2af62a98fe5a3989243ecc6f47a4bac6513eecb767b8afd6b99a64101b0d579"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/muchalucha_lucha_caliente/index.html",
+   "size": 804,
+   "sha256": "65a2db77994155ede4a4b05fd838e0a2ede08c9f64a747d970ddfdde5d8795ac"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/muchalucha_lucha_caliente/Rikochet.cct",
+   "size": 355574,
+   "sha256": "1aef98a13411002087d45f4c4403088dd5e381386964d8ab12347456b0ae18b8"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/spanish/play/muchalucha_lucha_caliente/TheFlea.cct",
+   "size": 346238,
+   "sha256": "5495fde48851a4231315a67739d43aad4f8ae4e1cd47ab9d55bcba93151f7182"
+  }
+ ]
+}

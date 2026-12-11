@@ -1,0 +1,592 @@
+{
+ "id": "7a605cc1-918e-4776-8371-d860e1d45a8f",
+ "title": "Duel of the Duplicates",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/Ben10_DuelOfTheDuplicates.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/assets.xml",
+   "size": 28014,
+   "sha256": "a7841872ec5174e3ed8256fbc0c4970cf530c1d3f5678537b4a0c7e88204dfc4"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/Ben10_DuelOfTheDuplicates.swf",
+   "size": 879919,
+   "sha256": "447a632f4f45b8ed3c87b4d6293c2a4328b9261d5f677ff56204db381619f85f",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 537,
+    "packages": [
+     "com.CN_Ben10_DuelOfTheDuplicates.lvld",
+     "com.CN_Ben10_DuelOfTheDuplicates.gui",
+     "net.yamago.gui",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "com.bit101.components",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "net.yamago.shell"
+    ],
+    "loaders": [
+     "com.CN_Ben10_DuelOfTheDuplicates.gui.GraphicLoaderCNScreenInterS",
+     "com.CN_Ben10_DuelOfTheDuplicates.gui.ScreenIntro",
+     "com.CN_Ben10_DuelOfTheDuplicates.gui.ScreenIntroInterS",
+     "com.CN_Ben10_DuelOfTheDuplicates.shell.MyPreload",
+     "net.yamago.cn.GraphicLoaderCNScreen",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.gui.assets.LevelLoader",
+     "net.yamago.loader.GraphicLoaderScreen",
+     "net.yamago.loader.GraphicLoaderScreenInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/blocks.swf",
+   "size": 36700,
+   "sha256": "b4abaab6d5176016e757a4f851c1d240a4289165a9b7ebaac9236d680882b7b5",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2880.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 110,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/characters.swf",
+   "size": 227590,
+   "sha256": "3d2ff80d0c5da026c4824e6cd00bdbbc25dbcb5b932f3a12ceb4c1c1e9f5025a",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 1000.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 151,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.shell",
+     "net.yamago.tools",
+     "deng.fzip",
+     "net.yamago.templates",
+     "net.yamago.system",
+     "net.yamago.utils",
+     "deng.utils",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "invisible.box",
+     "invisible.disk"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/CheatPanel.swf",
+   "size": 242853,
+   "sha256": "641436feca03d6cb890aad8c71aae7ebd78131a232f47c17e91e8eff8ed5945f",
+   "swf": {
+    "version": 14,
+    "width": 441.0,
+    "height": 232.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 335,
+    "packages": [
+     "mx.core",
+     "mx.events",
+     "mx.managers",
+     "mx.utils",
+     "mx.graphics.shaderClasses",
+     "mx.styles",
+     "mx.effects",
+     "mx.skins.halo",
+     "mx.containers.utilityClasses",
+     "mx.controls",
+     "mx.resources",
+     "mx.containers"
+    ],
+    "loaders": [
+     "mx.containers.utilityClasses.ConstraintRow",
+     "mx.core.FlexLoader",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.preloaders.SparkDownloadProgressBar",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/config.xml",
+   "size": 2607,
+   "sha256": "24f8943fa193d2973f346d6e24cd5e3ef5d43dcb37dee1d80da4f30f0092db0b"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/GUI_assets.xml",
+   "size": 42570,
+   "sha256": "1fca406d337311256a8b087c3d2ee7511382f6c32490d6538488a8916f7c62cc"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/GUI_structure.xml",
+   "size": 91204,
+   "sha256": "14830a22d09429fb9fbed75878cf8184864618bc944393c41e36b338b925194b"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/hud.swf",
+   "size": 165078,
+   "sha256": "f77a41fc75585d04ebf041e7720f0f9ea4e3a07ab47a1f7e5faa0af7b0b0abc4",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.event",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools",
+     "hud_fla",
+     "net.yamago.system",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/lang/en/DINPro-Black.swf",
+   "size": 37902,
+   "sha256": "4cd991fce799d5d23938d89c5d608a61b4f1c8624ea54d215907105e137bee91",
+   "swf": {
+    "version": 20,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "DINPro_Black_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/lang/en/DINPro-Bold.swf",
+   "size": 38319,
+   "sha256": "82576795c2c4c2e409cdcce74eae98e8e21b9116ac8f92f11b64635a02c6cf95",
+   "swf": {
+    "version": 20,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "DINPro_Bold_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/lang/en/main_en.xml",
+   "size": 6356,
+   "sha256": "1610a8e527f012f99c954c64ed24b484638ff9820b2a19fb3833a5a082915586"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/lang/en/PiekosFX Basic BB.swf",
+   "size": 20600,
+   "sha256": "d8641731f8a3b42bf3d01fb3d4ce39a2e0a7fcd85f2cf141c239a0c86271d056",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "PiekosFXBasicBB_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/level_decoration.swf",
+   "size": 110659,
+   "sha256": "9513b8c8d237f9754456fcd8687ed03871ac4916902ce9812839052bd8e41e8d",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 102,
+    "packages": [
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/level_design.swf",
+   "size": 79745,
+   "sha256": "8bc39e29e7d2f5224fc5ab459c692e295d392d0b59d1ff3743da142f2df3018a",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 40,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/main.swf",
+   "size": 1832798,
+   "sha256": "d77a6bd351703d086497a62ce1c1fc06e48f767a15489ac60bdb7ad74b9b7306",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 310,
+    "packages": [
+     "net.yamago.effects",
+     "net.yamago.gui",
+     "net.yamago.utils",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools",
+     "main_fla",
+     "net.yamago.system",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "ScreenIntro",
+     "ScreenIntroInterSAnim",
+     "ScreenIntroInterSAnim_screen01_Txt_txt$STORY$0$0$C$0$0$0$0$0$1",
+     "ScreenIntro_OpenS_content",
+     "ScreenIntro_close",
+     "ScreenIntro_closeS_content",
+     "ScreenIntro_inter",
+     "ScreenIntro_open",
+     "ScreenTCLevel_inter_levelLoader",
+     "ScreenTCLevel_inter_levelLoader_load",
+     "ScreenTCLevel_inter_levelLoader_load_EmptyFill",
+     "ScreenTCLevel_inter_levelLoader_load_zone",
+     "ScreenTCLevel_inter_levelLoader_load_zoneEmpty",
+     "ScreenTCLevel_inter_levelLoader_play",
+     "ScreenTCLevel_inter_levelLoader_play_disable",
+     "ScreenTCLevel_inter_levelLoader_play_down",
+     "ScreenTCLevel_inter_levelLoader_play_over",
+     "ScreenTCLevel_inter_levelLoader_play_up",
+     "_ScreenTCLevel_inter_levelLoader_play_Txt_txt$PLAY$0$0$C$0$0$0$0$0$1",
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/preload.swf",
+   "size": 25157,
+   "sha256": "900303bc71c37e64704bdb007024a3cba6f0ceaaa83970cb0c22be41c79da3dc",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen",
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "GraphicLoaderCNScreen_open",
+     "GraphicLoaderCNScreen_open_content",
+     "LoadingProgress",
+     "loadingBarInterS_bg",
+     "preload"
+    ],
+    "families": [
+     "cn-loader-screen-art"
+    ],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/sound.xml",
+   "size": 1727,
+   "sha256": "990281ee7cf45e32b2325136ccb3848b86ca4606b72981140b04cc2268263599"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/sounds.swf",
+   "size": 145152,
+   "sha256": "604f9738fbca1c0d736ee18ecc922f3bf1f039cb4092e042dce7d1f2c4d17cf3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [],
+    "loaders": [
+     "Sound_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/sounds_ingame.swf",
+   "size": 578245,
+   "sha256": "6df0a113da32da61aa352117d5888be1fab87a30f0fb2ce296b8c017017d707f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [],
+    "loaders": [
+     "Sound_boss_intro_loop"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/sprites.swf",
+   "size": 42147,
+   "sha256": "89599e8de7b270d055c9b3a5b659f87e75d27e46d3f136d751007c0c5685863c",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 49,
+    "packages": [
+     "net.yamago.event",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.gui",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/320/game/duel-of-the-duplicates/uk/ben10_dueloftheduplicates/templates.swf",
+   "size": 22365,
+   "sha256": "2a47958cf53afd30092176b0f5e8410c62ddef9a5307070f5c694a65e83550c5",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 123,
+    "packages": [
+     "com.CN_Ben10_DuelOfTheDuplicates",
+     "net.yamago.templates",
+     "templates_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

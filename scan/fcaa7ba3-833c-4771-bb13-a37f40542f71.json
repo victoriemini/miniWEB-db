@@ -1,0 +1,44 @@
+{
+ "id": "fcaa7ba3-833c-4771-bb13-a37f40542f71",
+ "title": "Cartoon Network / Nestlé Chamyto Microsite",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/chamyto/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/chamyto/genie.swf",
+   "size": 559146,
+   "sha256": "8220402dbf55209607868a621cc11478cc69ae6b954f2d07d3ae1557741256ae",
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "chamyto_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/chamyto/index.html",
+   "size": 1862,
+   "sha256": "21c5db7616bce09590a6b1323f2bd2a175b7a104dc9388834a3570bfdbf80586"
+  },
+  {
+   "path": "www.cemece.com.ar/chamyto/Scripts/AC_RunActiveContent.js",
+   "size": 8121,
+   "sha256": "1a852b7e131141fd2cc1e872de5f740b325959db5e9725a4f50fb0371ea1d1bc"
+  }
+ ]
+}

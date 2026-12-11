@@ -1,0 +1,79 @@
+{
+ "id": "2a1dda19-edb9-4c7a-a2b8-f92728d37a08",
+ "title": "Ben 10 Omniverse Bandai 2012 Promoción",
+ "platform": "Flash",
+ "url": "http://event.cartoonnetworkla.com/event/ben-10-omniverse-bandai-2012/mx",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cdn.turner.com/toonla/images/bandai-ben-10-omniverse-2012/assets/swf/main.swf",
+   "size": 334142,
+   "sha256": "bf25c3996cd81196027773b876c5f7b553b2b3ed67abf480635c9e28826bd188",
+   "swf": {
+    "version": 15,
+    "width": 1920.0,
+    "height": 749.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "main_fla",
+     "ui",
+     "utils",
+     "generic"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/cn27/js/jquery-latest.js",
+   "size": 93432,
+   "sha256": "79ea5004cb3eb74267af1d136f0db726cd3ed816da49012f653c9ce6640cc952"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/cn27/js/jquery.cookie.js",
+   "size": 1241,
+   "sha256": "18cfb7b67d250591b064ec7f56d51a81e9d4a5066dae5337e7f335e5b08896ba"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/cn27/js/jquery.ui.min.js",
+   "size": 29180,
+   "sha256": "edf76b22194ed3f3821914340043104a9b5633d6f8384bc942ae7d3581a81e6a"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/cn27/js/swfobject.js",
+   "size": 9759,
+   "sha256": "cafd612ebd6bc497a7a05d3dfef133a0b793f1e04e277b31c424d6d8892a1d48"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/iframes/utils.27.js",
+   "size": 5255,
+   "sha256": "cdd80a099917d2b5a2c0a5d143e300c485a13cab5427b19109fd140d920045b6"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/games/iframes/utils.js",
+   "size": 6287,
+   "sha256": "e1cb7c5d2838a26e2444b2c060c626a3dd1542f8a428d507cab5f057c87be300"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/s_code.js",
+   "size": 28919,
+   "sha256": "756950beba384f605bc17df851486872f9e1735dda11b4c7bce54429265d64cf"
+  },
+  {
+   "path": "i.cdn.turner.com/toonla/images/tools/js/metrics/tracker.js",
+   "size": 6088,
+   "sha256": "736e56e419719490d295fc7ccd30e630f4bcc332cb1935fc5f48c497ac9683d4"
+  }
+ ]
+}

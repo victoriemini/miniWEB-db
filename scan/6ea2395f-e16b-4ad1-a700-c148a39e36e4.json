@@ -1,0 +1,39 @@
+{
+ "id": "6ea2395f-e16b-4ad1-a700-c148a39e36e4",
+ "title": "Ben 10 Ultimate Alien: Cricket Course",
+ "platform": "Flash",
+ "url": "http://static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket_course/ben10_ultimate_cricket_course.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket_course/ben10_ultimate_cricket_course.swf",
+   "size": 1309043,
+   "sha256": "da794254cba2e69f315f5d52fb23cf9004654cf2fea3ce3eb6a25776a1407bfd",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 52.0,
+    "frames": 30,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown",
+     "onRelease"
+    ],
+    "labels": [
+     "splash"
+    ]
+   }
+  }
+ ]
+}

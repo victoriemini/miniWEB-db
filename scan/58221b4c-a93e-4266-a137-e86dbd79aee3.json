@@ -1,0 +1,32 @@
+{
+ "id": "58221b4c-a93e-4266-a137-e86dbd79aee3",
+ "title": "Yoko! Jakamoko! Toto! SwirlyGig",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/yoko/game/swirlygig/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/yoko/game/swirlygig/game.swf",
+   "size": 137073,
+   "sha256": "4812843ebcd69fee8e5cc4cf669ba9f59efca61d049a3024d1447734970f9b41",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 35,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

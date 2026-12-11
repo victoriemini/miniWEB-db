@@ -1,0 +1,25 @@
+{
+ "id": "6098e166-0fe4-4bbe-894e-8331e92cb4a2",
+ "title": "Scooby-Doo in the Ghosts of Pirate Beach",
+ "platform": "Shockwave",
+ "url": "http://localsw/ScoobyDooInTheGhostsOfPirateBeach/English/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localsw/ScoobyDooInTheGhostsOfPirateBeach/English/game.dcr",
+   "size": 750240,
+   "sha256": "5e151cedd1dd90cf64ff3e5b36dea2eb72d94dd7d02a753cb778e47087946400",
+   "main": true
+  },
+  {
+   "path": "localsw/ScoobyDooInTheGhostsOfPirateBeach/Spanish/game.dcr",
+   "size": 785421,
+   "sha256": "86249d413dd7840374a6decbb5b058f60f927fa3ff9eee999e8cf1da3c23cee3"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/scooby_ghosts_pirate_beach/game.dcr",
+   "size": 822507,
+   "sha256": "3c547cc11ba2d8fb331e92a89ab7672b6d323982a403a01c6d96b6e8de418c2a"
+  }
+ ]
+}

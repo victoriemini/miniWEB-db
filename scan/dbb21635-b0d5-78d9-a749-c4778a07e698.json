@@ -1,0 +1,459 @@
+{
+ "id": "dbb21635-b0d5-78d9-a749-c4778a07e698",
+ "title": "Battle Ready",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/ben10/battleready/game.dcr --setTheRunMode Plugin --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Ben.cct",
+   "size": 18432,
+   "sha256": "dd841780d9882d6237808f051aa378bbf5d09a53e75af31e7aa15471df95b995"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Boss.cct",
+   "size": 131516,
+   "sha256": "58b24e6a9c9bda34620e6b74c1bcfc4aac3b65715feb93a8348a3297e043f890"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Bugbot.cct",
+   "size": 4581,
+   "sha256": "b8419503c4129350db30b78f535fddeabe571f734b79054d3fa895788dea0cfb"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Diamondhead.cct",
+   "size": 34034,
+   "sha256": "7358abd66f5f3bc758b54007dec0490284bba7b7be5060e7e1b814cd572604e7"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_FlyingMechbot.cct",
+   "size": 6347,
+   "sha256": "517904409293c3cc7b856cd1ed39fb28d388f4fd5abc09fcd0b277e8dbcc7157"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_FourArms.cct",
+   "size": 53563,
+   "sha256": "13d6933b76bb88b5626bb6645c8d20118a80d75207ae60ea7b4b7fb10db100ec"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Ghostfreak.cct",
+   "size": 29768,
+   "sha256": "37ac3ca50a293a76c27bfdba4d975e87d5ea9d6a1fdaebe469368143f2c0ac6c"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Graymatter.cct",
+   "size": 11418,
+   "sha256": "459d3218f2d600745c10e66b00f04b01cbae91c0f77a4d9dfe559ab6e4dfc12e"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Heatblast.cct",
+   "size": 19948,
+   "sha256": "1e5f8ddd80d84993387b3bedc2e916cfa4c89a6d2c900c12ba3a18687979d725"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_LargeBugbot.cct",
+   "size": 9872,
+   "sha256": "9ddf7c7835b0936816fd32ec32a1b81c6a90d379d189b4865717af0c2385d36f"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Mechbot.cct",
+   "size": 19850,
+   "sha256": "4b3b0b9f8a614d062c701e11e0533175d78e46d9da326c9180c80e004c66e927"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Minion1.cct",
+   "size": 9728,
+   "sha256": "8cb8cf70ebcf0a9bbf93a8b6ba007560cbe1e9a15ec97ee7ba06b02485d7e2d3"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Minion2.cct",
+   "size": 9975,
+   "sha256": "0f59f48aff2c26fbc60b50047d81fc1a789b9676f96556228d97ec277d794ab0"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Nosebot.cct",
+   "size": 7379,
+   "sha256": "47b30ab15a2814f54069c60094065f61f1f184774a7139e5ede8735f85cf81a5"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Ripjaw.cct",
+   "size": 58505,
+   "sha256": "7ac5e786759b43df0359d073aeb0932a1f76a5035d360ebe64b324cf242176dd"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Stinkfly.cct",
+   "size": 24359,
+   "sha256": "eb685629e52a1aba9fade4887b04641757f278fb8c66f55c7fdc743a797707d2"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Upgrade.cct",
+   "size": 17052,
+   "sha256": "7f9feade453c15e24084311352d0f1add35195fc5523624920c204157c3af94a"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_Wildmutt.cct",
+   "size": 28776,
+   "sha256": "e880cd84acd29ada077e28c0c6d3cffcad710f01142c97f257cb4ae75ff13150"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/char_XLR8.cct",
+   "size": 9719,
+   "sha256": "d398b2950d01d7a153917a37dfa3047f1e3943fd1c95f1a2d4fe58599c06511d"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/datasets.js",
+   "size": 8095,
+   "sha256": "f44f9b2a0ef9d02407dfb726863847d67b1a614ea439663359acb839d67e5be2"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/empty.cct",
+   "size": 435,
+   "sha256": "7f50bac57b53e6afe323fedf1942d4c56a0fe78a068f3c6cf7564e164928127d"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/game.cct",
+   "size": 319436,
+   "sha256": "92fe99ac62b11bfe50adddb2334300e8505aaaabce5f4b1995a9652b3f61da05"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/game.dcr",
+   "size": 2098975,
+   "sha256": "a6fc31d88ebb2d830272fe440cec5a397b506dca9674d2f6acd501b6421cf949"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/game.js",
+   "size": 440,
+   "sha256": "39338bc01cfdc3713a7b7bb1fb9b818f8b3e7afb88bf6fcf07fd889decc35fcf"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/map_Factory.cct",
+   "size": 269467,
+   "sha256": "2aef3212d9c07bc649e50da3c2ad16a7cfb7831b3de673831382918e17352dc7"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/map_Micro.cct",
+   "size": 231483,
+   "sha256": "ac094157f6d288ff61bbd8090cff7e4f93b6fc68b9cc2be137eeb9579224359a"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/map_Rafters.cct",
+   "size": 196290,
+   "sha256": "384c491281391b1a9664cb267a0492dc7c31a7ab586243aef02eb7c0eb8b5e43"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/map_Sewer.cct",
+   "size": 285161,
+   "sha256": "2f64d0cc394fb2bd4edb14fb203bd24a9a538c2cd2f5540d79c6ec65ee836362"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/ben10/battleready/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Ben.cct",
+   "size": 18432,
+   "sha256": "dd841780d9882d6237808f051aa378bbf5d09a53e75af31e7aa15471df95b995"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Boss.cct",
+   "size": 131516,
+   "sha256": "58b24e6a9c9bda34620e6b74c1bcfc4aac3b65715feb93a8348a3297e043f890"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Bugbot.cct",
+   "size": 4581,
+   "sha256": "b8419503c4129350db30b78f535fddeabe571f734b79054d3fa895788dea0cfb"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Diamondhead.cct",
+   "size": 34034,
+   "sha256": "7358abd66f5f3bc758b54007dec0490284bba7b7be5060e7e1b814cd572604e7"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_FlyingMechbot.cct",
+   "size": 6347,
+   "sha256": "517904409293c3cc7b856cd1ed39fb28d388f4fd5abc09fcd0b277e8dbcc7157"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_FourArms.cct",
+   "size": 53563,
+   "sha256": "13d6933b76bb88b5626bb6645c8d20118a80d75207ae60ea7b4b7fb10db100ec"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Ghostfreak.cct",
+   "size": 29768,
+   "sha256": "37ac3ca50a293a76c27bfdba4d975e87d5ea9d6a1fdaebe469368143f2c0ac6c"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Graymatter.cct",
+   "size": 11418,
+   "sha256": "459d3218f2d600745c10e66b00f04b01cbae91c0f77a4d9dfe559ab6e4dfc12e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Heatblast.cct",
+   "size": 19948,
+   "sha256": "1e5f8ddd80d84993387b3bedc2e916cfa4c89a6d2c900c12ba3a18687979d725"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_LargeBugbot.cct",
+   "size": 9872,
+   "sha256": "9ddf7c7835b0936816fd32ec32a1b81c6a90d379d189b4865717af0c2385d36f"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Mechbot.cct",
+   "size": 19850,
+   "sha256": "4b3b0b9f8a614d062c701e11e0533175d78e46d9da326c9180c80e004c66e927"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Minion1.cct",
+   "size": 9728,
+   "sha256": "8cb8cf70ebcf0a9bbf93a8b6ba007560cbe1e9a15ec97ee7ba06b02485d7e2d3"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Minion2.cct",
+   "size": 9975,
+   "sha256": "0f59f48aff2c26fbc60b50047d81fc1a789b9676f96556228d97ec277d794ab0"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Nosebot.cct",
+   "size": 7379,
+   "sha256": "47b30ab15a2814f54069c60094065f61f1f184774a7139e5ede8735f85cf81a5"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Ripjaw.cct",
+   "size": 58505,
+   "sha256": "7ac5e786759b43df0359d073aeb0932a1f76a5035d360ebe64b324cf242176dd"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Stinkfly.cct",
+   "size": 24359,
+   "sha256": "eb685629e52a1aba9fade4887b04641757f278fb8c66f55c7fdc743a797707d2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Upgrade.cct",
+   "size": 17052,
+   "sha256": "7f9feade453c15e24084311352d0f1add35195fc5523624920c204157c3af94a"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_Wildmutt.cct",
+   "size": 28776,
+   "sha256": "e880cd84acd29ada077e28c0c6d3cffcad710f01142c97f257cb4ae75ff13150"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/char_XLR8.cct",
+   "size": 9719,
+   "sha256": "d398b2950d01d7a153917a37dfa3047f1e3943fd1c95f1a2d4fe58599c06511d"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/datasets.js",
+   "size": 8095,
+   "sha256": "f44f9b2a0ef9d02407dfb726863847d67b1a614ea439663359acb839d67e5be2"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/empty.cct",
+   "size": 435,
+   "sha256": "7f50bac57b53e6afe323fedf1942d4c56a0fe78a068f3c6cf7564e164928127d"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/game.cct",
+   "size": 319436,
+   "sha256": "92fe99ac62b11bfe50adddb2334300e8505aaaabce5f4b1995a9652b3f61da05"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/game.dcr",
+   "size": 3063338,
+   "sha256": "18c753f81c9d0cdf449dd118a3f1b25a03c755545ea46ce5dad01c278577da04"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/game.js",
+   "size": 440,
+   "sha256": "39338bc01cfdc3713a7b7bb1fb9b818f8b3e7afb88bf6fcf07fd889decc35fcf"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/map_Factory.cct",
+   "size": 269467,
+   "sha256": "2aef3212d9c07bc649e50da3c2ad16a7cfb7831b3de673831382918e17352dc7"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/map_Micro.cct",
+   "size": 231483,
+   "sha256": "ac094157f6d288ff61bbd8090cff7e4f93b6fc68b9cc2be137eeb9579224359a"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/map_Rafters.cct",
+   "size": 196290,
+   "sha256": "384c491281391b1a9664cb267a0492dc7c31a7ab586243aef02eb7c0eb8b5e43"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/map_Sewer.cct",
+   "size": 285161,
+   "sha256": "2f64d0cc394fb2bd4edb14fb203bd24a9a538c2cd2f5540d79c6ec65ee836362"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/ben10_battleready/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/ben10.dcr",
+   "size": 2934154,
+   "sha256": "4124f06f278634011b5c7816a98c787be999285203456a586604bb66a41dc6f1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Ben.cct",
+   "size": 18383,
+   "sha256": "6f36ee4b1776349de842a21caadf3fd9a7db0f9f92a94e9ce1b3c6a4fa0c0afa"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Boss.cct",
+   "size": 131516,
+   "sha256": "58b24e6a9c9bda34620e6b74c1bcfc4aac3b65715feb93a8348a3297e043f890"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Bugbot.cct",
+   "size": 4611,
+   "sha256": "c0cd68c60855785fed9ae5c4deea10d8fded4538e833ff61013620061463e8b8"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Diamondhead.cct",
+   "size": 34075,
+   "sha256": "4a3c8e0549f5e545605677f975dfef6ab156b6669aac9f21ff8072ba406aa5ad"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_FlyingMechbot.cct",
+   "size": 6384,
+   "sha256": "0840982122de9f3489b45462ba0fb421afde10d7b1fca0f4b58176dea02d2f8a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_FourArms.cct",
+   "size": 53538,
+   "sha256": "f72e001c3c837894d4d4f1efa45ffc4a8b3a8ac3237cc7bfc1a855b3e26facdb"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Ghostfreak.cct",
+   "size": 29799,
+   "sha256": "c90e2d17682fa74df7ce4f24594326da60a6ebfca69d357327f904bc0d0127ca"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Graymatter.cct",
+   "size": 11408,
+   "sha256": "2348a304ca28e7c88e00def88ecb0c7c4684181c44baaff4508879a05a8d83d2"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Heatblast.cct",
+   "size": 19979,
+   "sha256": "80738b2c2154d9088149e2effac08b14937a599ddc6dda910ea938cb8a23b8ba"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_LargeBugbot.cct",
+   "size": 9907,
+   "sha256": "5f98cdc6083ca0f6728caa83bfbc48c4c3dc7a2da95ab73e7bcbf0fbd6114111"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Mechbot.cct",
+   "size": 19884,
+   "sha256": "0da593f1e1dcd34629aea7e5f83a7c2fb1151a39006f2b70c098b40b776df3a1"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Minion1.cct",
+   "size": 9744,
+   "sha256": "0e126d5502f5066dd9890db1cef56032027569626ed3137f8415c765aeb3084a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Minion2.cct",
+   "size": 10003,
+   "sha256": "2712813f18936fe26fe09c51426e3983e4fcf59e92105e11a4bdce63dd071472"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Nosebot.cct",
+   "size": 7399,
+   "sha256": "884e73c3c760c8b6c9701c11b923171e03a550cdb1a0638cec818eb94ab323a9"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Ripjaw.cct",
+   "size": 58526,
+   "sha256": "e8e4dccdbdb1afd061e74ded4f50a83265d2648fe4b712a75edfced505f3c860"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Stinkfly.cct",
+   "size": 24388,
+   "sha256": "07d73133f88f54a787d804474109ca5ffd1dc68d842991bb7ce08d92447dd3b9"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Upgrade.cct",
+   "size": 17079,
+   "sha256": "eef2600ec1801fc6ab757b9b823c641fd4ead99d56bea1482e2768f78b0eaa8a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_Wildmutt.cct",
+   "size": 28805,
+   "sha256": "dfb1d4010ecb1d15f244349135044b1303cebe9a099435bb5a0c0dad944a5ce6"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/char_XLR8.cct",
+   "size": 9742,
+   "sha256": "ef31c45f17180da24fd2c9aee0f03186c535289ef68d38c0b7904e446a72cc0b"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/empty.cct",
+   "size": 435,
+   "sha256": "7f50bac57b53e6afe323fedf1942d4c56a0fe78a068f3c6cf7564e164928127d"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/game.cct",
+   "size": 319452,
+   "sha256": "150213c545675116c54e3c2e0dda86939702eb5ea48f8ce2de923c46efad37fe"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/map_Factory.cct",
+   "size": 269498,
+   "sha256": "0abd2f15b7f5b99d9f9595168e03860c9403db4d05b78d60d40c960219729190"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/map_Micro.cct",
+   "size": 231483,
+   "sha256": "ac094157f6d288ff61bbd8090cff7e4f93b6fc68b9cc2be137eeb9579224359a"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/map_Rafters.cct",
+   "size": 196290,
+   "sha256": "384c491281391b1a9664cb267a0492dc7c31a7ab586243aef02eb7c0eb8b5e43"
+  },
+  {
+   "path": "www.cartoonnetwork.jp/game/0007/map_Sewer.cct",
+   "size": 285161,
+   "sha256": "2f64d0cc394fb2bd4edb14fb203bd24a9a538c2cd2f5540d79c6ec65ee836362"
+  }
+ ]
+}

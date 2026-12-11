@@ -1,0 +1,19 @@
+{
+ "id": "f3b28d23-00fb-4e9f-998e-e9cbab3f3028",
+ "title": "Tom and Jerry's Cheese Caper",
+ "platform": "Shockwave",
+ "url": "http://localflash/iceboxCN/Tom%20and%20Jerry%20-%20Tom%20and%20Jerry.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/tandj.dcr",
+   "size": 88847,
+   "sha256": "121eee2a4f6d22003a0a8eb587513ef8132e5ec86328297fefa48fde4c0044ec"
+  },
+  {
+   "path": "localflash/iceboxCN/Tom and Jerry - Tom and Jerry.dcr",
+   "size": 97007,
+   "sha256": "5e92164db4a7c68405bf40265fb3cde5545a74704ad9a053be72d0462383b153"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "4dd11345-fe06-4dce-8e9c-9ed20900923f",
+ "title": "Cannonball Follies 2",
+ "platform": "Flash",
+ "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/1136/original/cannonball_follies_2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/1136/original/cannonball_follies_2.swf",
+   "size": 1209843,
+   "sha256": "d537797b10d4130fe137218d12b5fd47584a36fa545285657716ef3d6e11741c",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 20.0,
+    "frames": 90,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "finishedloading",
+     "loading",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

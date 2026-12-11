@@ -1,0 +1,44 @@
+{
+ "id": "3315dc02-119f-4d84-8e1b-3ec25cb7092c",
+ "title": "My Gym Partner's a Monkey: Monkey Mail",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/MyGymPartnersMonkey-MonkeyMail.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/MyGymPartnersMonkey-MonkeyMail.swf",
+   "size": 1470349,
+   "sha256": "4e86ba3b991ab50bdbac2092ae67a5856ed02d46e09680a2b59a2d88723b6d3f",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 167,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

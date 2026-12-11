@@ -1,0 +1,19 @@
+{
+ "id": "65fbb032-95b6-4511-bf05-8d7e655e3396",
+ "title": "Birthday Hunt",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/birthday_hunt/game.dcr --setExternalParam \"sw1\" \"/english/play/tools/img/billboards/10birthday/billboard.gif\" --setExternalParam \"sw2\" \"5\" --setExternalParam \"SRC\" \"game.dcr\"",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/birthday_hunt/game.dcr",
+   "size": 938768,
+   "sha256": "99184483940edf6131405ec8b54f9b00aac6e3fabae460679806eb0ec245200e"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/birthday_hunt/game.dcr",
+   "size": 1011297,
+   "sha256": "a0b5cbf255781156c25e4209bed22ca9f98d0980723e2ba54560c7da2381fe8c"
+  }
+ ]
+}

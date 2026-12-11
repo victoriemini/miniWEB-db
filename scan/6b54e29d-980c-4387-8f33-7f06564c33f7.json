@@ -1,0 +1,30 @@
+{
+ "id": "6b54e29d-980c-4387-8f33-7f06564c33f7",
+ "title": "Dexter's Laboratory: Clickatron",
+ "platform": "Flash",
+ "url": "http://www.v-ro.com/work/Click_a_tron.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.v-ro.com/work/Click_a_tron.swf",
+   "size": 125798,
+   "sha256": "07b121d3c11176bf1d805fb1bba2cb8141d5fcffa511d0b929cac7c58ee8a15a",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 160.0,
+    "height": 160.0,
+    "fps": 12.0,
+    "frames": 161,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

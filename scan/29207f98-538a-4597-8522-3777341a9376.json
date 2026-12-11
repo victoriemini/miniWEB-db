@@ -1,0 +1,35 @@
+{
+ "id": "29207f98-538a-4597-8522-3777341a9376",
+ "title": "Trick or Treat Beat!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/games/cc/trickortreatbeat/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/treaten/game.dcr",
+   "size": 707348,
+   "sha256": "57d60b7ec5879587ea5182bf416a5b56fea4380dbdfe24ab6722dd9e4d31269e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/treaten/sound.cct",
+   "size": 183120,
+   "sha256": "dbada71d4325b056cc983d8dc4a4e175fa6b3a1118b5b506adff52cce9a1ad6d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/cc/trickortreatbeat/game.dcr",
+   "size": 886211,
+   "sha256": "3c961d9228cda631df72c30bb00b31d81510159535391ad2de91d32774167537",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/cc/trickortreatbeat/sound.cct",
+   "size": 183120,
+   "sha256": "dbada71d4325b056cc983d8dc4a4e175fa6b3a1118b5b506adff52cce9a1ad6d"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/cc/trickortreatbeat/sp/game.dcr",
+   "size": 815129,
+   "sha256": "7a6832cd2afbdc2aa2391498d2547157e0fbd47b3a7a9f9c5cc110b7662d5e1e"
+  }
+ ]
+}

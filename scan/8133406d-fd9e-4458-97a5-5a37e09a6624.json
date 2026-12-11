@@ -1,0 +1,20 @@
+{
+ "id": "8133406d-fd9e-4458-97a5-5a37e09a6624",
+ "title": "NASCAR Wacky Races Game",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/games/nascar/nascar.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/nascarwacky_it.dcr",
+   "size": 451641,
+   "sha256": "a2a1b92b9c75c4cf1f68a878a8bfa5da523d39f7a567c880e7e934e0e2dd2461"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/nascar/nascar.dcr",
+   "size": 462102,
+   "sha256": "8b2fb85fd1fa9227d8c0aa019b5534ddd8cb21b5c5a6da9f47f64915f5df755a",
+   "main": true
+  }
+ ]
+}

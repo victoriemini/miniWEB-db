@@ -1,0 +1,24 @@
+{
+ "id": "d3a1b9b9-bda9-4f0c-95c2-53b1cbbdb4af",
+ "title": "Kick-the-Can",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/cc_kickthecan/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/kick_the_can/game.dcr",
+   "size": 991731,
+   "sha256": "83d5426fcc70cc42ee7eea51b119177cc818b88c69c1563df0adbaa0ed13b99f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/cc_kickthecan/game.dcr",
+   "size": 682066,
+   "sha256": "8d71ad355ff5672ae62ab58242b5d0d45dae183f339b8ee94f496373cd20a510"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/kickthecan/KickCan_It.dcr",
+   "size": 913165,
+   "sha256": "2ba93d1a1495ccfe8765cc25d862dd4a84815bfae473cf5452088c58a528d012"
+  }
+ ]
+}

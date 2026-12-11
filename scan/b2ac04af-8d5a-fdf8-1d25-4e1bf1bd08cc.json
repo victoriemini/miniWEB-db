@@ -1,0 +1,38 @@
+{
+ "id": "b2ac04af-8d5a-fdf8-1d25-4e1bf1bd08cc",
+ "title": "Perfect Hair Forever: The Ninth Level of Power",
+ "platform": "Flash",
+ "url": "http://i.adultswim.com/adultswim/games2/game-files/theninthlevelofpower/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/theninthlevelofpower/game.swf",
+   "size": 1068544,
+   "sha256": "b9677c2dc1e51bfcdaeb87f97984ae16bd46e5261bbf94069c8e166fd7f9dc72",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 335,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

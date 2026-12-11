@@ -1,0 +1,98 @@
+{
+ "id": "e6be58d9-ea6b-424d-a584-d19bab261afb",
+ "title": "Patitas Crunch! - La Patita Que Hace Crunch",
+ "platform": "Flash",
+ "url": "http://www.cemece.com.ar/cntest/patitas/demo/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cemece.com.ar/cntest/patitas/demo/index.html",
+   "size": 2165,
+   "sha256": "f9caadc3926105ddc18fde4bee96cf82a2bca8ee747e8b59b9ea56277c02fe4f"
+  },
+  {
+   "path": "www.cemece.com.ar/cntest/patitas/demo/SkinOverPlay.swf",
+   "size": 3121,
+   "sha256": "be263806cc5d3cd5a041a481697f6f094a021cd7a47f490a99343b546c6a8e0e",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "fl.video.skin",
+     "SkinOverPlay_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cemece.com.ar/cntest/patitas/demo/tester.swf",
+   "size": 522316,
+   "sha256": "2897d64ef8ec31977475d9806c147d983e1d9cd7169b7d11bc2cec69e187bbdf",
+   "swf": {
+    "version": 10,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 176,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "fl.video",
+     "tester_fla",
+     "com.patitas.components",
+     "com.patitas.model",
+     "com.patitas.game",
+     "org.mnavarro.utils",
+     "mx.core",
+     "org.mnavarro.event",
+     "org.mnavarro.display",
+     "com.patitas"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "back_to_home_intro",
+     "game_intro",
+     "home_intro",
+     "pre_game_intro",
+     "video_intro_frame",
+     "win_intro"
+    ]
+   }
+  }
+ ]
+}

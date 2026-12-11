@@ -1,0 +1,228 @@
+{
+ "id": "e19a3b90-a4a4-cf9a-8b69-ee567d47257a",
+ "title": "Annoying Orange Pinball",
+ "platform": "Flash",
+ "url": "http://swf2.gamegape.com/8ae6da7/8ae6da7b.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf2.gamegape.com/8ae6da7/8ae6da7b.swf",
+   "size": 139158,
+   "sha256": "3d17e22f812b32afe815470d99b030c567dbf3269eefd466f811cf57fdf6637e",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 210,
+    "packages": [
+     "com.bamtang.swit",
+     "com.bamtang.game",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.cartoonnetwork.highscores"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiIntro",
+     "com.bamtang.game.pinball.LigthIntro",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/config_app.xml",
+   "size": 1029,
+   "sha256": "4b22f2ac6f19477329459c82cf5f619b9dc8dcc797a27c3c98da61d036bba41b"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/AO_content_1.swf",
+   "size": 1431491,
+   "sha256": "7e1609854411d19ab9fa8fd049a86fc29c721007fd5a6708f70f6916a8432c9e",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "AO_content_1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/AO_content_2.swf",
+   "size": 1538674,
+   "sha256": "34237014272eaf3706c7e4f754af6739d3dd4cf8df15004e07559a26466a6b98",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 172,
+    "packages": [
+     "AO_content_2_fla"
+    ],
+    "loaders": [
+     "mc_arrow_intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/AO_fruits.swf",
+   "size": 1641272,
+   "sha256": "4fcffa7141f3138f716497c706315712075900d0b60509f88be9c468a38ad21f",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 49,
+    "packages": [
+     "AO_fruits_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/AO_loader.swf",
+   "size": 25785,
+   "sha256": "6b26e523624c755327a86f6c761e3230f4f6292d1dd15493b7cb053fe6fbe48b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "AO_loader_fla"
+    ],
+    "loaders": [
+     "AO_loader_fla.LoadingProgress_2",
+     "AO_loader_fla.MainTimeline",
+     "AO_loader_fla.PreLoaderOut_6",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/AO_sounds.swf",
+   "size": 1034443,
+   "sha256": "d3ff3704530fce19c1581e49b786f7bb947a13dad8676a25120dc6e2360c1495",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 99,
+    "packages": [
+     "AO_sounds_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/assets.xml",
+   "size": 125,
+   "sha256": "2abe9c7c7d9f188d5d59a225eae04cabd6ab897f5f013730e087730f88eac177"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/levels/missions_00.xml",
+   "size": 2618,
+   "sha256": "26ade4569849ac3c07c79900fbcabc9b92704d769e6f5b34f73565d413f88d12"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/levels/missions_01.xml",
+   "size": 1639,
+   "sha256": "8851a239734d2aa3a5fb903d30028681fe491b07148ba6a5459d2f1ee2947c68"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/levels/table_00/table_00.xml",
+   "size": 23681,
+   "sha256": "292c7801b12c77dba77c26d2e901f056d386a22bbc983ebbd1bc84b1d3dab825"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/levels/table_00/table_01.xml",
+   "size": 20753,
+   "sha256": "5972b41a7d997f2aa05ead42378e1f0936814a5cc67af0e8f0392de15e18fa50"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/settings.xml",
+   "size": 601,
+   "sha256": "2598dce0e69756fa5c4e5b850e06cc469e3f1a7ab8cee6a6bb72bfae0f0b9280"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/sounds.xml",
+   "size": 6633,
+   "sha256": "fa336de7dd9f7acf1189512df3cc80807afde977c4a055c3c3dc2d78f013cbaf"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/global/urls.xml",
+   "size": 1038,
+   "sha256": "c1dd9807c5c0b3f15879b46bacc80877dff8a1ab628758d902811057f3ba7f8f"
+  },
+  {
+   "path": "swf2.gamegape.com/8ae6da7/root/localized/en-US/texts.xml",
+   "size": 7831,
+   "sha256": "520293b3fa8cc8f41ac7d89c933d884b3927e8a3763afc8ab37c8b719c61698a"
+  }
+ ]
+}

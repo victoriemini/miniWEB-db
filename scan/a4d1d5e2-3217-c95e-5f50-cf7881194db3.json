@@ -1,0 +1,110 @@
+{
+ "id": "a4d1d5e2-3217-c95e-5f50-cf7881194db3",
+ "title": "Refriger-Raiders",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/tj/refrigerraiders/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cloud.mariogames.be/mariogames/mariogames-205/tom-and-jerry-refriger-raiders.swf",
+   "size": 886956,
+   "sha256": "4eb53cd8eae5d7856bb111f7c61384cecc9a41717262737172aa3f9a05eb2bb0",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/tj/refrigerraiders/achieveGame.swf",
+   "size": 912722,
+   "sha256": "7f97578f050ebe98b7bea569153b5556c091ce2bef14fec6e9904146af8a0d9c",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/tj/refrigerraiders/stats.xml",
+   "size": 880,
+   "sha256": "24ac43e6bc8fcd9d573c6ed0481b0934f5409b718d0df83d9020fc2a82414807"
+  },
+  {
+   "path": "www.cartoonnetwork.com/games/arcade/tj/refrigerraiders/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/tomandjerry/refriger_raiders/tomjerry_game.swf",
+   "size": 2748335,
+   "sha256": "34774364f7223ba525f53830ea8d0b6a9ec684b867c857da19d52a89b869d1d0",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 77,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  }
+ ]
+}

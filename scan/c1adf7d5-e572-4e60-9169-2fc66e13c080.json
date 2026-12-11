@@ -1,0 +1,160 @@
+{
+ "id": "c1adf7d5-e572-4e60-9169-2fc66e13c080",
+ "title": "B. Happy Episode 3: The Case of the Bawling Baby",
+ "platform": "Flash",
+ "url": "http://bhappy.x10host.com/bhep03.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ads.web.aol.com/file/adsWrapper.js",
+   "size": 7863,
+   "sha256": "41ca8b124fa798d83bd2fbcb136edfdfd9ec14997df44a47b01e150dfaf61d8a"
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase3.swf",
+   "size": 2171931,
+   "sha256": "7083f7f855707274732f71fe1ef165150c70e7e787f43aff101066af095cda37",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 3974,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase3x.swf",
+   "size": 1053419,
+   "sha256": "5a0e9d87bc4170087c989a2b9fad00f2b66d016b6fe14a9c235ce58703ba86ea",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 1645,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase3y.swf",
+   "size": 905078,
+   "sha256": "b2792d1eabeb151f04c349430a398210fba8b12275d33db568066516116383c1",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 1790,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhep03.html",
+   "size": 4520,
+   "sha256": "71174ba59328d6b8c0f075119e1a265abd7a6da032fa504179f6a7c9543ef0fc",
+   "main": true
+  },
+  {
+   "path": "bhappy.x10host.com/bhep03.swf",
+   "size": 93000,
+   "sha256": "d41e78af6f1ac0be9943d5f01523b232b7ed8551c41e243437dd7f60af8833d0",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 500,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhop0203.swf",
+   "size": 737996,
+   "sha256": "ad488c9d4126e988e4bf78e479c347f5891b46df32758d743b33e0278f42cb61",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 2581,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhopening3.swf",
+   "size": 217808,
+   "sha256": "76e2db0fd2d393651db1192008b5c1c624a9fc55b10102fc1e05db33f7c826c8",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 601,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/tools/js/play.js",
+   "size": 1461,
+   "sha256": "b80f4f9ffc6320061e692cd6795c3dc336a01140ae1e60302c62bfe6a46e0a35"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/mnfinder.js",
+   "size": 3959,
+   "sha256": "3b309a6355a943d3dedf120d77d9051c9524ec50020ec23cbf899615a6544042"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/subnavfinder.js",
+   "size": 2899,
+   "sha256": "37dba96bd4861a305617cd64fbbc9d18c3ff64a75dca41a65df447f72eccb733"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/utilities.js",
+   "size": 11282,
+   "sha256": "351e2b018a8ac0c4bf409cc2e47f6421c7db5afa41e8380b796c0b1f9f3535aa"
+  }
+ ]
+}

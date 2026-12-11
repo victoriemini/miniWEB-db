@@ -1,0 +1,32 @@
+{
+ "id": "3e575f6a-f9da-417d-944a-809cb57e94a1",
+ "title": "Wacky Races: Matching Pairs",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/WackyRacesMatchingPairs/Wacky%20Races%20-%20Matching%20Pairs.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/WackyRacesMatchingPairs/Wacky Races - Matching Pairs.swf",
+   "size": 62200,
+   "sha256": "228f7e97ca1cd86a78945d14ab7180d1e474fcf767bd8827b55a8daeea44e9ba",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 21.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "1dcb2926-decc-fa28-d9a1-b752b8922bcb",
+ "title": "Foster's Home for Imaginary Friends: Gallery of Imagination",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/galleryofimagination/fstrs_loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/galleryofimagination/fstrs_loader.swf",
+   "size": 5713,
+   "sha256": "326055d399cb2ebeddbb718ce49a5ae69f0971d50e2c30e97709c90dd0a90653",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

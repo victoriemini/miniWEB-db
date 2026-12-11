@@ -1,0 +1,70 @@
+{
+ "id": "ca0453ee-a6b1-16db-af08-0f92f9b64d5d",
+ "title": "Cartoon Cartoon: Food Bash",
+ "platform": "Flash",
+ "url": "http://localflash/CNFoodBash/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/CNFoodBash/game.swf",
+   "size": 326605,
+   "sha256": "77edd08d703014fa7eaeb935e667c7e8c5f5c270431415e7fca15d5e7ad9de54",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 49,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/food_bash/game.swf",
+   "size": 321495,
+   "sha256": "b02316b27ceff1bcd45e957194c2d1932ef2aae02cf35d29132b255d93aa8c93",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 49,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/foodbash/foodbash_gIT.swf",
+   "size": 333777,
+   "sha256": "6b69cf067c5cec41bb85b2ce6e8a3f5649e47bb48bd5ad01711defa1bbdfcc12",
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 49,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

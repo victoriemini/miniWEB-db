@@ -1,0 +1,25 @@
+{
+ "id": "6ddf4c98-3ed9-6e88-ae8e-a8ce1e98554f",
+ "title": "Johnny Bravo: Bad Hair Day",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/bad_hair_day/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/bad_hair_day/game.dcr",
+   "size": 152104,
+   "sha256": "7a6e8253bc7fdd00ee7ba487d04f464d2eb3501a952d8fd9a0b006eec1656cff"
+  },
+  {
+   "path": "cartoonnetwork.com.mx/play/bad_hair_day/game.dcr",
+   "size": 152482,
+   "sha256": "724017cee9c0253bc118cdb91324e949729800b1a9ee7d10cf9819c874747c5b"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/bad_hair_day/game.dcr",
+   "size": 217978,
+   "sha256": "1e1201741fa962ea43b7f5bf1f546843dbc569a682939ad7834553b6705e2b9e",
+   "main": true
+  }
+ ]
+}

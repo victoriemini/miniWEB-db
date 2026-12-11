@@ -1,0 +1,102 @@
+{
+ "id": "bc3b5a4d-bbcd-47f9-9715-a014934b5a84",
+ "title": "Fast & Gassy",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/Fast&Gassy/billyP2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/Fast&Gassy/billyP2.swf",
+   "size": 2076527,
+   "sha256": "5405a8831b3e0fe7792fcbcb7d0086f92efedf7f202884b0e5b43717ebf28d59",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 331,
+    "packages": [
+     "billyP2_fla",
+     "assets",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "caurina.transitions",
+     "com.bourre.error",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "model",
+     "com.luminicbox.log"
+    ],
+    "loaders": [
+     "assets.PreloaderAsset",
+     "assets.SplashMudAsset",
+     "assets.SplashOilAsset",
+     "assets.SplashPeeAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/Fast&Gassy/config/config.xml",
+   "size": 8336,
+   "sha256": "2872c2680a2ea06bcdbe7de948cb97bac7b929feb301723e0a44515a760d72b8"
+  },
+  {
+   "path": "localflash/iceboxCN/Fast&Gassy/sounds.swf",
+   "size": 423222,
+   "sha256": "05c7d5306b058b60552fb2c235b8377fdfb0f2a7665a46284a04623a7f84e82f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/Fast&Gassy/texts/texts.xml",
+   "size": 2805,
+   "sha256": "1f74f689478f76450ad68cd9dfcc63a35732b951a9bb366996f05adf273a598b"
+  }
+ ]
+}

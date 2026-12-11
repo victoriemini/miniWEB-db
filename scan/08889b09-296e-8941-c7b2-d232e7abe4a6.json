@@ -1,0 +1,20 @@
+{
+ "id": "08889b09-296e-8941-c7b2-d232e7abe4a6",
+ "title": "Sylvester and Tweety: Ski-Daddle!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkhq.com/games/sylvester_tweety/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/tweety_ski/game.dcr",
+   "size": 656469,
+   "sha256": "81c9c9a9f91bfc7012ea53cb7b9fe4f201299975dd3faa4c73029fe0c520491f"
+  },
+  {
+   "path": "www.cartoonnetworkhq.com/games/sylvester_tweety/game.dcr",
+   "size": 707600,
+   "sha256": "e2097424abc4706e5985085cfcc79f18a449f5bb33ac576ebac6716bd7bc5037",
+   "main": true
+  }
+ ]
+}

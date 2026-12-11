@@ -1,0 +1,74 @@
+{
+ "id": "f729f370-1d93-957a-8ca0-44bc9cd905ca",
+ "title": "Snow Brawl Fight",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/snowbrawl_fight_v2/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/snowbrawl_fight_v2/game.swf",
+   "size": 6166237,
+   "sha256": "d180b4ea3bed933c1ae6edbe9b8b372f1eef307e46534ad1ba0bb10acc04492f",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 347,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.factory",
+     "flashx.textLayout.container"
+    ],
+    "loaders": [
+     "Preloader",
+     "Sound_Intro",
+     "introMovie",
+     "myPreloader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

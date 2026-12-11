@@ -1,0 +1,91 @@
+{
+ "id": "55540d8e-8821-44a6-ba39-67aa0b9b5541",
+ "title": "Cartoon Network Puzzles: Adventure Time",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/yay_we_win.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/globalsettings.xml",
+   "size": 847,
+   "sha256": "b4cebc235ff53a040400dee71b9891e64141b90ad3c3281db2d8e097c2780b65"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings1.xml",
+   "size": 198,
+   "sha256": "9925537aea523e58f4099f1d13d2751dce754e97fe8413804e182b3782b41862"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings2.xml",
+   "size": 198,
+   "sha256": "50a1f56f0a6a384392e8fbc2474bdd8a68455a00b619b66e1c9d23d31569c85d"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings3.xml",
+   "size": 198,
+   "sha256": "4af9bee44e3e24c076b797ec82f996eda34a9008606154420d1e1384089b31f1"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings4.xml",
+   "size": 198,
+   "sha256": "091df0a1c6e221ba920994ff4b889e344daffc4417b3668fe8da194fe6cf7f26"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings5.xml",
+   "size": 198,
+   "sha256": "31c8e93ef496979a37494b72689bf0d2aaa166b75c31a402fce0bd15c57ee42a"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/settings6.xml",
+   "size": 200,
+   "sha256": "c623c716e377e440f206a0ab491578eef8d1558e0eab9f71f88f0baec4ffe03f"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/content/4/game/adventure-time-jigsaw/za/adventure-time-puzzle-za/yay_we_win.swf",
+   "size": 164354,
+   "sha256": "3ae285c097b6b811cfdf714c4424bca2f25ee988ef954c9a041dda846ff27e57",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 950.0,
+    "height": 670.0,
+    "fps": 28.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "yay_we_win_fla",
+     "fl.managers",
+     "fl.controls",
+     "fl.core",
+     "com.kodemonki",
+     "com.puzzle",
+     "fl.events",
+     "fl.containers"
+    ],
+    "loaders": [
+     "fl.containers.UILoader"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

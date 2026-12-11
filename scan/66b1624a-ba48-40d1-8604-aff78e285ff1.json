@@ -1,0 +1,51 @@
+{
+ "id": "66b1624a-ba48-40d1-8604-aff78e285ff1",
+ "title": "Super Cat Climber",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201404_caprisun/cat.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201404_caprisun/cat.swf",
+   "size": 1075588,
+   "sha256": "b813c5d577c0837e4a46f8679cefe336acbdd4be33dba3a2e8268050735f7527",
+   "main": true,
+   "swf": {
+    "version": 12,
+    "width": 1300.0,
+    "height": 900.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 89,
+    "packages": [
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.kircode.PlatformJump",
+     "cat_fla",
+     "com.kircode.AssetManager",
+     "com.omniture",
+     "com.greensock.core",
+     "mx.core",
+     "com.greensock",
+     "com.kircode.Physics",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.kircode.Sounds"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

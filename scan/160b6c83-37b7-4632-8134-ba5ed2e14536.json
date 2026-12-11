@@ -1,0 +1,36 @@
+{
+ "id": "160b6c83-37b7-4632-8134-ba5ed2e14536",
+ "title": "Keep it Tidy Johnny!",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/copa_johnny/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/copa_johnny/game.swf",
+   "size": 1543200,
+   "sha256": "417a2f5641829487712a4f7c697ca7e892c53ca7cd76bf2d175b231cd51a9b65",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 18.0,
+    "frames": 54,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

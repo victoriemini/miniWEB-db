@@ -1,0 +1,19 @@
+{
+ "id": "8651eba3-159f-e28e-e7d9-69cef853125a",
+ "title": "Cartoon Cartoons: Picnic Pick-Off",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/cc/picnicpickoff/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/cc/picnicpickoff/game.dcr",
+   "size": 603177,
+   "sha256": "c9f05b5f4664cd7fe7f977d89069148fc61b8e70e87d35aa0ba757259915f8ec"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/cn_picnic/game.dcr",
+   "size": 655713,
+   "sha256": "6c07ace921bfcd2a47d061385a01c615b31fa794371cffdd9eaaf4f78dceec71"
+  }
+ ]
+}

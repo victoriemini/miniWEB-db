@@ -1,0 +1,20 @@
+{
+ "id": "54600c34-12cc-4cb4-a40b-8cbcec590470",
+ "title": "Batman in Crime Wave",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/games/batman_crimewave/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/games/batman_crimewave/game.dcr",
+   "size": 697500,
+   "sha256": "b0720d8555ba3008bb04ea8ec0a395d7508f236cf27584849937cc043089721f",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/crimewave/game.dcr",
+   "size": 738733,
+   "sha256": "bf3fa050f8e079dcdbe5d32511f46c83ea743afa6bc65ffad604b69481b02e63"
+  }
+ ]
+}

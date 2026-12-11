@@ -1,0 +1,50 @@
+{
+ "id": "3967d793-5e16-4284-a14c-39a703e9d4cc",
+ "title": "Pink Donkey and the Fly Episode 1: Apples",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/pdep01_hack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/pdep01.swf",
+   "size": 2851945,
+   "sha256": "4835c0a8d9ab1826a79310a0d16e177459b967b40c07ed2054befbe26b08b806",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 4635,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.skyetheguy.com/WPT/pdep01_hack.swf",
+   "size": 2852042,
+   "sha256": "8f71059cd7b21ec0ebbcbbcb08e3bb539d88c33d443c395bc7cba0119ce428c8",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 4635,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

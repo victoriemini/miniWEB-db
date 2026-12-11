@@ -1,0 +1,47 @@
+{
+ "id": "84f8f6b6-8d19-ca4f-791c-b0e55fcd65f0",
+ "title": "Dropple",
+ "platform": "Flash",
+ "url": "http://CartoonNetwork4Pack/splashback.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "CartoonNetwork4Pack/data/levels.xml",
+   "size": 67965,
+   "sha256": "218028835585500cdd4e9107bc08b7ee9b50e8ae844dd0ac6ab00daae98d73ee"
+  },
+  {
+   "path": "CartoonNetwork4Pack/splashback.swf",
+   "size": 14800839,
+   "sha256": "44f34e1760fc281959114d1175e9fa10a452928d9a129c918214fc5e3796ba13",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 283,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

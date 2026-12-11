@@ -1,0 +1,60 @@
+{
+ "id": "ccdbb1b2-bb97-47f0-80c5-e92ec52d82e6",
+ "title": "Dance of Doom",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/344/game/dance-of-doom/uk/danceofdoom-en/dr.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/344/game/dance-of-doom/uk/danceofdoom-en/dr.swf",
+   "size": 7344783,
+   "sha256": "4c3ab700d671a60d319f5c78e294c456a92a4a595bcb09c58ac5a800715a4588",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 750.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 120,
+    "packages": [
+     "com.game",
+     "caurina.transitions",
+     "org.osflash.signals",
+     "dr_fla",
+     "com.menu",
+     "com",
+     "treefortress.sound",
+     "com.adds",
+     "com.utils",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "fl.motion"
+    ],
+    "loaders": [
+     "Preloader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

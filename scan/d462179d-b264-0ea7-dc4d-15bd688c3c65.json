@@ -1,0 +1,35 @@
+{
+ "id": "d462179d-b264-0ea7-dc4d-15bd688c3c65",
+ "title": "Scooby-Doo: 1000 Graveyard Dash",
+ "platform": "Flash",
+ "url": "http://files.gamezhero.com/game/beb/3d8/beb3d884d3e1a186/data/scoobydoo1000graveyarddash.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gamezhero.com/game/beb/3d8/beb3d884d3e1a186/data/scoobydoo1000graveyarddash.swf",
+   "size": 271858,
+   "sha256": "5b3df809a4db6ce11dcaba678f3200e7f3a511efa39ca43b71729ed5d2d6fb16",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 86,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

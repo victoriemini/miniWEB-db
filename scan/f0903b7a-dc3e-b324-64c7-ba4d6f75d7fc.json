@@ -1,0 +1,19 @@
+{
+ "id": "f0903b7a-dc3e-b324-64c7-ba4d6f75d7fc",
+ "title": "The Powerpuff Girls vs The Rowdyruff Boys",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/rowdyruffboys/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/rowdyruffboys/game.dcr",
+   "size": 433017,
+   "sha256": "89c65c3d4f0031397bd7a1adbfae26c7aecc7782eb07cc41ebed89e92d87b804"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/vsrowdyruffboys/ROWDYRUFFIT.DCR",
+   "size": 432076,
+   "sha256": "71cb2b67eee08acfeb0f2136642c557d4f87b96c3bf7092bce7074a99f58bdc2"
+  }
+ ]
+}

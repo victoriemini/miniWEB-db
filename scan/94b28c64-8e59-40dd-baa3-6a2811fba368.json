@@ -1,0 +1,24 @@
+{
+ "id": "94b28c64-8e59-40dd-baa3-6a2811fba368",
+ "title": "Cartoon Cartoon Summer Resort Episode 1: Pool Problems",
+ "platform": "Shockwave",
+ "url": "http://i.cartoonnetwork.com/games/cc/summerresort/1.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/italianep.dcr",
+   "size": 522515,
+   "sha256": "c4d6f7e3003f8b0dfd58cf96be6e52e44ec508461a6c0c107f0e8d696276cfe9"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/cc/summerresort/1.dcr",
+   "size": 525930,
+   "sha256": "354b78b0163ce911f3cd230691bd36dbe63a9b56222658273bce32cb077827bc"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/pool_problems/game.dcr",
+   "size": 542337,
+   "sha256": "f84b1e7acabaae6a11a08c577f40c157d0bde4815cadac5d2a694d9e284c0d36"
+  }
+ ]
+}

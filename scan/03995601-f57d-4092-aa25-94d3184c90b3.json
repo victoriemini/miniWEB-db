@@ -1,0 +1,62 @@
+{
+ "id": "03995601-f57d-4092-aa25-94d3184c90b3",
+ "title": "The Fright Before Christmas",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/microsites/billymandy/games/frightbeforechristmas/Evil_Toys.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/billymandy/games/frightbeforechristmas/Evil_Toys.swf",
+   "size": 2904843,
+   "sha256": "6ecb5762445d8d1e4cf1d3f626a05f8a24039b30b0dee2c8fdce262842e1b033",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 199,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "LOADING"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/billymandy/games/frightbeforechristmas/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

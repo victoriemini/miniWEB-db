@@ -1,0 +1,54 @@
+{
+ "id": "0a26a930-c2b8-d95d-588d-ef3b1068b08d",
+ "title": "I Object!",
+ "platform": "Flash",
+ "url": "http://i.adultswim.com/adultswim/games2/game-files/iobject/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/iobject/game.swf",
+   "size": 715974,
+   "sha256": "ec4c9d4a82a1e82ba3093493d533114f7304129d871ee4b4a7b5e52f9a65cd44",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 99,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "i.adultswim.com/adultswim/games2/game-files/iobject/tracker.swf",
+   "size": 29,
+   "sha256": "78e43a17061a6f74f4e3048213636f387401529147c20572897057980cca287e",
+   "swf": {
+    "version": 6,
+    "width": 10.0,
+    "height": 10.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

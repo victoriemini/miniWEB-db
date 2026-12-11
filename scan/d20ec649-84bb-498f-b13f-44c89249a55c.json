@@ -1,0 +1,280 @@
+{
+ "id": "d20ec649-84bb-498f-b13f-44c89249a55c",
+ "title": "Ben 10 Ultimate Alien: Ultimatrix Unleashed",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-280/ben-10-ultimatrix-unleashed.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/ben-10-ultimatrix-unleashed.swf",
+   "size": 257725,
+   "sha256": "b1f965281ffcb0f07037102754eb56fe5ffa36b764bf1fb66fe9464357591465",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 151,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "net.yamago.cn",
+     "net.yamago.system",
+     "net.yamago.viral",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/AssetLibrary.swf",
+   "size": 2842683,
+   "sha256": "29a802568e9e8b52f725467dad3552421f96cb788d15ef00237f625a11f43ef3",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 395,
+    "packages": [
+     "AssetLibrary_fla"
+    ],
+    "loaders": [
+     "mc_ua_stalker_intro_screen"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/data/dtAlienConfig.xml",
+   "size": 3941,
+   "sha256": "19205b6ebcca60473510cc67d8957a8db752983700bfaca0e6e1fc1bccd5383c"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/data/dtBoss.xml",
+   "size": 30473,
+   "sha256": "48286e022f8d6c66823a22920d8db2e302971d2a153e770a858c0d54688331bc"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/game_config.xml",
+   "size": 326,
+   "sha256": "8f5be459c4f09d5d6b03756aa1d6a7879f6aa9c2d89b691b5e41962442561557"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level00/general.xml",
+   "size": 1932,
+   "sha256": "fb21b9cf43cce32633baf817ddb648e26d1b22bcb25059d22056673c7610cc02"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level00/lvl01.xml",
+   "size": 25862,
+   "sha256": "344d33698baabde701b0d639be33e66a6a5c98bce24b25401c63fe7ade72c5af"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level01/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level01/lvl02.xml",
+   "size": 8865,
+   "sha256": "c80b9cfc25bcf83d3b9e6d878e148516615cf5a238c281927e85feafef41df3f"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level02/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level02/lvl03.xml",
+   "size": 21262,
+   "sha256": "15326fa6f9caf77b211cdfe25d3ee2f973b33c27e9196db7bfcc29b6f6e1e055"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level03/general.xml",
+   "size": 1930,
+   "sha256": "865c3868966c3761f44be84928986d8f859cac3e764d2c9ac5e39720e6d36192"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level03/lvl04.xml",
+   "size": 12024,
+   "sha256": "7822a2d752c65d27b5a200eb36787df16f61c8931e53e85e7178d9c310c235f6"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level04/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level04/lvl05.xml",
+   "size": 23998,
+   "sha256": "5269ecc9cfee7c1c48cfaf7f69c3baa68c2514dbf26a7fa61fb7ccea64621dd0"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level05/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level05/lvl06.xml",
+   "size": 2339,
+   "sha256": "cd919c2c4bdf8f5af1d24a90a81a0ae41d4d334d41af37574c998f51a3e1e87b"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level06/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level06/lvl07.xml",
+   "size": 8251,
+   "sha256": "e7eb36b57fe818ecbf1724c0436a6346743ebbb25961073ebc00ce5f92a85b05"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level07/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level07/lvl08.xml",
+   "size": 26140,
+   "sha256": "3beeaaf3161e40003e095a360ae58d4ce8d97558c5459dd6589a5fe983aa7c06"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level08/general.xml",
+   "size": 1930,
+   "sha256": "5afba2bebdb05573942d0af038894867e95acda6e3c0e157426d2fe1957b20c5"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/games/level08/lvl09.xml",
+   "size": 12881,
+   "sha256": "2f917ad6e810b5aa02bfb3faca8cf7f217618a046a19bb335a5d38a9b850d366"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/Loader.swf",
+   "size": 66763,
+   "sha256": "3ac75069fae13eff53467ac9f6354ebaef556da919da124b164332bdf84b06b0",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.LoadingProgress_2",
+     "Loader_fla.MainTimeline",
+     "preloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/SoundLibrary.swf",
+   "size": 927898,
+   "sha256": "7960e297e18708ae324ab9e2c7f38f03f8d6512abb04eb85de289070d5c96005",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 118,
+    "packages": [
+     "SoundLibrary_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/sounds.xml",
+   "size": 8219,
+   "sha256": "50a535c43e1c62f71b0c619280a783cbf6a32e21354932cb47c586c6e888d00f"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/strings/strings.xml",
+   "size": 7530,
+   "sha256": "85adee9cfe95c5cbc2d704b6cd14f88a6a73ec3699575ff30665881f7d26422b"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/urls.xml",
+   "size": 2090,
+   "sha256": "03f991fb16ddefc21c4ce976ef3a84358907fc04161d4469641f466718f33938"
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/demo/world.swf",
+   "size": 1085169,
+   "sha256": "cf78b2592ef647c00e6599f4d23dd4c244b6ace256db39bad1dd17e95ab47fb3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 690,
+    "packages": [
+     "world_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-280/global_config.xml",
+   "size": 402,
+   "sha256": "b86845c588e262f3a754d9e49ad3d891331f16c43c6d5211dfce0972d8bb0541"
+  }
+ ]
+}

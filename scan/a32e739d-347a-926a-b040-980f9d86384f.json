@@ -1,0 +1,264 @@
+{
+ "id": "a32e739d-347a-926a-b040-980f9d86384f",
+ "title": "Bookin' Cook",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/chowder/bookincook/preload.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/config.xml",
+   "size": 525,
+   "sha256": "771516b35db34311a63be6f408572194cd04fb31cd46c2a6d04cae770bdcfa64"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/game.swf",
+   "size": 16090,
+   "sha256": "ba87f4c258a8bfc094bd175248e77757ea77b99f648ad7ec009906e5044ec6a9",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "net.yamago.Chowder",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.deprecated",
+     "com.cartoonnetwork.AchievementSystem",
+     "net.yamago.system",
+     "com.cartoonnetwork.connect",
+     "net.yamago.utils",
+     "bidon.box"
+    ],
+    "loaders": [],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/main.swf",
+   "size": 402590,
+   "sha256": "642f32685474b5922b10823a681484da71334624a2c4d303bdf2f07485bf258f",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 56,
+    "packages": [
+     "net.yamago.Chowder",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "main_fla",
+     "com.cartoonnetwork.AchievementSystem",
+     "net.yamago.system",
+     "net.yamago.deprecated",
+     "com.cartoonnetwork.connect",
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/MgrMusicAS2.swf",
+   "size": 18464,
+   "sha256": "444c5bd7d0497c9faf4482cde0c6dc5fb8fca8527baef394cba6a6adc10e22b5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/MusicAS2Library.swf",
+   "size": 358053,
+   "sha256": "1f8ee9b10bcc4d25691f33141f10ec09dd98e5cbc7090abe37d735c412315724",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/preload.swf",
+   "size": 74633,
+   "sha256": "d2d92a278ac60b022b59c5517f077ed032e0de7dff7427feaa40b2289a772c28",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 86,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.lang",
+     "net.yamago.Chowder",
+     "preload_fla",
+     "net.yamago.system",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "LOADER",
+     "net.yamago.Chowder.Preload",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "preload_fla.fpsbg_11",
+     "preload_fla.loaderingbar2copy_2",
+     "preload_fla.loading_5"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/sound.xml",
+   "size": 1822,
+   "sha256": "5521895d11ae800d3693b214ee11fd57224c6e294f93d94cc6ba1d9eb5190e58"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/sound_Chowder.swf",
+   "size": 281239,
+   "sha256": "565cbf5bc5135bc30a4dcc6979fa88407f0cf7b13c539b824fb0314266a29143",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/chowder/bookincook/sprites.swf",
+   "size": 876922,
+   "sha256": "23a400b905bb50d4182f704ea1beccb75d838990db6dfb32a793c9eb7fc928e8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 278,
+    "packages": [
+     "sprites_fla",
+     "net.yamago.Chowder",
+     "net.yamago.gui",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.lang",
+     "fl.transitions",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "LEFT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

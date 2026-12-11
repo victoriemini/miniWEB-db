@@ -1,0 +1,64 @@
+{
+ "id": "ed1a1c4e-6462-4349-b208-eff8409099a3",
+ "title": "PetiZoo Lala: Laberinto",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/folders/200806/game_lalazip1414973347970818/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200806/game_lalazip1414973347970818/game.swf",
+   "size": 2307109,
+   "sha256": "438744b7545bdac418e3916fdccd62c3dcddd27d140431d2dc53bf410c960d3d",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 44,
+    "as": 3,
+    "classes": 134,
+    "packages": [
+     "kamuAS3_004_fla",
+     "ui",
+     "assets.ui",
+     "com.bourre.log",
+     "assets.props",
+     "com.bourre.collection",
+     "com.bourre.error",
+     "com.bourre.events",
+     "model",
+     "com.bourre.load",
+     "com.bourre.commands",
+     "com.bourre.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "com.bourre.load.XMLLoaderDeserializer",
+     "config.XMLLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200806/game_lalazip1414973347970818/xml/levels.xml",
+   "size": 950,
+   "sha256": "3b4cc13cfe2cba6b3133e5f56538228be88096e563c8524989263f18b2d459b7"
+  }
+ ]
+}

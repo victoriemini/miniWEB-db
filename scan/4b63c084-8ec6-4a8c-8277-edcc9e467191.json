@@ -1,0 +1,44 @@
+{
+ "id": "4b63c084-8ec6-4a8c-8277-edcc9e467191",
+ "title": "Camp Lazlo: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/CampLazlo-E-Card.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/CampLazlo-E-Card.swf",
+   "size": 691210,
+   "sha256": "c34de3c85bba2bce2203db95def9e332f6c58f3497c69434651dee2c4c927d0a",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 166,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Intro",
+     "Loader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "a80822d6-06f6-48fa-af65-6202485c8b57",
+ "title": "Escape from Ninja Dojo",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/344/game/escape-from-ninja-dojo/uk/ninjaacademy_cartoonnetwork_en/NinjaAcademy_CartoonNetwork_en.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/344/game/escape-from-ninja-dojo/uk/ninjaacademy_cartoonnetwork_en/NinjaAcademy_CartoonNetwork_en.swf",
+   "size": 6121873,
+   "sha256": "08f84d23bf358e580908d347410ff8f1ee795cfd8333c563e9b690a73a982059",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 599,
+    "packages": [
+     "Box2D.Collision",
+     "Playtomic",
+     "EditorPackage",
+     "Box2D.Dynamics.Joints",
+     "fl.controls",
+     "UIPackage",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "Box2D.Collision.Shapes",
+     "fl.events",
+     "Box2D.Common.Math",
+     "fl.managers"
+    ],
+    "loaders": [
+     "CPMStar.AdLoader",
+     "CPMStarLoaderScreen",
+     "Preloader",
+     "fx_splash",
+     "fx_splash_particle",
+     "preloader_fla.LoadingProgress_2",
+     "preloader_fla.PreLoaderOut_6",
+     "ui_ninja_fla.story_intro_1_44",
+     "ui_ninja_fla.story_intro_2_47",
+     "ui_ninja_fla.story_intro_3_49"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

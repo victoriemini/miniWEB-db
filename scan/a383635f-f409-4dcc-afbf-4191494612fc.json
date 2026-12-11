@@ -1,0 +1,700 @@
+{
+ "id": "a383635f-f409-4dcc-afbf-4191494612fc",
+ "title": "Star Wars: The Clone Wars - Galaxy of Heroes",
+ "platform": "Flash",
+ "url": "http://files.gameshero.com/game/802/be4/802be4495dec79f7/data/SWCWUltimateCollection.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/ahsoka_sound_swcw.swf",
+   "size": 175407,
+   "sha256": "3b276e8a036e003534cd08257659d7db8ed21f38686b63b3d5588e57c82420e5",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/ahsoreal_sound_swcw.swf",
+   "size": 193979,
+   "sha256": "8dae28ce99a91941c66668fc28ed5933b9dc8e3877514716c0e5e15f1fa1379c",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/anakin_sound_swcw.swf",
+   "size": 254376,
+   "sha256": "d2762e4aef62a5f6a50fd8bb31b66def11e71233d3f6ba8ca2e601efeed83075",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/cadbane_sound_swcw.swf",
+   "size": 210629,
+   "sha256": "a7179e00185f4d598c4a9916a392e696c706581797d87e3f35abf828f1e50a85",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/config.xml",
+   "size": 438,
+   "sha256": "349e22084ffbff3f5207324ae61ea29882239af4992990e570c4251342244407"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/config_player_swcw.xml",
+   "size": 774,
+   "sha256": "ed53d38f67831d80715dc4178a01e81e0c3a50654f5b0ab6c1009a2be6212f69"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/config_uc_swcw.xml",
+   "size": 807,
+   "sha256": "5713ddcd64fd37df32391a582f0ae42a825239252f6250ad9a128c193225afaa"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/gmaker_descript_swcw.xml",
+   "size": 16832,
+   "sha256": "7a701c8e10ef9c687dd81bc93344aaed9ef6e5c6f5697e87f662b975cbfad465"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/lang/en/main_en.xml",
+   "size": 5212,
+   "sha256": "0abce842567dcd91c9076fc583f859532dca222a961514451f60ccdacdc92f18"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/player_main_swcw.swf",
+   "size": 487223,
+   "sha256": "87dc312ba2d90b51b1fe0a49beeee67f75e9e6f04688f75bfa6a9ab8d482bc00",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 113,
+    "packages": [
+     "player_main_swcw_fla",
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.effects",
+     "bt",
+     "net.yamago.utils",
+     "help.bt",
+     "net.yamago.tools",
+     "net.yamago.event",
+     "net.yamago.gui",
+     "bidon.box",
+     "win.player"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "player_main_swcw_fla.SWCWGC_loader_10"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/player_preload_swcw.swf",
+   "size": 31366,
+   "sha256": "19c6a61685fa36967567e730fa180984d26eb7d12355ba1712aa3d38249b4cc0",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 36,
+    "packages": [
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "net.yamago.loader",
+     "player_preload_swcw_fla",
+     "com.cn.gmaker"
+    ],
+    "loaders": [
+     "bmc_preload_bg",
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader",
+     "player_preload_swcw_fla.fpsbg_8"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/player_sound_swcw.swf",
+   "size": 381560,
+   "sha256": "c204ce4e79111ebda5136ed6a812b85a5a764a1dde0a83aec50f01771ab5ae1b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/preload.swf",
+   "size": 114363,
+   "sha256": "c85ddffb28faae9b7cd6b1c37b39761f65dea76cc7ef2c3c46c8f3d75a110eba",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 99,
+    "packages": [
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.text",
+     "net.yamago.loader",
+     "com.greensock.core",
+     "net.yamago.lang",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "loadingBar",
+     "loadingBarCloseS",
+     "loadingBarInterS",
+     "loadingBarInterSAnim",
+     "loadingBarOpen",
+     "net.yamago.cn.GraphicLoaderStateCN",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderStates",
+     "net.yamago.loader.GraphicLoaderStatesInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.swultimatecollection.shell.Preload",
+     "net.yamago.swultimatecollection.shell.PreloadSWCWUC",
+     "net.yamago.system.ConfigLoader",
+     "preload_fla.LoadingProgress_12",
+     "preload_fla.PreLoaderOut_7"
+    ],
+    "families": [
+     "cn-graphic-loader"
+    ],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/ahsoka_barc_easy.xml",
+   "size": 84494,
+   "sha256": "9097307e42b251cc27ff169b48d66d41ef1d72cc82bc259e46aeab34b0da82f0"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/ahsoka_barc_hard.xml",
+   "size": 149690,
+   "sha256": "18fedd96b2cb7efe8c6b7d82db91e8c4f020f3450ea97bebff7b3df3ecd496d7"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/ahsoka_easy.xml",
+   "size": 138748,
+   "sha256": "a859b86e5b0369ccc7a78d0bacb376adf0940d9f53a0aa475701bec277bb73ea"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/ahsoka_hard.xml",
+   "size": 109922,
+   "sha256": "abfe1af7bf807823028da61e57515df50e47a79247b87d06b994eed6265fdb89"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/anakin_atrt_easy.xml",
+   "size": 91674,
+   "sha256": "d1dbd0822023a661bd1522fdb940d4c9e7e2747e51685319ccf7b3232096d642"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/anakin_atrt_hard.xml",
+   "size": 120471,
+   "sha256": "9a260436e55b3061850fc1f7d8338977db0759be4647a2fa15b3277d5ec81639"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/anakin_easy.xml",
+   "size": 132394,
+   "sha256": "5a66c6e5501da3439f02fe4aaa86c6bd91272a0a66e476d6a93057a963ea0c9a"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/anakin_hard.xml",
+   "size": 120297,
+   "sha256": "b6e14c8bc3c8a059832707769e29c7f618223280d27f307905d7215435b6e57f"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/cadbane_easy.xml",
+   "size": 115353,
+   "sha256": "7f19c1fd308ea9e2191f036e79bee58e1369f7246af59556542c6d8b75ab9418"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/cadbane_gunship_easy.xml",
+   "size": 92797,
+   "sha256": "8db0a252a83f628282df27f231a89725b4711cbffd8a0ad4b196992abe7ebaf2"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/cadbane_gunship_hard.xml",
+   "size": 63129,
+   "sha256": "0ff809407c2b8bee3a6ea847526e5d9f4f51b2f8353f70d6fd465d128b1d0449"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/cadbane_hard.xml",
+   "size": 99680,
+   "sha256": "d8b8108d8042998ccddac838b629c0a6448bbf9b7c61ac69b019e4ba14a7e8b3"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/rex_atte_easy.xml",
+   "size": 79123,
+   "sha256": "b47c2dbac2e43dfa4c96865846dbd5be8ba52004e6211bb3af81dd7eb8dddddb"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/rex_atte_hard.xml",
+   "size": 102101,
+   "sha256": "3ad0e15108019bc4ca2bcfd5863af6885cc1ae40882aa40345faae22457f3628"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/rex_easy.xml",
+   "size": 125568,
+   "sha256": "32727a1e020636d7a8d02407c100acb6ce59c57fad81c1a1ddaaa4a23b57ecd2"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/rex_hard.xml",
+   "size": 111805,
+   "sha256": "6ac8d227393355f394adb4c6f79e72384727c94c803d99a6f0b55f4ed89d842b"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/yoda_barc_easy.xml",
+   "size": 107302,
+   "sha256": "a221f13af88c4ca1614bb8df418b4450059ac58162553dc8a7bbbb151d27cab5"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/yoda_barc_hard.xml",
+   "size": 126206,
+   "sha256": "4a5ce19d4e954f7c61223a16289f6fd8c778b6b5125310b7d2694c4730004619"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/yoda_easy.xml",
+   "size": 130354,
+   "sha256": "a9e1673460cc3a5a0db6aa6b6cf5b1214014e9d4e1fce1baa24881ee086a49ba"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/save/yoda_hard.xml",
+   "size": 144682,
+   "sha256": "eb513e285fc76c9df6ecc5b1e41190dfc8fa56b3c68b8518c8b12e6728aba35f"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/shellUC.swf",
+   "size": 2561055,
+   "sha256": "d48656b30a71d8beed9671847bd52a64933e3680797fd66ab2b4b14f777855ca",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 645,
+    "packages": [
+     "net.yamago.swultimatecollection",
+     "com.cn.gmaker",
+     "shellUC_fla",
+     "net.yamago.gui",
+     "com.greensock.plugins",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "bt"
+    ],
+    "loaders": [
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/sound_swcw.xml",
+   "size": 5198,
+   "sha256": "e9820f621839d9d0d1d87a5e49b888ac454178f7a841427a35cfb0d2b96bd664"
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/sprites_characters_swcw.swf",
+   "size": 1196357,
+   "sha256": "db9b886887161e6ac4264aca3f988a3e89715dc89b67ec438651bdedce4bcd90",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 12,
+    "as": 3,
+    "classes": 448,
+    "packages": [
+     "sprites_characters_swcw_fla",
+     "com.cn.gmaker",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "invisible.box",
+     "bmc_RexMines.content",
+     "bmc_RexMines_Solo.content",
+     "net.yamago.system",
+     "net.yamago.event",
+     "bidon",
+     "invisible.disk.*invisible"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/sprites_swcw.swf",
+   "size": 2351979,
+   "sha256": "356378e3715019b471fb946ffd64dd67e8ac3053f23f591b713364d730127f18",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1079,
+    "packages": [
+     "sprites_swcw_fla",
+     "com.cn.gmaker",
+     "bmc_Boss",
+     "bmc_TurretLaser.content",
+     "net.yamago.templates",
+     "bmc_Generator.content",
+     "bmc_GeneratorX2.content",
+     "bmc_HSMissileLauncher.content",
+     "bmc_goal",
+     "net.yamago.effects",
+     "bmc_Boss_1111.content",
+     "bmc_WallSwitchable.content"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/StarWarsCW_player.swf",
+   "size": 131435,
+   "sha256": "d7fd8e62910e901c7bf13661d1db2dc2bb44090a333aa4ad1d8a27b1576e8163",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 550.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 198,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "net.yamago.effects",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.math",
+     "net.yamago.loader",
+     "net.yamago.system",
+     "net.yamago.gui",
+     "com.cartoonnetwork.apps",
+     "Tracker"
+    ],
+    "loaders": [
+     "com.cn.gmaker.player.main.PreloadPlayer",
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/SWCWUltimateCollection.swf",
+   "size": 175663,
+   "sha256": "dab577a4ec5f4e80cfbcd2d5c81310620ba76f0b4e9bf71ca86a98a76df7f634",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 251,
+    "packages": [
+     "com.cn.gmaker",
+     "net.yamago.swultimatecollection",
+     "net.yamago.gui",
+     "com.greensock.plugins",
+     "net.yamago.event",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.effects",
+     "net.yamago.shell",
+     "net.yamago.templates",
+     "net.yamago.text",
+     "com.greensock.core"
+    ],
+    "loaders": [
+     "com.cn.gmaker.template.Preload",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/tc_1Level_swcw.swf",
+   "size": 1112426,
+   "sha256": "2c0ef44b58beb7d65b16337f75b800bdd9299b086d47e92cbc51a9724e04a359",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 86,
+    "packages": [
+     "tc_1Level_swcw_fla",
+     "com.cn.gmaker",
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/ucshell_sound_swcw.swf",
+   "size": 124576,
+   "sha256": "b9402473bdf5e3befa6b9a435c08e2df95b065cbb1903410d4564ddf33d21b5f",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/802/be4/802be4495dec79f7/data/yoda_sound_swcw.swf",
+   "size": 249380,
+   "sha256": "102ff943a320dbc16fcbd01e1e36247b47e06d23df062857d08140a0ec8a68df",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

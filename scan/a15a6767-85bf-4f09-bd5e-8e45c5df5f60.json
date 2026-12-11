@@ -1,0 +1,50 @@
+{
+ "id": "a15a6767-85bf-4f09-bd5e-8e45c5df5f60",
+ "title": "Bugs Bunny in Elmer's Revenge",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/boom_bugs_bunny/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/boom_bugs_bunny/game.swf",
+   "size": 468641,
+   "sha256": "ac3ddbcbcd9d930aca402ae6b5af33a1f8e264376b77913ed40e013a76a37d67",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bugs_bunny/game.swf",
+   "size": 471923,
+   "sha256": "e891c5e263ed1e074502d52e005d2e0e7a7902f7cc09f63c073bdfc9da58c12c",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

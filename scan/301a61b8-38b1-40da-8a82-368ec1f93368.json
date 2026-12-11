@@ -1,0 +1,68 @@
+{
+ "id": "301a61b8-38b1-40da-8a82-368ec1f93368",
+ "title": "O Labirinto do Blu",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/folders/200810/terrorgameptzip2155336037465062/game.PT.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200810/terrorgamelazip18573324964312685/game.ESP.la.swf",
+   "size": 337731,
+   "sha256": "c87df1a82ed0fbe2cda6e2075dfa4951cc63fdc93da7fb7620aed29c89f06fee",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "game_fla"
+    ],
+    "loaders": [
+     "game_fla.AnimationLoading_193"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200810/terrorgameptzip2155336037465062/game.PT.swf",
+   "size": 335774,
+   "sha256": "f20f3d5027b1b828877677efade3a6c788a16c4a8792ee1f45970ba28b150990",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 53,
+    "packages": [
+     "game_fla"
+    ],
+    "loaders": [
+     "game_fla.AnimationLoading_193"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "7f667268-e36c-4dfa-bc5a-3da07b5c4e99",
+ "title": "Listerine Kids Agente Cool Blue: Presentamos al... ¡Agente Cool Blue!",
+ "platform": "Flash",
+ "url": "http://cemece.com.ar/listerine/promo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cemece.com.ar/listerine/config/config.xml",
+   "size": 7136,
+   "sha256": "a478d1440dd222e72a2ca414df42140f02aa63a087528d0bf120bbdb1ba11479"
+  },
+  {
+   "path": "cemece.com.ar/listerine/game.swf",
+   "size": 854886,
+   "sha256": "b2204aae568f4aad2e2ac72dae7c8a52662ad0228301c4c23bf6bab031953eda",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 235,
+    "packages": [
+     "Listerine_fla",
+     "com.bourre.load",
+     "ui",
+     "com.bourre.collection",
+     "com.bourre.log",
+     "listerine",
+     "com.bourre.error",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "assets",
+     "com.luminicbox.log",
+     "gs"
+    ],
+    "loaders": [
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "cemece.com.ar/listerine/promo.swf",
+   "size": 404575,
+   "sha256": "2e84f029892fa3bb99bd2f134905d5bff75cf58ce477afee47e786e9d23d2099",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 30.0,
+    "frames": 235,
+    "as": 3,
+    "classes": 44,
+    "packages": [
+     "fl.video",
+     "agent_cool_blue_fla",
+     "com.listerin.sections",
+     "com.listerin"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/listerine/sounds.swf",
+   "size": 246878,
+   "sha256": "1334d0eefaef498ca12d67c2fdacb879c555e89ef7b4318da90665f64fb25d50",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 23,
+    "packages": [],
+    "loaders": [
+     "Intro",
+     "Splash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/listerine/texts/texts.xml",
+   "size": 617,
+   "sha256": "91c749f855b8de1b66e1b0270a3d627b66bd1af0bdf24d426423141e62266fd5"
+  }
+ ]
+}

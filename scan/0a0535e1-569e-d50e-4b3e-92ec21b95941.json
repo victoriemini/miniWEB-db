@@ -1,0 +1,35 @@
+{
+ "id": "0a0535e1-569e-d50e-4b3e-92ec21b95941",
+ "title": "Scooby-Doo: Haunts for the Holidays Part 3 - The Last Act",
+ "platform": "Flash",
+ "url": "http://cdn.wowsomegames.com/swf/Scooby-Doo-The-Last-Act.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cdn.wowsomegames.com/swf/Scooby-Doo-The-Last-Act.swf",
+   "size": 3668124,
+   "sha256": "98c1fdc7d1f0dfbe6639f4cef35771ef54cfbc17d6d49801b9d36f9f22f9686a",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 120,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": [
+     "Intro"
+    ]
+   }
+  }
+ ]
+}

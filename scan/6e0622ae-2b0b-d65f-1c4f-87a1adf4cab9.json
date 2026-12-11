@@ -1,0 +1,37 @@
+{
+ "id": "6e0622ae-2b0b-d65f-1c4f-87a1adf4cab9",
+ "title": "Cartoon Cove Mini Golf",
+ "platform": "Flash",
+ "url": "http://swf1.gamegape.com/e1469dbe.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "swf1.gamegape.com/e1469dbe.swf",
+   "size": 1940451,
+   "sha256": "152bf3193de2a025393b4e40c14b0335ba653e5d8b14293d3880c1f10a363d82",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 71,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

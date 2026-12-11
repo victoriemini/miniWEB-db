@@ -1,0 +1,80 @@
+{
+ "id": "599a3219-c320-4352-a8cb-f6ee2c7d2f81",
+ "title": "Hero: 108 Presents \"Lin Chung in... Rabbit Attack",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/rabbitAttack/rabbit_attack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/rabbitAttack/_cutscenes.swf",
+   "size": 2994131,
+   "sha256": "cfedaf55c2ebbd975390435bd828019cde0224efde7413a8380f5e31230cfffc",
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/rabbitAttack/rabbit_attack.swf",
+   "size": 2372157,
+   "sha256": "3de7da411ae4e4bebcd962f36db3e8e305b173de70e225b9f94e4f43ca9af523",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 147,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "mochibot.com/my/core.swf",
+   "size": 622,
+   "sha256": "6fd84b2bacd2eae40c290f9f2c4bcbe19a3167f6d6770141256955217adb5826",
+   "swf": {
+    "version": 5,
+    "width": 400.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "586268c0-d9ba-4ecf-b33d-5518bcc82c6a",
+ "title": "Chronopolis",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkasia.com/games/ben10-omniverse/chronopolis/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  },
+  {
+   "path": "api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf",
+   "size": 44,
+   "sha256": "38fd20f81f8e1a982d29c09a97b3a21ce24a858bbdb5cc475605753087282e9e",
+   "swf": {
+    "version": 8,
+    "width": 1000.0,
+    "height": 600.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static5.cartoonnetwork.asia/game/en/ben10-omniverse/chronopolis/Chronopolis.swf",
+   "size": 14271112,
+   "sha256": "77be51cb775f54f80ec1a56effed97d568e99601370e09e78c212e71169e1a67",
+   "swf": {
+    "version": 13,
+    "width": 960.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 1105,
+    "packages": [
+     "com.chronopolis.components",
+     "com.chronopolis.controllers",
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "com.greensock.plugins",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "com.chronopolis.config",
+     "flashx.textLayout.property",
+     "fl.controls"
+    ],
+    "loaders": [
+     "Preloader",
+     "gfxPreloader",
+     "hud_loaderrorpopup"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 230,
+   "sha256": "bdaa717776daaee83ff8801204ee1f5d4142b8cfdc22492b5a4669a28d6ab6c1"
+  },
+  {
+   "path": "www.cartoonnetworkasia.com/games/ben10-omniverse/chronopolis/index.html",
+   "size": 1719,
+   "sha256": "407952bf542708f4d2fb7d9aa1286ae213548522cac8ced9059f0cf6c0f0d336",
+   "main": true
+  }
+ ]
+}

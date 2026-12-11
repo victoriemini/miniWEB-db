@@ -1,0 +1,571 @@
+{
+ "id": "ac291d3a-08a6-4958-9fb1-15ccf8eb632e",
+ "title": "Get Animated Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/getanimated/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/game.html",
+   "size": 7888,
+   "sha256": "190968654fcdff947a248bcca5ee94201e75a7ab23f3444b4fc978816a37969c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/game.js",
+   "size": 588,
+   "sha256": "360420f22243b89a2fc7d2a97b47e639b4aa7f670f99d5fd52e724a60f4e3a65"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/hw.html",
+   "size": 6968,
+   "sha256": "5f55b9a3bf896e71b89850110b9346bd3681c6ab09d96af41d6ea30a76f9de49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/hw_content.html",
+   "size": 1604,
+   "sha256": "a3c915b7d5448bf41610ebe8f9a9c0531f8cbb314a80308cae4385d17a0de4d8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/include/locations.xml",
+   "size": 12563,
+   "sha256": "79763998a5e99df1077ed7cb6a95319659ac17dfd1094d8c2a4a39b7b1366e0c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/include/swfobject.js",
+   "size": 8919,
+   "sha256": "8a97629454e2f8a9b76fa04ef5c762d70c495c06f5f6a7c51905c843c486a4d9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/include/video_home.xml",
+   "size": 1497,
+   "sha256": "97b63201acbdc9691e7a08941666ba61cc027002cac5be8b101efb43634de7a3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/index.html",
+   "size": 9482,
+   "sha256": "cc2e32a8a4855244906ea9391a913938eab9f89b62db4e939d3426112d71d1e6"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/listpage.html",
+   "size": 2788,
+   "sha256": "68561f4c47a3ae706d0077ce0b6e5ca41cbe0302d08b9cdf3755a98011cf7cf8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/nrw.html",
+   "size": 6005,
+   "sha256": "0f3f5172d2e29ace97772f32138d87372478118282021ded1fcb701784194717"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/parents.html",
+   "size": 12500,
+   "sha256": "6c14fc58aa3a2e159ac3371bf04120d730a0e2ff2cb9d882efe2644799eaf5bb"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/partners.swf",
+   "size": 28157,
+   "sha256": "6851fea88cc3397eab88db8aceb13ce6d72eaf87a86acd13a1b09676d856e3cf",
+   "swf": {
+    "version": 9,
+    "width": 521.0,
+    "height": 95.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "partners_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/schoollist.html",
+   "size": 6876,
+   "sha256": "64805abc9f99b942942dc95d50063faccb54b32f866dd2d316bc3d5eacdc9033"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ak.html",
+   "size": 529,
+   "sha256": "ec1f1ad3f49ed0ba7e359cabbfbfa43923364c57c6da1cfe9175aa012153d9e2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/al.html",
+   "size": 1064,
+   "sha256": "7573cb789d00839f89814cd30f58bd60a9ad0fb3a272fcec5ec121673e173f72"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ar.html",
+   "size": 1080,
+   "sha256": "9e1ca6d786a6102742bc9f8a4840f50dcf28125fc1aeaffadf8c5a5c2169a5a6"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/az.html",
+   "size": 1186,
+   "sha256": "7a08ee63883a4fe2830e8f7ef498ef15f799167d34fbcff38acf599dcd59b3f5"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ca.html",
+   "size": 6987,
+   "sha256": "f7338a293660e7c8c390b1d9c51bb1d5b2602606added4ae4da5a17fb085fb79"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/co.html",
+   "size": 1009,
+   "sha256": "90249088e6ddfbfa7df498e91e855aafb77d2ead8194e6e68c8dfe57f947c835"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ct.html",
+   "size": 1151,
+   "sha256": "424fd07f6e9183316f501d295f105c71799db58ef447ab0965983275a1251ab4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/dc.html",
+   "size": 405,
+   "sha256": "998509119c913f6cfa7804b0b58b7af75a7827a5809616526a483d5e5cadd01c"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/de.html",
+   "size": 479,
+   "sha256": "7452279b77986e1fee1b6c50311a6d1678da523b2b9567e0237f58d083c9b3e0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/fl.html",
+   "size": 3745,
+   "sha256": "f44cbba2baa183d5c2dea377db699a0a249aed51fabc8db205494e88ecca4c1d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ga.html",
+   "size": 3500,
+   "sha256": "a6d87200c2604382a4f6d3eef86ce288fa0b15c7e8062174488d125d37744dad"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/hi.html",
+   "size": 550,
+   "sha256": "07c3e9dfb09ba4331baefa29141c403ad56829dd41c8d3f78953cea0e5d7647e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ia.html",
+   "size": 847,
+   "sha256": "6325672bf41c79ffbdc5e14c9fb39ccf1b342cd1a281ba2ff55560f81dc6cb32"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/id.html",
+   "size": 565,
+   "sha256": "f9024196e4393ff8cadd9d3a8775fc6a06184fd8aae2ce260317795400cee7cc"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/il.html",
+   "size": 3411,
+   "sha256": "8ce1494f9e05c02a86d77cb27467bd7c1023061e0a5bdce0a3ea3780ed36088a"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/in.html",
+   "size": 2146,
+   "sha256": "8ea3f7b12d09d3c85b4b39ea0f2f96bd4446fed9073ccadd0eca78f79429eb58"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ks.html",
+   "size": 768,
+   "sha256": "a8ad0bc3fb58808aa5b4ba28b8b03035618337ab5d84d09cc0bf88e1c400b52d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ky.html",
+   "size": 1629,
+   "sha256": "706ddac66a685a55c421447da8155e00d04b1da6fc7c0f258c651dc36da34b1b"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/la.html",
+   "size": 1143,
+   "sha256": "8ff75526567d4fb42f6d1661e7032f623128fae2aac275aac46943938b1ef033"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ma.html",
+   "size": 2176,
+   "sha256": "2f6368aaf287fb4317b879c896695c1b13ff298f54d33d61ea27f15c38958303"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/md.html",
+   "size": 2015,
+   "sha256": "99e7fecda3aced98a0e653e70ec7cd99df92091c25b056aacec6fb4b9ee49b69"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/me.html",
+   "size": 683,
+   "sha256": "d0d07da74519be6361e63b35ecd33cfe41e2adcdf0bcff987e7efdd53b3f73b9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/mi.html",
+   "size": 2990,
+   "sha256": "c7bd566f4e478a7f477a69e7a7ca1363db15ff11580c7226ee3b32e0b19278d6"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/mn.html",
+   "size": 1378,
+   "sha256": "3887cf69fd8c9cc16d3b9470eb6d20d023207515632a35d4ade028cb59c166a9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/mo.html",
+   "size": 1595,
+   "sha256": "054e866e247b5a695f9b6b8b7165395e4721a448897f179648371da3794279b9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ms.html",
+   "size": 1392,
+   "sha256": "6f2e6b59267ea3b09bd2351b26d79b579c8443edf44051007f18d654e3ef0970"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/mt.html",
+   "size": 533,
+   "sha256": "ad55160b4abb03db39103ec3a9744f18b980f49b38b7d2728897588196fb0b53"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nc.html",
+   "size": 2581,
+   "sha256": "93b8a9f1c49c159c710673f139be4b5b89c2a378b1f10fa3106831abcbe6b41e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nd.html",
+   "size": 367,
+   "sha256": "dff9d8f43f28da92c5d670f97970b0b1daba5d36929aa5a2ddce3233bd73e73f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ne.html",
+   "size": 621,
+   "sha256": "6613f83c3b1b6384e3c857d2ba7563085309f6182a899e690b6bfbecc470b331"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nh.html",
+   "size": 544,
+   "sha256": "c3cc275ddf7296ba8af04e1ca6af9ecfff9577a45603de5e4565819de6a2d1b7"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nj.html",
+   "size": 3040,
+   "sha256": "7955cd3f4a187ad22b77d200306c89b07bea13abdd878d4780a58ab5ee2482ba"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nm.html",
+   "size": 478,
+   "sha256": "19a7d6c2d1073dc9b6284f75c6aa31385f10d6485bbf781b0a688675bff19224"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/nv.html",
+   "size": 613,
+   "sha256": "598e6446670692719bab41681d16e5efce9c746ac81b45b3739161a27223ab63"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ny.html",
+   "size": 2796,
+   "sha256": "e3fed72ca636b421eeec470b93b95c6afa3c7795896fc03c268fe3e1bb67703f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/oh.html",
+   "size": 2011,
+   "sha256": "41122df7f86a0f40c96b931d2fa2f8521e6b9c7da6ba3a009194dc5c5ad66361"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ok.html",
+   "size": 644,
+   "sha256": "068f0cb3e83680878ec61e2da229c200a6095c03eaf2b4959ea814f94d4abae2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/or.html",
+   "size": 920,
+   "sha256": "3df3f6bb06c8d5503e8cd5abb23deae6d0bb36db21db2c8538c33fed0d4bfd42"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/pa.html",
+   "size": 2959,
+   "sha256": "7717f77febd530090be6fc2005475bf080016753d6fff4b668f94b04434a9f36"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ri.html",
+   "size": 367,
+   "sha256": "95f88454894abc04e18267c11f72b70e7f9e8e154d67ef51c336bdf4e4cb95e9"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/sc.html",
+   "size": 1231,
+   "sha256": "a15de835b0600d23829d1c35ebf1ea469e85e5c532dcc0ee856af7a934e33eb3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/sd.html",
+   "size": 538,
+   "sha256": "fdd21e910e8bca63f2197ea078ca66f7dd8c15b5f80a84413f687fe7b7188e40"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/tn.html",
+   "size": 1603,
+   "sha256": "9fee3d4936cafaedc37ca09875fea6b65a421a7ccdec53a6e1153733c3bcf255"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/tx.html",
+   "size": 2171,
+   "sha256": "dd5a7ac8893aa482ab4375cc15ebe160ba587b0a49566cec87f948047a813132"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/ut.html",
+   "size": 514,
+   "sha256": "abb0522ab7ff83f5ad49d71e4f9cdc15fd4cf26be5bc88b73ac164e7ae99d9d0"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/va.html",
+   "size": 1546,
+   "sha256": "e47d122721118ce756dfa768e9e576d8b4428ad6cbbf278d1e2b3e16a7eb810d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/vt.html",
+   "size": 470,
+   "sha256": "eace805fd02a7b403999ef55c8ac1d18168f7df026b2c869b3eb46cf544fda22"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/wa.html",
+   "size": 1668,
+   "sha256": "b009b5be36025cb56ed39fa89dc30bf0dcc2d8a8af9dc02b6036e39fea3f5ba8"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/wi.html",
+   "size": 1460,
+   "sha256": "d9b8b92acb26ab057f2b1bec6aa1659377280eadca10a4e0bec9b730666241f2"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/wv.html",
+   "size": 591,
+   "sha256": "161e04c1e3c2801135d28b24e3d2097c68730dc966411cded65900ffc1483621"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/states/wy.html",
+   "size": 362,
+   "sha256": "75a8f7b8689d04d6a27644dad33724f5383671a1cf366f44b264c6f03aba002f"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/tour.html",
+   "size": 7069,
+   "sha256": "45fae241ac6a81e840d1017125a11afaabf13862f8cb12b4724881a25a63e0e3"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/tour_map.html",
+   "size": 981,
+   "sha256": "18e436c45d81cd16c166544c06aac74e093bb58f77c1f1ef5e780ee08282c6fa"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/tourMap.swf",
+   "size": 82823,
+   "sha256": "fed06eeeabd0348ecdc3a8f3b99edffdb44201564826a8a2eacf3aba4045347e",
+   "swf": {
+    "version": 9,
+    "width": 509.0,
+    "height": 388.0,
+    "fps": 31.0,
+    "frames": 40,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "fl.transitions.easing",
+     "com.getanimated.util",
+     "fl.transitions",
+     "com.getanimated.tourmap",
+     "tourMap_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/tourMapInit.swf",
+   "size": 5142,
+   "sha256": "03f009db586d503e425c5ee06ad0e99883646dfffc8f38ed5ad7ef5fa9ab7e97",
+   "swf": {
+    "version": 9,
+    "width": 509.0,
+    "height": 388.0,
+    "fps": 31.0,
+    "frames": 68,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "com.getanimated.tourmap"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/vidPlayer.swf",
+   "size": 229527,
+   "sha256": "8a0dfe2a835d15f23d34f3466a737ef6dfe68fb5415511e5dbfcf9c3c8f9e1cf",
+   "swf": {
+    "version": 9,
+    "width": 349.0,
+    "height": 592.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 145,
+    "packages": [
+     "gs.plugins",
+     "com.getanimated.vidplayer",
+     "fl.controls",
+     "fl.managers",
+     "fl.events",
+     "fl.controls.listClasses",
+     "fl.core",
+     "com.getanimated.util",
+     "gs",
+     "fl.data",
+     "gs.utils.tween",
+     "fl.transitions.easing"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/vidPlayerInit.swf",
+   "size": 19755,
+   "sha256": "adcebf64333099fd415aef03df43fbbaf3233352acd0b3ce73b9d738e372055f",
+   "swf": {
+    "version": 9,
+    "width": 349.0,
+    "height": 592.0,
+    "fps": 31.0,
+    "frames": 93,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "com.getanimated.vidplayer"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/vidPlayerInitMini.swf",
+   "size": 18873,
+   "sha256": "2e6067e6a112ec9003cdc6c9a0f691ed0f733cefc891aa47a035e75e22c97093",
+   "swf": {
+    "version": 9,
+    "width": 347.0,
+    "height": 420.0,
+    "fps": 31.0,
+    "frames": 93,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "com.getanimated.vidplayer"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/getanimated/cardplayer_200802040935.swf",
+   "size": 63698,
+   "sha256": "f24df596956eed391ca43d3203abf7898fd6df4da17eeccd62ef2c25b340e7e8",
+   "swf": {
+    "version": 8,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 12.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/getanimated/index - Copy.html",
+   "size": 5496,
+   "sha256": "f842cb6878b79c22580d903a0bf1249dc5777bc045a929fa56a204767f860827"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/getanimated/index.html",
+   "size": 5592,
+   "sha256": "0b43aa7084571ab14a15190129745e685f619eb1f06d142aa0812bea61083bdb",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  }
+ ]
+}

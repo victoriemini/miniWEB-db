@@ -1,0 +1,144 @@
+{
+ "id": "b82dd7d8-4d46-4ed2-ab16-513de1705b0c",
+ "title": "Cartoon Network / Hasbro Nerf Sports Microsite - It's Nerf or Nothin'!",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/AC_RunActiveContent.js",
+   "size": 8029,
+   "sha256": "489440123686b5856d4f3fcc76b1b8c5f56c7183190ce243158855cecac04558"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/content.swf",
+   "size": 2879786,
+   "sha256": "948968faf9819aa8a1230fdded1e4ffdb880eb532b85f3db8f77eadb995a2b71",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 725.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 183,
+    "packages": [
+     "fl.video",
+     "com.greensock.plugins",
+     "content_fla",
+     "fl.controls",
+     "fl.events",
+     "fl.managers",
+     "fl.controls.listClasses",
+     "com.omniture",
+     "fl.core",
+     "fl.data",
+     "fl.controls.dataGridClasses",
+     "com.greensock.core"
+    ],
+    "loaders": [
+     "fl.containers.UILoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/index.html",
+   "size": 3973,
+   "sha256": "f220446196c9f4160ef3f97b4960ec23df5cf2d142965e57fb3de6dcd2350dd8",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/preloader.swf",
+   "size": 2237,
+   "sha256": "83d6f0985f2b7f6fea0761892729c38a0436b7c4dd6b3a615803551b239fd8b9",
+   "swf": {
+    "version": 9,
+    "width": 960.0,
+    "height": 610.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "preloader_fla"
+    ],
+    "loaders": [
+     "loaderBar2",
+     "preloader_fla.MainTimeline"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/SkinOverPlayStopSeekMuteVol.swf",
+   "size": 6835,
+   "sha256": "8c7c9c75e4d016adcf4fae322e440367b86813542fab51589a81d8b363a84288",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "fl.video.skin",
+     "SkinOverPlayStopSeekMuteVol_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  }
+ ]
+}

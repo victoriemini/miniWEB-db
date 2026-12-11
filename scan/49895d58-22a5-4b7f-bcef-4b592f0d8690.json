@@ -1,0 +1,32 @@
+{
+ "id": "49895d58-22a5-4b7f-bcef-4b592f0d8690",
+ "title": "Hamtaro: Slide Puzzler",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/hamtaro_puzzle/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/hamtaro_puzzle/game.swf",
+   "size": 129594,
+   "sha256": "dce9c1bb8ce4aaf17663d3ede194073e37964635edf6fe370659a8fc8ceca90a",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 31.0,
+    "frames": 163,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "87061f34-ca97-4d05-8977-197c4457cac9",
+ "title": "The Grim Adventures of Billy & Mandy: Billy & the Pus Cakes",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/BillyandthePussCookies/The%20Grim%20Adventures%20Of%20Billy%20&%20Mandy%20-%20Billy%20And%20The%20Puss%20Cookies.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/BillyandthePussCookies/The Grim Adventures Of Billy & Mandy - Billy And The Puss Cookies.swf",
+   "size": 196642,
+   "sha256": "a90ef75556db20d643440d91d76bf847d5d238b3bc94d4c7bf334bbc3525e852",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 180,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/bm_games/billyspuscakes.swf",
+   "size": 195186,
+   "sha256": "42881ca521de1b89710d600a917a0a9223b7659f6770aac41a22cc1d8139a15a",
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 180,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

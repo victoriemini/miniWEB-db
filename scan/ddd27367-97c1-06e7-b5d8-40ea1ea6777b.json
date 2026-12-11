@@ -1,0 +1,20 @@
+{
+ "id": "ddd27367-97c1-06e7-b5d8-40ea1ea6777b",
+ "title": "Cartoon Network: Extreme Pong",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/sports/extremepong/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/pong.dcr",
+   "size": 109593,
+   "sha256": "71a5e437251a6038e93da3f4aaa4f7e2e202efaabf8d5f82abe678af25a5004f"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/sports/extremepong/game.dcr",
+   "size": 108939,
+   "sha256": "5a71741dd6fbecc15ef01f465a31619ea00ea3f9265ca646b1114b695f5cc9d1",
+   "main": true
+  }
+ ]
+}

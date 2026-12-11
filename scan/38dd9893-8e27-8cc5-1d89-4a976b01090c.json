@@ -1,0 +1,70 @@
+{
+ "id": "38dd9893-8e27-8cc5-1d89-4a976b01090c",
+ "title": "Johnny Bravo: Return to Sender",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/2078/JohnnyBravo_returntosender.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/2078/JohnnyBravo_returntosender.swf",
+   "size": 617150,
+   "sha256": "933afb22e4a513e952de474c94135aaad975ee1ae115eca844963e619685f77c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 27,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/return_sender/game.swf",
+   "size": 620678,
+   "sha256": "6fe6e85d8349469e9473c0e26f41cd988c456c4a5d96be0906a4b47ac8abc5b8",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 27,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/returntosender/JB_ReturnToSender_IT.swf",
+   "size": 614541,
+   "sha256": "54a90f122bfda422e647f3d936c2ce4a2addbb30cfd165620cf7750e15354847",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 20.0,
+    "frames": 27,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

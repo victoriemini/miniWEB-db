@@ -1,0 +1,20 @@
+{
+ "id": "aababcde-97b0-457c-ad07-84a73a43c589",
+ "title": "Townsville Uncovered!",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.co.uk/microsites/uk/powerpuff/games/townsville.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/microsites/uk/powerpuff/games/townsville.dcr",
+   "size": 244975,
+   "sha256": "f0aa7e67ea8edf9c321398196233b379259f982f7536f52b955e4fa9011bb970",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/townsvilleuncovered/towuncoveredital.dcr",
+   "size": 415511,
+   "sha256": "ce48643b70a087fc0069eb181a32707ce35a6c1658d17cdeedf346a31b9047c4"
+  }
+ ]
+}

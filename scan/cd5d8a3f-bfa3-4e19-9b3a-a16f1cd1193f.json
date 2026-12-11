@@ -1,0 +1,455 @@
+{
+ "id": "cd5d8a3f-bfa3-4e19-9b3a-a16f1cd1193f",
+ "title": "Finn & Bones",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventuretime/finn-and-bones/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/backgrounds.swf",
+   "size": 958072,
+   "sha256": "f721ca4ddf873fdfe6ea95c3ee0b97b719a7e9b169aef14d28634777f4841a7a",
+   "swf": {
+    "version": 15,
+    "width": 2000.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/boss.swf",
+   "size": 145058,
+   "sha256": "d548c79e588dee8f553a3783b42d1c6905974402c9eb6c368fe198fdaced0511",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "boss_fla",
+     "assets.boss_normal"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/combat_fx.swf",
+   "size": 39863,
+   "sha256": "4c27b7b9b63ab5669f364d8425a25c3ad13e77e80c1cb21862ecba901390c588",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "assets",
+     "combat_fx_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy1_fire.swf",
+   "size": 57897,
+   "sha256": "0267a03ea0b6979d5817904ba7994860a3463988941b916c1d05d952a0e95cde",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "enemy1_fire_fla",
+     "assets.enemy1_fire"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy1_ice.swf",
+   "size": 44842,
+   "sha256": "ba5f1b588e7647b4160b9452f57829e7b4fa3f2e5f6d63a4b7e6a886cebf3c26",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy1_ice_fla",
+     "assets.enemy1_ice"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy1_normal.swf",
+   "size": 48474,
+   "sha256": "659b1e42068fa2a3fbb0551eadc8fd8e64e7c98872c97efacecdc2569bc936c1",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy1_normal_fla",
+     "assets.enemy1_normal"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy2_fire.swf",
+   "size": 64739,
+   "sha256": "46673dcba43889caf5c2be978aeeb1285fd23626e8f8aba43bacb62eefa0416c",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy2_fire_fla",
+     "assets.enemy2_fire"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy2_ice.swf",
+   "size": 62043,
+   "sha256": "cd571613a124a1ee202ce46776978be4eb7ae4e37381e3ca480368fca8d3d245",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy2_ice_fla",
+     "assets.enemy2_ice"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy2_normal.swf",
+   "size": 69100,
+   "sha256": "2d6f35b7f1d9659ec451e6a9f5ac3548471e76700d48ec8b223c47eaaa946b41",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy2_normal_fla",
+     "assets.enemy2_normal"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/enemy2_snow.swf",
+   "size": 60206,
+   "sha256": "31ee147b3f5fa6a93610f93cdaef0514f3840ce499d9e675c21fc1c408db2ef0",
+   "swf": {
+    "version": 15,
+    "width": 1006.0,
+    "height": 611.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "enemy2_snow_fla",
+     "assets.enemy2_snow"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/finn.swf",
+   "size": 185547,
+   "sha256": "2bcf75964684e8f0b809f5f1cf16819faa26492b813cb12601a7a511a5011336",
+   "swf": {
+    "version": 15,
+    "width": 900.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "finn_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/items.swf",
+   "size": 136266,
+   "sha256": "b07f0237aee255fb4823e37f33f728e079163dfa8bb38699a392124fcedc22f7",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 87,
+    "packages": [
+     "assets",
+     "items_fla",
+     "assets.sword.normal",
+     "assets.sword.fire",
+     "assets.sword.ice",
+     "assets.potion",
+     "assets.shield.fire",
+     "assets.shield.ice",
+     "assets.shield.normal",
+     "assets.pendant",
+     "assets.ring",
+     "assets.enemySword.fire"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/loading.swf",
+   "size": 380081,
+   "sha256": "35419ede38f365caee8e4d32261d5c27353cb230b8c383725d681ed18b0a5eb4",
+   "swf": {
+    "version": 15,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [
+     "assets.loading",
+     "assets.loadingJakeless"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/main.swf",
+   "size": 105095,
+   "sha256": "537c7be689ae633a581cd6eaf08021ff784e700eb815b71aea6a60e3c77ce443",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 302,
+    "packages": [
+     "view.screens.main_game",
+     "bonus.states",
+     "main_game.dungeon",
+     "main_game.character.stats",
+     "bonus",
+     "main_game.bubblegum",
+     "main_game.item_containers",
+     "view.figthers.animations",
+     "main_game.character",
+     "view.screens",
+     "main_game.items",
+     "sound"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.CsvLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "loader.DynamicLoader",
+     "loader.PostLoader",
+     "loader.Preloader",
+     "loader.ResourceLoader",
+     "loader.SoundResourceLoader",
+     "view.screens.Intro"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/PreloaderCN.swf",
+   "size": 25094,
+   "sha256": "a86fe57859ce86593a1f78ac3885d00e0448f94c440500320748be5a86a399b8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Preloader_fla",
+     "assets"
+    ],
+    "loaders": [
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "assets.PreloaderCN"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/screens.swf",
+   "size": 10294010,
+   "sha256": "92ef875ce0238370c239fa9d9b668548c13a3d5f0056108a6c6b1ee0e73d26ec",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "assets",
+     "screens_fla"
+    ],
+    "loaders": [
+     "assets.Intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/finn-and-bones/tutorials.swf",
+   "size": 28109,
+   "sha256": "9d587eb9b77e3b9ad582604c7d2be9a00ca52c3d6401474b514e05e356afe96e",
+   "swf": {
+    "version": 15,
+    "width": 708.0,
+    "height": 565.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "assets",
+     "tutorials_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "5787e745-4588-0094-5a5d-b801a690da0d",
+ "title": "B.E.S.T. Code Buster",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g476_v8_44018.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g476_v8_44018.swf",
+   "size": 250006,
+   "sha256": "ca6a616c8cb498cffd274b0ae521a637bfb875a77ae8104f813b70187982e1c2",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 720.0,
+    "height": 540.0,
+    "fps": 18.0,
+    "frames": 86,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "TAB",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "gotointro"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/gaming_system/np6_include_v1.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images.neopets.com/games/utilities/flash_bios/bios.swf",
+   "size": 6628,
+   "sha256": "e6f32681aec16ac43ee3a4798141f28cf05348e8d03c8280e2be6656984b0dc8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images50.neopets.com/games/utilities/flash_dictionary/flash_dictionary_en_v.swf",
+   "size": 211325,
+   "sha256": "f9857dd5591ecd04c7cf3297a879a8f05ea49878cd3e2ef25d9911f80a1b9697",
+   "swf": {
+    "version": 6,
+    "width": 5.0,
+    "height": 5.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "e7e2630a-1a39-205e-3705-7f929e6fec55",
+ "title": "Clash of the Idiots",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/eds/clashoftheidiots/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/eds/clashoftheidiots/game.dcr",
+   "size": 1119998,
+   "sha256": "21ee49d047a5524cfa39ae35c0ffb18622a0ae5251514250db7f83ecd74636d9",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/clash_idiots/game.dcr",
+   "size": 1237451,
+   "sha256": "9654f35b3857a070b60771a93b3f8ed4336fcaa6f8b52a3ea239cc29ea748d6f"
+  }
+ ]
+}

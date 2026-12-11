@@ -1,0 +1,822 @@
+{
+ "id": "0acbb0b5-c6a9-849f-9651-0d67a2cf4500",
+ "title": "Park Strikers",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/CN_RS_Puzzle.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/CN_RS_Puzzle.swf",
+   "size": 233874,
+   "sha256": "8f2c7328d6b1170fe4a9792daaa28882ecd00fef334a39aead678fc5fa63b50b",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 154,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/config.xml",
+   "size": 270,
+   "sha256": "02acc4d248f151f7559abe2273a35cb67e8a79f4d189f4ede15dcc5bd0f27a53"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/configControls.xml",
+   "size": 4034,
+   "sha256": "e7ad4c20d7ea6cf69b10ba41956576f252cae868b19b77e5b59195fe91413a94"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/game.swf",
+   "size": 360137,
+   "sha256": "aa781734b36ab686a90579e14bdedd2c2f61ca24ca370e47f0b3c535eb91cf59",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "game_fla",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "char.gaara",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "net.yamago.text",
+     "deng.fzip"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/main.swf",
+   "size": 1273729,
+   "sha256": "614882eff0db18d556625dd7a2fa9d7b41420ce5bb3ae529160df109c7d587db",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 371,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "winCharactersLeft",
+     "net.yamago.event",
+     "winCharactersRight",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "main_fla",
+     "characters",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/preload.swf",
+   "size": 131648,
+   "sha256": "48089772a20d2c47e57a5fff80180b0553a4a17781a86121efb1aaa76cdb781f",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "LOADER",
+     "LoadingProgress",
+     "PreloadSWF",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "loadingBarInterS_bg",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/sound.swf",
+   "size": 866450,
+   "sha256": "6f7fbff79e0e7bac2055b3decba453f383f6f6c8d51a35bdef794e36fab4d1e7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "sound"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/337/game/les-rois-du-strike/fr/game_fr/sound.xml",
+   "size": 1966,
+   "sha256": "57cf0e3369ed6b02ef2654c7ef0a5f140dc05d4fa34fe4159f101c4abd016b54"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/CN_RS_Puzzle.swf",
+   "size": 233874,
+   "sha256": "8f2c7328d6b1170fe4a9792daaa28882ecd00fef334a39aead678fc5fa63b50b",
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 154,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/config.xml",
+   "size": 270,
+   "sha256": "02acc4d248f151f7559abe2273a35cb67e8a79f4d189f4ede15dcc5bd0f27a53"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/configControls.xml",
+   "size": 4484,
+   "sha256": "8a0cc37dd5bf684218a3beaa92bcddf7c1044f4713a323a2ea71a430f051b26b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/game.swf",
+   "size": 359911,
+   "sha256": "70d04438ec44a55f702483bcc6736aec50a4aad9ff6ee1c5841fadd5528cc0e9",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "game_fla",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "char.gaara",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "net.yamago.text",
+     "deng.fzip"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/main.swf",
+   "size": 1304519,
+   "sha256": "71fa9615c81f6a64182490be7a18a1eedbe048bd8011737aa43d723962845999",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 371,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "winCharactersLeft",
+     "net.yamago.event",
+     "winCharactersRight",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "main_fla",
+     "characters",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/preload.swf",
+   "size": 131329,
+   "sha256": "5d5669ba84430ae2dc0e5ffbf0ae791b1cfb27f2b556fd4399e09df9bd4780f8",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "LOADER",
+     "LoadingProgress",
+     "PreloadSWF",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "loadingBarInterS_bg",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/sound.swf",
+   "size": 866450,
+   "sha256": "6f7fbff79e0e7bac2055b3decba453f383f6f6c8d51a35bdef794e36fab4d1e7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "sound"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/343/game/diversion-con-bolos/es/game_es/sound.xml",
+   "size": 1966,
+   "sha256": "57cf0e3369ed6b02ef2654c7ef0a5f140dc05d4fa34fe4159f101c4abd016b54"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/CN_RS_Puzzle.swf",
+   "size": 233874,
+   "sha256": "8f2c7328d6b1170fe4a9792daaa28882ecd00fef334a39aead678fc5fa63b50b",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 154,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.system"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/config.xml",
+   "size": 270,
+   "sha256": "02acc4d248f151f7559abe2273a35cb67e8a79f4d189f4ede15dcc5bd0f27a53"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/configControls.xml",
+   "size": 4108,
+   "sha256": "458f4e9c1943beaa458b01ef4f6de7dd4b3295ccdba3fec11078d020ab3b6d6b"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/game.swf",
+   "size": 359670,
+   "sha256": "ddc6e22085ced7323543818bbb15a096ee9e9655dd8499b912e5cdab0362fb3b",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 280,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "game_fla",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "char.gaara",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "net.yamago.effects",
+     "net.yamago.text",
+     "deng.fzip"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/main.swf",
+   "size": 1290383,
+   "sha256": "f9334905abeaf6ffa7013b1aee3f209453a72de8b39ecf9949262bcfcc979781",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 376,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "winCharactersLeft",
+     "net.yamago.event",
+     "winCharactersRight",
+     "net.yamago.templates",
+     "main_fla",
+     "net.yamago.tools",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "characters",
+     "net.yamago.text"
+    ],
+    "loaders": [
+     "com.cartoonnetwork.net.MovieClipLoader",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/preload.swf",
+   "size": 129328,
+   "sha256": "7375e98c03d22f0402a43279f8541be70b6bc400a6008203f80fdae45e6da31a",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 31.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "com.cartoonnetwork.rspuzzle",
+     "net.yamago.gui",
+     "net.yamago.event",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.shell",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.effects",
+     "net.yamago.lang",
+     "net.yamago.math"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "LOADER",
+     "LoadingProgress",
+     "PreloadSWF",
+     "com.cartoonnetwork.rspuzzle.main.PreloadSWF",
+     "loadingBarInterS_bg",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/sound.swf",
+   "size": 866450,
+   "sha256": "6f7fbff79e0e7bac2055b3decba453f383f6f6c8d51a35bdef794e36fab4d1e7",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 28,
+    "packages": [
+     "sound"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/park-strikers/english/game_en/sound.xml",
+   "size": 1966,
+   "sha256": "57cf0e3369ed6b02ef2654c7ef0a5f140dc05d4fa34fe4159f101c4abd016b54"
+  }
+ ]
+}

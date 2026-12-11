@@ -1,0 +1,25 @@
+{
+ "id": "fc3a4f1d-628c-fb7a-5090-9c026cfc7a57",
+ "title": "Build the Faces of Ed, Edd n Eddy",
+ "platform": "Shockwave",
+ "url": "http://cartoonnetwork.com/games/eds/buildfaces/facebuilders.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/games/eds/buildfaces/facebuilders.dcr",
+   "size": 301953,
+   "sha256": "f878cbd1ffe290cde4b04556151a4c0552b81ac3d579eef10ce07ea66bf717f4",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/face_builder/game.dcr",
+   "size": 300809,
+   "sha256": "80ecc600f41f966eadbb852c46b172fbbb62a310d33922299c20b3a0ee7669ba"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/facebuilder/facebuilderital.dcr",
+   "size": 302659,
+   "sha256": "becc39d20a81b66fb80dbaf2febdcfc0d3381a5b5d8f0b6998236a9a71261ede"
+  }
+ ]
+}

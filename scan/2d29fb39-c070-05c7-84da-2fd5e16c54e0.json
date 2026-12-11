@@ -1,0 +1,389 @@
+{
+ "id": "2d29fb39-c070-05c7-84da-2fd5e16c54e0",
+ "title": "Ben 10: Sumo Slammer Samurai",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/BenSamurai.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/BenSamurai.swf",
+   "size": 1851665,
+   "sha256": "09d717797abe6cb4142416f41f7ed0b1f371bb159a64b88ca317c7f074bb3a09",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 309,
+    "packages": [
+     "BenSamurai_fla",
+     "assets",
+     "com.bourre.load",
+     "model",
+     "ui",
+     "collision",
+     "enemies",
+     "com.bourre.log",
+     "com.bourre.collection",
+     "com.bourre.commands",
+     "com.bourre.events",
+     "com.bourre.error"
+    ],
+    "loaders": [
+     "LoaderLevelAsset",
+     "PreloaderAsset",
+     "com.bourre.load.AbstractLoader",
+     "com.bourre.load.FileLoader",
+     "com.bourre.load.FileLoaderEvent",
+     "com.bourre.load.GraphicLoader",
+     "com.bourre.load.GraphicLoaderEvent",
+     "com.bourre.load.GraphicLoaderLocator",
+     "com.bourre.load.GraphicLoaderLocatorEvent",
+     "com.bourre.load.GraphicLoaderLocatorListener",
+     "com.bourre.load.Loader",
+     "com.bourre.load.LoaderEvent",
+     "com.bourre.load.LoaderListener",
+     "com.bourre.load.XMLLoader",
+     "com.bourre.load.XMLLoaderEvent",
+     "com.bourre.load.strategy.LoaderStrategy",
+     "com.bourre.load.strategy.URLLoaderStrategy",
+     "com.reintroducing.sound.SoundManager",
+     "config.ConfigLoader",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/config/config.xml",
+   "size": 21967,
+   "sha256": "987b747bdb901d2bf3b8a626a652be1a0c6c77f8f204c5ce83d627379a3c6e44"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level1_1.swf",
+   "size": 272400,
+   "sha256": "d43d485a4c8b1e57ada3f3fab2231f65efff0919d2aae7c786dbb1591410ed57",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "Level1_1_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level1_2.swf",
+   "size": 335253,
+   "sha256": "72978de15efd9fe06a2cbb9a8d803205411845c0b0d13d887e8b9744e23b6ddf",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "Level1_2_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level1_3.swf",
+   "size": 276127,
+   "sha256": "1bf7cd7e4664268d442ed4845907eeb57e9f4e59b65cebe87b0be3623bd48553",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 32,
+    "packages": [
+     "Level1_3_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level1_4.swf",
+   "size": 167279,
+   "sha256": "8df03e7cf74303d0ab008a38bd13fc7b2253684ddb55e2191860bb4a681273f4",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 25,
+    "packages": [
+     "Level1_4_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level2_1.swf",
+   "size": 298818,
+   "sha256": "fc63facf6953cecb1da0b79c6e851c6b01a6c2c552df575143c44894286cef7a",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 51,
+    "packages": [
+     "Level2_1_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level2_2.swf",
+   "size": 296643,
+   "sha256": "00d20f06ad448ea8e635ecd5eb98c916c0902044869dfdf8ed45d33021049620",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 48,
+    "packages": [
+     "Level2_2_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level2_3.swf",
+   "size": 265016,
+   "sha256": "355ec3b8451ad8d5a2fef08cdd4519a5a4052fec5fa94ee5265d6d38874291dd",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [
+     "Level2_3_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level2_4.swf",
+   "size": 206467,
+   "sha256": "0954b9ffb54ef2cd086d5433c8bfcff9d2dd80321f70828c1165cf6e55ca86aa",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "Level2_4_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level3_1.swf",
+   "size": 493571,
+   "sha256": "897ef1d11366c093ec21baf18a7691a41ddc1eb39d16630b70cbba9dd7e19093",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 68,
+    "packages": [
+     "Level3_1_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level3_2.swf",
+   "size": 425610,
+   "sha256": "a1a20afa13f368e1016ffabec8cab092c6fb79638c51c6a75b8abc64b689aa29",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "Level3_2_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level3_3.swf",
+   "size": 421450,
+   "sha256": "bc33a081e846cf46d1c652004ce64db12f0f484e46185f813e69b7ab9d105111",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 52,
+    "packages": [
+     "Level3_3_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/levels/Level3_4.swf",
+   "size": 153385,
+   "sha256": "63324f05903013717e3a203e09fe9c14cd4908787fbcbc2284eb75180a293fb7",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "Level3_4_fla",
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/sounds.swf",
+   "size": 719625,
+   "sha256": "d700b21ab4419e4af4b83a641afd2aab7ba92b7b8389a14ab4bf518ad7f22024",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 38,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/texts/texts-eng.xml",
+   "size": 3140,
+   "sha256": "fc9f9860a09b4ebce3ab58d46799c558700d08696791a2310007e975629ad094"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "b10a2bd5-9c5e-4f6d-80b0-edd0777a01ee",
+ "title": "Cartoon Em Ação Microsite",
+ "platform": "Flash",
+ "url": "http://cemece.com.ar/cea/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cemece.com.ar/cea/index.html",
+   "size": 2132,
+   "sha256": "14a4d21bd0be9c34d721b9541a47997496117569bd82411947e341b13000639e",
+   "main": true
+  },
+  {
+   "path": "cemece.com.ar/cea/promo.swf",
+   "size": 940701,
+   "sha256": "289c947fb8dff10f44071961193d9bb4580dda551b19c6740dc2b541a791326c",
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "promo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

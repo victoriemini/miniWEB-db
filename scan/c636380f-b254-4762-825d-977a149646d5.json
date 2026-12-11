@@ -1,0 +1,294 @@
+{
+ "id": "c636380f-b254-4762-825d-977a149646d5",
+ "title": "Cryptids Are Real! Microsite",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com/tools/media/as_metrics.swf",
+   "size": 206578,
+   "sha256": "2fed37914079270a08ed469452c0a83ccb5d58aeaeefb63142559d436069b996",
+   "swf": {
+    "version": 10,
+    "width": -0.05,
+    "height": 0.0,
+    "fps": 10.04,
+    "frames": 2570,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "ds-aksb-a.akamaihd.net/aksb.min.js",
+   "size": 13363,
+   "sha256": "7f06def529e0076b37f65c60085a6b1c65f1bbab0b1f87c72c188018b5094966"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/config.xml",
+   "size": 846,
+   "sha256": "5e39c9d903a9e040ec6273658d4f2accc4db7edd2318fccee466db7a8eb8273e"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/creatures.html",
+   "size": 9278,
+   "sha256": "ba54f5fec0e52a27a885b4171671deca1381b380977fe0a30f9283f552e3e182"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/index.html",
+   "size": 13771,
+   "sha256": "85091129db7cb061edbd4ebba61ddb8336401719ac35610b2d286b0a56d61418",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/secret_doc.swf",
+   "size": 12883,
+   "sha256": "46b29fb6048b35ec5ad2340be94393e6e917e3784672f38bd3fea14d5f303655",
+   "swf": {
+    "version": 9,
+    "width": 198.0,
+    "height": 132.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/secret_scientists2.swf",
+   "size": 53709,
+   "sha256": "ccc89dc48c328f78c5614acb1829d824ef3f99b3d43fedd123cde859ae939462",
+   "swf": {
+    "version": 9,
+    "width": 309.0,
+    "height": 240.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/SS_CryptidTracker_week_3.swf",
+   "size": 152711,
+   "sha256": "e3af67eb316a17a3110f8647cc2f029dfdbc64c45cc922fbcfd5f686994720ba",
+   "swf": {
+    "version": 9,
+    "width": 524.0,
+    "height": 278.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "SS_CryptidTracker_week_3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/ss_headlines6.swf",
+   "size": 17153,
+   "sha256": "eb5c792cd501673f4b953cf9267c4876af7aad3d264e1da22e20d0550faa5bb3",
+   "swf": {
+    "version": 9,
+    "width": 573.0,
+    "height": 376.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/tools/external/1.swf",
+   "size": 64537,
+   "sha256": "b88408b1bb27e47d200f6d6deef9c8a0bfd6c7f382ebde21265747ffe5d62ce1",
+   "swf": {
+    "version": 9,
+    "width": 573.0,
+    "height": 376.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/tools/external/2.swf",
+   "size": 37015,
+   "sha256": "a289b2913eb5321d53e64c54d5fa751e8b1d3330b7d8306c9a0f4751b1f5f096",
+   "swf": {
+    "version": 9,
+    "width": 573.0,
+    "height": 376.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/tools/external/3.swf",
+   "size": 39734,
+   "sha256": "9d71593af123094ea58770d891ad9ac32d01d8ff30e07c88b799e161710f136f",
+   "swf": {
+    "version": 9,
+    "width": 573.0,
+    "height": 376.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/tools/external/4.swf",
+   "size": 28779,
+   "sha256": "17171a0a10fac3179aba1046915c0d5455edf96aaa783d55b8ac65819389e946",
+   "swf": {
+    "version": 9,
+    "width": 573.0,
+    "height": 376.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/tools/js/wz_tooltip.js",
+   "size": 35238,
+   "sha256": "ade7f857889f86f679480a4211ab9616216651a3907bd55167dd0d398231a589"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/topsecret.html",
+   "size": 1351,
+   "sha256": "a5fd482bf918810927be24f55527071b65e9d46c2ea593298a5603305325eb24"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/TSS_one_video_week4.swf",
+   "size": 33818,
+   "sha256": "3b48e597388327638741c98e36345739f6db02ba52f448e0d351acfaba64bd3e",
+   "swf": {
+    "version": 9,
+    "width": 355.0,
+    "height": 329.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/TSS_one_video_week4_og.swf",
+   "size": 33808,
+   "sha256": "2db8dd0fcf15cbe8ed3182be3d707210bc787ff65eb3e66f82e172fbd4a237a4",
+   "swf": {
+    "version": 9,
+    "width": 355.0,
+    "height": 329.0,
+    "fps": 24.0,
+    "frames": 24,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "loader"
+    ]
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/promotion_landing_page/tss/cryptidsarereal/poll5.html",
+   "size": 3654,
+   "sha256": "993e970a9b7e30ae6851d70394f1d9ae58ac0f586795a01ce258559a2084efa0"
+  }
+ ]
+}

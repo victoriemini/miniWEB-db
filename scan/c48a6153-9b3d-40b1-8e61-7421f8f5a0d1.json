@@ -1,0 +1,33 @@
+{
+ "id": "c48a6153-9b3d-40b1-8e61-7421f8f5a0d1",
+ "title": "Depth Charger",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkasia.com/jsp/game/robotboy/depthcharger/robotboy.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetworkasia.com/jsp/game/robotboy/depthcharger/robotboy.swf",
+   "size": 875231,
+   "sha256": "4459ee127077e87b84ab750742ab82e34a77c74c959afd2fee1a5b6d27956d6d",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

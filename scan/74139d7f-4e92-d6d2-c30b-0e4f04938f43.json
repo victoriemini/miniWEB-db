@@ -1,0 +1,25 @@
+{
+ "id": "74139d7f-4e92-d6d2-c30b-0e4f04938f43",
+ "title": "Johnny Bravo: Bravo Boogie",
+ "platform": "Shockwave",
+ "url": "http://ht.cdn.turner.com/toon/games/boomerang/bravoboogie/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/bravoboogie/jbravoboogieit.dcr",
+   "size": 598079,
+   "sha256": "356575653cb6f054536505455da1f662b81eb5a9096d45f7ce5e2355ee68f5f1"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/boomerang/bravoboogie/game.dcr",
+   "size": 587307,
+   "sha256": "ce5d2f214e3198acb60bc260bd17e2a84fe62f50273b188e26e1a39946313053",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bravo_boogie/game.dcr",
+   "size": 586849,
+   "sha256": "f5d4d238e156f12c22aca21b79f603a52a3632ded6fca518fdb9f028eaf30f04"
+  }
+ ]
+}

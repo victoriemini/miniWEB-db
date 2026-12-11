@@ -1,0 +1,19 @@
+{
+ "id": "b4bf630b-0146-4d8c-b4a7-1f68d1ad1e29",
+ "title": "The Haunted World of Scooby-Doo! Episode 2: The Zombies of the South",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/Scooby_Doo_-_Zombies_of_the_South.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/scoobydoo/games/hauntedwourld/game2south.dcr",
+   "size": 377584,
+   "sha256": "e84501c6a935857d71897148a7dda2b79efb177b274203e335b2013caf53d694"
+  },
+  {
+   "path": "www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/Scooby_Doo_-_Zombies_of_the_South.dcr",
+   "size": 280583,
+   "sha256": "927cdf04b140630c53a9abbc37894c2b7b4d575a9a6449671a0bf25eecebdce2"
+  }
+ ]
+}

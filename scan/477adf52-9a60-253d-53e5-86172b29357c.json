@@ -1,0 +1,56 @@
+{
+ "id": "477adf52-9a60-253d-53e5-86172b29357c",
+ "title": "Ben 10 Ultimate Alien: Hero Hoops",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ben10/herohoops/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/herohoops/achieveGame.swf",
+   "size": 993270,
+   "sha256": "983e99b56ec015f9f4e08f78f58bc40486521827d95ddd7f5321a634443b0494",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 34,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ben10/herohoops/ball.swf",
+   "size": 876072,
+   "sha256": "8a61f7f14a4e065d8ec407c6c815563077a84a15f5a8271bef96b7f3c4cf847c",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 34,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

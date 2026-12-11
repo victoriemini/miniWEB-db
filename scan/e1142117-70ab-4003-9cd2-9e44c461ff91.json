@@ -1,0 +1,35 @@
+{
+ "id": "e1142117-70ab-4003-9cd2-9e44c461ff91",
+ "title": "Teen Titans Go! Housebroken Hero",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/438/game/housebroken-hero/uk/housebrokenhero/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/438/game/housebroken-hero/uk/housebrokenhero/game.swf",
+   "size": 11368980,
+   "sha256": "a586ec6a1756262b6d27a993bce1abd9a867ab64053f48964c1d372817938bc9",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 35.0,
+    "frames": 18,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

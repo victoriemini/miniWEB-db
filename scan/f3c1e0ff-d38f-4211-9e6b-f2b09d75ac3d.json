@@ -1,0 +1,20 @@
+{
+ "id": "f3c1e0ff-d38f-4211-9e6b-f2b09d75ac3d",
+ "title": "Mobile Suit Gundam Wing: Wing Assault",
+ "platform": "Shockwave",
+ "url": "http://auway.net/games/Flash/Auway_FG-Y-Gundam-Wing-Assault.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "auway.net/games/Flash/Auway_FG-Y-Gundam-Wing-Assault.dcr",
+   "size": 459611,
+   "sha256": "7f2b439d1956b465016b62f6d95e083ed21dc322cb1b90ca3230e5ad9b7b63aa",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/wing_assault/game.dcr",
+   "size": 461311,
+   "sha256": "e50f38ea96038909f7391678db374c2bcb8efebf9e7e758e881efe2ba6d1a4bb"
+  }
+ ]
+}

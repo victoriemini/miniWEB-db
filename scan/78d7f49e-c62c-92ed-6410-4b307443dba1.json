@@ -1,0 +1,171 @@
+{
+ "id": "78d7f49e-c62c-92ed-6410-4b307443dba1",
+ "title": "Foster's Home for Imaginary Friends - A Friend in NEED",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/fosters/friend/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/friend/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/friend/cn_files/config.xml",
+   "size": 857,
+   "sha256": "74644458a327ec2544a51b130c38278b67590399a97ea681acc9ba3c556da72b"
+  },
+  {
+   "path": "ht.cdn.turner.com/toon/games/fosters/friend/game.swf",
+   "size": 577308,
+   "sha256": "53fd47ad2e2d4b18068cdcdffb4c984dff7a027caf3a29107e274e0d2bc8b4ef",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 93,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_friend/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_friend/cn_files/config.xml",
+   "size": 867,
+   "sha256": "8d492de8625ebc60495cca283c4ebb09b68b982ef379d4549f2bf7ff5c4a9dd5"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/fosters_friend/game.swf",
+   "size": 610446,
+   "sha256": "fa29c1084bdd2c26bfaa36ad72b6f70c8578e3a7b0a7547e5155ba557ec47eb2",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 93,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/afriendinneed/cn_files/cn_controller.swf",
+   "size": 2361,
+   "sha256": "8a8eb657fa73c8f5b40be2e96455ebd189198c29826cde38f5b3f6fa4c3ae032",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loadingGame",
+     "loadingThis"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/afriendinneed/cn_files/config.xml",
+   "size": 857,
+   "sha256": "74644458a327ec2544a51b130c38278b67590399a97ea681acc9ba3c556da72b"
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/afriendinneed/game.swf",
+   "size": 561933,
+   "sha256": "89fb65e787f788719fd399b04bd23b639449ce559769bca73473dc985ad5cee3",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 96,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

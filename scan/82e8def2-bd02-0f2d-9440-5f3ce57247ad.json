@@ -1,0 +1,98 @@
+{
+ "id": "82e8def2-bd02-0f2d-9440-5f3ce57247ad",
+ "title": "Cartoon Snapshot",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/ppg/snapshot/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/ppg/snapshot/game.swf",
+   "size": 292145,
+   "sha256": "4ae30561506d87f592bc06f2c60c84736de34e855046f475a6e3dc8d3139eb80",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/PowerpuffGirlsFotoToon/Powerpuff Girls - Foto Toon.swf",
+   "size": 261508,
+   "sha256": "3929eae287f9a01aaee3f6c8ff133e0b99278cec964fae33b7bfe421ad77a49e",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.virgilio.it/play/games/SNAPSHOTITALIAN.SWF",
+   "size": 248740,
+   "sha256": "eba4636a23ef7efaca5efdc36ae1e1d35b7d8fd894cfdd93ee121082b9d15a25",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetworkkorea.com/game/ppg/snapshot/ppg.snapshot.swf",
+   "size": 300802,
+   "sha256": "a6e797a375881d806763ba7cf56853a6d95f50ce31eb5ea8df1cfc8c975a217b",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

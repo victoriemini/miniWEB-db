@@ -1,0 +1,78 @@
+{
+ "id": "2db64dd6-9e3d-4e3a-94f7-ac456dd23a21",
+ "title": "Romance on Ice",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/romance-on-ice/uk/romanceonice-en/adventuretimeslope.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/romance-on-ice/uk/romanceonice-en/adventuretimeslope.swf",
+   "size": 477731,
+   "sha256": "e943b5ae83985fb74286a0fa1101d6682de2529443ffbf46d1967134223436bb",
+   "main": true,
+   "swf": {
+    "version": 22,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "core.states",
+     "core",
+     "mx.core",
+     "actors.obstacles",
+     "actors",
+     "utils",
+     "storage",
+     "com.greensock.core",
+     "actors.helper",
+     "com.greensock.easing",
+     "com.greensock",
+     "heightmap"
+    ],
+    "loaders": [
+     "core.AssetLoader",
+     "core.Asset_LOADER",
+     "core.states.Intro"
+    ],
+    "families": [],
+    "keys": [
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/romance-on-ice/uk/romanceonice-en/resources_en.swf",
+   "size": 5082565,
+   "sha256": "d3f482e1ddf25d1bee7b8de2068ad827263604f15fb2ce912a7a9ff79600766d",
+   "swf": {
+    "version": 21,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 11,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "resources_en_fla"
+    ],
+    "loaders": [
+     "intro",
+     "intro_sound"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

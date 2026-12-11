@@ -1,0 +1,42 @@
+{
+ "id": "b8275dcd-bed8-44fb-ae42-01cb19018947",
+ "title": "Tom and Jerry: Create Your Own E-Card",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.com.ph/ecard/shows/tom_and_jerry/ecard.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.ph/ecard/shows/tom_and_jerry/ecard.swf",
+   "size": 734096,
+   "sha256": "c9f5265b607c30d48bf40c5882d9211815530c484e742b6c0e7dbf404235b6d8",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 800.0,
+    "height": 770.0,
+    "fps": 30.0,
+    "frames": 159,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

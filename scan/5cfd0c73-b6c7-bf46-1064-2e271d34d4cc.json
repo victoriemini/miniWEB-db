@@ -1,0 +1,79 @@
+{
+ "id": "5cfd0c73-b6c7-bf46-1064-2e271d34d4cc",
+ "title": "Snow Brawl 2",
+ "platform": "Flash",
+ "url": "http://static3.cartoonnetwork.asia/game/en/cnos/snowbrawl2/Snowbrawl2online.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "api.cartoonnetworkasia.com/crossdomain.xml",
+   "size": 1138877,
+   "sha256": "ded6579861ca1f7dbc941144c302d92a309e2d5279d48e09c0450e90e8ccb48f"
+  },
+  {
+   "path": "static3.cartoonnetwork.asia/game/en/cnos/snowbrawl2/Snowbrawl2online.swf",
+   "size": 7072829,
+   "sha256": "034fdde17ba01d68b47077481115610df822b2d90371fbd6269f5aacef891b21",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 363,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "be.boulevart.as3",
+     "ModelEdit.as$164",
+     "fl.text",
+     "flashx.textLayout.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "Sound_Intro",
+     "introMovie",
+     "intro_fla.Font_3",
+     "intro_fla.Font_4",
+     "myPreloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "Preloader",
+     "intro"
+    ]
+   }
+  }
+ ]
+}

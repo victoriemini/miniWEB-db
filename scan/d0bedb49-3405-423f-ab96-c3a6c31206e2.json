@@ -1,0 +1,100 @@
+{
+ "id": "d0bedb49-3405-423f-ab96-c3a6c31206e2",
+ "title": "Level Up: Creeping Doom",
+ "platform": "Flash",
+ "url": "http://files.gameshero.com/game/49d/037/49d037fc768f36df/data/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gameshero.com/game/49d/037/49d037fc768f36df/data/game.swf",
+   "size": 8496673,
+   "sha256": "a542cf73681d31f6295aaa7e6fff175e9461ee2fba4cf16e1b01dc5a7d5bc1eb",
+   "swf": {
+    "version": 10,
+    "width": 700.0,
+    "height": 550.0,
+    "fps": 60.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 714,
+    "packages": [
+     "zombie.gameObjects.ui",
+     "zombie.gameObjects.weapons",
+     "zombie",
+     "zombie.gameObjects.player",
+     "zombie.gameObjects",
+     "zombie.gameObjects.enemies",
+     "zombie.gameObjects.bullets",
+     "org.eFlixel",
+     "org.eFlixel.gameObjects",
+     "zombie.gameObjects.backgrounds",
+     "zombie.gameObjects.drops",
+     "org.eFlixel.system"
+    ],
+    "loaders": [
+     "zombie.IntroState",
+     "zombie.IntroState_Img",
+     "zombie.IntroState_ImgBtn",
+     "zombie.gameObjects.AssetPreloader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "files.gameshero.com/game/49d/037/49d037fc768f36df/data/Preloader.swf",
+   "size": 29176,
+   "sha256": "f2f3bf88a58cc0cf8c8cecd0069df1a9d488730fbf6b60450a405dfe0a4fc10d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 700.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "PreloaderEntry",
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "Preloader_fla.preloader_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

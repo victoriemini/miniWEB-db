@@ -1,0 +1,33 @@
+{
+ "id": "c6cf3761-83e9-47b9-89ff-03c648df25ea",
+ "title": "Heroine Hoops",
+ "platform": "Flash",
+ "url": "http://cn.i.cdn.ti-platform.com/cnpt/content/12/game/heroine-hoops/english/Ben10_HeroineHoops_Game_EN/heroineHoops.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cn.i.cdn.ti-platform.com/cnpt/content/12/game/heroine-hoops/english/Ben10_HeroineHoops_Game_EN/heroineHoops.swf",
+   "size": 851502,
+   "sha256": "0085d99c74629a6fda6685ea05070682abddbbf59a3f297fcbfd958d4e6ec661",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 34,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

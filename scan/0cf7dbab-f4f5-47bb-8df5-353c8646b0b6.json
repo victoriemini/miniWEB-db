@@ -1,0 +1,19 @@
+{
+ "id": "0cf7dbab-f4f5-47bb-8df5-353c8646b0b6",
+ "title": "The Haunted World of Scooby-Doo! Episode 3: The Ghosts of the West",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/the_haunted_world_of_scooby_doo_the_ghosts_of_the_west.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/scoobydoo/games/hauntedwourld/game3west.dcr",
+   "size": 349409,
+   "sha256": "37ca8727abd444c29c271e8f4930ce9f9c8bc7593eb3558e9bb677ff71dd2384"
+  },
+  {
+   "path": "www.cartoonnetwork.com/coo/games/adventure/scooby/hauntedworld/the_haunted_world_of_scooby_doo_the_ghosts_of_the_west.dcr",
+   "size": 362589,
+   "sha256": "dbe0c365cdb551f6cd2362970a1f3d0a38d383125a11287b6e1b42133b6196c4"
+  }
+ ]
+}

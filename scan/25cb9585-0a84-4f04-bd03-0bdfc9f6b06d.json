@@ -1,0 +1,25 @@
+{
+ "id": "25cb9585-0a84-4f04-bd03-0bdfc9f6b06d",
+ "title": "Scooby-Doo and the Hollywood Horror Episode 2",
+ "platform": "Shockwave",
+ "url": "http://localsw/ScoobyDooAndTheHollywoodHorror/English/game2.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/scoobyholly2_it.dcr",
+   "size": 620765,
+   "sha256": "539a7aa8c28e90a5912c5897a6634ce69e61ec541e2c408aa4867d5e44e48932"
+  },
+  {
+   "path": "localsw/ScoobyDooAndTheHollywoodHorror/English/game2.dcr",
+   "size": 425045,
+   "sha256": "ffdf25593c4f181bad2d9b5ce04ea964c2fc564543a101b5f48c96665b78b468",
+   "main": true
+  },
+  {
+   "path": "localsw/ScoobyDooAndTheHollywoodHorror/Spanish/game2.dcr",
+   "size": 757917,
+   "sha256": "bd240c24ea32550b778c65a26020d8c6645963ee74d72013d73300e897265ff3"
+  }
+ ]
+}

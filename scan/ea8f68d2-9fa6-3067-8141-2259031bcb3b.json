@@ -1,0 +1,120 @@
+{
+ "id": "ea8f68d2-9fa6-3067-8141-2259031bcb3b",
+ "title": "Storm Hawks: Squadron XL",
+ "platform": "Flash",
+ "url": "http://localflash/StormHawksSquadronXL/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/StormHawksSquadronXL/graphics/animations/SHend.swf",
+   "size": 1434953,
+   "sha256": "71ca6b1934d212f2968ceddb4a72b9b5948e5745093832ee4623def8e2ca1544",
+   "swf": {
+    "version": 8,
+    "width": 320.0,
+    "height": 200.0,
+    "fps": 12.0,
+    "frames": 572,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/init.xml",
+   "size": 119612,
+   "sha256": "e2237b0a8b30e772692ff8cc9169d3f7ac247c8f6e3dfd8a9f0c74cfe1510e44"
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/levels/level1.xml",
+   "size": 409123,
+   "sha256": "3a552e38f5a5d110bf68398b6f07eccd9a64aba4a9f5fe645ea001c1536f1fb9"
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/levels/level2.xml",
+   "size": 413989,
+   "sha256": "476f9540d44159d6872beb1cf74f63d8e46299548a3705ca7a0877aa6a37c696"
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/levels/level3.xml",
+   "size": 242455,
+   "sha256": "a71dbda24b39f42aa28cb0bcabb238c0833694f0aa5c6741df0b30309f8712f0"
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/levels/level4.xml",
+   "size": 222729,
+   "sha256": "f4ffd21da6aab863f27daca9b90769d51e76e7180a42c2009745672baa5d810c"
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/main.swf",
+   "size": 2258095,
+   "sha256": "ebef69c25668969368960dbfe2311e88bbf312fa07610d9f28ca77cc5abf3a92",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 50,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/stormhawkssquadronxl.swf",
+   "size": 2288261,
+   "sha256": "ac5b6df00e76f63cccc096e79ec183bef5f9765cc5b405fe9cd2e97ab7f616a1",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 50,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/StormHawksSquadronXL/trackers.xml",
+   "size": 448,
+   "sha256": "e2e9bbb020bb5afb52219c46eb42b91bcc33dd10bde3f7f3475e9b9541302cdd"
+  }
+ ]
+}

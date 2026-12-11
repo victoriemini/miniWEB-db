@@ -1,0 +1,854 @@
+{
+ "id": "898b3510-0e73-4d6b-a75c-e2d29a93bfdd",
+ "title": "Regular Show: Battle of the Behemoths",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/babyducks.swf",
+   "size": 508726,
+   "sha256": "bcabac6ab71c5733a937f3f0f0d5bc5f62071c1abecbad6ce199c0e2863ef28b",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 78,
+    "packages": [
+     "babyducks_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/characterselect.swf",
+   "size": 710746,
+   "sha256": "2f89f8b4c5eb1be5f019828b632d5cb01fea8d439ec5a6b3104866c4d05759ae",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 56,
+    "packages": [
+     "characterselect_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "buttons",
+     "com.greensock",
+     "ui",
+     "txt"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/config/behaviors.xml",
+   "size": 672942,
+   "sha256": "0484ea7d56b92889456a55a8cdc2d94b4185eef5ff405b533ec65bda9c3459e8"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/config/config.xml",
+   "size": 136325,
+   "sha256": "c3bde2388c7be70d24a4a48345adc6729190a92de9f473458bfaf17614a86254"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/credits.swf",
+   "size": 436060,
+   "sha256": "ea9f1fd2d646eff42d19ecd4011647aa7bc04b93d3c7bd01b4b622a83f28108f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "credits_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/debug_assets.swf",
+   "size": 29644,
+   "sha256": "abe82cd96192834123ba06df41fc0cc5e20679610e07529d098e89d4c8ba6a9c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/exit.swf",
+   "size": 80992,
+   "sha256": "c1006ba16b11eed66bf7140bfed67a907089a378d94b09e52b9f0f12c0cd6690",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "exit_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/fx.swf",
+   "size": 102432,
+   "sha256": "92caf7138614a0ebf8a13a00371a3c684c755ab32cc11732b932519a606876a3",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "fx_fla",
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/game.swf",
+   "size": 147845,
+   "sha256": "194e6d095d67bd62ee26df7b69fb171325601dfbb7e908cd913bc06635e251b7",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 220,
+    "packages": [
+     "enemies",
+     "players",
+     "com.greensock.plugins",
+     "ui",
+     "behaviors",
+     "com.greensock.easing",
+     "fx",
+     "shots",
+     "behaviors.common",
+     "sceneries",
+     "utils",
+     "behaviors.enemies"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "PreloaderAsset",
+     "behaviors.BehaviorsLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "game_fla.LoadingProgress_2",
+     "game_fla.PreLoaderOut_6",
+     "txt.TextLoader",
+     "ui.UIIntro",
+     "ui.UILevelLoadingTransition",
+     "ui.UIPreloaderTransition"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/gamewon.swf",
+   "size": 868170,
+   "sha256": "3c1ef2f5168a12245cb574a7a8ce15f972a2f1259ddadb271d22b682affedc0d",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "gamewon_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/geese.swf",
+   "size": 376435,
+   "sha256": "eee09e0006fce35034a62775622432afe6f077f25fbe1053013ee8fe34777ac2",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "geese_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/guardian.swf",
+   "size": 336356,
+   "sha256": "b82b665afe335cb028b5e56ab508e8d1d20d053f74ba17c00eb5dabb8c376a41",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "guardian_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/hud.swf",
+   "size": 691753,
+   "sha256": "ac9edafe8edd22025c4365bd72b338fe4c075da807d71b738b0266d200b4a65c",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 95,
+    "packages": [
+     "hud_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/intro.swf",
+   "size": 1010213,
+   "sha256": "5f6904997ae26329475c2bbad09f5622f1041ee01362a27b76c8babbb3d80c90",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "intro_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "IntroAsset",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "intro_fla.SASHsalta_30",
+     "intro_fla._Down_12",
+     "intro_fla._Out_4",
+     "intro_fla._Over_13",
+     "intro_fla.cuadro5_26",
+     "intro_fla.cuadro6_29",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/level_default.swf",
+   "size": 965,
+   "sha256": "1cd87f6eb93087463ea3fcb262bb2e9a682a7310edab649c0dccd88a27de87fb",
+   "swf": {
+    "version": 10,
+    "width": 800.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/levellost.swf",
+   "size": 352058,
+   "sha256": "9b0b3bd1f7a6e8ac9905264907e2ead75a5862fc7d03bb9e8cabfc8bdaf9bddf",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 46,
+    "packages": [
+     "levellost_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/levelwon.swf",
+   "size": 382438,
+   "sha256": "f6c573310d79076ceb17179629b746fc015e9a75d82693b3d35b8d0244a77c21",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 41,
+    "packages": [
+     "levelwon_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/scenery_1.swf",
+   "size": 725205,
+   "sha256": "63988ce3ae0dc91b8cfb84f96b1317e6b376b7d8be99e0e789bf60a71b3996dd",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 18,
+    "packages": [
+     "scenery_1_fla",
+     "sceneries"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/shots.swf",
+   "size": 149305,
+   "sha256": "04fd5dc19564877a6aea56bc0129a4d83b5d9bf578db5bf0fb8f661025d04436",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "shots_fla",
+     "fx",
+     "sceneries"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/snowballs.swf",
+   "size": 322821,
+   "sha256": "dd59238eff942a0c9fe3c62f8fc3c446d1cb55a770c9009b30d1778c1664709e",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "snowballs_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/sounds.swf",
+   "size": 1620119,
+   "sha256": "2d9704a14c86ca5fa14af4aaf73f4e1ecb64a669ad885d2384cf2c0b92d497ad",
+   "swf": {
+    "version": 11,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 148,
+    "packages": [],
+    "loaders": [
+     "Intro",
+     "MusicSplash",
+     "SplashEnters"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/splash.swf",
+   "size": 349030,
+   "sha256": "fa9919bbb9e46c8855562f13c6f409525d61985adc5140c9f6c6173a93c3e57f",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 550.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 34,
+    "packages": [
+     "splash_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "splash_fla._DownContinue_13",
+     "splash_fla._Down_24",
+     "splash_fla._OutContinue_6",
+     "splash_fla._Out_18",
+     "splash_fla._OverContinue_14",
+     "splash_fla._Over_25",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/texts/texts-eng.xml",
+   "size": 3754,
+   "sha256": "cbdc6f5846bda28a66a148dad7bcd2531381bff44a7cc2126620c7fb36bd686a"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/transitions.swf",
+   "size": 747067,
+   "sha256": "c7bfdd579db2e769b03117ab086a971d161fc399ca51497b408f76578f856796",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 56,
+    "packages": [
+     "transitions_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "utils",
+     "com.greensock.plugins",
+     "com.greensock",
+     "ui",
+     "txt",
+     "buttons"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "LevelLoadingTransitionAsset",
+     "LoadingContinueBtn",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/VHS.swf",
+   "size": 202508,
+   "sha256": "c71c794d0e1774c054e9343193f8a03fff83ec0e23af74c98feea417e90d3586",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "VHS_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/battle-of-the-behemoths/warlock.swf",
+   "size": 322546,
+   "sha256": "e9feee5c1925e3e5f080164b54dd929b88f3c6cc628c43d8cfecafe187c25426",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "warlock_fla",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "shots",
+     "fx",
+     "utils",
+     "com.greensock",
+     "sceneries"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

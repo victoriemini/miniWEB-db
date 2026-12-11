@@ -1,0 +1,36 @@
+{
+ "id": "1527f2f1-d0f9-057a-2752-f63e02921aed",
+ "title": "Lighten Up",
+ "platform": "Flash",
+ "url": "http://ht.cdn.turner.com/toon/games/gympartner/lightenup/lightenup.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ht.cdn.turner.com/toon/games/gympartner/lightenup/lightenup.swf",
+   "size": 909647,
+   "sha256": "0b56dbe64bb0f40b98ad26092773b6b1f0c6f8869033310fc03fd7cad32d26e9",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 47,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

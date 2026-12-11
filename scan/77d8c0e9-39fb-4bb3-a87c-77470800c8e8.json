@@ -1,0 +1,39 @@
+{
+ "id": "77d8c0e9-39fb-4bb3-a87c-77470800c8e8",
+ "title": "Chowder Quiz",
+ "platform": "Flash",
+ "url": "http://www.teletoon.com/tv/chowder/quiz/quiz_en.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.teletoon.com/tv/chowder/quiz/data/chowder_en.xml",
+   "size": 2670,
+   "sha256": "e81c82cc13fb89db3d3326d3c06876c03f22a95bf980f467787a9d452c4f0a4e"
+  },
+  {
+   "path": "www.teletoon.com/tv/chowder/quiz/quiz_en.swf",
+   "size": 289466,
+   "sha256": "a9177c22af19736579000b05ab0b9c3b76ddd924c2558243087469d6a6957571",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 29,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

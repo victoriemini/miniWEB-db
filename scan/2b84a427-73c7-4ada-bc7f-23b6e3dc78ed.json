@@ -1,0 +1,65 @@
+{
+ "id": "2b84a427-73c7-4ada-bc7f-23b6e3dc78ed",
+ "title": "Annoying Orange: Escape from Dr. Fruitenstein",
+ "platform": "Flash",
+ "url": "http://i.cdn.turner.com/toon/games/annoying-orange/escape-from-dr-fruitenstein/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cdn.turner.com/toon/games/annoying-orange/escape-from-dr-fruitenstein/game.swf",
+   "size": 10311210,
+   "sha256": "b748c78076d3907cf6ad9911102c9bdaf6ce9a79a4379d2596116dd88b836a1f",
+   "swf": {
+    "version": 11,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 40.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 456,
+    "packages": [
+     "lib.BOX",
+     "lib.ART",
+     "Box2D.Collision",
+     "Box2D.Dynamics.Joints",
+     "Box2D.Dynamics",
+     "Box2D.Dynamics.Contacts",
+     "e2",
+     "fruits_CN_fla",
+     "lib.INFO",
+     "Box2D.Common.Math",
+     "Box2D.Collision.Shapes",
+     "Box2D.Dynamics.Controllers"
+    ],
+    "loaders": [
+     "fruits_CN_fla.LoadingProgress_2",
+     "fruits_CN_fla.PreLoaderOut_6",
+     "lib.ART.sPreloader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "charCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cdn.turner.com/toon/games/annoying-orange/escape-from-dr-fruitenstein/index.html",
+   "size": 338,
+   "sha256": "e12b2e7ae82a6aade66f027681b0a93dd75c28ad52d0ebfdf1d0ad2c6a99a798",
+   "main": true
+  }
+ ]
+}

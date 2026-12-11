@@ -1,0 +1,232 @@
+{
+ "id": "b894c137-7b8d-424e-81a9-96581052ebb7",
+ "title": "Roll Out",
+ "platform": "Flash",
+ "url": "http://www.dan-dare.info/org/FreeFun/Games/More/Transformers2/pjinns_transformers2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/config.xml",
+   "size": 421,
+   "sha256": "f82d75920eae8dafd07281ac71644290dca8326d3a5b9fc624fb6deb6c6423b2"
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/game.swf",
+   "size": 66566,
+   "sha256": "93d1ba728466b1cb4e69a1bf63cd23d2a6d45d5accd76e1c2a82470915f82776",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/level1.swf",
+   "size": 166939,
+   "sha256": "cc774e0832ce4fa78f8372b1b83083c27bfc4a37a29da0dae3e29ea1527dda6d",
+   "swf": {
+    "version": 8,
+    "width": 2880.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/level2.swf",
+   "size": 176399,
+   "sha256": "fc84e839cc6a8dde31f029f66158e8418c8fe4bab232157da4a472e4563e338f",
+   "swf": {
+    "version": 8,
+    "width": 2880.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/level3.swf",
+   "size": 166992,
+   "sha256": "4d7a0150fe1c714f3fd89a0629753ce8f0117fce7c4fca014ce6971d7f6430c0",
+   "swf": {
+    "version": 8,
+    "width": 2880.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/main.swf",
+   "size": 586355,
+   "sha256": "9e1812e3b84fe40e5cd9f57dadbac166bcadbfc7bea629a7998fe9726139afe7",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/pjinns_transformers2.swf",
+   "size": 74824,
+   "sha256": "952c1c9f22deab155b79b558ffd8584fc8d0fb9f4d56a725f6779354469ac884",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 54,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onRelease"
+    ],
+    "labels": [
+     "Loader",
+     "QueueLoading"
+    ]
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/player.swf",
+   "size": 71535,
+   "sha256": "75af9f312e4905af07520fab1653919bdddcdfcdf463e27fd4ea912fb6c5a6a6",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/sound.swf",
+   "size": 488887,
+   "sha256": "5ef391f7a351cadf7f8a67d12f04aec810da3cd7723b5c0d59dc4e9d09aa1ae8",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/sound.xml",
+   "size": 1380,
+   "sha256": "7344aaa98f5485dc0357eacd44000d6bdd89de809d06fe664234442b57fc8a99"
+  },
+  {
+   "path": "www.dan-dare.info/org/FreeFun/Games/More/Transformers2/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

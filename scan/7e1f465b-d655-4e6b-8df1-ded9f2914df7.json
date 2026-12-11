@@ -1,0 +1,20 @@
+{
+ "id": "7e1f465b-d655-4e6b-8df1-ded9f2914df7",
+ "title": "Copa Toon 2004 Training",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/copa_trainning/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.br/play/copa_trainning/game.dcr",
+   "size": 758396,
+   "sha256": "4ab7b7ca5454d084854125425ce2b30ad2371ac52ece38f9046095e9db6574c0"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/copa_trainning/game.dcr",
+   "size": 756362,
+   "sha256": "13a52c8988dcae9878dd6dd753b396e266fffeca2ab4db7ddd35ed1dd5a1b4fd",
+   "main": true
+  }
+ ]
+}

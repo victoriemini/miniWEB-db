@@ -1,0 +1,90 @@
+{
+ "id": "c218d625-0c24-4736-8a03-443d22b2770e",
+ "title": "Sewer Sweater Search",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/gumball/sewer-sweater-search/LaCajaCN_v0.0.51_RC1_EN.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/gumball/sewer-sweater-search/LaCajaCN_v0.0.51_RC1_EN.swf",
+   "size": 20579978,
+   "sha256": "c5fd231f8d11cb8e8a8a6f1f51df0f340368c4640c1e634c13b3b6839610c9cc",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 862,
+    "packages": [
+     "zpp_nape.util",
+     "zpp_nape.geom",
+     "flixel.util",
+     "nape.geom",
+     "nape.callbacks",
+     "objects",
+     "nape.phys",
+     "nape.dynamics",
+     "flixel.system.frontEnds",
+     "lime.graphics",
+     "zpp_nape.constraint",
+     "zpp_nape.space"
+    ],
+    "loaders": [
+     "NMEPreloader",
+     "__ASSET__assets_images_splash_png",
+     "__ASSET__libraries_preloadercnlib_json",
+     "__ASSET__libraries_preloadercnlib_preloadercnlib_swf",
+     "flixel.system.FlxPreloaderBase",
+     "flixel.system.FlxSplash",
+     "flixel.util.loaders.CachedGraphics",
+     "flixel.util.loaders.SparrowData",
+     "flixel.util.loaders.TextureAtlasFrame",
+     "flixel.util.loaders.TexturePackerData",
+     "flixel.util.loaders.TextureRegion",
+     "lime.app.Preloader",
+     "loaders.LoadLevel",
+     "loaders.LoadLevelsList",
+     "loaders.PreloaderBar",
+     "loaders.PreloaderEnd",
+     "loaders.PreloaderSWF",
+     "openfl.display.Preloader",
+     "states.substates.LevelIntroSubstate",
+     "utils.ChimangoSplash"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

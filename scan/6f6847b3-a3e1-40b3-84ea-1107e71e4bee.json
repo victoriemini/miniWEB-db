@@ -1,0 +1,85 @@
+{
+ "id": "6f6847b3-a3e1-40b3-84ea-1107e71e4bee",
+ "title": "Mushroom Hunting",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/mushroom-hunting/uk/atmushroomhunting-en-02062016/BubblegumElevator.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/mushroom-hunting/uk/atmushroomhunting-en-02062016/BubblegumElevator.swf",
+   "size": 34267784,
+   "sha256": "5b310808fb834229140d9916d76db1a846a1743cc0dab0918f27148fd1ad4518",
+   "main": true,
+   "swf": {
+    "version": 21,
+    "width": 960.0,
+    "height": 720.0,
+    "fps": 60.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 757,
+    "packages": [
+     "flixel.input.gamepad",
+     "flixel.util",
+     "spriter.definitions",
+     "lime.app",
+     "flixel",
+     "flixel.system",
+     "flixel.system.frontEnds",
+     "flixel.addons.editors",
+     "lime.graphics",
+     "flixel.math",
+     "flixel.system.debug",
+     "flixel.util._FlxSignal"
+    ],
+    "loaders": [
+     "NMEPreloader",
+     "__ASSET__assets_images_texturas_introlevel_01_png",
+     "__ASSET__assets_images_texturas_introlevel_01_xml",
+     "__ASSET__lib_preloadercnlib_json",
+     "__ASSET__lib_preloadercnlib_preloadercnlib_swf",
+     "flixel.system.FlxBasePreloader",
+     "flixel.system.FlxSplash",
+     "lime.app.Preloader",
+     "loaders.LoadLevel",
+     "loaders.LoadLevelsList",
+     "loaders.PreloaderBar",
+     "loaders.PreloaderEnd",
+     "loaders.PreloaderSWF",
+     "openfl.display.Preloader",
+     "states.SplashState"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "e68fe5eb-34fe-4ec5-9024-b4cd7855829a",
+ "title": "The Banana Splits in \"Fleegle's Frolics.\"",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/bsep5.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/bsep5.swf",
+   "size": 2502438,
+   "sha256": "5e09e4b2b05dec4e601f28ab08efaba9e12d812dfebbac3ef782320751880fed",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 2674,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

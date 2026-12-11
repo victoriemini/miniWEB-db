@@ -1,0 +1,64 @@
+{
+ "id": "388acc20-7c7d-4597-9657-a88f35b2b89e",
+ "title": "Clarence's Amazing Day Out!",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/408/game/clarence%27s-amazing-day-out/uk/clarence-amazingdayout-en/clarence.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/408/game/clarence's-amazing-day-out/uk/clarence-amazingdayout-en/clarence.swf",
+   "size": 3246841,
+   "sha256": "4b278638d0ecdfa5a925a654161b1569a8d15f5a1159676b3586c15bb8f66b9b",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 48,
+    "as": 3,
+    "classes": 349,
+    "packages": [
+     "com.game",
+     "com.greensock.plugins",
+     "clarence_fla",
+     "com.fox",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.greensock.events",
+     "fl.motion",
+     "BezierPlugin.as$415"
+    ],
+    "loaders": [
+     "clarence_fla.CNLoadingProgress_2",
+     "com.fox.CNpreloader",
+     "com.game.introscreen",
+     "introscreen",
+     "puddlesplash",
+     "splashocean",
+     "zintro",
+     "zsplash"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

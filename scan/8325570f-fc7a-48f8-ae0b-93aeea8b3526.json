@@ -1,0 +1,160 @@
+{
+ "id": "8325570f-fc7a-48f8-ae0b-93aeea8b3526",
+ "title": "B. Happy Episode 2: The Case of the Hiccupping Arteest",
+ "platform": "Flash",
+ "url": "http://bhappy.x10host.com/bhep02.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ads.web.aol.com/file/adsWrapper.js",
+   "size": 7860,
+   "sha256": "3ba66a8f3b9c79b1291d1c93ecf295058b944e4d6d91e4fb917f841ed0c9423d"
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase2.swf",
+   "size": 1276540,
+   "sha256": "8f6bab003b5d5c074bfba0cce13fea1fcce1ea898e2b6901e10888a20fa24a3a",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 3013,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase2x.swf",
+   "size": 1671210,
+   "sha256": "6373f23195e6774e1f62672859826934539752ff0cbe05800f8e8f6e9f3a7778",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 2978,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhcase2y.swf",
+   "size": 1304989,
+   "sha256": "b8e5621de1202920a5dca7103a8fe75fa82ee41a188e6fd54adb0414ea557513",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 2362,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhep02.html",
+   "size": 4520,
+   "sha256": "b9ef5e92fff2322a0b7d01ce8659247cc12a771170a85bf2bbb44c30c74c3e73",
+   "main": true
+  },
+  {
+   "path": "bhappy.x10host.com/bhep02.swf",
+   "size": 101242,
+   "sha256": "cc8faab13204509d290e2a48341ff96254e82a3465ecd2f2651478f8e45e3d9a",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 500,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhop0102.swf",
+   "size": 721810,
+   "sha256": "e57104236ed5fa27729bbe82e33cac8d8e143ea21859533f886d9e553ec419df",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 2416,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "bhappy.x10host.com/bhopening2.swf",
+   "size": 106554,
+   "sha256": "4fc7027fd3daedd27b5fc351ed6d440ac1fd4a34a83cff3717212baa1b230325",
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 311.0,
+    "fps": 12.0,
+    "frames": 451,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/tools/js/play.js",
+   "size": 1463,
+   "sha256": "195b8f06e6bbadcfe844b88fc937dd558e6040d2faf917749b29c28cd9032ed3"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/mnfinder.js",
+   "size": 3958,
+   "sha256": "912d3ad9561209e567090704863a60366026539facc50b500b347b9f8d9678a6"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/subnavfinder.js",
+   "size": 2904,
+   "sha256": "85c88d4e6e376b27d94dce48917a4c4d2b4c527bba85b3174ed7c7b8e03e04dc"
+  },
+  {
+   "path": "www.cartoonnetwork.com/tools/js/utilities.js",
+   "size": 11278,
+   "sha256": "ebd2c4172b947448fee72755a42023974251347aadfe42d17bae010b2baa5ee8"
+  }
+ ]
+}

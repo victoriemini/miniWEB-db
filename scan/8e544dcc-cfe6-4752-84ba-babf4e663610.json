@@ -1,0 +1,2183 @@
+{
+ "id": "8e544dcc-cfe6-4752-84ba-babf4e663610",
+ "title": "The Amazing Spiez: Tony's Trick Jumps",
+ "platform": "Flash",
+ "url": "http://www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/SpieZ_Standalone.swf?language=en&character=tony",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/games.xml",
+   "size": 330,
+   "sha256": "4c6dbd6eb145a6a4e6d8ea48b0ea4df6b6379905703dc545394b5d109bce4b3c"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_en.xml",
+   "size": 3221,
+   "sha256": "6e83d363b8032dc991e706813f54b896c1c9cb4a036512ad29f79764b6de015c"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_en_lee.xml",
+   "size": 634,
+   "sha256": "8d07c8f48419958dde1d51df7fc9c1de3c976bbe06afb293e0f66b43a10c5231"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_en_marc.xml",
+   "size": 693,
+   "sha256": "ae275f30d53b3c20fd9ebfd03fa9b8ac161b7d7bbe94bc7eb012097bd6e2d90d"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_en_megan.xml",
+   "size": 701,
+   "sha256": "c527deaa00b9fb5097bb9f2ae39e128bba768edda079c9942343cefabf239cbc"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_en_tony.xml",
+   "size": 656,
+   "sha256": "271988f8655ff7e977bc80f5e100633852036506d6b6effa0c1065e6c3922b31"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_fr.xml",
+   "size": 3310,
+   "sha256": "e5efbd51bf9ad06a4994fa611ccd7d6b1a078e7f2a1ca07685aed5f7c003ccd2"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_fr_lee.xml",
+   "size": 637,
+   "sha256": "0200b2b07084c041de161bdf1da275790bb1584623e81300d32fce607315be91"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_fr_marc.xml",
+   "size": 731,
+   "sha256": "79566ab593109e27f672fa0718419b7ad961f2c0cc2c6efb4b8961481a0222a4"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_fr_megan.xml",
+   "size": 705,
+   "sha256": "ff2183f56c138d69cebca4effefda22524a3fee99f6d0217dcc7d8fd68f9340c"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/i18n_fr_tony.xml",
+   "size": 715,
+   "sha256": "f3dbcfc9ad7ee661635f66566da6991930a1ff45f2756a6235eaf56598613627"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/screens.xml",
+   "size": 61,
+   "sha256": "a301c3402762521ab64ad7ffe760743caeb3df669a2e070d550366a8b31ed159"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/data/sounds.xml",
+   "size": 9254,
+   "sha256": "ab26f8e66de0c352af13d035e38258fb67516693a1eaedc6e8599bc9b53c6efb"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/fonts/sfComicScriptFontLibrary.swf",
+   "size": 48017,
+   "sha256": "2dcb7dfe36e37b52468279f932d0310be4720a603578a65089b9951fd23d0d22",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/data/game_params.xml",
+   "size": 11086,
+   "sha256": "6fcc4c91cafc0a25d7c5b500adc97389c470b9b12f854abd6aff3dfa3dc2a99e"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/data/i18n_en.xml",
+   "size": 26602,
+   "sha256": "5cae7500daaed4344dfa223ac3cc23cd3f098013143c3b8d188255b1084cd574"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/data/i18n_fr.xml",
+   "size": 28426,
+   "sha256": "f3d247339c53b62c1b6ae2987898acc5fa827ed1fd6c4cbd1b9dd3ce4522d570"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/data/screens.xml",
+   "size": 394,
+   "sha256": "8d9f5c8648fbbc2ffb2a8a7e6380394b149afc7fd0d31bdc6887a62993c77cbb"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/main.swf",
+   "size": 177613,
+   "sha256": "d4f4d830b519a3d828b3da93c098dc12e393ec2201c7b523f2d0c3fa542a7af8",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 324,
+    "packages": [
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "mx.events",
+     "org.puremvc.pureMvcCommon",
+     "mx.managers",
+     "com.tribalnova.spiezGame",
+     "mx.effects",
+     "mx.styles",
+     "org.caurina.transitions",
+     "mx.utils",
+     "mx.resources",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/gameScreen.swf",
+   "size": 135543,
+   "sha256": "24118caf08e7124e8beba9e6f243c6a7c7df46870d2191f15c38281cddf17b0d",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 113,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core",
+     "org.caurina.transitions",
+     "org.gskinner.geom"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/gameScreen1Assets.swf",
+   "size": 76217,
+   "sha256": "96791933b501449ee37a6a2e9614144749b2170dfd1c3910465fe79ef9bc2d3e",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "gameScreen1Assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/gameScreen2Assets.swf",
+   "size": 103436,
+   "sha256": "824c289d131b929338c9325efb1d8e07c0ff99ada60dfb6f61dd13d5d9d12c0d",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "gameScreen2Assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/gameScreen3Assets.swf",
+   "size": 136884,
+   "sha256": "9857f7ce594a9d37ebed925791b07100b84074605611c568c2ca440b7a72c300",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [
+     "gameScreen3Assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/gameScreen4Assets.swf",
+   "size": 192319,
+   "sha256": "8f61d195854d4b26622327c3b4ea784a0b544732f7158220df32274c0617f1ec",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "gameScreen4Assets_fla",
+     "SpieZ_Lee_M4_anim_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/titleScreen.swf",
+   "size": 57226,
+   "sha256": "63304c43c1bd0efe9cfc53b27e34800dace512bf7b1d91b0ef1106a63c34f02e",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/titleScreen1Assets.swf",
+   "size": 145709,
+   "sha256": "2940e1379f19d4f018288a2cdc55a831e6e48990116f70c5746f22cdd639f470",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [],
+    "loaders": [
+     "Lee1TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/titleScreen2Assets.swf",
+   "size": 132591,
+   "sha256": "fdc21023b5a6999b38eb5392609c55c6f09207342e57abf288bf45dead425857",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [],
+    "loaders": [
+     "Lee2TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/titleScreen3Assets.swf",
+   "size": 135223,
+   "sha256": "a7f8ffc95269bbe06779cfd422426c35862f391f3a69ba91b8d058c62d06b505",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [],
+    "loaders": [
+     "Lee3TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/lee/screens/titleScreen4Assets.swf",
+   "size": 149725,
+   "sha256": "5301aeaa72b726c9490d89487d494be58aa7e97a1dd9d6110752fff4ab99f9f7",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 12,
+    "packages": [],
+    "loaders": [
+     "Lee4TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/data/game_params.xml",
+   "size": 12716,
+   "sha256": "129186a353a0ceb3aec42d74f30c8e2a6bd1932177b528d4d3db2dac3930aaac"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/data/i18n_en.xml",
+   "size": 26031,
+   "sha256": "bc47fa46f1d413aabf5469f0d17ac3519eb7abfb7e3a6595f7cb41d9ee58ef5c"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/data/i18n_fr.xml",
+   "size": 28096,
+   "sha256": "10ca877027577d79490967217c881be86ca01379664c498fcef257d19bd36863"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/data/screens.xml",
+   "size": 61,
+   "sha256": "a301c3402762521ab64ad7ffe760743caeb3df669a2e070d550366a8b31ed159"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/games/marc/data/screens.xml",
+   "size": 61,
+   "sha256": "a301c3402762521ab64ad7ffe760743caeb3df669a2e070d550366a8b31ed159"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/games/marc/main.swf",
+   "size": 177599,
+   "sha256": "c3aa692b5ea11e3ed0319598f7b69c83fa0f60ef0a5d2042eb9b6c4ae50bd827",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 324,
+    "packages": [
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "mx.events",
+     "org.puremvc.pureMvcCommon",
+     "mx.managers",
+     "com.tribalnova.spiezGame",
+     "mx.effects",
+     "mx.styles",
+     "org.caurina.transitions",
+     "mx.utils",
+     "mx.resources",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/main.swf",
+   "size": 177599,
+   "sha256": "c3aa692b5ea11e3ed0319598f7b69c83fa0f60ef0a5d2042eb9b6c4ae50bd827",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 324,
+    "packages": [
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "mx.events",
+     "org.puremvc.pureMvcCommon",
+     "mx.managers",
+     "com.tribalnova.spiezGame",
+     "mx.effects",
+     "mx.styles",
+     "org.caurina.transitions",
+     "mx.utils",
+     "mx.resources",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/gameScreen.swf",
+   "size": 81956,
+   "sha256": "c9c8de01328ed75e01d4871b1906cd50dcc957ed61584e066dc68d88c428d5a6",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 73,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.sync",
+     "com.tribalnova.pureMvcCommon",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/gameScreen1Assets.swf",
+   "size": 224556,
+   "sha256": "336f81d0d8349560f5b20754c9a4ae207f35667af0cfc71e36516da2b7a90a16",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/gameScreen2Assets.swf",
+   "size": 201744,
+   "sha256": "46081e4993b68c3006fed4ad53767cf794d51c0378f37c15cdc1794eac3a82a6",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/gameScreen3Assets.swf",
+   "size": 240665,
+   "sha256": "6fb88d492e1e6daae6e6bbf2fcc075acac9da89f6abcb35dd7641240c5abfe40",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/gameScreen4Assets.swf",
+   "size": 725576,
+   "sha256": "a6e538c7d7531841054cd638069a6fb922ea434b06fae6e93319c728c7574eb1",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "#intro_end",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/titleScreen.swf",
+   "size": 57215,
+   "sha256": "f083aa4080db8a8dbf32f229ce739470a8c85648043701f4c904d08da70010df",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/titleScreen1Assets.swf",
+   "size": 153048,
+   "sha256": "ed4f345c9c818fa2f387b58d5016416d0488afd7153a36b732fa0664e9b5c2f5",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [
+     "Marc1TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/titleScreen2Assets.swf",
+   "size": 141062,
+   "sha256": "4887dbc8162ad315c80d1e87e0c1c9596d5d151a7a52de70939e2a7a1d5770bf",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [
+     "Marc2TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/titleScreen3Assets.swf",
+   "size": 145640,
+   "sha256": "f94d7d29a4f7ff10680cb5f7d4079e346309667498e742504b487ffe56e8ae08",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [
+     "Marc3TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/marc/screens/titleScreen4Assets.swf",
+   "size": 133954,
+   "sha256": "2b01eb54ee8c6eec68f8eb4ea4240e8880743ccd1dab729acbbdb34380e808e4",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [
+     "Marc4TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/data/game_params.xml",
+   "size": 8308,
+   "sha256": "aa9be12e25fd99bf5f360471a5698ec6e2259ab7fdd179e2ba3366139bea1d50"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/data/i18n_en.xml",
+   "size": 26341,
+   "sha256": "c7cfac4424482cc16e2802dcc5a70176a3ca0368d5c103ff45962bb36b252ec6"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/data/i18n_fr.xml",
+   "size": 28484,
+   "sha256": "08cc35a3fc425e664a882ca9d270a05c48f08aab55f0b43214964469e9f96a64"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/data/screens.xml",
+   "size": 394,
+   "sha256": "8d9f5c8648fbbc2ffb2a8a7e6380394b149afc7fd0d31bdc6887a62993c77cbb"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/main.swf",
+   "size": 177609,
+   "sha256": "1cabcc7a95cc5dbda8051377c18533ff1c78ac91949cab66b1dc13bc437ea537",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 324,
+    "packages": [
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "mx.events",
+     "org.puremvc.pureMvcCommon",
+     "mx.managers",
+     "com.tribalnova.spiezGame",
+     "mx.effects",
+     "mx.styles",
+     "org.caurina.transitions",
+     "mx.utils",
+     "mx.resources",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/gameScreen.swf",
+   "size": 60311,
+   "sha256": "f428991e5de7115d4a0b8ef328cfc9289949744253705cda78086fa884fb56ac",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 73,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core",
+     "com.tribalnova.sync",
+     "com.tribalnova.pureMvcCommon"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "LEFT",
+     "RIGHT",
+     "UP"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/gameScreen1Assets.swf",
+   "size": 257332,
+   "sha256": "9f9a2a77b9e39077a1bfdbd255b6802617dece88e8ce5af64ca38f3d2dc40894",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/gameScreen2Assets.swf",
+   "size": 250880,
+   "sha256": "f032e0f4fb030e33d941b1088b963218e69a06dd7b697e51bdcc892d005333f8",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "#intro_end",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/gameScreen3Assets.swf",
+   "size": 287601,
+   "sha256": "eb9e7bf63eee9936a649715761ebd535208666aea5eb4f68e18b9b7aea68fafd",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 6,
+    "packages": [
+     "gameScreen3Assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/gameScreen4Assets.swf",
+   "size": 223805,
+   "sha256": "4297b31d6d27d6d039f2482c1c234bd54e38a6485b01f1af2543210aed8af1d8",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "gameScreen4Assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/titleScreen.swf",
+   "size": 57216,
+   "sha256": "e08f0d8a145da81e08271572959362bd71444d91fe2614bbd2749b0d7361b455",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/titleScreen1Assets.swf",
+   "size": 133046,
+   "sha256": "5082667c679ea75466c6035ef4984ea252e2ecf4937402ed23c2f18c17868f25",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [
+     "Megan1TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/titleScreen2Assets.swf",
+   "size": 141152,
+   "sha256": "2ab3077933ebd71e99c22aa25cd5c214246880dcb92e094c0c4b32ca0f2e9a8d",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [
+     "Megan2TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/titleScreen3Assets.swf",
+   "size": 133526,
+   "sha256": "5d42e979b3ddd730e58cef443f8c4bd56ed4b4ecb5bab8bdecb13780aa66d232",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [
+     "Megan3TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/megan/screens/titleScreen4Assets.swf",
+   "size": 127322,
+   "sha256": "975e375b459912d7e467e21464e2a7f6fa9dfa393571ad04d95f55b9292b739e",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [
+     "Megan4TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/data/game_params.xml",
+   "size": 12414,
+   "sha256": "fd7a10ad64c3f9fd4f1c9ec7d3fad487082c33425b7704ecf86206ddd3fd1334"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/data/i18n_en.xml",
+   "size": 25140,
+   "sha256": "8b4519283a83d04f5abbc43d9c89befff5a237774545045b50ebddec3a7c2276"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/data/i18n_fr.xml",
+   "size": 27457,
+   "sha256": "e42b69df03cd3089cedf181432450b07e8a2fae273734b6f871a529044e5628e"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/data/screens.xml",
+   "size": 394,
+   "sha256": "8d9f5c8648fbbc2ffb2a8a7e6380394b149afc7fd0d31bdc6887a62993c77cbb"
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/main.swf",
+   "size": 177604,
+   "sha256": "43420ef21360e6f5240cd3724b52089ecb7f4ed781b067bfa3a3b52e663ea3eb",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 324,
+    "packages": [
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "mx.events",
+     "org.puremvc.pureMvcCommon",
+     "mx.managers",
+     "com.tribalnova.spiezGame",
+     "mx.effects",
+     "mx.styles",
+     "org.caurina.transitions",
+     "mx.utils",
+     "mx.resources",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/gameScreen.swf",
+   "size": 57495,
+   "sha256": "fbf0237ffdf81e1cd39faa137449a9af4398601a1a63208658f97e5c238656e5",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 63,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.sync",
+     "com.tribalnova.pureMvcCommon",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/gameScreen1Assets.swf",
+   "size": 161763,
+   "sha256": "64e605a60fc164499f134cae97dfb5b7e5f1d3cac16cfb37242953003433fc8e",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/gameScreen2Assets.swf",
+   "size": 363822,
+   "sha256": "1acdb602078d520591632b56188a5cd33f0f3d456d6dc407854cfcd0b7f320eb",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 9,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/gameScreen3Assets.swf",
+   "size": 228626,
+   "sha256": "d9a31623db24fe0896140575cee267861bb553b67c9afba1312c96c23d6b6101",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/gameScreen4Assets.swf",
+   "size": 488170,
+   "sha256": "423d2ab85bc26bb3f9848f122eaef1cf02b976af55339cfd3ab4a968756b6151",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "#intro_end",
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path1.swf",
+   "size": 2467,
+   "sha256": "d161c8d58a90bda428252362f884e3b22d02a6125a98d758846a7353e5ce3d65",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path1_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path2.swf",
+   "size": 2482,
+   "sha256": "3baeb00157f30418b248bc6833b1c5228199665375ddf3f7ebd7b541a0556952",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path3.swf",
+   "size": 2276,
+   "sha256": "05d78815807908c4fa0789859a91ba7dbaaba56a270c731d641bf558e68ce6e0",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path3_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path4.swf",
+   "size": 2159,
+   "sha256": "1689c135de32edc07e47bf3f616dfc2e8caae8a2b343d39d1fb3716930cf39a2",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path4_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path5.swf",
+   "size": 2511,
+   "sha256": "bb6b26a2642c7fd95088d2256d79a41dab9c2e255e3de5e598b5e21e8375114d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path5_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path6.swf",
+   "size": 2492,
+   "sha256": "94cf97d18d2e403d3d40827c5b6a045bd03b1425f3daab9edbb763c0d4317419",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path6_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path7.swf",
+   "size": 2512,
+   "sha256": "476c4ef03eb62678bbc89aa9d6d1a6fe5b89e276dc0a1bea633e6fdbd3407823",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path7_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path8.swf",
+   "size": 2501,
+   "sha256": "f9a6f9f81650dc13b3b6f62e6fac392885a33e506ae0a31cdd895f0c589d0171",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path8_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/paths/path9.swf",
+   "size": 2158,
+   "sha256": "6337b540644a053712abba55212f70b382bda5dc7939d28a938061adfa4c6d93",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 100,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "path9_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/titleScreen.swf",
+   "size": 57235,
+   "sha256": "1aa091f379228e0ce10c60eb0e9e06875c5d05d9878038f3966b7d33f8e44c2a",
+   "swf": {
+    "version": 9,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/titleScreen1Assets.swf",
+   "size": 140753,
+   "sha256": "325fab811575ddf4094d92cb9da39b9362cf0ec1fde3834119ebc52f1975d03b",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "titleScreen1Assets_fla"
+    ],
+    "loaders": [
+     "Tony1TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/titleScreen2Assets.swf",
+   "size": 319276,
+   "sha256": "2db09d10739c20fca528427dd4472abcd3b624633e779e5a3301b25bf586890a",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "titleScreen2Assets_fla"
+    ],
+    "loaders": [
+     "Tony2TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/titleScreen3Assets.swf",
+   "size": 139190,
+   "sha256": "16b6952705e2303da5a3a5fd3a9ba6aa12fc4a39aa07fa7bcbfc2c975268bc8d",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "titleScreen3Assets_fla"
+    ],
+    "loaders": [
+     "Tony3TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/games/tony/screens/titleScreen4Assets.swf",
+   "size": 146692,
+   "sha256": "abedd02f9c29581a9c79fae2cbb7b9709d414d0dfbe2dc682780bb504908d975",
+   "swf": {
+    "version": 9,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "titleScreen4Assets_fla"
+    ],
+    "loaders": [
+     "Tony4TitleIntro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/popups/confirmpopup.swf",
+   "size": 28672,
+   "sha256": "9fa2b67988d23d683d278c0a29dc36bca98360f4e6fdc7ead954e64aa8a56f5e",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 24,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "ESCAPE",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/endGameScreen.swf",
+   "size": 104229,
+   "sha256": "f7363016862555a3fe53f98f163387c707191f10c725b8868f5e46f0975998c5",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.sync",
+     "com.tribalnova.pureMvcCommon",
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/graphicsLibrary.swf",
+   "size": 11616,
+   "sha256": "f14c6e55fb34b4ca6b7f6cfb48228fb0605abfb00c01020c7883f415d345474d",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/homeScreen.swf",
+   "size": 131358,
+   "sha256": "98e732891e282ba62b14287155e5530187744c86bd390ac9749ed651723b941c",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "com.tribalnova.sync"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/levelSelectionScreen_lee.swf",
+   "size": 100833,
+   "sha256": "2aaf807d745ef7d37b695a811f60323e3d7d88d11770921d33704d9398559b6e",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/levelSelectionScreen_marc.swf",
+   "size": 98116,
+   "sha256": "3915651cef76191df2c705f4ffaef19146cf0cc26def1b77a51067dc12085e4c",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/levelSelectionScreen_megan.swf",
+   "size": 96077,
+   "sha256": "cddb62455b3427cb6a2ba179ebd2c16e73cad6d1c59fbbcaba0f91c66fbd8b9c",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/levelSelectionScreen_tony.swf",
+   "size": 94131,
+   "sha256": "e99cd830d8aa5c2d1a4e678f0128b97792f4d4f0d6544a0e7213774ea914ab79",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.sync",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/playGameScreen.swf",
+   "size": 98243,
+   "sha256": "086e213f8fc364763154d7bba7932e20f9cf1dedec5e76d2cda95cf33802025d",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 129,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core",
+     "com.tribalnova.kidcore",
+     "mx.containers.utilityClasses",
+     "com.tribalnova.pureMvcCommon",
+     "mx.events",
+     "mx.controls",
+     "mx.controls.listClasses",
+     "mx.controls.scrollClasses",
+     "mx.managers",
+     "com.tribalnova.sync",
+     "mx.containers"
+    ],
+    "loaders": [
+     "mx.containers.utilityClasses.ConstraintRow"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/screens/playMissionScreen.swf",
+   "size": 79671,
+   "sha256": "20eeb3087bb346e43d26456d6880ade718bfcf586e9b344687ee7d6b3dad4cc9",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 92,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.pureMvcCommon",
+     "mx.core",
+     "com.tribalnova.sync"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.view.utils.SpiezImageLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/skin/appBackground.swf",
+   "size": 12756,
+   "sha256": "9eff189645b4bbda34cdfc07bbfac4878e6bddb215657d6d7230aad1f06f4853",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core",
+     "com.tribalnova.pureMvcCommon",
+     "org.gskinner.geom"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/skin/appForeground.swf",
+   "size": 51270,
+   "sha256": "9e9ef994dc2a522e39a286b9cf8b8ce22de061eb3230b488cf62e729bad308cc",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "com.tribalnova.kidcore",
+     "com.tribalnova.sync",
+     "mx.core",
+     "com.tribalnova.pureMvcCommon"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/skin/loadingDisplay.swf",
+   "size": 13203,
+   "sha256": "ea75839bcdea7ed03984429a0398fbab7369fdb30ed3bc279a3349aca80f11ad",
+   "swf": {
+    "version": 9,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core",
+     "com.tribalnova.sync",
+     "com.tribalnova.pureMvcCommon"
+    ],
+    "loaders": [
+     "com.tribalnova.spiezGame.platform.view.components.skinParts.LoadingDisplay",
+     "com.tribalnova.spiezGame.platform.view.components.skinParts.LoadingDisplay__connectionClass",
+     "com.tribalnova.spiezGame.platform.view.components.skinParts.LoadingDisplay__displayClass",
+     "com.tribalnova.spiezGame.platform.view.skinParts.LoadingDisplayMediator"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "com_tribalnova_spiezGame_platform_view_components_skinParts_LoadingDisplay"
+    ]
+   }
+  },
+  {
+   "path": "www8.agame.com/mirror/flash/w/WoozWorld/tweens/en/Tony/SpieZ_Standalone.swf",
+   "size": 488028,
+   "sha256": "7e718395474dd70540d959cb4c6a1d5de465b45d60115fc7ee987020b7acb3dc",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 700.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 597,
+    "packages": [
+     "com.tribalnova.spiezGame",
+     "mx.core",
+     "com.tribalnova.pureMvcCommon",
+     "com.tribalnova.kidcore",
+     "mx.events",
+     "mx.managers",
+     "org.puremvc.pureMvcCommon",
+     "mx.effects",
+     "mx.styles",
+     "mx.skins.halo",
+     "mx.containers.utilityClasses",
+     "org.caurina.transitions"
+    ],
+    "loaders": [
+     "com.tribalnova.pureMvcCommon.model.helpers.AssetLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.BytesLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.CacheLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.ClassesCollectionLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.IAssetLoadingHelper",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SoundLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.SpriteLoader",
+     "com.tribalnova.pureMvcCommon.model.helpers.assetsLoading.XmlLoader",
+     "com.tribalnova.pureMvcCommon.model.proxys.AssetsGroupLoaderProxy",
+     "mx.containers.utilityClasses.ConstraintRow",
+     "mx.core.FlexLoader",
+     "mx.core.ISWFLoader",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader",
+     "mx.utils.LoaderUtil"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

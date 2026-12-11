@@ -1,0 +1,40 @@
+{
+ "id": "6a31c68c-2270-4ef7-ac2c-22b1d074cffd",
+ "title": "Out of Jimmy's Head: Stink Bomb Foolery",
+ "platform": "Flash",
+ "url": "http://files.muratca.com/komik/mode11110000010/1922.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.muratca.com/komik/mode11110000010/1922.swf",
+   "size": 439968,
+   "sha256": "b3883fb1ad2959d8cbcd20bc594fd888baf3f8b70acb93ec9bbcedf5ffbb0dcc",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onMouseDown"
+    ],
+    "labels": [
+     "intro",
+     "loader",
+     "splash"
+    ]
+   }
+  }
+ ]
+}

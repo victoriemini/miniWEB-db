@@ -1,0 +1,56 @@
+{
+ "id": "4f9a2c37-c950-4b95-88e0-79f5ad4104e0",
+ "title": "Whuzzat?",
+ "platform": "Flash",
+ "url": "http://i.cnn.net/toonla/english/game_sources/whuzzat.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cnn.net/toonla/english/game_sources/whuzzat.swf",
+   "size": 223951,
+   "sha256": "2edc7ce22def189e58ae41a97917620e37ab442548e31bbc63efb6e6e4ab87d4",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "introduce",
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/whuzzat/jbwhuzzat.swf",
+   "size": 240340,
+   "sha256": "a3701d263175f6481cf7a5e3270ab52c366896a9c5e1bce368a2c4c2be43509a",
+   "swf": {
+    "version": 4,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 35,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "introduce",
+     "loading"
+    ]
+   }
+  }
+ ]
+}

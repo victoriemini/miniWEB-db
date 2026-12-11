@@ -1,0 +1,50 @@
+{
+ "id": "cc070ef3-d1b9-45c9-ae6c-cda0dafe1ac2",
+ "title": "The Powerpuff Girls Movie: Lab Grab",
+ "platform": "Flash",
+ "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/labl.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/labg.swf",
+   "size": 99769,
+   "sha256": "34cdc98d809470f255dd7f7cc5e89442220923bfb4094889109d156710a43bfc",
+   "swf": {
+    "version": 5,
+    "width": 160.0,
+    "height": 160.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "thisispop.com/archive/cn-minigames/orbit_02/games/labl.swf",
+   "size": 12821,
+   "sha256": "6d82978e711a8f509e0c907705f70ed20212e1fb071177ac4683e31f9c32ee99",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 172.0,
+    "height": 172.0,
+    "fps": 24.0,
+    "frames": 2,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

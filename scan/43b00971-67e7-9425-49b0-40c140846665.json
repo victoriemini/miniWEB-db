@@ -1,0 +1,263 @@
+{
+ "id": "43b00971-67e7-9425-49b0-40c140846665",
+ "title": "Foster's Home for Imaginary Friends Quiz",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g593_v6_99866.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g445_v14_92119.swf",
+   "size": 432508,
+   "sha256": "b8dc3093b2fa61ae9ea69a17b2e986678b6aa267f2f3faefc705b5848eaae500",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 192,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "gotoIntroFrame"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/g593_v6_99866.swf",
+   "size": 627251,
+   "sha256": "ba9c2af2cbe8a8f65d915f3a81212a27d19cffe3c0cdacd38f5532a23af226cb",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 209,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "gotoIntroFrame"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/gaming_system/np6_include_v1.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30341.swf",
+   "size": 1041499,
+   "sha256": "6dad9859a5ba4508fb6f21159f8ec942d242a8d49fccb92ee0ea82482ad2af8a",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 456,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30342.swf",
+   "size": 1090147,
+   "sha256": "a474fffcd08f71753f8fa6f4355ead381c06e08d16db25cfba13627b44c8fb63",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 456,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30343.swf",
+   "size": 1134349,
+   "sha256": "f873df6b361f457e345f04f5627124007974e0689f0d58ce1385a140ea9bd6cb",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 12.0,
+    "frames": 361,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30344.swf",
+   "size": 1114085,
+   "sha256": "3c9031773d522b674590b0c95de4c6707e58cd89916c504ebfb09300969189c1",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 456,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30345.swf",
+   "size": 573676,
+   "sha256": "231480c36045c14af4f43ac644804f166023c95630fd1f7b7eb319650bc70b97",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 230,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30346.swf",
+   "size": 579797,
+   "sha256": "b3a70b0bbf7b9d69e04f5894cc8d02ed97cd47781c6d5603919f43178a7c9283",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 230,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30347.swf",
+   "size": 571149,
+   "sha256": "73446650784a97bb6fc799052d42f719f37b2b5a5663c13054bd4fbdc6c3fc7f",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 230,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/fosters2005/video/30348.swf",
+   "size": 578321,
+   "sha256": "f28ca75c1aa9f91d9bf9d8b00dc9dabd4d116a208adc4289146a3c8f5c5141a4",
+   "swf": {
+    "version": 6,
+    "width": 320.0,
+    "height": 240.0,
+    "fps": 14.98,
+    "frames": 230,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "swf.neopets.com/games/utilities/flash_bios/bios.swf",
+   "size": 6628,
+   "sha256": "e6f32681aec16ac43ee3a4798141f28cf05348e8d03c8280e2be6656984b0dc8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.neopets.com/transcontent/4/7/EN.xml",
+   "size": 27058,
+   "sha256": "f5c4129d1f7f20a910b18a95ab5e4d512670b8a0b7e7f32ea252ee728a72afbb"
+  }
+ ]
+}

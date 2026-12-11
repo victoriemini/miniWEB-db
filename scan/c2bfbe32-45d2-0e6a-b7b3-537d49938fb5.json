@@ -1,0 +1,38 @@
+{
+ "id": "c2bfbe32-45d2-0e6a-b7b3-537d49938fb5",
+ "title": "Candy Factory",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.co.uk/files/games/1863/eee_candyfactory.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.co.uk/files/games/1863/eee_candyfactory.swf",
+   "size": 672446,
+   "sha256": "ec25ea95c113618106705988fa47299e42a1d38939c9621f3cfcfe86e78d8d09",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 23,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": [
+     "intro",
+     "preload"
+    ]
+   }
+  }
+ ]
+}

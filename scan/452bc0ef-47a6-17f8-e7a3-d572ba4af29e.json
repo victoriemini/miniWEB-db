@@ -1,0 +1,1207 @@
+{
+ "id": "452bc0ef-47a6-17f8-e7a3-d572ba4af29e",
+ "title": "Ben 10: Alien Maker",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/loader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/beast/humungasaur.swf",
+   "size": 143755,
+   "sha256": "c7adc9c3dfb739d73c5df4db31d5a91a5595c8d65172fb6d7fa8fde39de2643b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/beast/jetray.swf",
+   "size": 138543,
+   "sha256": "5b27570e1e2e562587821ce9447047fd1c3ec9cbcb3fba950324ea944f2c2118",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/beast/spidermonkey.swf",
+   "size": 137997,
+   "sha256": "26dd13f1e4014e39cffc87c89e7f1ea635a3dbadcb706c90f2325bfc5e13bbb1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/blobs/amoeba.swf",
+   "size": 122263,
+   "sha256": "95951fd5d64f1cae8bbb858fa53d72c3a31a018cb7dc85f62cd4fb5e6a246840",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/blobs/brainstorm.swf",
+   "size": 125663,
+   "sha256": "d33426288fe870880d658fdac3a316b75474ae88211d9eacaea59b3c97c94d7b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/blobs/rock.swf",
+   "size": 125108,
+   "sha256": "1e1fffbcbd0c61fb254a12fff04081a1e0597918f3d83389b702f76b2392d342",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/builder.swf",
+   "size": 862619,
+   "sha256": "2f496b1ea99d992c04da983339ca422e56e22e566f293c960dad3301476fd362",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 275,
+    "packages": [
+     "mx.core",
+     "mx.managers",
+     "mx.events",
+     "waste",
+     "mx.effects",
+     "mx.styles",
+     "mx.containers.utilityClasses",
+     "caurina.transitions",
+     "mx.controls",
+     "mx.effects.effectClasses",
+     "mc",
+     "mx.resources"
+    ],
+    "loaders": [
+     "mx.containers.utilityClasses.ConstraintRow",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/gallery.swf",
+   "size": 1374229,
+   "sha256": "2ccdfa755eb008f195c32577838f5eb8bcbf4c1cdf91d7b6debe52e6f6bbc86b",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 4,
+    "as": 3,
+    "classes": 284,
+    "packages": [
+     "mx.core",
+     "mx.managers",
+     "mx.events",
+     "waste",
+     "mx.effects",
+     "mx.styles",
+     "mx.containers.utilityClasses",
+     "gallery_fla",
+     "mc",
+     "caurina.transitions",
+     "mx.controls",
+     "mx.effects.effectClasses"
+    ],
+    "loaders": [
+     "mx.containers.utilityClasses.ConstraintRow",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/home.swf",
+   "size": 292925,
+   "sha256": "fa5d679442ef71df483d3cc2e9d1199132b432d0b191de00a1494401f3f32011",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "caurina.transitions",
+     "home_fla",
+     "waste",
+     "caurina.transitions.properties",
+     "mx.core",
+     "mc"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/human/alienx.swf",
+   "size": 168329,
+   "sha256": "44ee1020e7919834e7311a4587c45645b3e9a6415fb2ceeca306f1e35bd02bce",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/human/bigchill.swf",
+   "size": 164911,
+   "sha256": "e7b361e2a2f53ff9682a408bb91d289eda40c54aed091fe968c6780deea08572",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/human/chromastone.swf",
+   "size": 165793,
+   "sha256": "7b3589344ae44b8bf72b20651059d9ac09b6bf48825b39f493d5471d7a009dd1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/human/swampfire.swf",
+   "size": 166752,
+   "sha256": "d55ce81ac0a2298ea3f3981b09d95ca624a9fd35a217e50f44010594df7bd6d3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/index.html",
+   "size": 384,
+   "sha256": "5efed4e75b290ef4b744ea04102313062a027515a657d269e46a004090ad5af7"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/loader.swf",
+   "size": 75905,
+   "sha256": "531547d9963865e5cab2a407899353f087f27aa5358fbc13a6417399fcca46e8",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 80,
+    "packages": [
+     "com.google.analytics",
+     "caurina.transitions",
+     "com.omniture",
+     "waste"
+    ],
+    "loaders": [
+     "waste.SiteLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/login.swf",
+   "size": 98303,
+   "sha256": "1a6c771407411dd01e297fdeef07fe9296314b6a69d7569c0df9d69039aa7cf0",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 22,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "mx.core",
+     "com.adobe.crypto",
+     "com.dynamicflash.util",
+     "com.adobe.utils"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/main.swf",
+   "size": 3304609,
+   "sha256": "068878f8660f650900bb5848bde2fd65d154ed6dce586d57fc49d78b73764000",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 40,
+    "packages": [
+     "waste",
+     "caurina.transitions",
+     "mc",
+     "caurina.transitions.properties",
+     "mx.core",
+     "com.meychi.ascrypt",
+     "main_fla",
+     "mc.dialogs.download"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/MyriadFont.swf",
+   "size": 19432,
+   "sha256": "431e807e1e6c11741d3f055fd25899e2f05edac468f7dbfc57f360e5c3259d65",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 36.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "mx.core",
+     "waste"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/aliennames_en.xml",
+   "size": 4698,
+   "sha256": "cec911683c167508f9412c1015ff709079e1f38f58df06f138d013e4170964f2"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/aliennames_es.xml",
+   "size": 5223,
+   "sha256": "38f96acd656baa0d95b810b671e020bd7676dd69df0e25eb88221ba6da0d51ac"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/builder_en.xml",
+   "size": 3286,
+   "sha256": "3fefcb050ec24e20772c6462510ff0fc090d81d227aa31863b9985fc91d7755e"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/builder_es.xml",
+   "size": 3205,
+   "sha256": "118b3476b5a15b7c9164e07d33882ca952631d6799da4fce8b3afb84ed19f667"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/help_en.xml",
+   "size": 28705,
+   "sha256": "8d97caec33c2da45e3e956325581d1b03f62dd5e5c8327f839db906379cd1d1d"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/help_es.xml",
+   "size": 31273,
+   "sha256": "e6b64be205d3c276c2463344f2b0842a4bc9e79811c0400d88bc6102c163edd9"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/home_en.xml",
+   "size": 484,
+   "sha256": "15495a9d56d546acd5f270bdcd72e2d8bef7f7eee398756264cd03af0c0c41e6"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/home_es.xml",
+   "size": 722,
+   "sha256": "878fc684fbfe9ac9f261242758f0b2f32bad81ff61147493e16c46a19a6219b2"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/menu_en.xml",
+   "size": 412,
+   "sha256": "fbd65b1c13c33838bee3645472713a3237f633217a8ac9aaccbc7c64716dd80c"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/menu_es.xml",
+   "size": 431,
+   "sha256": "2a918908b77b8be27274d209bc3c36e3ccb740e997753085b99398cda2b84484"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/promo_en.xml",
+   "size": 216,
+   "sha256": "3a26a35ef1a15ba88c9b2f0bc4cea372e62f650d503827006c1cdf60a36b6e4e"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/promo_es.xml",
+   "size": 216,
+   "sha256": "17c36070204817aca848acbd8751364d7dc8f5ee9d7287c67de2ce9fb59635b6"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/tracking_en.xml",
+   "size": 18407,
+   "sha256": "03dbc7818a63298997be2c76fde0375ccb82048e940379d13286311448e5bdb4"
+  },
+  {
+   "path": "static0.cartoonnetwork.asia/game/en/ben10_alien_force/alienmaker/xml/tracking_es.xml",
+   "size": 17952,
+   "sha256": "17dd1e72507ac26b8e78a896bcf5cde407ebeb6e2d04fb69a00131c7406ee870"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/beast/humungasaur.swf",
+   "size": 143755,
+   "sha256": "c7adc9c3dfb739d73c5df4db31d5a91a5595c8d65172fb6d7fa8fde39de2643b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/beast/jetray.swf",
+   "size": 181398,
+   "sha256": "fec06ef5184356e97ed85f5b93961013459a6c014bd3db3effad27637f3c64d8",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "com.waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/beast/spidermonkey.swf",
+   "size": 137997,
+   "sha256": "26dd13f1e4014e39cffc87c89e7f1ea635a3dbadcb706c90f2325bfc5e13bbb1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/blobs/amoeba.swf",
+   "size": 136803,
+   "sha256": "7cdc3d4ac0d664e0267384812e524375fc482f0db6c66a0bbf53838ff3c352e4",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "com.waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/blobs/brainstorm.swf",
+   "size": 125663,
+   "sha256": "d33426288fe870880d658fdac3a316b75474ae88211d9eacaea59b3c97c94d7b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/blobs/rock.swf",
+   "size": 125108,
+   "sha256": "1e1fffbcbd0c61fb254a12fff04081a1e0597918f3d83389b702f76b2392d342",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/builder.swf",
+   "size": 1205207,
+   "sha256": "b1d4397b28ebdb71e1051bea1df2343518b21a1812276048d91ce972645814d7",
+   "swf": {
+    "version": 15,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 281,
+    "packages": [
+     "mx.core",
+     "mx.managers",
+     "mx.events",
+     "mx.effects",
+     "com.waste",
+     "mx.styles",
+     "mx.containers.utilityClasses",
+     "caurina.transitions",
+     "mx.controls",
+     "mx.effects.effectClasses",
+     "mc",
+     "mx.resources"
+    ],
+    "loaders": [
+     "mx.containers.utilityClasses.ConstraintRow",
+     "mx.core.RSLListLoader",
+     "mx.messaging.config.LoaderConfig",
+     "mx.preloaders.DownloadProgressBar",
+     "mx.preloaders.IPreloaderDisplay",
+     "mx.preloaders.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/FontLibrary.swf",
+   "size": 34242,
+   "sha256": "c8d9d86a26007e75ee554628aee76c96d69e7b36a63f76437ee60cc63ae942c1",
+   "swf": {
+    "version": 10,
+    "width": 800.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.waste",
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/home.swf",
+   "size": 243070,
+   "sha256": "8c509c41f8253eb83e9e72341f1dbd0d47c6bd29f523254901d57f8ea8597779",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "home_fla",
+     "caurina.transitions",
+     "com.waste",
+     "caurina.transitions.properties",
+     "mc"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/human/alienx.swf",
+   "size": 237397,
+   "sha256": "13bfbdd66293c9ccda00d44f5238a4553fa5ec186e5236a54ca72a5e42e6ae2a",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "com.waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/human/bigchill.swf",
+   "size": 164911,
+   "sha256": "e7b361e2a2f53ff9682a408bb91d289eda40c54aed091fe968c6780deea08572",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/human/chromastone.swf",
+   "size": 165793,
+   "sha256": "7b3589344ae44b8bf72b20651059d9ac09b6bf48825b39f493d5471d7a009dd1",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "waste",
+     "caurina.transitions.properties",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/human/swampfire.swf",
+   "size": 166752,
+   "sha256": "d55ce81ac0a2298ea3f3981b09d95ca624a9fd35a217e50f44010594df7bd6d3",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "waste",
+     "com.coreyoneil.collision"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/loader.swf",
+   "size": 300709,
+   "sha256": "a6043b14608748b081897ffbde7383753942a067304153933147ed52a6b07834",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 88,
+    "packages": [
+     "com.google.analytics",
+     "caurina.transitions",
+     "com.omniture",
+     "loader_fla",
+     "com.waste",
+     "mx.core"
+    ],
+    "loaders": [
+     "com.waste.SiteLoader",
+     "loader_fla.loader_background_ani_2",
+     "loader_fla.middle_ani_4",
+     "loader_fla.text_loading_ani_10"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KeyboardEvent",
+     "LEFT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/main.swf",
+   "size": 258436,
+   "sha256": "28be4da215fdfb2873adc813a57259304aebfc2593f4571ed58afff07bea32a1",
+   "swf": {
+    "version": 9,
+    "width": 946.0,
+    "height": 630.0,
+    "fps": 40.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "com.waste",
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "main_fla",
+     "mc",
+     "mc.dialogs.download"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/aliennames_en.xml",
+   "size": 4698,
+   "sha256": "cec911683c167508f9412c1015ff709079e1f38f58df06f138d013e4170964f2"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/aliennames_es.xml",
+   "size": 5223,
+   "sha256": "38f96acd656baa0d95b810b671e020bd7676dd69df0e25eb88221ba6da0d51ac"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/builder_en.xml",
+   "size": 3286,
+   "sha256": "3fefcb050ec24e20772c6462510ff0fc090d81d227aa31863b9985fc91d7755e"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/builder_es.xml",
+   "size": 3205,
+   "sha256": "118b3476b5a15b7c9164e07d33882ca952631d6799da4fce8b3afb84ed19f667"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/help_en.xml",
+   "size": 28705,
+   "sha256": "8d97caec33c2da45e3e956325581d1b03f62dd5e5c8327f839db906379cd1d1d"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/help_es.xml",
+   "size": 31273,
+   "sha256": "e6b64be205d3c276c2463344f2b0842a4bc9e79811c0400d88bc6102c163edd9"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/home_en.xml",
+   "size": 484,
+   "sha256": "15495a9d56d546acd5f270bdcd72e2d8bef7f7eee398756264cd03af0c0c41e6"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/home_es.xml",
+   "size": 722,
+   "sha256": "878fc684fbfe9ac9f261242758f0b2f32bad81ff61147493e16c46a19a6219b2"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/menu_en.xml",
+   "size": 412,
+   "sha256": "fbd65b1c13c33838bee3645472713a3237f633217a8ac9aaccbc7c64716dd80c"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/menu_es.xml",
+   "size": 431,
+   "sha256": "2a918908b77b8be27274d209bc3c36e3ccb740e997753085b99398cda2b84484"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/promo_en.xml",
+   "size": 216,
+   "sha256": "3a26a35ef1a15ba88c9b2f0bc4cea372e62f650d503827006c1cdf60a36b6e4e"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/promo_es.xml",
+   "size": 216,
+   "sha256": "17c36070204817aca848acbd8751364d7dc8f5ee9d7287c67de2ce9fb59635b6"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/tracking_en.xml",
+   "size": 18407,
+   "sha256": "03dbc7818a63298997be2c76fde0375ccb82048e940379d13286311448e5bdb4"
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/320/game/ben-10-alien-maker/uk/ben10alienmaker-090615/xml/tracking_es.xml",
+   "size": 17952,
+   "sha256": "17dd1e72507ac26b8e78a896bcf5cde407ebeb6e2d04fb69a00131c7406ee870"
+  }
+ ]
+}

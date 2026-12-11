@@ -1,0 +1,130 @@
+{
+ "id": "a9f9e885-33ea-4e61-be22-a7c3377245f1",
+ "title": "Line",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/line.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/hud.swf",
+   "size": 278318,
+   "sha256": "bb2456e32cb2dfce36677d24353461f58180ec394d61a98a804693a75c83457c",
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 250,
+    "packages": [
+     "flashx.textLayout.elements",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property",
+     "flashx.textLayout.events",
+     "fl.text",
+     "flashx.textLayout.utils",
+     "flashx.textLayout.container",
+     "flashx.textLayout.factory"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/line.swf",
+   "size": 56781,
+   "sha256": "b975d853b869e98cb247ea0de3979c24cb887541eb3a18db74f826737dd6fabd",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "bonus.states",
+     "caurina.transitions",
+     "bonus.errors",
+     "bonus",
+     "cb.media",
+     "cb.data",
+     "cb.display",
+     "cb.conditions",
+     "cb.actions",
+     "cb.utils",
+     "linebyline",
+     "cb.signals"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/linebyline/assets.swf",
+   "size": 266994,
+   "sha256": "745af9627b12c5910358ca4f23e41c5f50d0ad6efe2c47caf271cec88df9cd6d",
+   "swf": {
+    "version": 11,
+    "width": 346.0,
+    "height": 208.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "assets",
+     "assets_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

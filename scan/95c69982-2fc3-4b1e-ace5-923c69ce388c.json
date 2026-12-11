@@ -1,0 +1,252 @@
+{
+ "id": "95c69982-2fc3-4b1e-ace5-923c69ce388c",
+ "title": "Looney Tunes Active! Slalom",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/looneyActiveSlalom/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/game.swf",
+   "size": 136591,
+   "sha256": "9014de457481cfb79748159a845faec459029508077ab6dd1f4f7f99701a087f",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 185,
+    "packages": [
+     "Minigames.Snow.Slalom",
+     "engine.HUD",
+     "engine.core",
+     "mx.core",
+     "mx.logging",
+     "engine.component",
+     "mx.resources",
+     "engine.collision",
+     "engine.state_machine",
+     "engine.localization",
+     "engine.screen",
+     "mx.utils"
+    ],
+    "loaders": [
+     "MetaGame.engineMG.core.XMLLoader",
+     "XMLLoader.as$103.SingletonEnforcer",
+     "XMLLoader.as$199.SingletonEnforcer",
+     "engine.core.XMLLoader",
+     "engine.localization.StringLoader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/game_config.xml",
+   "size": 421,
+   "sha256": "ed316b28ae1f3af352b1c6c3add08f8813f96a937e765a8363c9dfb0d1d65969"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Fonts.xml",
+   "size": 116,
+   "sha256": "9e0ebec2e12c7e18e18d750b90a082aa18d32578e7d2f8a4a1708bcc27ec7630"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Fonts/EmbedFonts.swf",
+   "size": 27151,
+   "sha256": "0f30bbc633c62cbfca70d90512df3ddcc3439fcd774b78528e8db06a04af6da7",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [
+     "mx.core"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_HUD.xml",
+   "size": 122,
+   "sha256": "f5861e74e6d1804d39397b72214c00b19babf9a0e5e2837568344d313307c8c0"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_HUD/Media_HUD.swf",
+   "size": 6902,
+   "sha256": "98d4baf09fcb4980a9ae59501b36efb115572d01da10b248cdc9d90eafc32e69",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "Media_HUD_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_Level.xml",
+   "size": 126,
+   "sha256": "d38ab1369e2c31f25395fd3693d202e77071b9037261ddc82a093062b2b02879"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_Level/Media_Level.swf",
+   "size": 796609,
+   "sha256": "914a890d65f326f7ceb8cd6b0f9340a319dff0dccecc5c5252e4c8f498f88160",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 105,
+    "as": 3,
+    "classes": 49,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_Screen.xml",
+   "size": 128,
+   "sha256": "773f26a0793b53f71812b5c686030af8ca4772b9bf36430bdef4bd736a33529d"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Media_Screen/Media_Screen.swf",
+   "size": 273317,
+   "sha256": "e624185c7036b95e53ec8fbea02e14588e8ad7e14761068df7439d6fae817315",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [
+     "engine.localization",
+     "engine.core"
+    ],
+    "loaders": [
+     "engine.core.XMLLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Preloader.swf",
+   "size": 40422,
+   "sha256": "f55dc5b93064556f23a94ea1316c44d07b8465503ee6aac83a984d1a58dbb8d2",
+   "swf": {
+    "version": 9,
+    "width": 688.0,
+    "height": 375.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "Preloader_fla"
+    ],
+    "loaders": [
+     "Preloader_fla.MainTimeline",
+     "Preloader_fla.Preloader_1",
+     "Preloader_fla.mordida_01_10",
+     "Preloader_fla.mordida_02_17"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Sound.xml",
+   "size": 1952,
+   "sha256": "44ee84dbd022811545df2ab4450411b83e45232fd75f454bc4defa43b33ae817"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls.xml",
+   "size": 579,
+   "sha256": "d525e3992cf9001348eec94e83f993a53df80fbb9b727455652fc3f6a56a1b87"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/Animations/Anim_Countdown.xml",
+   "size": 200,
+   "sha256": "52d23902fed6d923ae642a72042634759869ff78198c4f2c6398a09fa7695677"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/Animations/Anim_Player.xml",
+   "size": 1834,
+   "sha256": "d0866f919b0428fee2792a69b66d36a9f6845022fe85dffdf300ad35a98c3b41"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/Constants.xml",
+   "size": 1408,
+   "sha256": "f74cdc8158b5ff483c27c5fa454f5d81b5b005042a405b6f487d427bbfeee2c2"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/language/en-us/Strings.xml",
+   "size": 643,
+   "sha256": "8f63b09c8d3ea68bcebf3df870ec406944aa90eab268fe1bfa2410593e9567d3"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/Level.xml",
+   "size": 4784,
+   "sha256": "08d2653f3715838d43efc6c841d7a71964745980cf0670679e744c1e50adea03"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/Media/Xmls/Stats.xml",
+   "size": 645,
+   "sha256": "555c27a06e263b16c328315c1d215ce68a8fe7cc9ed6171d7224319e487a3e6d"
+  },
+  {
+   "path": "localflash/iceboxCN/looneyActiveSlalom/strings/strings.xml",
+   "size": 1253,
+   "sha256": "80b071949b232ecccde62fb9db14988fb62c5c49d8ce4dd2454c9065e0409155"
+  }
+ ]
+}

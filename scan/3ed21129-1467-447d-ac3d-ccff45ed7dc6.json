@@ -1,0 +1,30 @@
+{
+ "id": "3ed21129-1467-447d-ac3d-ccff45ed7dc6",
+ "title": "The Banana Splits in \"Bingo Blasts Off.\"",
+ "platform": "Flash",
+ "url": "http://www.skyetheguy.com/WPT/bsep2.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.skyetheguy.com/WPT/bsep2.swf",
+   "size": 2976960,
+   "sha256": "8a19b4708c3cde3c07f3ab106e14337dbd8af5bc1b9c11b822327958d59c2163",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 465.0,
+    "height": 349.0,
+    "fps": 12.0,
+    "frames": 3340,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

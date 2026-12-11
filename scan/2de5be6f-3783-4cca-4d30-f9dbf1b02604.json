@@ -1,0 +1,94 @@
+{
+ "id": "2de5be6f-3783-4cca-4d30-f9dbf1b02604",
+ "title": "Scooby-Doo: Mine Madness",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/mine-madness/english/Scooby_Doo_-_Mine_Madness_0/sd_mine_madness.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/mine-madness/english/Scooby_Doo_-_Mine_Madness_0/content/minemadness_tt.swf",
+   "size": 8981,
+   "sha256": "3d6968129c0702adb987ebcaa7c4522dd9e9cf20fbaa4959ce5f10aa28ab0987",
+   "swf": {
+    "version": 3,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/mine-madness/english/Scooby_Doo_-_Mine_Madness_0/sd_mine_madness.swf",
+   "size": 416139,
+   "sha256": "91c3d5b71255c8616cbeaf7ef6b9de76a1c2c8b262b609aa79a2a2d3e5d9e1ae",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 87,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/sd_mine/content/minemadness_tt.swf",
+   "size": 17979,
+   "sha256": "2f72cf30792f589525a1ecc7637266927c0e1c7797fa2deff547562054039012",
+   "swf": {
+    "version": 3,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetwork.it/games/content/sd_mine/track.swf",
+   "size": 416139,
+   "sha256": "91c3d5b71255c8616cbeaf7ef6b9de76a1c2c8b262b609aa79a2a2d3e5d9e1ae",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 87,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

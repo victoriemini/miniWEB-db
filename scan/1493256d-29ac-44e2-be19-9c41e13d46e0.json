@@ -1,0 +1,96 @@
+{
+ "id": "1493256d-29ac-44e2-be19-9c41e13d46e0",
+ "title": "Bear to the Air",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/yogiToTheAir/Launcher.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/yogiToTheAir/Launcher.swf",
+   "size": 2666440,
+   "sha256": "c4fb608761a4bd034531f15b6731b12ade2625830f34f301d427c9332e55d351",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 700.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 222,
+    "packages": [
+     "com.google.analytics",
+     "FlightResults_fla",
+     "com.greensock.plugins",
+     "com.soapcreative.engine",
+     "ui.canvas",
+     "fla.ui.canvas",
+     "game.dressing",
+     "data",
+     "fla.ui.component",
+     "com.greensock.core",
+     "com.greensock",
+     "ui.component"
+    ],
+    "loaders": [
+     "com.soapcreative.engine.factory.Preloader",
+     "fla.ui.canvas.GameLoader",
+     "fla.ui.canvas.Loader",
+     "ui.canvas.Preloader"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "onMouseMove"
+    ],
+    "labels": [
+     "ui_canvas_Preloader"
+    ]
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/yogiToTheAir/swf/BearToTheAirGame.swf",
+   "size": 2968979,
+   "sha256": "f35d0a316803c6c2bc7be9dd29ece9c09a3146e13ada9aa48b234ad79eb2d324",
+   "swf": {
+    "version": 10,
+    "width": 38.95,
+    "height": 37.9,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 42,
+    "packages": [
+     "fla.images.game",
+     "fla.audio.sfx",
+     "BearToTheAirGame_fla",
+     "fla.game.actor",
+     "fla.ui.game",
+     "fla.game.ramp"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "localflash/iceboxCN/yogiToTheAir/xml/locale.xml",
+   "size": 6744,
+   "sha256": "96ba278c69a86e64a76a943af9abb8a5fd3566aa93a0946db4d6364ff43bc171"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "d0834a0f-a127-4eeb-8cde-40ca1931a523",
+ "title": "Ninjago: Spinjitzu Snakedown",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/achieveGame.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/fallen-ninja/Ninjago_Fallen_Ninja_With_Achievements.swf",
+   "size": 4851958,
+   "sha256": "8aaae1c5834270e8b66df5d1f8ff5b0d56cb053ff8370090a51274cfe3479890",
+   "swf": {
+    "version": 18,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 554,
+    "packages": [
+     "zpp_nape.util",
+     "com.mutantlabs.ninjago",
+     "zpp_nape.geom",
+     "com.greensock.plugins",
+     "nape.callbacks",
+     "nape.geom",
+     "nape.phys",
+     "nape.dynamics",
+     "flashpunk2.global",
+     "zpp_nape.space",
+     "starling.events",
+     "starling.utils"
+    ],
+    "loaders": [
+     "Preload",
+     "Preloader",
+     "Preloader2015_fla.CNGamesAnimation_6",
+     "Preloader2015_fla.LoadingProgress_2"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/achieveGame.swf",
+   "size": 134477,
+   "sha256": "a097ccff68e1cc08f27815b28ab97709b17e73f5c03e61c01a27232c813086d2",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 147,
+    "packages": [
+     "com.bamtang.game",
+     "com.bamtang.swit",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect"
+    ],
+    "loaders": [
+     "com.bamtang.game.gui.GuiInGameLoader",
+     "com.bamtang.swit.core.LoaderManager",
+     "com.bamtang.swit.modules.AssetLoader",
+     "com.bamtang.swit.modules.FileLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/assets/assets.xml",
+   "size": 106,
+   "sha256": "e4f1381b5004e985acc871c218fb3402597f8a538cf5f06ee0bdecaccf6d6e44"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/Console.swf",
+   "size": 15332,
+   "sha256": "47bae2d414c4d25b2ec9bc6080a17de79321b6985d0a5d8574a5ca46481f41d3",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "Console_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/data/dtBoss.xml",
+   "size": 7696,
+   "sha256": "05cbe3503d9c9b08f961c35762ff5b798c74528b558af8c30018c87aa6a7f27e"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/game_config.xml",
+   "size": 2144,
+   "sha256": "1e422c052370f9579fd92a86780bd569af324e43d657190fac9ec380a81d7caf"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level01/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level01/lvl01.xml",
+   "size": 22127,
+   "sha256": "a50fc3d6663ebdb4f66dcf1a04d8fd1aaf3610548f7e6e26204090a225f1d5eb"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level02/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level02/lvl02.xml",
+   "size": 25632,
+   "sha256": "6329a602c1a926c94464faaac06ba9d1975a145161d2b30ca53562546c80b29d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level03/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level03/lvl03.xml",
+   "size": 23245,
+   "sha256": "82b757c0ad319eb6c24e63a5af373681713eb7cba52131b8d996210cab06374a"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level04/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level04/lvl04.xml",
+   "size": 32992,
+   "sha256": "0aac494343d230487740f96feba1e00f324fd02f0248c394502eef2532f3d190"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level05/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level05/lvl05.xml",
+   "size": 28060,
+   "sha256": "d7ce51cf458b0a7c6f1d510bf17fa3347207e51747a7880a17273c71b1eb4786"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level06/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level06/lvl06.xml",
+   "size": 37183,
+   "sha256": "7f1a1930219ebf21c5a7754d88d3913ec3494e18ea8de3b89c79759e9606bee3"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level07/general.xml",
+   "size": 7874,
+   "sha256": "42d9ad427d10d4e2c908337432c913a801a286a611b5c6563302dc2c333d9e36"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level07/lvl07.xml",
+   "size": 29267,
+   "sha256": "d50bba0ba8a0034bd327ea09a96697e71067ca2644df25ad5fbf0d04ebfd9402"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level08/general.xml",
+   "size": 7868,
+   "sha256": "fdcafc33dd59989c0b27f2e5ec892804526505bc28d25127bf075f975d2355e3"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/games/level08/lvl08.xml",
+   "size": 3535,
+   "sha256": "f02ef79e6b7b53d8565627e427b295afd9d3f29ceaf26a2cce40c9433a02444d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/global_config.xml",
+   "size": 490,
+   "sha256": "7bd46bc4ea12c2e8d349cbac639b18c1a821af74de04aea65502e2f574f56e83"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/Loader.swf",
+   "size": 24815,
+   "sha256": "11cea5efbc27369fbb833e1e725f6df99ddc8faf52b1c92be2e083ebbf2894e9",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Loader_fla"
+    ],
+    "loaders": [
+     "Loader_fla.LoadingProgress_2",
+     "Loader_fla.PreLoaderOut_6",
+     "mcLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/ng_content_characters.swf",
+   "size": 3488991,
+   "sha256": "4445bd79c7ddf65d3f726d107d2dc156d55650d2b2986ff4f47364f7837e89b1",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 279,
+    "packages": [
+     "com.framework.minigames",
+     "ng_content_characters_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/ng_content_game.swf",
+   "size": 3290829,
+   "sha256": "d9f05edf2edc72433ff9b6866ea6944824b00af3c984e9fb20b28f7a3bb52841",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 379,
+    "packages": [
+     "com.framework.minigames",
+     "ng_content_game_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/ng_content_library.swf",
+   "size": 1303149,
+   "sha256": "315b7556a2275dba18985c58eacf471ae9cae285f05e2aa6538e1414a90a0d43",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 29,
+    "packages": [
+     "ng_content_library_fla",
+     "com.framework.minigames"
+    ],
+    "loaders": [
+     "com.framework.minigames.demo.movieclips.mcInGameLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/SoundLibrary.swf",
+   "size": 1644591,
+   "sha256": "ead15edc0d2bf97cda077ae93bf034f7ec39f5b5d89b1267e3c76c94888f7e41",
+   "swf": {
+    "version": 9,
+    "width": 150.0,
+    "height": 150.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 71,
+    "packages": [
+     "com.framework.minigames"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/sounds.xml",
+   "size": 4916,
+   "sha256": "e1d05b95f090a6d5a7f4665630447ebe615db55ff740597ad8574158d1a3751d"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/strings/strings.xml",
+   "size": 11215,
+   "sha256": "182baa90bd9296c46859f88ab94f5a2aee9d174e88e4cb47699d51921f7f13d9"
+  },
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/spinjitzu-snakedown/demo/urls.xml",
+   "size": 2709,
+   "sha256": "7607d0553dfb8ddf85424a56d1ea370480c688323f0d09fd5097d71627c83f34"
+  }
+ ]
+}

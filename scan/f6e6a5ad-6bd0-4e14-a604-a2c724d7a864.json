@@ -1,0 +1,32 @@
+{
+ "id": "f6e6a5ad-6bd0-4e14-a604-a2c724d7a864",
+ "title": "Starfire Scrapbook",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/starfire.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/starfire.swf",
+   "size": 305923,
+   "sha256": "2fbf637009924d799f9f2f4b8391a666c55158f9d1875870410566b746042f4c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 750.0,
+    "height": 415.0,
+    "fps": 21.0,
+    "frames": 134,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "skipLoader"
+    ]
+   }
+  }
+ ]
+}

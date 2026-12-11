@@ -1,0 +1,172 @@
+{
+ "id": "4af127fc-ce38-4cbd-bb95-7b7efb1032f8",
+ "title": "Kool-Aid FunFizz",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/koolaid.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/player.swf",
+   "size": 45752,
+   "sha256": "cf6a491aaeb742858cf7baff552c4e2b05fd7d652de2cae7bab5f006b5783c93",
+   "swf": {
+    "version": 9,
+    "width": 640.0,
+    "height": 360.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 47,
+    "packages": [
+     "com.jeroenwijering.utils",
+     "com.jeroenwijering.events",
+     "com.jeroenwijering.models",
+     "com.jeroenwijering.parsers",
+     "com.jeroenwijering.player",
+     "player_fla",
+     "com.jeroenwijering.plugins"
+    ],
+    "loaders": [
+     "com.jeroenwijering.events.SPLoaderEvent",
+     "com.jeroenwijering.player.SPLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/scene1basketball.swf",
+   "size": 808270,
+   "sha256": "d8e1e139d0476f3c77d4d57fcbeaa9f0f15141e12673d11fb91f7de40e4886fe",
+   "swf": {
+    "version": 10,
+    "width": 534.0,
+    "height": 534.0,
+    "fps": 15.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "scene1basketball_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/scene1books.swf",
+   "size": 526183,
+   "sha256": "77bf070643ad98c8967f401e7c6743144f0c86e48d532af873aa8dade258b5e9",
+   "swf": {
+    "version": 10,
+    "width": 534.0,
+    "height": 534.0,
+    "fps": 15.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "scene1books_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/scene1football.swf",
+   "size": 799605,
+   "sha256": "b4fee7fab89aa6b25ac08c068c5ef56f623832d79fc536057d5b4515839449d0",
+   "swf": {
+    "version": 10,
+    "width": 534.0,
+    "height": 534.0,
+    "fps": 15.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "scene1football_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/scene2.swf",
+   "size": 229077,
+   "sha256": "95c5292989252b5597a745b9022f71b27d5dd7b19f0051f43b8d2b1b5e459483",
+   "swf": {
+    "version": 10,
+    "width": 534.0,
+    "height": 534.0,
+    "fps": 15.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "scene2_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/videoConfig.xml",
+   "size": 312,
+   "sha256": "6a845eb4ca4255d39284d38c4eb63e04d7f87d3da4961edf37a19224947f4e07"
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/koolaid.swf",
+   "size": 518683,
+   "sha256": "7aa68df6a8340fe476a671792ae9c44dafefa58776ab1330b513cf4814053828",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 1000.0,
+    "height": 700.0,
+    "fps": 30.0,
+    "frames": 321,
+    "as": 3,
+    "classes": 47,
+    "packages": [
+     "com.flashdynamix.motion",
+     "koolaid_fla",
+     "com.omniture",
+     "fl.motion.easing",
+     "com.flashdynamix.utils",
+     "com.jeroenwijering.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

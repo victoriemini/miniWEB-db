@@ -1,0 +1,62 @@
+{
+ "id": "d2d0e539-08ed-4aaf-9a7a-ff9354c70081",
+ "title": "Frosty Fight",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnemea/content/4/game/frosty-fight/za/adventuretime_0/AdventureTime.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/4/game/frosty-fight/za/adventuretime_0/AdventureTime.swf",
+   "size": 3609670,
+   "sha256": "b1d68f80b20437079eac0e5b8de21c90d595d04666118e2ecca86dc1984ff86d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 305,
+    "packages": [
+     "com.google.analytics",
+     "com.greensock.plugins",
+     "gs.plugins",
+     "game",
+     "TemporaryItems_AdventureTime_v5_fla_fla",
+     "com.adobe.serialization",
+     "game.enemy",
+     "adamh",
+     "menu",
+     "com.playerthree.scoreboard",
+     "game.player",
+     "swamp_jumper_fla"
+    ],
+    "loaders": [
+     "adamh.XMLLoader",
+     "game.LevelIntro"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

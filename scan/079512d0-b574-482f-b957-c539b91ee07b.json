@@ -1,0 +1,481 @@
+{
+ "id": "079512d0-b574-482f-b957-c539b91ee07b",
+ "title": "Haunted House Prank",
+ "platform": "Flash",
+ "url": "http://apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/CN_Gumball_Ghosts.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/assets.xml",
+   "size": 21157,
+   "sha256": "bd86adc99fea16867ed433e2932effd822bfb431a8a5e3d0435532f190b6a89f"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/blocks1.swf",
+   "size": 12187,
+   "sha256": "cbeaa3cdd9bd332b45f779ae6ff0ae7e111e1da955e3bbe128e91725b7a93a30",
+   "swf": {
+    "version": 9,
+    "width": 2800.0,
+    "height": 2880.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 59,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/characters.swf",
+   "size": 112654,
+   "sha256": "044ea3393e3856d33c6e284ed4323f5ad9d3a0b6cfd20b11bb9ab94efa137444",
+   "swf": {
+    "version": 9,
+    "width": 1000.0,
+    "height": 1000.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 99,
+    "packages": [
+     "net.yamago.effects",
+     "net.yamago.utils",
+     "net.yamago.tools",
+     "net.yamago.templates",
+     "net.yamago.system",
+     "net.yamago.math",
+     "net.yamago.event"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/CN_Gumball_Ghosts.swf",
+   "size": 932314,
+   "sha256": "639edcac7b17a6983a8faa3b1ab3624d92659abfabdd721dd023a573a878c578",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 596,
+    "packages": [
+     "com.CN_Gumball_Ghosts.lvld",
+     "com.google.analytics",
+     "com.CN_Gumball_Ghosts.gui",
+     "flashx.textLayout.elements",
+     "net.yamago.gui",
+     "flashx.textLayout.formats",
+     "flashx.textLayout.operations",
+     "flashx.textLayout.conversion",
+     "flashx.textLayout.edit",
+     "com.greensock.plugins",
+     "flashx.textLayout.compose",
+     "flashx.textLayout.property"
+    ],
+    "loaders": [
+     "com.CN_Gumball_Ghosts.gui.GraphicLoaderCNScreenInterS",
+     "com.CN_Gumball_Ghosts.gui.ScreenIntro",
+     "com.CN_Gumball_Ghosts.gui.ScreenIntroInterS",
+     "com.CN_Gumball_Ghosts.shell.MyPreload",
+     "net.yamago.cn.GraphicLoaderCNScreen",
+     "net.yamago.cn.PreloadCNGraphicLoaderStates",
+     "net.yamago.event.ConfigLoaderEvent",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.GraphicLoaderScreen",
+     "net.yamago.loader.GraphicLoaderScreenInterS",
+     "net.yamago.loader.PreloadGraphicLoaderStates",
+     "net.yamago.loader.YamzLoader",
+     "net.yamago.shell.APreload",
+     "net.yamago.shell.LoadingFile",
+     "net.yamago.system.ConfigLoader"
+    ],
+    "families": [
+     "cn-graphic-loader",
+     "cn-loader-screen-art",
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/config.xml",
+   "size": 2672,
+   "sha256": "6e7c8bd448e4e5ac60dd1d984024c846228cb829f63474c998b4e53b2c7a2a95"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/GUI_assets.xml",
+   "size": 33238,
+   "sha256": "7485a84224b589ebe1660ef7c3b20d5c23ec417f8b613f62b9a02fee87134d14"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/GUI_structure.xml",
+   "size": 66755,
+   "sha256": "802ac590e01412cb5fe772cd2399000a207ed029c0220d15fc6ece071632f782"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/hud.swf",
+   "size": 83866,
+   "sha256": "191ad85f9d3d514a5f246e85e988f592acbb4ac8dbf3cdeb9963c7ed38459ba2",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 79,
+    "packages": [
+     "net.yamago.event",
+     "deng.fzip",
+     "net.yamago.gui",
+     "net.yamago.templates",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/lang/en/JustAnotherHand.swf",
+   "size": 81220,
+   "sha256": "e62b4465e995d5b4c7469b5cce6640c7fbaa0a35df750317d65f2667c3a4fe77",
+   "swf": {
+    "version": 19,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "JustAnotherHand_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/lang/en/main_en.xml",
+   "size": 6941,
+   "sha256": "7cb85937ed9af446a58bcaea071bce09c3df2f1ed53f8dbb2c33866d2291399c"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/level_decoration.swf",
+   "size": 847638,
+   "sha256": "cd3ba1c887e9fb09835ab4707a886aed317f180c572502d390939303181e2907",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 20,
+    "as": 3,
+    "classes": 166,
+    "packages": [
+     "net.yamago.event",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.gui",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/level_design.swf",
+   "size": 50816,
+   "sha256": "1ee69995900e48ff7a115481a83b312713d81b4bcf6cf2301fe377c07fd57e8b",
+   "swf": {
+    "version": 9,
+    "width": 2000.0,
+    "height": 2000.0,
+    "fps": 12.0,
+    "frames": 20,
+    "as": 3,
+    "classes": 41,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/main.swf",
+   "size": 2302618,
+   "sha256": "09b14f0d99fcb0eadd2beea5ff10071ef3143b475311772d7544445e19e02152",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 287,
+    "packages": [
+     "net.yamago.effects",
+     "net.yamago.gui",
+     "net.yamago.utils",
+     "net.yamago.event",
+     "net.yamago.templates",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.tools",
+     "net.yamago.system",
+     "net.yamago.math",
+     "deng.utils"
+    ],
+    "loaders": [
+     "ScreenIntro",
+     "ScreenIntroInterSAnim",
+     "ScreenIntroInterSAnim_Txt1_txt$STORY_TXT1$0$0$T$0$0$0$0$0$1",
+     "ScreenIntroInterSAnim_Txt2_txt$STORY_TXT2$0$0$C$0$0$0$0$0$1",
+     "ScreenIntro_OpenS_content",
+     "ScreenIntro_close",
+     "ScreenIntro_closeS_content",
+     "ScreenIntro_inter",
+     "ScreenIntro_open",
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/preload.swf",
+   "size": 25157,
+   "sha256": "900303bc71c37e64704bdb007024a3cba6f0ceaaa83970cb0c22be41c79da3dc",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 14,
+    "packages": [
+     "net.yamago.gui"
+    ],
+    "loaders": [
+     "GraphicLoaderCNScreen",
+     "GraphicLoaderCNScreen_close",
+     "GraphicLoaderCNScreen_close_content",
+     "GraphicLoaderCNScreen_inter",
+     "GraphicLoaderCNScreen_open",
+     "GraphicLoaderCNScreen_open_content",
+     "LoadingProgress",
+     "loadingBarInterS_bg",
+     "preload"
+    ],
+    "families": [
+     "cn-loader-screen-art"
+    ],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/sound.xml",
+   "size": 1040,
+   "sha256": "907891b443475a94cc9423a32806a5642e064f73a99d028602a711764375048e"
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/sounds.swf",
+   "size": 148446,
+   "sha256": "ba0a1892672907f92cc420b97ca246875613f85487fde57c460ab3722cc5aab9",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/sounds_ingame.swf",
+   "size": 360919,
+   "sha256": "9b6d7b278bbfff25aa5e78b3275aed04e28a9cb164d8272cc776e644dba0832b",
+   "swf": {
+    "version": 9,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/sprites.swf",
+   "size": 271160,
+   "sha256": "6017d5158cecefb2349610b8d095ce72b9dd5c2cdbd55aafe287d45e14889a12",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 66,
+    "packages": [
+     "net.yamago.event",
+     "deng.fzip",
+     "net.yamago.text",
+     "net.yamago.lang",
+     "net.yamago.templates",
+     "net.yamago.utils",
+     "net.yamago.system",
+     "deng.utils",
+     "net.yamago.gui",
+     "net.yamago.loader"
+    ],
+    "loaders": [
+     "net.yamago.event.YamzLoaderEvent",
+     "net.yamago.loader.YamzLoader"
+    ],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "apac.iframed.cn.dmti.cloud/content/1156/game/haunted-house-prank/au/gumball-hauntedhouseprank-2019reupload/templates.swf",
+   "size": 10065,
+   "sha256": "0524c63cc679fcb5512a86411c887ad08bc3192c3d57b13682ca6088ef859a00",
+   "swf": {
+    "version": 9,
+    "width": 750.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "templates_fla",
+     "net.yamago.templates"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

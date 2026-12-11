@@ -1,0 +1,32 @@
+{
+ "id": "efae705d-d1c0-4836-b163-f29808e849fc",
+ "title": "ゲームで出ましたっ！パワパフガールズZ　ミニゲーム",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.jp/game/0026/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.jp/game/0026/game.swf",
+   "size": 1208421,
+   "sha256": "df447fe2baff4f272b72fda6e355d66ccfce150efb64dc11f6f0422eb1e26449",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 300.0,
+    "height": 490.0,
+    "fps": 24.0,
+    "frames": 8,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "78fe8fb1-fa2e-4973-a44d-ed4bbdfe460a",
+ "title": "Cartoon Network Lowdown / Bakugan Battle Brawlers Game Microsite - Dominate the Arena!",
+ "platform": "Flash",
+ "url": "http://origin-prod.cartoond.io/s3-fill/promos/200911_bakugan/index.html",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200911_bakugan/index.html",
+   "size": 6937,
+   "sha256": "638c0c0934563ab310ecb7e0b98d3315c5cb55cbaf9c0253c5c585534d8e47cb",
+   "main": true
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200911_bakugan/SkinUnderPlaySeekMute.swf",
+   "size": 5885,
+   "sha256": "1673985ddafc39d92fdba60abfd9c37900d14668dac3bd7509573a21d86758a4",
+   "swf": {
+    "version": 9,
+    "width": 900.0,
+    "height": 450.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 27,
+    "packages": [
+     "fl.video.skin",
+     "SkinUnderPlaySeekMute_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/s3-fill/promos/200911_bakugan/tools/swf/index.swf",
+   "size": 548774,
+   "sha256": "0af8e15b9e5a0f9e2086e719f207aeb4b3d7d01e06b1a69bd9f71c28e8fbf94f",
+   "swf": {
+    "version": 10,
+    "width": 1600.0,
+    "height": 1200.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 89,
+    "packages": [
+     "fl.video",
+     "gs.plugins",
+     "fl.motion",
+     "index_fla",
+     "com.omniture",
+     "gs",
+     "gs.easing",
+     "gs.utils.tween",
+     "gs.events"
+    ],
+    "loaders": [
+     "index_fla.cardIntro2_54",
+     "index_fla.cardIntro_55",
+     "index_fla.introVideo_mc_56"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/ac_fl.js",
+   "size": 8021,
+   "sha256": "7a4244c0164467c1624a823c2d707d69b697462f75eaa9f9abd3abedd3e2ab49"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/cookies.js",
+   "size": 3743,
+   "sha256": "6bc9f843b6b092dd27698ce8718ec3899a1ffd5059441938b545d96d73171253"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/flashobject.js",
+   "size": 6880,
+   "sha256": "f2172868bc46d74ad32f2715bc25a8716e07a784b2ecb24d9d077d2125c6c993"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/motionpack.js",
+   "size": 2489,
+   "sha256": "d5bd1e216891c6c52db60a458fa77b460db3c31c251dcd27b4ee964bdddddf2d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/swfobject.js",
+   "size": 10220,
+   "sha256": "8677971b119ccdb82af697ff0e08f218490d15116f221d44301f1cc8797e67d4"
+  },
+  {
+   "path": "origin-prod.cartoond.io/tools/js/utils.js",
+   "size": 13878,
+   "sha256": "651fa017e6d16e4989b8cefd15b4c4cf1874502604fc6bc3aa7edfc0033cdf0d"
+  },
+  {
+   "path": "origin-prod.cartoond.io/toon_adspaces/cnn_adspaces.js",
+   "size": 19828,
+   "sha256": "f2fde48779d5d111a5e6939f2f705549f67c8ab72a4d8fe7abc21293998296e9"
+  }
+ ]
+}

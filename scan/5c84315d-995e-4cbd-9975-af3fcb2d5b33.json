@@ -1,0 +1,100 @@
+{
+ "id": "5c84315d-995e-4cbd-9975-af3fcb2d5b33",
+ "title": "Cha-Ching Saver",
+ "platform": "Flash",
+ "url": "http://sda.4399.com/4399swf/upload_swf/ftp8/linjun/20120509/6/Preloader.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/linjun/20120509/6/Finlit.swf",
+   "size": 6633777,
+   "sha256": "52fa8603f78d828db962abbba999b7cb93118e3e77819b42b96542369342e5d7",
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 753,
+    "packages": [
+     "com.finlit.components",
+     "gfx",
+     "fl.video",
+     "com.greensock.plugins",
+     "com.indigoEntertainment.raf",
+     "fl.controls",
+     "com.finlit.ui",
+     "com.finlit.data",
+     "com.finlit.config",
+     "com.finlit.pages",
+     "com.finlit.modules",
+     "com.adobe.serialization"
+    ],
+    "loaders": [
+     "bgmIntro",
+     "com.finlit.pages.IntroPage",
+     "gfxIntro",
+     "water_splash"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "sda.4399.com/4399swf/upload_swf/ftp8/linjun/20120509/6/Preloader.swf",
+   "size": 28708,
+   "sha256": "818ef0bee02c508ea5c0292d286ec4e61f97f1b8ce3bdd91143004cf083a8d8d",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 960.0,
+    "height": 540.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [
+     "com.finlit.utils"
+    ],
+    "loaders": [
+     "Preloader",
+     "gfxPreloader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  }
+ ]
+}

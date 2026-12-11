@@ -1,0 +1,50 @@
+{
+ "id": "4dd66e86-00d7-49dd-8aa6-cef1d9e426dd",
+ "title": "The Grim Adventures of Billy & Mandy: Bone By Bone",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetworkla.com/english/play/billymandy_bone_by_bone/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.it/games/content/bonebybone/Billy+MandyIT.swf",
+   "size": 364181,
+   "sha256": "ba2d5041e20eb276b8bb66027eec55c365b8416583b708cf78bc9912158676d2",
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 40,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/billymandy_bone_by_bone/game.swf",
+   "size": 364613,
+   "sha256": "eae8c7af7633d8277a2348e3047b9c186e352b1ef499af291c494c340608c76c",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 20.0,
+    "frames": 40,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

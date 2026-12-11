@@ -1,0 +1,419 @@
+{
+ "id": "67ee638f-8ab9-e902-1a19-a50e638872db",
+ "title": "Hall of the Wild 2: The Big Field Trip",
+ "platform": "Flash",
+ "url": "http://syd.gamib.com/x/halZSK/halZSK.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "syd.gamib.com/x/halZSK/card1.swf",
+   "size": 159855,
+   "sha256": "d27b6c0e707ea03fca2e3c2f1dc9296483c8cfc6458c29ba4680d37c969ce468",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/card2.swf",
+   "size": 124477,
+   "sha256": "f02ae31a8a20a4cbe18fa7decb069bd970a7672b080f0917f7432ed5603018aa",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/card3.swf",
+   "size": 135672,
+   "sha256": "b1fcac62eb4de8e193fede7bb58b797ec07dc4b49f2aa04fb25aa3ff7ef58e5f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 11,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/config.xml",
+   "size": 468,
+   "sha256": "5226b09d82f1fcb3a0c0a74946a0f3221b10ec8f70ca7cd950c1f02bb467ca45"
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/end.swf",
+   "size": 45647,
+   "sha256": "1acd44a5ea38f0afa16c997bef310104bc0308fa9ce23ef7ff2ba8aee2b128aa",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 16,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/game.swf",
+   "size": 52896,
+   "sha256": "6b80173cf17e5434a3bab2c136eead76b3036b534f31a3c706b9c8ed1d5ad13f",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/halZSK.swf",
+   "size": 34046,
+   "sha256": "c5dbf66e9f02a4455f6821b83ebf28fb05e367c5954f4ae7e58198b9be194866",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 64,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "Loader",
+     "introload"
+    ]
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/interface.swf",
+   "size": 77578,
+   "sha256": "60077308404e30fca375ea8bd3bf567bf526f77e69979dfe92fe20b76938f03b",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 42,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/intro.swf",
+   "size": 449400,
+   "sha256": "371669b48f820653eb9291562977d78dbeeb4a05c85765dc5184fac6690d8095",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro1",
+     "intro2",
+     "intro3"
+    ]
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/level1.swf",
+   "size": 561210,
+   "sha256": "722aea51863c4dce9c649c825dc64112b1cfe308cf5d404a392376740960f854",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/level2.swf",
+   "size": 553674,
+   "sha256": "ee26541262193e6482e4e7b848b240675c2176a0b9b9e30de48a7ef66bdedc9a",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/level3.swf",
+   "size": 615716,
+   "sha256": "1ef33d5198bbdb0cba90784f7f41f924129ca545755b3312bb1f7bf5a0ac0804",
+   "swf": {
+    "version": 8,
+    "width": 2800.0,
+    "height": 2800.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/player.swf",
+   "size": 144117,
+   "sha256": "c5b96e6f923834d77ef7963ad1f632205a33f4349e940bde2af187bcc3ee1d21",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/sound.xml",
+   "size": 3008,
+   "sha256": "bcf730733d051ecf938a6af5b07fb78f2bc1a1ed8f2f982b598a2a21ac667557"
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/sound1.swf",
+   "size": 367982,
+   "sha256": "a7ae91ed4f758a00150db043a1524481f1d39f665b5448e839e134ad49d68cc6",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/sound2.swf",
+   "size": 366443,
+   "sha256": "35867b07923332df47de3f9c8e9a70bfed84e9a70e0d952f4bf5981043cb448e",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/sound3.swf",
+   "size": 471151,
+   "sha256": "f4d10a3da53bdd631591846982d1f6130a13d0b16dbe7c964a95d1f7eeed50bb",
+   "swf": {
+    "version": 8,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/soundmain.swf",
+   "size": 251670,
+   "sha256": "8a2031c554476bd5646a946836b9b7ab1a3b6f87a2c23044ffb76d582bd0420d",
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "syd.gamib.com/x/halZSK/tracker.swf",
+   "size": 30,
+   "sha256": "be0222e660fef613f7f0f375b6254035e3d96c05ab7fb85c31a7045be91c2e4b",
+   "swf": {
+    "version": 5,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

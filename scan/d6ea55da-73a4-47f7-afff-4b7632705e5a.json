@@ -1,0 +1,75 @@
+{
+ "id": "d6ea55da-73a4-47f7-afff-4b7632705e5a",
+ "title": "Ninjago: Fallen Ninja",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/ninjago/fallen-ninja/Ninjago_Fallen_Ninja_With_Achievements.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/ninjago/fallen-ninja/Ninjago_Fallen_Ninja_With_Achievements.swf",
+   "size": 4851958,
+   "sha256": "8aaae1c5834270e8b66df5d1f8ff5b0d56cb053ff8370090a51274cfe3479890",
+   "main": true,
+   "swf": {
+    "version": 18,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 554,
+    "packages": [
+     "zpp_nape.util",
+     "com.mutantlabs.ninjago",
+     "zpp_nape.geom",
+     "com.greensock.plugins",
+     "nape.callbacks",
+     "nape.geom",
+     "nape.phys",
+     "nape.dynamics",
+     "flashpunk2.global",
+     "zpp_nape.space",
+     "starling.events",
+     "starling.utils"
+    ],
+    "loaders": [
+     "Preload",
+     "Preloader",
+     "Preloader2015_fla.CNGamesAnimation_6",
+     "Preloader2015_fla.LoadingProgress_2"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onPress"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

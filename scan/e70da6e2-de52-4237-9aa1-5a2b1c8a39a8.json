@@ -1,0 +1,32 @@
+{
+ "id": "e70da6e2-de52-4237-9aa1-5a2b1c8a39a8",
+ "title": "Harry and His Bucket Full of Dinosaurs: Put it Together",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/harry/game/putittogether/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/harry/game/putittogether/game.swf",
+   "size": 403046,
+   "sha256": "af80ed120ac62e590e3f483aa8c7d93d09508bad9587b5581193ddad4e5e8b7b",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 37,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

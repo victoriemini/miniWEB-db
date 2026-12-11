@@ -1,0 +1,214 @@
+{
+ "id": "0370abc8-4894-44cc-ea33-4933df1e154d",
+ "title": "City Under Fire",
+ "platform": "Flash",
+ "url": "http://cartoonick.com/teentitanciudadbajofuego/gameen.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/gameen.swf",
+   "size": 6283287,
+   "sha256": "cd6a775a9a28c5c5205b6d4417265adbf79870750110a2fc72e23a7c4c9392b1",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 69,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/gamees.swf",
+   "size": 6086012,
+   "sha256": "69edff93dfac1c4a6888f6225b7a005141176b86e22c70853bfdb02ea51ac675",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 69,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/gamept.swf",
+   "size": 5962857,
+   "sha256": "05f7c079d8336c9db74433dc9449a7cf64e52229eecf1e430c8762100db55335",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 34.0,
+    "frames": 69,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "getCode",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level1_1.swf",
+   "size": 402093,
+   "sha256": "fe145f1d0013bbc9409467bf12fa00d5d89c1aaa57a9751956108dd4a7666121",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 7,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level1_2.swf",
+   "size": 342290,
+   "sha256": "62a43eb2dbae18e5c92f5f38f5b666b377128cedc2ab7713c484fac19fec770b",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level2_1.swf",
+   "size": 271493,
+   "sha256": "1faba3e5b8b2a4cd35beda5b0dadfa40536fc7d5c135b43aed4d682c31eb2fe3",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level2_2.swf",
+   "size": 271621,
+   "sha256": "81115de7fe57e23ba3042abdd712241164ea3457974054e621cc4a0ba10e42fa",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level3_1.swf",
+   "size": 240238,
+   "sha256": "5ca56eb6e0bed24d4e9489e033161b9bfa11f0715b445b075e423becb703b5fb",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonick.com/teentitanciudadbajofuego/level3_2.swf",
+   "size": 768264,
+   "sha256": "7cc1799f30c94252697e89f672ec71b135cae053a95448da22f580525f1fa1a6",
+   "swf": {
+    "version": 8,
+    "width": 640.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "65db95e7-06d5-4aaa-ab38-179e4f79cb98",
+ "title": "Hasbro Toy Central",
+ "platform": "Flash",
+ "url": "http://www.cartoonnetwork.com/promos/201311_hasbrotoycentral//toy_central_wish_list.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com/promos/201311_hasbrotoycentral/toy_central_wish_list.swf",
+   "size": 245974,
+   "sha256": "3c7e3423e15fddde30015061182281a0fbcc9fd114a4a05b50dad748ad7751ce",
+   "swf": {
+    "version": 12,
+    "width": 1000.0,
+    "height": 760.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 37,
+    "packages": [
+     "com.greensock.plugins",
+     "com.omniture",
+     "com.greensock.core",
+     "com.greensock",
+     "com.greensock.easing",
+     "toy_central_wish_list_fla",
+     "com.greensock.events"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

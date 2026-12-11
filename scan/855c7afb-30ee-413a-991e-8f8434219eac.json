@@ -1,0 +1,34 @@
+{
+ "id": "855c7afb-30ee-413a-991e-8f8434219eac",
+ "title": "Little Robots: Catch Me If You Can",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/littlerobots/game/catchmeifyoucan/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/littlerobots/game/catchmeifyoucan/game.swf",
+   "size": 302199,
+   "sha256": "843184fd0fdc88c6c9a1689ee008376b84b7f12ae6a62df936b3684c0bb51294",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 21,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [
+     "_xmouse"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

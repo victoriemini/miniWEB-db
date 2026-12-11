@@ -1,0 +1,192 @@
+{
+ "id": "845305ee-ff95-46af-be88-6da0b10da343",
+ "title": "Pebbles Rock the Vault",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/standalone_vault_core.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/bedrock_audio.swf",
+   "size": 1667227,
+   "sha256": "c1b8afc328f7f0cab9b86924cf181a1de66fe42040221d9784e7aceb8ad0ae1b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [],
+    "loaders": [
+     "Loader_DISAPPEAR"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/bedrock_fonts_en.swf",
+   "size": 185605,
+   "sha256": "c0cd030a9fda223217653f37732295a0a151d72058e4652564dd064b698f337b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 4,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/rtv_assets.swf",
+   "size": 8664778,
+   "sha256": "d3de32cbdca28d55ef2d12ef9c8c58d713ff4e10f9d5d4c5dd3663d4bcdd11f6",
+   "swf": {
+    "version": 12,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 73,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/standalone_audio.swf",
+   "size": 57532,
+   "sha256": "93961c4cc0e0ec6fd4bbdf19568df5dfd95c3d1984b9f8909d178d3f4ab41fb6",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 8,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/standalone_framework_lite_assets.swf",
+   "size": 111110,
+   "sha256": "808f38df5ddb949df14fd3cc1e8d50002535dd376261036304f9941efd4bb044",
+   "swf": {
+    "version": 10,
+    "width": 760.0,
+    "height": 760.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 5,
+    "packages": [],
+    "loaders": [
+     "Preloader_mc",
+     "prelaunch_framework_lite_assets_LargePreloader_mc"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/standalone_vault_core.swf",
+   "size": 2268638,
+   "sha256": "4cb80cd9c45917cb1d92f9c7535feb32c2b9f2703ccd3bb801fe1205bf97230d",
+   "main": true,
+   "swf": {
+    "version": 14,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 890,
+    "packages": [
+     "com.pebbles.games",
+     "com.pebbles.bedrock",
+     "com.google.analytics",
+     "com.pebbles.framework",
+     "com.miniclip.gamemanager",
+     "org.flintparticles.common",
+     "com.fuelindustries.util",
+     "com.fuelindustries.control",
+     "com.greensock.plugins",
+     "org.puremvc.as3",
+     "com.fuelindustries.net",
+     "com.framework.plugin"
+    ],
+    "loaders": [
+     "com.framework.plugin.plugin_ui.manager.onDemandLoaderProxy",
+     "com.framework.plugin.plugin_ui.ondemand.OnDemandLoader",
+     "com.framework.web.interfaces.preloader.IPreloader",
+     "com.fuelindustries.net.assetmanager.core.asset.abstract.AbstractLoaderAsset",
+     "com.fuelindustries.net.assetmanager.core.asset.abstract.AbstractURLLoaderAsset",
+     "com.miniclip.events.GameLoaderEvent",
+     "com.pasta.events.AdvancedLoaderEvent",
+     "com.pasta.net.AdvancedLoader",
+     "com.pasta.net.AdvancedLoaderParameters",
+     "com.pebbles.bedrock.ui.control.button.BedrockLoaderButton",
+     "com.pebbles.bedrock.ui.modal.loader.AbstractOnDemandLoader",
+     "com.pebbles.bedrock.ui.modal.loader.LargeOnDemandLoaderModal",
+     "com.pebbles.bedrock.ui.modal.loader.SmallOnDemandLoaderModal",
+     "com.pebbles.bedrock.ui.modal.postcard.PostcardPreloaderModal",
+     "com.pebbles.games.vault.mediators.IntroViewMediator",
+     "com.pebbles.games.vault.ui.views.intro.IntroView",
+     "com.pebbles.prelaunch.ui.control.BedrockLargePreloader",
+     "com.pebbles.prelaunch.ui.control.DinoPreloader",
+     "com.pebbles.prelaunch.ui.control.LargePreloaderControls"
+    ],
+    "families": [],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "Key",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

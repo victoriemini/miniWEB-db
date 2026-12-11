@@ -1,0 +1,25 @@
+{
+ "id": "959575db-4f15-144d-c9f6-20f953daa360",
+ "title": "Samurai Jack: Path of Destiny",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/samjack_pathofdestiny/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/microsites/samuraijack/play/sj.dcr",
+   "size": 876683,
+   "sha256": "dbccb68cdc4ca2358520b8463056436a2445d3d829d9325c0c13ab1a8b24ccb4"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/path_of_destiny/game.dcr",
+   "size": 668828,
+   "sha256": "7d863b5ce16c326190a5162c68e0273fdd890fadb0d00098d80e8e42f3072669"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/samjack_pathofdestiny/game.dcr",
+   "size": 565553,
+   "sha256": "54c422c31b0a5dc6e766c8de99cb0c203b94cf6f240268a2508ffcb5a1bc5c6a",
+   "main": true
+  }
+ ]
+}

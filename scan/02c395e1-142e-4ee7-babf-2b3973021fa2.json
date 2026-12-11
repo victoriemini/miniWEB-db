@@ -1,0 +1,210 @@
+{
+ "id": "02c395e1-142e-4ee7-babf-2b3973021fa2",
+ "title": "Apple Fetch with Finn and Jake",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/main.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/enemy_1.swf",
+   "size": 24944,
+   "sha256": "3e39b14a4c3d913617cc1a288b7e088e90f892778aeba987ec1cc36cfbe6f11a",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/enemy_2.swf",
+   "size": 16459,
+   "sha256": "342850b99bfc564ed8d513f011f388078442ef762e4c503217219bfec7f57158",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [
+     "assets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/items.swf",
+   "size": 185576,
+   "sha256": "d91a37e0abc88ff2182c720e4bcdb03ab0f516a2aaa41df90caf5ea75dc2225c",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 16,
+    "packages": [
+     "assets",
+     "items_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/jake.swf",
+   "size": 238381,
+   "sha256": "07a3f3ff604047e3c50e6499db0df09ddcda69e9883f8634db57ff73da5093e0",
+   "swf": {
+    "version": 15,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 15,
+    "as": 3,
+    "classes": 112,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/main.swf",
+   "size": 81927,
+   "sha256": "63e9b6f65e7115f82a7752f15c1e14f8a4188f6112b674fc3bf3050517b2fe48",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 188,
+    "packages": [
+     "bonus.states",
+     "worlds.level.items",
+     "worlds.level.builders",
+     "animation",
+     "collisions",
+     "screens",
+     "bonus.errors",
+     "net.pixelpracht.tmx",
+     "snake.body.view",
+     "screens.selectLevel",
+     "worlds",
+     "snake.states"
+    ],
+    "loaders": [
+     "bonus.ClassLoader",
+     "bonus.FileLoader",
+     "cb.data.TextLoader",
+     "cb.display.SwfBulkLoader",
+     "cb.display.SwfLoader",
+     "cb.media.SoundLoader",
+     "cb.utils.LoadingObject",
+     "screens.Intro",
+     "screens.Preloader",
+     "worlds.level.TileSetsLoader"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "UP",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/PreloaderCN.swf",
+   "size": 25094,
+   "sha256": "a86fe57859ce86593a1f78ac3885d00e0448f94c440500320748be5a86a399b8",
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 3,
+    "packages": [
+     "Preloader_fla",
+     "assets"
+    ],
+    "loaders": [
+     "Preloader_fla.LoadingProgress_2",
+     "Preloader_fla.PreLoaderOut_6",
+     "assets.PreloaderCN"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/328/game/apple-fetch/uk/applefetch-en/screens.swf",
+   "size": 8632199,
+   "sha256": "6f7fc41f9779faca1d6281dae454fc84017e5e70f20df7a58e93458aca2f6582",
+   "swf": {
+    "version": 11,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 47,
+    "packages": [
+     "screens_fla",
+     "assets"
+    ],
+    "loaders": [
+     "assets.Intro"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

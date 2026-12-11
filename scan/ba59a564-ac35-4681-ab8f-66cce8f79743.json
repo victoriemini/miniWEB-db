@@ -1,0 +1,30 @@
+{
+ "id": "ba59a564-ac35-4681-ab8f-66cce8f79743",
+ "title": "Johnny Bravo's Lunch Line!",
+ "platform": "Shockwave",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/johnny_lunch_line/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200912/jongamealmuerzovelozeszip14771212547196624/game.dcr",
+   "size": 72857,
+   "sha256": "5c19928e8653d8b94b5d859abb475180bda9a90da2bc8fa6dc493fce0b24d637"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/folders/200912/jongamealmuerzovelozeszip14771212547196624/lunchline_s.cct",
+   "size": 491790,
+   "sha256": "80f4ce5504c9be2591847e6e628ddb03ad6c3c6e96d0ff71fbbf79d56bc50185"
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/johnny_lunch_line/game.dcr",
+   "size": 73033,
+   "sha256": "6385ccfa56bb082dda00ee1977ee3f7bac29fa379a8c79dbb41f752c84b78bac",
+   "main": true
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/johnny_lunch_line/lunchline_e.cct",
+   "size": 477834,
+   "sha256": "90aa9d4f1d0bc437c636902ed781fa827ded613df5a6681518f8298da8154ac5"
+  }
+ ]
+}

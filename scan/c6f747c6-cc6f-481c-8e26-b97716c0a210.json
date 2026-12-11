@@ -1,0 +1,32 @@
+{
+ "id": "c6f747c6-cc6f-481c-8e26-b97716c0a210",
+ "title": "Foster's Home for Imaginary Friends: Dream Cleaners",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-986/dream-cleaners.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-986/dream-cleaners.swf",
+   "size": 3234860,
+   "sha256": "86ecd1d49714d21596fced0c7c2052655409ae458b8f775004c68885c3e90bee",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 23,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

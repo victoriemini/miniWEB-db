@@ -1,0 +1,463 @@
+{
+ "id": "ffcd3aa8-d3d8-472e-8875-e00233fb332a",
+ "title": "Ninjago: Spinjitzu Spinball: Snake Invasion",
+ "platform": "Flash",
+ "url": "http://www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/ninjago_spinball.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "legoninjagorush.4t2portfolio.co.uk/index.html",
+   "size": 1267,
+   "sha256": "639cb30034c10b81e7f7a63e1d1fff0d529a2ed744b04af910bbc51fbcd5d09e"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/avatar.swf",
+   "size": 838223,
+   "sha256": "9240252ed18268f384654d55c796c86daefd3598e14927ef531b7f138f160e03",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "avatar",
+     "avatar_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/bouncers.swf",
+   "size": 816546,
+   "sha256": "bf2467f689fa16be2f98870594e7333d97dda81b394c619ed0871853410d716d",
+   "swf": {
+    "version": 10,
+    "width": 1200.0,
+    "height": 800.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 141,
+    "packages": [
+     "bouncers_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/clans.swf",
+   "size": 382885,
+   "sha256": "745c802d4cc77413b2c23f278cd2fc1d1b5757a04c68377a90c10051cb26e31e",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 13,
+    "packages": [
+     "clans_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/enemies.swf",
+   "size": 484675,
+   "sha256": "c085cb7f7cec1fc08d079e7b4a271b4b12a42fddc2aebf024bedf8a99119c5d9",
+   "swf": {
+    "version": 10,
+    "width": 950.0,
+    "height": 540.0,
+    "fps": 29.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "enemies_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/help.swf",
+   "size": 936087,
+   "sha256": "b2007ad9fec71df344fd18ff8519745c648e712a3119ab2d6bd0c0150cbf5a4f",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 11,
+    "packages": [
+     "help_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/loading.swf",
+   "size": 186123,
+   "sha256": "4854cd2b0d607a7d3c8dfb3b99e8a1199afcf261cdfe50b68bb55757d5255999",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [],
+    "loaders": [
+     "LoadingScreen",
+     "LoadingService"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/login.swf",
+   "size": 412318,
+   "sha256": "284abe8248182acebba9da94811d925015d1a64effdab211cc4564ee4792e252",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 10,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/spinjitzu.swf",
+   "size": 821445,
+   "sha256": "c2ee7d50d1c542eddbde2dd2003430c421348b53f04758af2f9cdbe20eff23c9",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "spinjitzu_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/toxic.swf",
+   "size": 836692,
+   "sha256": "8e7fca5da53780ee5ac0aba3c2fd06c2f5c0cc982cdf2af2fe72aa12945e82ed",
+   "swf": {
+    "version": 10,
+    "width": 1200.0,
+    "height": 800.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 20,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/assets/worldmap.swf",
+   "size": 1206481,
+   "sha256": "745bf617eda888af55693e0b0b82930f6824a5f682284e3e7df89d28d8d6476b",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 35,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area1.xml",
+   "size": 1745,
+   "sha256": "8c0733e35f40c5a56816f6b4126dc66fd7604b50db9e65f0616075932d94e9ad"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area2.xml",
+   "size": 2126,
+   "sha256": "2d8780e36207cb559e36e7b3a8b4ee73898f64439c269a1469d2324cd37ba6f2"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area3.xml",
+   "size": 2128,
+   "sha256": "b8b71bfaaab01f70d16db4a2ab0fc62e9059f5d401505766bb1a7349a17fc9d7"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area4.xml",
+   "size": 5,
+   "sha256": "ef24897ff85ff5c6511c01a5f1050712a9a8570d3f8b19ebc131322d1f4b7977"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area5.xml",
+   "size": 5,
+   "sha256": "ef24897ff85ff5c6511c01a5f1050712a9a8570d3f8b19ebc131322d1f4b7977"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/area6.xml",
+   "size": 5,
+   "sha256": "ef24897ff85ff5c6511c01a5f1050712a9a8570d3f8b19ebc131322d1f4b7977"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/areas/areas.xml",
+   "size": 857,
+   "sha256": "a3ad6aa92a0326d0dc40f8f51668ec29192586fe2efc78d278e66407b2927b17"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/clans.xml",
+   "size": 145,
+   "sha256": "66fecb9a42047177518d27f5690770cd55711098a4451d7d82d801446fa371cd"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/copy.xml",
+   "size": 9074,
+   "sha256": "a4441b47a97165da1c228c31e98ad4670a0184b7b538d197bd5901bc128aa799"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/factories.xml",
+   "size": 837,
+   "sha256": "a0a7a7d763153011c00f39fc38044f8e5ca20045b84e2d14a35aa64c6ad1c303"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/filenames.xml",
+   "size": 5064,
+   "sha256": "2f3a83e973a8abcb481b1deb8af3c3f40ef6a915ec4703789cbc00ae805721f4"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/game_config.xml",
+   "size": 1683,
+   "sha256": "10ccf8b16e460bc901ee6d9ce1b165a43e4a3cbde6c092f7c05c4d1ec2a68510"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/items.xml",
+   "size": 2135,
+   "sha256": "9811b2dacfb65f1ebd4804fa8d74844837d4ab8e437ca230c5ab53fc777677d1"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/levels.xml",
+   "size": 828,
+   "sha256": "9472a0e8577ea308a68f303cf355f103b82f414196674fa70e2fdab68b8b1282"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/ninjago_config.xml",
+   "size": 337,
+   "sha256": "bf30b0bcea69eac65b9a1943f036f7e169a8110164ed225c55b13ec747e95ca6"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/ninjas_for_debug.xml",
+   "size": 2052,
+   "sha256": "f9f2a2be90510bb42e21567bd7d7462d4352304223b7940dccfa9dd67a260516"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/config/tips.xml",
+   "size": 3104,
+   "sha256": "f78ec86a2400f3298630297860038f44f2f370a5a0a7be43563533f67cd1ae31"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/ninjago_spinball.swf",
+   "size": 177017,
+   "sha256": "7f6494714c8008d6fff6d3802fa14036678713dabff8ec37fd73148a6d540cb6",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 369,
+    "packages": [
+     "spinjitzu.items",
+     "Box2D.Collision",
+     "ninjago.area",
+     "Box2D.Dynamics.Joints",
+     "spinjitzu.view",
+     "be.dauntless.astar",
+     "flashlib.easing",
+     "Box2D.Dynamics",
+     "flashlib.tasks",
+     "Box2D.Dynamics.Contacts",
+     "ninjago.service",
+     "ninjago.service.fake"
+    ],
+    "loaders": [
+     "OnDemandLoader",
+     "Preloader",
+     "flashlib.assets.AssetsLoader",
+     "flashlib.net.ILoader",
+     "flashlib.net.QLoader",
+     "flashlib.net.QURLLoader",
+     "ninjago.Loading"
+    ],
+    "families": [],
+    "keys": [
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX",
+     "onMouseDown",
+     "onMouseMove"
+    ],
+    "labels": [
+     "Preloader"
+    ]
+   }
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/desert2shoots.xml",
+   "size": 38899,
+   "sha256": "bbb1897191427869013b9eed0b324f6227e7a585b9e8108a8120a683b537da6e"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/desertFirstShot.xml",
+   "size": 19676,
+   "sha256": "7a074cb05bd74a8009a7eff1116c9476078720170b719c4e5a8d8af74ef57095"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/desertFirstSnake.xml",
+   "size": 21655,
+   "sha256": "faf56e41c843e2a3d0f95704072965836df12089bdfd575824f2b9bc6a331043"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/desertLabyrinth.xml",
+   "size": 69377,
+   "sha256": "91882f5b18821f9877f2c9ffaabbc8946d114412a5a34620bcb41046edf7ff10"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/desertSnakeTraps.xml",
+   "size": 54818,
+   "sha256": "364f6b843855966853061d54564a8d162cbfe8397071772938d654f0dc8c7615"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/RE_circlesOnFloor.xml",
+   "size": 62314,
+   "sha256": "6e8c738af46699021e9beacdeacde3e02070332d5ca4115d72069c34a316ecc2"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/RE_movingFloor.xml",
+   "size": 68769,
+   "sha256": "a50ebb92c2d59be3f01abdd84962ad21d9854f2c2202b7f4960f55fa3d5bd084"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/RE_SandDesolacion.xml",
+   "size": 104913,
+   "sha256": "0b7a5afda21b6ec532e27b5a101373b3abc250fae2a03306c78f7bea22b85602"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/RE_SandImanes.xml",
+   "size": 78923,
+   "sha256": "34e918d68b0d83170a78ddd13b1743eeb40d2cb829fd92674f4e523a87366ca7"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/RE_SandZigZag.xml",
+   "size": 63255,
+   "sha256": "b3b1b1a515b9e85ba513d8f7a16340f44987724e6dff86db1605063beb355d97"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/toxic1.xml",
+   "size": 79817,
+   "sha256": "a80d4418d529706a07a2ad7bb6eb4f331e30aa5d04af5d5c71d18a1a5539801e"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/toxic2.xml",
+   "size": 96183,
+   "sha256": "7608db37c03516c14c1844890cdf7d3bb090a20d493dfc7d92ecb46ecc88f4f0"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/toxic3.xml",
+   "size": 269200,
+   "sha256": "1b22220fee181affa2073bc8d4b6bf9d9443b20a53f9567cf1767f099281249b"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/toxic4.xml",
+   "size": 113736,
+   "sha256": "db79f7030c4a2afa323d962f468348eb106e26b50497c5d49a2ef96b64291b43"
+  },
+  {
+   "path": "www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/spinjitzu/toxic5.xml",
+   "size": 133659,
+   "sha256": "b3275d972c72f67913aac273f8483318ccb5853751d6843803b4c309feddd0c9"
+  }
+ ]
+}

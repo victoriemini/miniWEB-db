@@ -1,0 +1,423 @@
+{
+ "id": "a97a10f8-c355-41a1-a9a9-7967d1e70e9f",
+ "title": "Codename: Kids Next Door",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.com.au/asp/knd/main/index.asp",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "ar.atwola.com/file/adsEnd.js",
+   "size": 2975,
+   "sha256": "773799620909f0c20a92df164bce421a0172a3effe212fe6cd2a3070a1f1b3e6"
+  },
+  {
+   "path": "ar.atwola.com/file/adsPopup2.js",
+   "size": 7153,
+   "sha256": "7d21a48c846a34f25e57741f62963206086043ac800e1a93c5325548ce1029a4"
+  },
+  {
+   "path": "ar.atwola.com/file/adsWrapper.js",
+   "size": 8127,
+   "sha256": "3302b4627eba119f6c844b2a412d5572e6a965b321f5b8aef448c561eb95b0ba"
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/bio1.swf",
+   "size": 125829,
+   "sha256": "6f11be792c108c63ffabbb911e94e4054820f6890f0fc8661e5206d6786a0153",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 276,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/bio2.swf",
+   "size": 131300,
+   "sha256": "621e0331f79e3265461f5274289b2dab1d3b6c402ded0f73d69a0574a3c6d50f",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 278,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/bio3.swf",
+   "size": 127305,
+   "sha256": "1093776a19a7cc5610d69f627a87d21d68e29c06d4167ecc9ee02bda37ad1ab6",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 286,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/bio4.swf",
+   "size": 120546,
+   "sha256": "2d9a5de7a6ef593b9317beef6fef38149b38d9bd0bf6b04d27c631d29ea7bd4f",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 286,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/bio5.swf",
+   "size": 133239,
+   "sha256": "38897785911a6848b90895dc35d216ad7dc8bb7259ac48796f71cff360de3d0b",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 288,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/brief.swf",
+   "size": 94065,
+   "sha256": "0dde86c7de6d3d003214078f01f4fae15e6ca7170e628c316f629b1870651d84",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 263,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/code.html",
+   "size": 1053,
+   "sha256": "3f482ad154cd8c26cb45866c140be97d076f59078c0a3080ba88ae2a2b29ef32"
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/hallways.swf",
+   "size": 136629,
+   "sha256": "9d02ff552590a2f575119dbd760592081cb109060519847e935afd257ded31a0",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 252,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/intro.swf",
+   "size": 89879,
+   "sha256": "043f57594371cf7a6c5ceb8be77667cc04455d38ee9798c52392f0c19b9762fc",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 269,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopFinal.swf",
+   "size": 818763,
+   "sha256": "802773014f5fef342b29ea38d5242cf25e12918c2810f90b3372a1ae6f2e30b0",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 12,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopFinal0.swf",
+   "size": 19549,
+   "sha256": "b43b561e382421a2978d1066a2a71f67071273addef3c39443fe36933af51686",
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 398.0,
+    "fps": 12.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopLevel1.swf",
+   "size": 933164,
+   "sha256": "d247865b44e32460618ca1cb654aaf4f32580cda3d3bbb32dcff313b28eb3b65",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 157,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopLevel2.swf",
+   "size": 788422,
+   "sha256": "06646656cba603d9fc3f8e4db78cc52d020ffb18e482ea237a83c91822597b34",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 117,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopLevel3.swf",
+   "size": 751574,
+   "sha256": "626f108e7910944583fa4d75312f098ffa0ad9ffe4153fcc57d304aea54a93b5",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 194,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopLevel4.swf",
+   "size": 752141,
+   "sha256": "020675a0be3d1bce7c4bf65824626424a7c2ad9f3040da606162b756a5474622",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 116,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "Loader"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/kndopLevel5.swf",
+   "size": 810005,
+   "sha256": "ac45592508c9b957c7e22200776a245c5fc4eeb5ff5bdf185db568adbb800c55",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 15.0,
+    "frames": 213,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/panic.html",
+   "size": 1533,
+   "sha256": "4a1eff608e071a8f485a8249b324102762ebfbc0b4b57523de04a7a4f71f39e6"
+  },
+  {
+   "path": "cartoonnetwork.com.au/asp/knd/main/techgear.swf",
+   "size": 173758,
+   "sha256": "0df70a8377fb9f47d8aff6411d30b7e1c26dbed207313681a47e9f48df8ded59",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 235.0,
+    "fps": 21.0,
+    "frames": 487,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/images/main_btn.swf",
+   "size": 2671,
+   "sha256": "28021cc789fb08fd588e2cba498b9adbefe947a6cf7a445184aacf885bf6a861",
+   "swf": {
+    "version": 5,
+    "width": 600.0,
+    "height": 30.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/images/sidebar/characters.swf",
+   "size": 30669,
+   "sha256": "0a6b5dcfd0eddc31d602508164406ddce573fdeaa1baf1e08bd3ae0b2340df21",
+   "swf": {
+    "version": 7,
+    "width": 120.0,
+    "height": 100.0,
+    "fps": 12.0,
+    "frames": 3,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "cartoonnetwork.com.au/jumpurl.js",
+   "size": 2069,
+   "sha256": "1e1ca679460b6f40b6d92920a69632dddf9427144cbdc7708da575b07b9f0c7e"
+  }
+ ]
+}

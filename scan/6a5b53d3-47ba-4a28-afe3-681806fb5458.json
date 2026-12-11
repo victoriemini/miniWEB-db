@@ -1,0 +1,296 @@
+{
+ "id": "6a5b53d3-47ba-4a28-afe3-681806fb5458",
+ "title": "Transformers: Robots in Disguise",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/promo.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/806/promotion/transformers-robots-in-disguise/br/tf.promo.2015.1805.pt/promo.swf",
+   "size": 717632,
+   "sha256": "7dc4ae611e83771e10781ad9358c80761d79407c71a8ef9dbcc4d2fa7ceb3ba8",
+   "swf": {
+    "version": 15,
+    "width": 970.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 248,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "fl.video",
+     "promo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "com.flamas"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro",
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/806/promotion/transformers-robots-in-disguise/br/tf.promo.2015.1805.pt/transformers2015/juego.swf",
+   "size": 4450455,
+   "sha256": "6f840f167e5f983585c33399050fa27997c44911acabc153dfc05787a68b946e",
+   "swf": {
+    "version": 12,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 265,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "juego_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload22",
+     "juego_fla.intro_9",
+     "juego_fla.preload_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "preload",
+     "preload_off"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/806/promotion/transformers-robots-in-disguise/br/tf.promo.2015.1805.pt/transformers2015/modo-buscar.swf",
+   "size": 3699494,
+   "sha256": "52d8b649ac62310f01aa5d8e91789e90534585b34393b54fd016367209a9a4d5",
+   "swf": {
+    "version": 15,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 50,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "modo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/806/promotion/transformers-robots-in-disguise/br/tf.promo.2015.1805.pt/transformers2015/modo-pelea.swf",
+   "size": 2339552,
+   "sha256": "0294c6fbceb1575df72ffe2a4ce8c652d8f1b3dffc69c027286b7326d2aac429",
+   "swf": {
+    "version": 17,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "modo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/promo.swf",
+   "size": 715113,
+   "sha256": "76c96b741deeda68aa5510f910ef8854e0620201f567e0235fef6e4755226545",
+   "main": true,
+   "swf": {
+    "version": 15,
+    "width": 970.0,
+    "height": 640.0,
+    "fps": 24.0,
+    "frames": 248,
+    "as": 3,
+    "classes": 65,
+    "packages": [
+     "fl.video",
+     "promo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties",
+     "com.flamas"
+    ],
+    "loaders": [
+     "Preload"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": [
+     "intro",
+     "preload"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/transformers2015/juego.swf",
+   "size": 4450226,
+   "sha256": "fabdcb489493739af736e3f08b0931665ff580cb5e4852427c1ee134f39d6621",
+   "swf": {
+    "version": 12,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 265,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "juego_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [
+     "Preload22",
+     "juego_fla.intro_9",
+     "juego_fla.preload_1"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": [
+     "intro",
+     "preload",
+     "preload_off"
+    ]
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/transformers2015/modo-buscar.swf",
+   "size": 3699265,
+   "sha256": "3e089bf1675b0615bff595aa40a8b0419dd39cb37c3b8cffb3bd45da7599b2fc",
+   "swf": {
+    "version": 15,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 50,
+    "as": 3,
+    "classes": 58,
+    "packages": [
+     "modo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/transformers2015/modo-pelea.swf",
+   "size": 2339528,
+   "sha256": "30fc7828e7aeb69cf414feb68856170385e1f5afb91cf8b80c7a08516cc83c11",
+   "swf": {
+    "version": 17,
+    "width": 930.0,
+    "height": 480.0,
+    "fps": 24.0,
+    "frames": 45,
+    "as": 3,
+    "classes": 138,
+    "packages": [
+     "modo_fla",
+     "caurina.transitions",
+     "caurina.transitions.properties"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

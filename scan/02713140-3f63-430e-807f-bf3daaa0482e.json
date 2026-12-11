@@ -1,0 +1,51 @@
+{
+ "id": "02713140-3f63-430e-807f-bf3daaa0482e",
+ "title": "Cartoon Network / Natura Microsite",
+ "platform": "Flash",
+ "url": "http://cemece.com.ar/natura/",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cemece.com.ar/natura/index.html",
+   "size": 1987,
+   "sha256": "f67fef922f667b7e9f2669e17ad4f7f5913a5a3eca76400dab22a00ae6b12b1f"
+  },
+  {
+   "path": "cemece.com.ar/natura/promo.swf",
+   "size": 421342,
+   "sha256": "3d80360af384dc8d0c435dd9604a3a4ae82ac5b1a7d54d6df8124b9a11ac3fd8",
+   "swf": {
+    "version": 9,
+    "width": 955.0,
+    "height": 512.0,
+    "fps": 18.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 35,
+    "packages": [
+     "fl.video",
+     "promo_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "LEFT",
+     "RIGHT"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "cemece.com.ar/natura/Scripts/AC_RunActiveContent.js",
+   "size": 8121,
+   "sha256": "0756a9a23a8f106057c6a8573c8d5e4665b48904b2a593c24a421ae137388ca5"
+  }
+ ]
+}

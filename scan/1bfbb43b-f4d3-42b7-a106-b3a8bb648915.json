@@ -1,0 +1,44 @@
+{
+ "id": "1bfbb43b-f4d3-42b7-a106-b3a8bb648915",
+ "title": "Spore Attack",
+ "platform": "Flash",
+ "url": "http://media.mariogames.be/mariogames/mariogames-539/ben-10-spore-attack.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "media.mariogames.be/mariogames/mariogames-539/ben-10-spore-attack.swf",
+   "size": 2483887,
+   "sha256": "5b1452652f5bece4332ea85337edd18abff2c3db53a9e6b3ef5a10ba714f3ceb",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 34.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "ENTER",
+     "Key",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "preloader"
+    ]
+   }
+  }
+ ]
+}

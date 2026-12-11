@@ -1,0 +1,25 @@
+{
+ "id": "dfe9aaf3-71ba-0062-88b7-05966102d20e",
+ "title": "Sheep in the Big City: Sheep Sleep",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetwork.com/play/action/sheep_sheepsleep/sheepsleep.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/sheep_sleep/game.dcr",
+   "size": 256337,
+   "sha256": "e8ff2ba3c30772dda50f5658d7c687f1d1e2c27974caa24c35a6ff508ab948fc"
+  },
+  {
+   "path": "www.cartoonnetwork.com/play/action/sheep_sheepsleep/sheepsleep.dcr",
+   "size": 329975,
+   "sha256": "b1f0db2465b10973946609bff99c14902815c7c61accd24535dd7e763530a6d5",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.virgilio.it/play/games/sheep_sleep_it.dcr",
+   "size": 336215,
+   "sha256": "59d22596e53f2b4dbe7fd950eaf0105f4e316d9c85b22e0ebfdebd521bac54e2"
+  }
+ ]
+}

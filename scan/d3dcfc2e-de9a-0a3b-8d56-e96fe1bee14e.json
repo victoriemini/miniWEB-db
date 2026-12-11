@@ -1,0 +1,34 @@
+{
+ "id": "d3dcfc2e-de9a-0a3b-8d56-e96fe1bee14e",
+ "title": "Tom and Jerry: Musical Stairs",
+ "platform": "Flash",
+ "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/musical-stairs/english/tj-musical-stairs/tomandjerry.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/musical-stairs/english/tj-musical-stairs/tomandjerry.swf",
+   "size": 360882,
+   "sha256": "732255d140254add19baa82fdff799c007ccd05db2a675372d669f0561b43551",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 24.0,
+    "frames": 72,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "e8fc71a8-b67d-4879-a9c7-59136838653f",
+ "title": "Mini Make-Out Golf",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/6Teen-MiniMake-OutGolf.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/6Teen-MiniMake-OutGolf.swf",
+   "size": 471254,
+   "sha256": "5d0a77889734cec07358ff9fbc18b3f17f7345eedeae38c93f69c650e57f057c",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 700.0,
+    "height": 500.0,
+    "fps": 24.0,
+    "frames": 3,
+    "as": 3,
+    "classes": 59,
+    "packages": [
+     "screens",
+     "MiniMakeOutGolf_fla",
+     "engines.minimakeoutgolf",
+     "utils",
+     "minigames"
+    ],
+    "loaders": [
+     "screens.LoadingScreen"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

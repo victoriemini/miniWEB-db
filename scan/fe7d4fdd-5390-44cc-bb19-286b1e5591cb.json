@@ -1,0 +1,30 @@
+{
+ "id": "fe7d4fdd-5390-44cc-bb19-286b1e5591cb",
+ "title": "Ed, Edd n Eddy in Crack Ed's",
+ "platform": "Flash",
+ "url": "http://cartoonnetwork.co.uk/microsites/uk/ededdneddy/games/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.co.uk/microsites/uk/ededdneddy/games/game.swf",
+   "size": 108249,
+   "sha256": "49ee0335d0d8a74c5dedb4fffffd49788ca6ad3d804013a99a6f7bbc609589de",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 351.0,
+    "height": 451.0,
+    "fps": 24.0,
+    "frames": 11,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

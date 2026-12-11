@@ -1,0 +1,44 @@
+{
+ "id": "9ac9e843-d74c-4e3b-bc20-a4f848648673",
+ "title": "Gumball's Candy Cane Climber",
+ "platform": "Flash",
+ "url": "http://cdn-us2.cartoonnetworkasia.com/game/en/gumball/candy-cane-climber/CandyCaneClimber201112162030.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cdn-us2.cartoonnetworkasia.com/game/en/gumball/candy-cane-climber/CandyCaneClimber201112162030.swf",
+   "size": 1597935,
+   "sha256": "df0efe094f437969114f2289bd42ebaa96219f665a2942c09224cc8175dec644",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 900.0,
+    "height": 520.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 54,
+    "packages": [
+     "assets",
+     "managers",
+     "data",
+     "visual",
+     "tools"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

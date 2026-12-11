@@ -1,0 +1,30 @@
+{
+ "id": "139ab8e8-e055-4aee-8433-ea24422587cf",
+ "title": "Cartoon Network Coloring: Huckleberry Hound",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/english/boomerang/color/color_09.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/english/boomerang/color/color_09.swf",
+   "size": 78544,
+   "sha256": "27664cb18a1a9aa74c587784c07a60550074f9ee193d3d50da5d336dd3c669ce",
+   "main": true,
+   "swf": {
+    "version": 4,
+    "width": 550.05,
+    "height": 400.1,
+    "fps": 12.0,
+    "frames": 31,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

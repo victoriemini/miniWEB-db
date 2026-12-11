@@ -1,0 +1,37 @@
+{
+ "id": "adb96061-3df3-456a-940c-5aa1d1eaa998",
+ "title": "Batman: The Cobblebot Caper",
+ "platform": "Flash",
+ "url": "http://localflash/batman.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/batman.swf",
+   "size": 2078586,
+   "sha256": "92a803fe7958cae87dcc6b610d78b716d09bc545331830a16d7158c39c312dcf",
+   "main": true,
+   "swf": {
+    "version": 7,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 36,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "onRelease"
+    ],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "584a45d3-60d3-415d-9e64-8e99628a7619",
+ "title": "Justice League: Brink of Apokolips",
+ "platform": "Flash",
+ "url": "http://localflash/iceboxCN/JusticeLeague-BrinkOfApokolips.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "localflash/iceboxCN/JusticeLeague-BrinkOfApokolips.swf",
+   "size": 1947238,
+   "sha256": "431b349030774e1d89ebfd1c590c8901ce5eb2d30c9120c9e05ee45cc65c30c0",
+   "main": true,
+   "swf": {
+    "version": 8,
+    "width": 500.0,
+    "height": 375.0,
+    "fps": 35.0,
+    "frames": 59,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "_xmouse",
+     "onMouseDown",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "Loading"
+    ]
+   }
+  }
+ ]
+}

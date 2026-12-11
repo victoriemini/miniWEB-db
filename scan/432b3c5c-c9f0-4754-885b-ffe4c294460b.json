@@ -1,0 +1,1098 @@
+{
+ "id": "432b3c5c-c9f0-4754-885b-ffe4c294460b",
+ "title": "Awesomest Battle in History",
+ "platform": "Flash",
+ "url": "http://emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/belson.swf",
+   "size": 288015,
+   "sha256": "fc41ae9f7a89c84e806f1c6e79323ffb89453807b67a14ee6a1cb79160842884",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 93,
+    "packages": [
+     "belson_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/clarence.swf",
+   "size": 447219,
+   "sha256": "94cf4ae4b757312521cbb8e9ea9fb9fdb7799da4699a3a8f03b45d7ce10a2d46",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 114,
+    "packages": [
+     "clarence_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/config/behaviors.xml",
+   "size": 251466,
+   "sha256": "b4c8fc6855a169833997e4e34c6f63090a5bda862adaf02637b4a3e3c43fbb28"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/debug_assets.swf",
+   "size": 13384,
+   "sha256": "48c6660fa062961b89bb5101153d3d47318d2a340987ad631c1c31e1f891d297",
+   "swf": {
+    "version": 10,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 1,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/dustin.swf",
+   "size": 430321,
+   "sha256": "834a5e262dbb8abd42cb534e2fb1f0889afa80e257197d8b4c879e83a8376f93",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 130,
+    "packages": [
+     "dustin_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "com.greensock",
+     "BAG",
+     "Dustinbodyback",
+     "Dustinheadback"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/fx.swf",
+   "size": 62050,
+   "sha256": "e16e57d53cd0dea92ccc20cf5403dc0c105f8cd0132518a5160cc00475b9b546",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 30,
+    "packages": [
+     "fx_fla",
+     "fx"
+    ],
+    "loaders": [
+     "GrenadeSplashFloorAsset",
+     "RegularShotSplashFloorAsset"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/game.swf",
+   "size": 190785,
+   "sha256": "597ae360e3f16833152494a43316db4c12f38cd9f1956314129560766d3d197c",
+   "main": true,
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 289,
+    "packages": [
+     "com.greensock.plugins",
+     "obstacles",
+     "powerups",
+     "behaviors.common",
+     "behaviors",
+     "enemies",
+     "com.greensock.easing",
+     "flow",
+     "sidekicks",
+     "players",
+     "shots",
+     "fx"
+    ],
+    "loaders": [
+     "ConfigLoader",
+     "ExternalLoader",
+     "LoaderExternalInfo",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader",
+     "ui.widgets.LoadingTransition"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "CONTROL",
+     "DOWN",
+     "ENTER",
+     "ESCAPE",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "SHIFT",
+     "SPACE",
+     "TAB",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_MOVE",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/gamemode.swf",
+   "size": 249877,
+   "sha256": "6da0d03596b674f76161edda3800585b7504f03f557b945acf94ef5cc296d4b1",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 41,
+    "packages": [
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "events",
+     "com.greensock",
+     "txt",
+     "gamemode_fla",
+     "ui.widgets"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/hud.swf",
+   "size": 852923,
+   "sha256": "d62509648b26140f1e4f82a11594ec99c25482d261cc152a7dd2029430cca53e",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "hud_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "specialassets",
+     "events",
+     "com.greensock",
+     "txt",
+     "ui.widgets"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/jeff.swf",
+   "size": 297350,
+   "sha256": "3590cc55a2beb60996eff7db5f3db5713646c2a87b8214e922d8e39cbb47c627",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 94,
+    "packages": [
+     "jeff_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_cafeteria.swf",
+   "size": 2263935,
+   "sha256": "86e38b2509e39c4ce2177f075e5d920e724fcb3041431414dd37769f02e33511",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 57,
+    "packages": [
+     "levels_cafeteria_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_cousins.swf",
+   "size": 2433856,
+   "sha256": "e2ad473101c9b10962c30cec0c20f1aeab493057d72220102253ce7b0dc1f30c",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 85,
+    "packages": [
+     "levels_cousins_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_house.swf",
+   "size": 2181616,
+   "sha256": "6ddd25312c7721ecadb399b6c7537937712bff876d56ea5a12a629d4ebbec1a0",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 29.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "levels_house_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_lazer.swf",
+   "size": 1756646,
+   "sha256": "eef1d1c6c667addbbe5281baac8d8323fdef65f647b260e2b6b15c8b3c1c99e8",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 74,
+    "packages": [
+     "levels_lazer_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_park.swf",
+   "size": 7193585,
+   "sha256": "7bd1cd5bda5505027021383f1fcb92cff542857bfb554d1bf4d1e3f821f458c2",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 67,
+    "packages": [
+     "levels_park_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_parkinglot.swf",
+   "size": 1405400,
+   "sha256": "030a0bee6f4b28d7829ae26325c2e309c40d6b80575c586d2db0cd04583bedac",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 60,
+    "packages": [
+     "levels_parkinglot_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/levels_tirelot.swf",
+   "size": 1543929,
+   "sha256": "eeefc9a8308f4d6b01749e8cdc6beb309e8371d59f61f5b680fc9d5605d21c46",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 483.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 90,
+    "packages": [
+     "levels_tirelot_fla"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/nathan.swf",
+   "size": 480065,
+   "sha256": "adb87603002041e2f5d494c90d609c5ab385c8e17d7a3455a327442d9db505ca",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 152,
+    "packages": [
+     "nathan_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "com.greensock",
+     "BAG"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/preloader.swf",
+   "size": 35901,
+   "sha256": "259ed83b6d321369be9f83b8e261d06efad87a8edb3ce60854ee668983de44d1",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 7,
+    "packages": [
+     "preloader_fla",
+     "txt"
+    ],
+    "loaders": [
+     "LoadingTxt",
+     "PreloaderAsset",
+     "preloader_fla.CNGamesAnimation_7",
+     "preloader_fla.Progress_2",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/shots.swf",
+   "size": 176378,
+   "sha256": "b9dfdfbe86c4797c3842a2f2e47bf590396f407c7fa27ef1f5e9f26c1b033996",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 26,
+    "packages": [
+     "shots_fla",
+     "fx"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/sounds.swf",
+   "size": 2270533,
+   "sha256": "eeb06ccda0ccf70a8f32e6fde134f480904b161d8317ec0e9817672b9dec536a",
+   "swf": {
+    "version": 10,
+    "width": 550.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 212,
+    "packages": [],
+    "loaders": [
+     "MainMenuIntro",
+     "MusicSplash"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/sumo.swf",
+   "size": 305714,
+   "sha256": "c3d318e4cfad56938ba07b887b99178ffc359805f59c5f756a2b9314ba6a60a5",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 103,
+    "packages": [
+     "sumo_fla",
+     "com.reintroducing.sound",
+     "utils",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "BAG",
+     "com.greensock"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/texts/texts-eng.xml",
+   "size": 10099,
+   "sha256": "d37c762fb94a3b50cf5f0c1b556d5adfa54219ff648c715e922a56030c7c1d34"
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/tutor.swf",
+   "size": 262600,
+   "sha256": "46ba2ed7cc436e1a66854b38a62eb39005685c799bc8824ae5194d42982377a5",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 41,
+    "packages": [
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "events",
+     "com.greensock",
+     "txt",
+     "ui.widgets"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/charactersetup.swf",
+   "size": 693591,
+   "sha256": "accdf89b21eebd07042431133384945b9e726d71fae3765ff312d91965fe4ef0",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 167,
+    "packages": [
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "charactersetup_fla",
+     "specialassets",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/dayresults.swf",
+   "size": 226323,
+   "sha256": "cef49cf8b6578bf1e964e97edf2d2159ad89426a7156dbc0b256edcf38d1668a",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 21,
+    "packages": [
+     "dayresults_fla",
+     "utils",
+     "txt",
+     "ui.widgets"
+    ],
+    "loaders": [
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/exit.swf",
+   "size": 109266,
+   "sha256": "9a091e476d4834018d32bea93553783b6669c8afed9f504eb92acbd65ecbcd53",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 31,
+    "packages": [
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/ingame.swf",
+   "size": 845,
+   "sha256": "d7d9d6180c49dc7ad0a95aeb15f35cac1d7059ec3604415ffd2577a0aaa0fdc8",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 2,
+    "packages": [
+     "ui.widgets"
+    ],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/levelfinish.swf",
+   "size": 3386729,
+   "sha256": "710c2b79ad14badc269991d55c462acbb9bcd0c241c05924f6a112cf6550cb9e",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 43,
+    "packages": [
+     "levelfinish_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/mainmenu.swf",
+   "size": 1730629,
+   "sha256": "397b5c2b159e0fde5f48ac5cc416901c84ff195eb27b47dd1ddbff84686c0d47",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 84,
+    "packages": [
+     "mainmenu_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "LoginLoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/map.swf",
+   "size": 2541796,
+   "sha256": "f6feb1b72d6d4523089aba7aaf83ac054eec147284f539b24e0482d8eaefd2df",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 17.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 133,
+    "packages": [
+     "map_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "LoginLoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/ranking.swf",
+   "size": 777336,
+   "sha256": "bf0abf4c62b7164b41ce635961e229abdfbf03815d12bdf7660ce3c2f391b5ab",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 39,
+    "packages": [
+     "ranking_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/shop.swf",
+   "size": 918140,
+   "sha256": "abd32894e4b458acd2328ac357bdc6e4673e09f2f995830416737f4bb6894644",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 100,
+    "packages": [
+     "shop_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/transitions.swf",
+   "size": 3992091,
+   "sha256": "e9b3400793bdfb34a1815a4d054c40830149f2f8b7013e8b04ec238c79da0d57",
+   "swf": {
+    "version": 15,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 172,
+    "packages": [
+     "transitions_fla",
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "specialassets",
+     "com.greensock.plugins",
+     "fx",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "BackBtnLoading",
+     "LoadingContinueBtn",
+     "LoadingTxt",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "loadingtransitionAsset",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "emea.iframed.cn.dmti.cloud/content/395/game/awesomest-battle-in-history/za/awesomebattlehistory-241115b-en/widgets/weekresults.swf",
+   "size": 657922,
+   "sha256": "d7ee1ee9257334d50376a8981ac63635ac218b129a211bdb465227495f4f7bfc",
+   "swf": {
+    "version": 10,
+    "width": 850.0,
+    "height": 500.0,
+    "fps": 30.0,
+    "frames": 1,
+    "as": 3,
+    "classes": 44,
+    "packages": [
+     "utils",
+     "com.reintroducing.sound",
+     "com.greensock.core",
+     "weekresults_fla",
+     "com.greensock.plugins",
+     "ui.widgets",
+     "events",
+     "com.greensock",
+     "txt"
+    ],
+    "loaders": [
+     "TxtLoading",
+     "com.reintroducing.sound.SoundChannelInfo",
+     "com.reintroducing.sound.SoundManager",
+     "com.reintroducing.sound.SoundObject",
+     "txt.TextLoader"
+    ],
+    "families": [],
+    "keys": [],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent"
+    ],
+    "labels": [
+     "loading"
+    ]
+   }
+  }
+ ]
+}

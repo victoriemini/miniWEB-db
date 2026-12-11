@@ -1,0 +1,25 @@
+{
+ "id": "db12bdcb-a206-5064-99ee-ae68bb977c66",
+ "title": "Johnny Bravo and the Bodacious Mermaid",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/bodacious_mermaid/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.com.mx/play/bodacious_mermaid/game.dcr",
+   "size": 394447,
+   "sha256": "f2032c604d58e5229a4d214492a5ae44f301c0781d6eaf7c68f7b49500ba137e"
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/bodacious_mermaid/game.dcr",
+   "size": 395509,
+   "sha256": "12b0a565d4e679c146a3d57923d643a82a269ca8d759b97572daa6fd2846f6c9"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/bodacious_mermaid/game.dcr",
+   "size": 393190,
+   "sha256": "7a69594be821d9664c3256d9f43e278fc05440bbd6c32c92615b6a0342eb4278",
+   "main": true
+  }
+ ]
+}

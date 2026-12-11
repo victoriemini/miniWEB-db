@@ -1,0 +1,32 @@
+{
+ "id": "faf3e520-26c8-4d6b-93cb-a088216a3e07",
+ "title": "Copa Toon 2003 Guide",
+ "platform": "Flash",
+ "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/copa_copatoon/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "nba.cdn.turner.com/toonla/toonla/english/play/copa_copatoon/game.swf",
+   "size": 83103,
+   "sha256": "7e2c755bd0f698f9868e236d650523adc49d009e80fa62af0557ba5b86e934aa",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 12.0,
+    "frames": 40,
+    "as": 1,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "intro"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "63be1a81-5905-4a70-b6cd-f9f12c2054bf",
+ "title": "Cow and Chicken: Milk Money Mayhem",
+ "platform": "Shockwave",
+ "url": "http://cdn.wowsomegames.com/swf/milkmoney.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "cartoonnetwork.virgilio.it/play/games/ccmilkit.dcr",
+   "size": 654658,
+   "sha256": "b9cc80fd4e217a002ecf464c537ce7094889daee963e9a8023b7b1d7fdba025e"
+  },
+  {
+   "path": "cdn.wowsomegames.com/swf/milkmoney.dcr",
+   "size": 446959,
+   "sha256": "b6d4e091645325bc5c484c45cd72eb9cd83eedeab09bfaf29cd3676032b972b3",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/milk_money/game.dcr",
+   "size": 508125,
+   "sha256": "ba5e12cdaec4767c50c2fd5ed9d4750fa8e5a1069c8eea2d73c5be26a0c71e88"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "6ab1734b-7e78-43de-800e-b1e53f1af4a2",
+ "title": "Chowder: Rump-A-Thump",
+ "platform": "Flash",
+ "url": "http://www.yayoye.com/games/125705.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.yayoye.com/games/125705.swf",
+   "size": 3022541,
+   "sha256": "cf0b8bb35cd0f1c64455d31dade8df61320cfaca132ad9551e85bbc49ae053d6",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 31.0,
+    "frames": 110,
+    "as": 3,
+    "classes": 156,
+    "packages": [
+     "CN_Chowder_fla",
+     "Game.AIStates",
+     "Base",
+     "Game",
+     "Game.GameStates",
+     "code",
+     "UI",
+     "Pad",
+     "Tracker"
+    ],
+    "loaders": [
+     "CN_Chowder_fla.LOADER_1",
+     "CN_Chowder_fla.loaderingbar2copy_2",
+     "CN_Chowder_fla.loading_5"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "isDown",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  },
+  {
+   "path": "www.yayoye.com/games/tracker.swf",
+   "size": 7017,
+   "sha256": "30509045c6a24dc90744758b3bdff8fcb7cd7f967894782481a0697d92cdd8d5",
+   "swf": {
+    "version": 8,
+    "width": 120.0,
+    "height": 80.0,
+    "fps": 31.0,
+    "frames": 10,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

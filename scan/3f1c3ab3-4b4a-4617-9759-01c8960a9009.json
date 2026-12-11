@@ -1,0 +1,19 @@
+{
+ "id": "3f1c3ab3-4b4a-4617-9759-01c8960a9009",
+ "title": "Copa Toon 2003",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/copa_copatoon/game.dcr --forceTheExitLock 0",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/copa_copatoon/game.dcr",
+   "size": 1109775,
+   "sha256": "867d6d2ee76e68054210ed747ba3ab81499d65d07c5895572e25facce0796bf8"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/copa_copatoon/game.dcr",
+   "size": 1109538,
+   "sha256": "e9f5673dd87e266d5744f0a9601a39f228539bab845952ccb43c71b1f1df83fc"
+  }
+ ]
+}

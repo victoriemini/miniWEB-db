@@ -1,0 +1,53 @@
+{
+ "id": "fc296a92-ad03-a07b-46a5-dce080ffd53d",
+ "title": "Codename Kids Next Door Quiz",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g176_v8.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g176_v8.swf",
+   "size": 410314,
+   "sha256": "40e7ff0c53afe4e05d1ec2c221128153ac3cc0aa92fbbd0790ba0ed67d9020db",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 25.0,
+    "frames": 75,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "gotointro",
+     "introframe"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/high_scores/include_movie.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "e53a231a-6c2b-4913-8a17-9e0e9ca592f8",
+ "title": "Toonix: Spot the Difference",
+ "platform": "Flash",
+ "url": "http://files.gameshero.com/game/ef3/4d6/ef34d6abfe9320aa/data/toonixspotthedifference.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "files.gameshero.com/game/ef3/4d6/ef34d6abfe9320aa/data/toonixspotthedifference.swf",
+   "size": 4499868,
+   "sha256": "74339f97c55ec6c95524d8bd71b0fb36dc5f871612c9be798c6706b7e3c82a68",
+   "main": true,
+   "swf": {
+    "version": 11,
+    "width": 800.0,
+    "height": 480.0,
+    "fps": 30.0,
+    "frames": 2,
+    "as": 3,
+    "classes": 188,
+    "packages": [
+     "localizable",
+     "gfx",
+     "sfx",
+     "com.spot.pages",
+     "be.boulevart.as3",
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.greensock",
+     "com.spot.components",
+     "com.cn",
+     "com.spot.events",
+     "com.spot.effects"
+    ],
+    "loaders": [
+     "GameIntroPage.as$94.LevelNumberAndName",
+     "com.cn.Preloader",
+     "com.spot.pages.GameIntroPage",
+     "gfx.gfxIntroPage",
+     "gfx.gfxNowLoading",
+     "localizable.NOW_LOADING"
+    ],
+    "families": [],
+    "keys": [
+     "DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "RIGHT",
+     "UP",
+     "charCode",
+     "keyCode"
+    ],
+    "mouse": [
+     "CLICK",
+     "MOUSE_MOVE",
+     "MouseEvent",
+     "mouseX",
+     "onMouseMove"
+    ],
+    "labels": [
+     "com_cn_Preloader"
+    ]
+   }
+  }
+ ]
+}

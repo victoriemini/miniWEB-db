@@ -1,0 +1,20 @@
+{
+ "id": "8ab29fae-a6b1-49e8-8ea9-eca7666c3dec",
+ "title": "Marvin the Martian vs The Earth",
+ "platform": "Shockwave",
+ "url": "http://www.anafor.ru/games/arcade/killearth/killearth.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.anafor.ru/games/arcade/killearth/killearth.dcr",
+   "size": 696742,
+   "sha256": "d4593a12461f3d058c983c85536aa379105be4b492ddd45aad51a92bde1d9ea5",
+   "main": true
+  },
+  {
+   "path": "www.cartoonnetwork.com.br/play/marvin_vs_earth/game.dcr",
+   "size": 685676,
+   "sha256": "ae36a933a3467266352d0da41504f1fc1c20f88608563e7fffdc9c6a2abf87f6"
+  }
+ ]
+}

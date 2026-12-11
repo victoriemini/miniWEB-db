@@ -1,0 +1,32 @@
+{
+ "id": "741c7b99-592e-45c5-a83c-02001763f523",
+ "title": "Peppa Pig's SwirlyGig",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/peppa/game/swirlygig/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/peppa/game/swirlygig/game.swf",
+   "size": 80021,
+   "sha256": "0347d0fc0a754c50bde21741c8cb6d1e8173632c347ad1cedddb80ca32534eb1",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 39,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key"
+    ],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

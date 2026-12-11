@@ -1,0 +1,80 @@
+{
+ "id": "457adea5-ebd6-414f-bce2-624683542914",
+ "title": "Corner Bumpers",
+ "platform": "Flash",
+ "url": "http://images.neopets.com/games/g344_v6_64996.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "images.neopets.com/games/g344_v6_64996.swf",
+   "size": 177585,
+   "sha256": "ac72f0df9048b8747d52d3951043f30d41ea0ed32038ca608a095ff1e02193f1",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 600.0,
+    "fps": 25.0,
+    "frames": 100,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [
+     "_xmouse",
+     "onMouseMove",
+     "onPress",
+     "onRelease"
+    ],
+    "labels": [
+     "gotointro"
+    ]
+   }
+  },
+  {
+   "path": "images.neopets.com/games/gaming_system/np6_include_v1.swf",
+   "size": 47251,
+   "sha256": "af528f6de461481835426c73842dce6da85a01f88cdbac5a80cb758fb5491d79",
+   "swf": {
+    "version": 6,
+    "width": 300.0,
+    "height": 120.0,
+    "fps": 18.0,
+    "frames": 1,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  },
+  {
+   "path": "images.neopets.com/games/utilities/flash_bios/bios.swf",
+   "size": 6628,
+   "sha256": "e6f32681aec16ac43ee3a4798141f28cf05348e8d03c8280e2be6656984b0dc8",
+   "swf": {
+    "version": 6,
+    "width": 500.0,
+    "height": 500.0,
+    "fps": 18.0,
+    "frames": 5,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": []
+   }
+  }
+ ]
+}

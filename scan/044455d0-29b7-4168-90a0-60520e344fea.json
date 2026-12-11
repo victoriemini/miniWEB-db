@@ -1,0 +1,20 @@
+{
+ "id": "044455d0-29b7-4168-90a0-60520e344fea",
+ "title": "Johnny Bravo in Bouncing Bravo",
+ "platform": "Shockwave",
+ "url": "http://www.cartoonnetworkla.com/english/play/copa_bouncing/game.dcr",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.cartoonnetwork.com.br/play/copa_bouncing/game.dcr",
+   "size": 1040545,
+   "sha256": "cb93d25c7fb699f1aa846458192c703f988c0e89c7324c68ca2850cbdbe3d78d"
+  },
+  {
+   "path": "www.cartoonnetworkla.com/english/play/copa_bouncing/game.dcr",
+   "size": 1041996,
+   "sha256": "72c3d9e286d92819f21a8d9c27a4c6ac2b1a64a537a01503f1086cc903f8da39",
+   "main": true
+  }
+ ]
+}

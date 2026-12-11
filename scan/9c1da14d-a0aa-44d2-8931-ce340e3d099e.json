@@ -1,0 +1,59 @@
+{
+ "id": "9c1da14d-a0aa-44d2-8931-ce340e3d099e",
+ "title": "These Lumps",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/adventuretime/these-lumps/lumpy_06-04-2014.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/adventuretime/these-lumps/lumpy_06-04-2014.swf",
+   "size": 2701060,
+   "sha256": "fa5561262560c80a1e8499b3c026b68396367cc909314869ea2bcac497127996",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 30.0,
+    "frames": 27,
+    "as": 3,
+    "classes": 360,
+    "packages": [
+     "lumpy_fla",
+     "com.game",
+     "com.greensock.plugins",
+     "com.fox",
+     "com.greensock.easing",
+     "com.greensock.core",
+     "com.greensock",
+     "com.cartoonnetwork.AchievementSystem",
+     "com.cartoonnetwork.connect",
+     "com.greensock.events",
+     "fl.motion"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "lumpy_fla.CNLoadingProgress_2",
+     "lumpy_fla.CNPreLoaderOut_6"
+    ],
+    "families": [
+     "cn-achievements"
+    ],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

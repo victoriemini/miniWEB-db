@@ -1,0 +1,53 @@
+{
+ "id": "97f44ee4-0b8e-4fc7-a75d-3a0156f13042",
+ "title": "High Flying Halloween",
+ "platform": "Flash",
+ "url": "http://i.cartoonnetwork.com/games/regular-show/high-flying-halloween/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "i.cartoonnetwork.com/games/regular-show/high-flying-halloween/game.swf",
+   "size": 2077416,
+   "sha256": "0a57ee5937471827108256a9f0ab71b0c23a1c0421e4abb43c8510a3172e6812",
+   "main": true,
+   "swf": {
+    "version": 9,
+    "width": 400.0,
+    "height": 600.0,
+    "fps": 30.0,
+    "frames": 24,
+    "as": 3,
+    "classes": 214,
+    "packages": [
+     "muscleman_fla",
+     "com.game",
+     "com.fox",
+     "com.greensock.core",
+     "com.greensock.plugins",
+     "com.greensock.easing",
+     "com.greensock",
+     "fl.motion"
+    ],
+    "loaders": [
+     "com.fox.CNpreloader",
+     "muscleman_fla.CNLoadingProgress_2"
+    ],
+    "families": [],
+    "keys": [
+     "KEY_DOWN",
+     "KEY_UP",
+     "KeyboardEvent",
+     "LEFT",
+     "keyCode"
+    ],
+    "mouse": [
+     "MOUSE_DOWN",
+     "MOUSE_UP",
+     "MouseEvent",
+     "mouseX"
+    ],
+    "labels": []
+   }
+  }
+ ]
+}

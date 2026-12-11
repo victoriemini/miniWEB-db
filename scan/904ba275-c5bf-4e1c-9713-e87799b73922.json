@@ -1,0 +1,32 @@
+{
+ "id": "904ba275-c5bf-4e1c-9713-e87799b73922",
+ "title": "Crazy Skates",
+ "platform": "Flash",
+ "url": "http://en.qwertygame.com/6982/6982.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "en.qwertygame.com/6982/6982.swf",
+   "size": 394090,
+   "sha256": "4648d1cd7dbc204f811bc7fa12efe6c6c268beb3c31f14f6f0602d05a726b65c",
+   "main": true,
+   "swf": {
+    "version": 5,
+    "width": 432.0,
+    "height": 330.0,
+    "fps": 25.0,
+    "frames": 89,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [],
+    "mouse": [],
+    "labels": [
+     "splash"
+    ]
+   }
+  }
+ ]
+}

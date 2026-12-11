@@ -1,0 +1,36 @@
+{
+ "id": "baa81f1b-cd48-4cf9-98d0-b29909bf3dcc",
+ "title": "Gordon the Garden Gnome: Repeat Repeat",
+ "platform": "Flash",
+ "url": "http://www.tickleu.com/shows/gordon/game/repeatx2/game.swf",
+ "scanned": "2026-12-11",
+ "files": [
+  {
+   "path": "www.tickleu.com/shows/gordon/game/repeatx2/game.swf",
+   "size": 621624,
+   "sha256": "eaec6756bb812a647c601425488c6110d60fb8f18f08ab40d38443853fdc7c04",
+   "main": true,
+   "swf": {
+    "version": 6,
+    "width": 600.0,
+    "height": 400.0,
+    "fps": 25.0,
+    "frames": 272,
+    "as": 2,
+    "classes": 0,
+    "packages": [],
+    "loaders": [],
+    "families": [],
+    "keys": [
+     "Key",
+     "isDown"
+    ],
+    "mouse": [],
+    "labels": [
+     "introtalk",
+     "introtalk2"
+    ]
+   }
+  }
+ ]
+}
