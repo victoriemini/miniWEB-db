@@ -13,6 +13,11 @@ remaster pack. Nothing here copies whole Flashpoint records, and no game art or 
 - `tools/build.py`: checks every entry against the schema and compiles `dist/miniweb-db.sqlite`, the file miniWEB
   reads (`python3 -I tools/build.py`, or `--check` to only validate). Standard library only.
 
+- `controllers/controllers.json`: controller names and button layout families by USB vendor:product, imported from
+  [retroarch-joypad-autoconfig](https://github.com/libretro/retroarch-joypad-autoconfig) (MIT) and
+  [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) (zlib) by `tools/update_controllers.py`
+  (their licenses are in `controllers/`). miniWEB runs it before each build, so every build ships the current data.
+
 ## Controls status
 `not-analyzed` → `documented` (keys read from the game's files) → `remapped` (miniWEB key map or pack) → `tested`
 (played on a device). `hard`: remapping needs more than a key map.

@@ -13,6 +13,8 @@ The SQLite file is what miniWEB reads. Tables:
   franchises(id, name)                 franchise corrections (replace Flashpoint's copyright tags)
   controls(id, status)                 controls status, for task lists
   remasters(id, pack, since)           games with a remaster pack
+  controllers(id, name, family, source) id "vvvv:pppp" (USB vendor:product, hex), from controllers/controllers.json
+                                       (tools/update_controllers.py)
 """
 import json
 import os
@@ -70,6 +72,14 @@ def load():
     return games, errors
 
 
+def load_controllers():
+    p = os.path.join(ROOT, "controllers", "controllers.json")
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
 def build(games, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = out + ".tmp"
@@ -84,6 +94,7 @@ def build(games, out):
         CREATE INDEX franchises_name ON franchises(name);
         CREATE TABLE controls(id TEXT PRIMARY KEY, status TEXT NOT NULL);
         CREATE TABLE remasters(id TEXT PRIMARY KEY, pack TEXT NOT NULL, since TEXT NOT NULL);
+        CREATE TABLE controllers(id TEXT PRIMARY KEY, name TEXT NOT NULL, family TEXT NOT NULL, source TEXT NOT NULL);
     """)
     for g in games:
         gid = g["id"]
@@ -98,7 +109,12 @@ def build(games, out):
         r = g.get("remaster")
         if r:
             con.execute("INSERT INTO remasters VALUES (?, ?, ?)", (gid, r["pack"], r["since"]))
+    controllers = load_controllers()
+    con.executemany("INSERT INTO controllers VALUES (?, ?, ?, ?)",
+                    [(k, e["name"], e["family"], e["source"]) for k, e in controllers.get("controllers", {}).items()])
     meta = {
+        "controllers": str(len(controllers.get("controllers", {}))),
+        "controllerSources": json.dumps(controllers.get("sources", {})),
         "version": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"),
         "schema": "1",
         "games": str(len(games)),
@@ -122,7 +138,7 @@ def main():
         return
     out = os.path.join(ROOT, "dist", "miniweb-db.sqlite")
     meta = build(games, out)
-    print(f"{out}: {meta['games']} games, version {meta['version']}")
+    print(f"{out}: {meta['games']} games, {meta['controllers']} controllers, version {meta['version']}")
 
 
 if __name__ == "__main__":
