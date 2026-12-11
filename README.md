@@ -5,7 +5,8 @@ Game data for [miniWEB](https://github.com/victoriemini/miniWEB), on top of the
 
 Each file in `games/` is named after a Flashpoint game id and only adds to or corrects Flashpoint:
 download problems, franchises, the game's engine, its controls, how to tell menus from gameplay, and the miniWEB
-remaster pack. Nothing here copies whole Flashpoint records, and no game art or game files are stored here.
+remaster pack. Nothing here copies whole Flashpoint records, and no game art or game files are stored here: `art`
+lists the images a game has in [miniWEB-art](https://github.com/victoriemini/miniWEB-art).
 
 ## Files
 - `schema/game.schema.json`: the fields of a game entry and what they mean.

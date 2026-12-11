@@ -252,6 +252,17 @@
     },
     "notes": {
       "type": "string"
+    },
+    "art": {
+      "description": "Images of the game in miniWEB-art (games/<id>/<name>.png and .svg). The app builds the cover from logo over hero.",
+      "type": "array",
+      "items": {
+        "enum": [
+          "logo",
+          "hero"
+        ]
+      },
+      "uniqueItems": true
     }
   }
 }

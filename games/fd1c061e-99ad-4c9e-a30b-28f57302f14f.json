@@ -115,5 +115,9 @@
     "modules": [
       "cn-loading-screen"
     ]
-  }
+  },
+  "art": [
+    "logo",
+    "hero"
+  ]
 }
