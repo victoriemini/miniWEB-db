@@ -4,10 +4,25 @@
   "category": "fix",
   "since": "0.19.0",
   "variants": [
-    {"file": "preload.swf", "sha256": "625cd756f409fb077ed8f5ccb3d229d62c1e6156d410f74426b001e43a3185d5", "game": "fd1c061e-99ad-4c9e-a30b-28f57302f14f"}
+    {
+      "file": "preload.swf",
+      "sha256": "625cd756f409fb077ed8f5ccb3d229d62c1e6156d410f74426b001e43a3185d5",
+      "game": "fd1c061e-99ad-4c9e-a30b-28f57302f14f"
+    }
   ],
   "candidates": [
-    {"game": "f3f067b3-b5a5-4a0c-bfd4-0fd9346852dd", "file": "preload.swf", "sha256": "31f52e4617210712844efefc8be7cdc4ceb48dbe0aa8773a05170e9c7b8fe3f7", "notes": "Sound Castle 2: another version of the CN loader (the class PreloadCNGraphicLoader is inside this preload.swf); needs its own variant."}
+    {
+      "game": "f3f067b3-b5a5-4a0c-bfd4-0fd9346852dd",
+      "file": "preload.swf",
+      "sha256": "31f52e4617210712844efefc8be7cdc4ceb48dbe0aa8773a05170e9c7b8fe3f7",
+      "notes": "Sound Castle 2: another version of the CN loader (the class PreloadCNGraphicLoader is inside this preload.swf); needs its own variant."
+    },
+    {
+      "game": "3e3182d0-fa17-56f1-1073-78f9d49b35d3",
+      "file": "lemonbreak.swf",
+      "sha256": "c40b66a514d24796081130bec7475475d1b69adbb73462f4ca21184c1bab9199",
+      "notes": "Lemon Break (USS Games, 640x480): the same Cartoon Network logo screen, but drawn inside the game's own SWF (MainTimeline CNContainer, preloader com.ussgames.preLoader.PreLoader), not by a separate preload.swf. A variant would patch the main SWF."
+    }
   ],
   "notes": "Grows the loading screen shapes past 600x400 so no bars show. The game must also switch the stage to noScale while the loader shows (Fight-O-Sphere does it in its own pack, in CNAdventureTime4.swf). Of the 20 Flashpoint games installed on the test device on 2026-12-11, only these two carry the CN loader."
 }
