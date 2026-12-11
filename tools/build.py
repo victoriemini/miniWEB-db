@@ -13,6 +13,8 @@ The SQLite file is what miniWEB reads. Tables:
   franchises(id, name)                 franchise corrections (replace Flashpoint's copyright tags)
   controls(id, status)                 controls status, for task lists
   remasters(id, pack, since)           games with a remaster pack
+  modules(id, name, category, entry)   shared patch modules (modules/*.json)
+  module_variants(module, file, sha256, game)
   controllers(id, name, family, source) id "vvvv:pppp" (USB vendor:product, hex), from controllers/controllers.json
                                        (tools/update_controllers.py)
 """
@@ -51,25 +53,39 @@ def validate(value, schema, path, errors):
             validate(v, schema["items"], f"{path}[{i}]", errors)
 
 
-def load():
-    with open(os.path.join(ROOT, "schema", "game.schema.json"), encoding="utf-8") as f:
+def load_folder(folder, schema_name, errors):
+    with open(os.path.join(ROOT, "schema", schema_name), encoding="utf-8") as f:
         schema = json.load(f)
-    games, errors = [], []
-    folder = os.path.join(ROOT, "games")
-    for name in sorted(os.listdir(folder)):
+    items = []
+    path = os.path.join(ROOT, folder)
+    if not os.path.isdir(path):
+        return items
+    for name in sorted(os.listdir(path)):
         if not name.endswith(".json"):
             continue
-        with open(os.path.join(folder, name), encoding="utf-8") as f:
+        with open(os.path.join(path, name), encoding="utf-8") as f:
             try:
                 g = json.load(f)
             except json.JSONDecodeError as e:
-                errors.append(f"{name}: {e}")
+                errors.append(f"{folder}/{name}: {e}")
                 continue
-        validate(g, schema, name, errors)
-        if isinstance(g, dict) and g.get("id") + ".json" != name:
-            errors.append(f"{name}: id {g.get('id')} differs from the file name")
-        games.append(g)
-    return games, errors
+        validate(g, schema, f"{folder}/{name}", errors)
+        if isinstance(g, dict) and str(g.get("id")) + ".json" != name:
+            errors.append(f"{folder}/{name}: id {g.get('id')} differs from the file name")
+        items.append(g)
+    return items
+
+
+def load():
+    errors = []
+    games = load_folder("games", "game.schema.json", errors)
+    modules = load_folder("modules", "module.schema.json", errors)
+    known = {m["id"] for m in modules}
+    for g in games:
+        for m in g.get("remaster", {}).get("modules", []):
+            if m not in known:
+                errors.append(f"games/{g['id']}.json: unknown module {m}")
+    return games, modules, errors
 
 
 def load_controllers():
@@ -80,7 +96,7 @@ def load_controllers():
         return json.load(f)
 
 
-def build(games, out):
+def build(games, modules, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp = out + ".tmp"
     if os.path.exists(tmp):
@@ -94,6 +110,9 @@ def build(games, out):
         CREATE INDEX franchises_name ON franchises(name);
         CREATE TABLE controls(id TEXT PRIMARY KEY, status TEXT NOT NULL);
         CREATE TABLE remasters(id TEXT PRIMARY KEY, pack TEXT NOT NULL, since TEXT NOT NULL);
+        CREATE TABLE modules(id TEXT PRIMARY KEY, name TEXT NOT NULL, category TEXT NOT NULL, entry TEXT NOT NULL);
+        CREATE TABLE module_variants(module TEXT NOT NULL, file TEXT NOT NULL, sha256 TEXT NOT NULL, game TEXT);
+        CREATE INDEX module_variants_sha ON module_variants(sha256);
         CREATE TABLE controllers(id TEXT PRIMARY KEY, name TEXT NOT NULL, family TEXT NOT NULL, source TEXT NOT NULL);
     """)
     for g in games:
@@ -109,6 +128,10 @@ def build(games, out):
         r = g.get("remaster")
         if r:
             con.execute("INSERT INTO remasters VALUES (?, ?, ?)", (gid, r["pack"], r["since"]))
+    for m in modules:
+        con.execute("INSERT INTO modules VALUES (?, ?, ?, ?)", (m["id"], m["name"], m["category"], json.dumps(m, ensure_ascii=False, separators=(",", ":"))))
+        for v in m["variants"]:
+            con.execute("INSERT INTO module_variants VALUES (?, ?, ?, ?)", (m["id"], v["file"], v["sha256"], v.get("game")))
     controllers = load_controllers()
     con.executemany("INSERT INTO controllers VALUES (?, ?, ?, ?)",
                     [(k, e["name"], e["family"], e["source"]) for k, e in controllers.get("controllers", {}).items()])
@@ -118,6 +141,7 @@ def build(games, out):
         "version": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"),
         "schema": "1",
         "games": str(len(games)),
+        "modules": str(len(modules)),
     }
     con.executemany("INSERT INTO meta VALUES (?, ?)", meta.items())
     con.commit()
@@ -128,16 +152,16 @@ def build(games, out):
 
 
 def main():
-    games, errors = load()
+    games, modules, errors = load()
     for e in errors:
         print("error:", e, file=sys.stderr)
     if errors:
         sys.exit(1)
     if "--check" in sys.argv:
-        print(f"ok: {len(games)} games")
+        print(f"ok: {len(games)} games, {len(modules)} modules")
         return
     out = os.path.join(ROOT, "dist", "miniweb-db.sqlite")
-    meta = build(games, out)
+    meta = build(games, modules, out)
     print(f"{out}: {meta['games']} games, {meta['controllers']} controllers, version {meta['version']}")
 
 

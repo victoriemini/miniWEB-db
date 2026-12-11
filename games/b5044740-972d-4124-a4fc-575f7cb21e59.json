@@ -4,31 +4,87 @@
   "engine": {
     "name": "Bamtang",
     "language": "AS3",
-    "packages": ["com.bamtang.swit", "com.bamtang.game"]
+    "packages": [
+      "com.bamtang.swit",
+      "com.bamtang.game"
+    ]
   },
   "controls": {
     "status": "tested",
     "keys": [
-      {"keys": ["ArrowLeft", "ArrowRight"], "action": "walk"},
-      {"keys": ["ArrowUp"], "action": "jump"},
-      {"keys": ["Space"], "action": "snowball; Jake's power next to the sign", "where": "level"},
-      {"keys": ["Z"], "action": "Jake smashes every enemy (uses energy)", "where": "level"},
-      {"keys": ["Space"], "action": "next (after a delay)", "where": "story, scorecard"},
-      {"keys": ["Mouse"], "action": "buttons"}
+      {
+        "keys": [
+          "ArrowLeft",
+          "ArrowRight"
+        ],
+        "action": "walk"
+      },
+      {
+        "keys": [
+          "ArrowUp"
+        ],
+        "action": "jump"
+      },
+      {
+        "keys": [
+          "Space"
+        ],
+        "action": "snowball; Jake's power next to the sign",
+        "where": "level"
+      },
+      {
+        "keys": [
+          "Z"
+        ],
+        "action": "Jake smashes every enemy (uses energy)",
+        "where": "level"
+      },
+      {
+        "keys": [
+          "Space"
+        ],
+        "action": "next (after a delay)",
+        "where": "story, scorecard"
+      },
+      {
+        "keys": [
+          "Mouse"
+        ],
+        "action": "buttons"
+      }
     ],
-    "mouseOnly": ["title"],
+    "mouseOnly": [
+      "title"
+    ],
     "notes": "Shift+D in a level opens a cheat code popup when general*.xml has cheatPanelActivated=1 (code JAKE fills Jake's energy). The game never saves: it always starts from level 1."
   },
   "scenes": {
     "method": "One screen switch, GuiManager.gotoScreen(name, params); popups through Screen.addPopup / dropPopup.",
-    "menus": ["GuiMainMenu", "GuiCutScene01", "GuiCutScene02", "GuiCutScene03", "GuiCutScene04", "GuiInstructions", "GuiInstructions2", "mcGuiIntroLevel01..04 (popup)", "mcGuiScorecard* (popup)"],
-    "gameplay": ["GuiGame"],
+    "menus": [
+      "GuiMainMenu",
+      "GuiCutScene01",
+      "GuiCutScene02",
+      "GuiCutScene03",
+      "GuiCutScene04",
+      "GuiInstructions",
+      "GuiInstructions2",
+      "mcGuiIntroLevel01..04 (popup)",
+      "mcGuiScorecard* (popup)"
+    ],
+    "gameplay": [
+      "GuiGame"
+    ],
     "notes": "Screen buttons are SimpleButtons with instance names; the pack hovers them by swapping upState and overState."
   },
   "remaster": {
     "pack": "assets/patches/b5044740-972d-4124-a4fc-575f7cb21e59",
     "since": "0.17.1",
-    "options": ["responsive", "navigation", "instructions", "cheats"],
+    "options": [
+      "responsive",
+      "navigation",
+      "instructions",
+      "cheats"
+    ],
     "improvements": [
       "Responsive screen with no bars, 16:9 to 1:1: noScale stage, level camera sized to the stage, menus cover with a blurred background",
       "Gamepad navigation by button name with highlight; Start opens the instructions, Select toggles the sound",
@@ -39,12 +95,25 @@
       "Savestate hooks: the pack's own state goes into miniWEB savestates"
     ],
     "tested": [
-      {"on": "Retroid Pocket Classic", "version": "0.17.4", "notes": "savestate saved in level 4 and loaded from file after restarting the app"},
-      {"on": "Retroid Pocket Classic", "version": "0.17.2", "notes": "touch policy with forced touch mode"}
+      {
+        "on": "Retroid Pocket Classic",
+        "version": "0.17.4",
+        "notes": "savestate saved in level 4 and loaded from file after restarting the app"
+      },
+      {
+        "on": "Retroid Pocket Classic",
+        "version": "0.17.2",
+        "notes": "touch policy with forced touch mode"
+      }
     ],
     "known": [
       "Loading from file a state saved with a popup open brings its button back without highlight until the next screen",
       "Stories stay at scale 1 on black"
+    ],
+    "categories": [
+      "display",
+      "input",
+      "cheats"
     ]
   }
 }

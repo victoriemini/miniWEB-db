@@ -10,6 +10,8 @@ remaster pack. Nothing here copies whole Flashpoint records, and no game art or 
 ## Files
 - `schema/game.schema.json`: the fields of a game entry and what they mean.
 - `games/<flashpoint id>.json`: one game.
+- `modules/<id>.json`: shared patch modules, fixes miniWEB applies to every game whose file matches a variant (file
+  name and sha256), with or without a game pack. The patch files live in miniWEB (`assets/patches/_modules/<id>/`).
 - `tools/build.py`: checks every entry against the schema and compiles `dist/miniweb-db.sqlite`, the file miniWEB
   reads (`python3 -I tools/build.py`, or `--check` to only validate). Standard library only.
 
@@ -17,6 +19,11 @@ remaster pack. Nothing here copies whole Flashpoint records, and no game art or 
   [retroarch-joypad-autoconfig](https://github.com/libretro/retroarch-joypad-autoconfig) (MIT) and
   [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) (zlib) by `tools/update_controllers.py`
   (their licenses are in `controllers/`). miniWEB runs it before each build, so every build ships the current data.
+
+## Patch categories
+`display` (screen fit, 16:9 to 1:1), `input` (gamepad navigation, remapping, on-screen gamepad, instructions with the
+buttons), `translation`, `save` (progress), `cheats`, `fix` (bugs, loading screens), `graphics`, `audio`,
+`achievements`.
 
 ## Controls status
 `not-analyzed` → `documented` (keys read from the game's files) → `remapped` (miniWEB key map or pack) → `tested`

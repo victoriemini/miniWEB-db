@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/victoriemini/miniWEB-db/schema/module.schema.json",
+  "title": "miniWEB-db shared patch module",
+  "description": "A fix miniWEB applies to every game whose file matches one of its variants (file name and sha256). File name: modules/<id>.json. The patch itself lives in the miniWEB repository (assets/patches/_modules/<id>/).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "category", "variants"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "name": {"type": "string"},
+    "category": {"enum": ["display", "input", "translation", "save", "cheats", "fix", "graphics", "audio", "achievements"]},
+    "since": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file", "sha256"],
+        "properties": {
+          "file": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "game": {"description": "Flashpoint id of the game the variant was made from.", "type": "string"}
+        }
+      }
+    },
+    "candidates": {
+      "description": "Games known to have a similar file that is not covered yet.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["game", "file", "sha256"],
+        "properties": {"game": {"type": "string"}, "file": {"type": "string"}, "sha256": {"type": "string"}, "notes": {"type": "string"}}
+      }
+    },
+    "notes": {"type": "string"}
+  }
+}

@@ -5,7 +5,10 @@
   "description": "What miniWEB knows about one Flashpoint game on top of the Flashpoint database. File name: games/<id>.json. Only add or correct: never copy whole Flashpoint records.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title"],
+  "required": [
+    "id",
+    "title"
+  ],
   "properties": {
     "id": {
       "description": "Flashpoint game id (UUID). Same as the file name.",
@@ -25,10 +28,18 @@
           "description": "The game zip is missing from the Flashpoint download server.",
           "type": "object",
           "additionalProperties": false,
-          "required": ["since", "reason"],
+          "required": [
+            "since",
+            "reason"
+          ],
           "properties": {
-            "since": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
-            "reason": {"type": "string"}
+            "since": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "reason": {
+              "type": "string"
+            }
           }
         }
       }
@@ -36,84 +47,211 @@
     "franchises": {
       "description": "Franchises of the game when Flashpoint's 'copyright' tags miss or get them wrong. Replaces them.",
       "type": "array",
-      "items": {"type": "string"}
+      "items": {
+        "type": "string"
+      }
     },
     "engine": {
       "description": "Studio engine or framework, to find games that share remaster techniques.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["name"],
+      "required": [
+        "name"
+      ],
       "properties": {
-        "name": {"type": "string"},
-        "language": {"enum": ["AS1", "AS2", "AS3", "Lingo", "JavaScript"]},
-        "packages": {"type": "array", "items": {"type": "string"}}
+        "name": {
+          "type": "string"
+        },
+        "language": {
+          "enum": [
+            "AS1",
+            "AS2",
+            "AS3",
+            "Lingo",
+            "JavaScript"
+          ]
+        },
+        "packages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
     "controls": {
       "description": "The game's own controls, read from its files and checked by playing.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["status"],
+      "required": [
+        "status"
+      ],
       "properties": {
         "status": {
           "description": "not-analyzed -> documented -> remapped -> tested; hard: remapping needs more than a key map.",
-          "enum": ["not-analyzed", "documented", "remapped", "tested", "hard"]
+          "enum": [
+            "not-analyzed",
+            "documented",
+            "remapped",
+            "tested",
+            "hard"
+          ]
         },
         "keys": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["keys", "action"],
+            "required": [
+              "keys",
+              "action"
+            ],
             "properties": {
-              "keys": {"description": "DOM KeyboardEvent.code values, or 'Mouse'.", "type": "array", "items": {"type": "string"}},
-              "action": {"type": "string"},
-              "where": {"description": "Screen or mode where it applies, if not everywhere.", "type": "string"}
+              "keys": {
+                "description": "DOM KeyboardEvent.code values, or 'Mouse'.",
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "action": {
+                "type": "string"
+              },
+              "where": {
+                "description": "Screen or mode where it applies, if not everywhere.",
+                "type": "string"
+              }
             }
           }
         },
-        "mouseOnly": {"description": "Screens the keyboard cannot use.", "type": "array", "items": {"type": "string"}},
-        "notes": {"type": "string"}
+        "mouseOnly": {
+          "description": "Screens the keyboard cannot use.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
       }
     },
     "scenes": {
       "description": "How a remaster tells menus from gameplay.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["method"],
+      "required": [
+        "method"
+      ],
       "properties": {
-        "method": {"type": "string"},
-        "menus": {"type": "array", "items": {"type": "string"}},
-        "gameplay": {"type": "array", "items": {"type": "string"}},
-        "notes": {"type": "string"}
+        "method": {
+          "type": "string"
+        },
+        "menus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gameplay": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
       }
     },
     "remaster": {
       "description": "miniWEB remaster pack of the game.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["pack", "since", "options"],
+      "required": [
+        "pack",
+        "since",
+        "options"
+      ],
       "properties": {
-        "pack": {"description": "Folder in the miniWEB repository.", "type": "string"},
-        "since": {"description": "First miniWEB version with the pack.", "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
-        "options": {"type": "array", "items": {"type": "string"}},
-        "improvements": {"type": "array", "items": {"type": "string"}},
+        "pack": {
+          "description": "Folder in the miniWEB repository.",
+          "type": "string"
+        },
+        "since": {
+          "description": "First miniWEB version with the pack.",
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "improvements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "tested": {
           "type": "array",
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["on", "version"],
+            "required": [
+              "on",
+              "version"
+            ],
             "properties": {
-              "on": {"type": "string"},
-              "version": {"type": "string"},
-              "notes": {"type": "string"}
+              "on": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
             }
           }
         },
-        "known": {"description": "Known problems.", "type": "array", "items": {"type": "string"}}
+        "known": {
+          "description": "Known problems.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "categories": {
+          "description": "Patch categories the pack's options cover.",
+          "type": "array",
+          "items": {
+            "enum": [
+              "display",
+              "input",
+              "translation",
+              "save",
+              "cheats",
+              "fix",
+              "graphics",
+              "audio",
+              "achievements"
+            ]
+          }
+        },
+        "modules": {
+          "description": "Shared modules (modules/<id>.json) that apply to the game.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
       }
     },
-    "notes": {"type": "string"}
+    "notes": {
+      "type": "string"
+    }
   }
 }
