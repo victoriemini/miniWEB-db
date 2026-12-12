@@ -115,5 +115,11 @@
       "input",
       "cheats"
     ]
+  },
+  "review": {
+    "controls": "ai",
+    "scenes": "ai",
+    "remaster": "ai",
+    "engine": "ai"
   }
 }

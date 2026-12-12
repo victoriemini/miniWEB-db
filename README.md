@@ -24,6 +24,13 @@ lists the images a game has in [miniWEB-art](https://github.com/victoriemini/min
   [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB) (zlib) by `tools/update_controllers.py`
   (their licenses are in `controllers/`). miniWEB runs it before each build, so every build ships the current data.
 
+## Review levels
+Every piece of data says how far it was reviewed, from a starting point to certainty:
+`script` (automatic extraction: hashes and sizes are facts, interpretations are hints) → `local-ai` (draft by a
+local model, e.g. `ai/`) → `ai` (reviewed by a strong model: Claude, Codex) → `human` (confirmed by a person; the
+only 100% level). Game entries keep it in `review` (part → level); `scan/` is `script`, `ai/` is `local-ai`.
+Nothing below `human` is taken as certain, even when it is probably right.
+
 ## Patch categories
 `display` (screen fit, 16:9 to 1:1), `input` (gamepad navigation, remapping, on-screen gamepad, instructions with the
 buttons), `translation`, `save` (progress), `cheats`, `fix` (bugs, loading screens), `graphics`, `audio`,

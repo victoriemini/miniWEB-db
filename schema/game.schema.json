@@ -263,6 +263,18 @@
         ]
       },
       "uniqueItems": true
+    },
+    "review": {
+      "description": "Review level of each part of the entry: script (automatic extraction), local-ai (local model draft), ai (strong model: Claude, Codex), human (confirmed by a person). Only human is 100% confirmed.",
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "script",
+          "local-ai",
+          "ai",
+          "human"
+        ]
+      }
     }
   }
 }
