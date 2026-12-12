@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/powersplash/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/powersplash/achieveGame.swf",
@@ -31,7 +32,22 @@
     "labels": [
      "intro",
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 8,
+     "maxSide": 802,
+     "pixels": 1374883
+    }
    }
   }
  ]

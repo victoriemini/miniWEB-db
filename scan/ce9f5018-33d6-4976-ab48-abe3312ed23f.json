@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/ToucheTurtle/Touchë%20Turtle%20-%20Black%20Is%20The%20Knight.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/ToucheTurtle/Touchë Turtle - Black Is The Knight.swf",
@@ -24,7 +25,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 6,
+     "maxSide": 500,
+     "pixels": 1303243
+    }
    }
   }
  ]

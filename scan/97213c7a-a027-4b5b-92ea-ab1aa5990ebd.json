@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/regular-show/winging-it/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/regular-show/winging-it/game.swf",
@@ -45,7 +46,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 9,
+     "maxSide": 680,
+     "pixels": 1908525
+    }
    }
   }
  ]

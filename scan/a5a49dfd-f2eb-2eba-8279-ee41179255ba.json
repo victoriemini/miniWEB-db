@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/naruto/101/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/naruto/101/game.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 6,
+     "maxSide": 665,
+     "pixels": 1149874
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 5,
+     "maxSide": 665,
+     "pixels": 920754
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/tools/games_timer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/tools/games_timer.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 7605
+    }
    }
   }
  ]

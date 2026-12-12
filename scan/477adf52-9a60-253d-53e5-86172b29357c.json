@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ben10/herohoops/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ben10/herohoops/achieveGame.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1077699
+    }
    }
   },
   {
@@ -49,7 +59,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1014699
+    }
    }
   }
  ]

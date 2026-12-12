@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.yayoye.com/games/125705.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.yayoye.com/games/125705.swf",
@@ -53,7 +54,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://ns.interwoven.com/mediabin/1.0/",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 140,
+     "big": 15,
+     "maxSide": 3600,
+     "pixels": 7456945
+    }
    }
   },
   {
@@ -73,7 +90,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   }
  ]

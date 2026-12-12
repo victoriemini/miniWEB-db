@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/reveal.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/images/cnemea/site/static-3.1.111/swf/MiniGame/es/hud.swf",
@@ -56,7 +57,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -100,7 +119,16 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -123,7 +151,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 9,
+     "maxSide": 346,
+     "pixels": 685497
+    }
    }
   }
  ]

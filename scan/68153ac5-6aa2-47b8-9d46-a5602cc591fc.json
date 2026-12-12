@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/11897/original/suitcase_sling.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/11897/original/suitcase_sling.swf",
@@ -41,7 +42,16 @@
      "brosephIntroDoneAnim",
      "wipeoutIntro",
      "wipeoutIntroDoneAnim"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

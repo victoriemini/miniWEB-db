@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/StormHawks-CrystalFlight.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/StormHawks-CrystalFlight.swf",
@@ -28,7 +29,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 57,
+     "big": 6,
+     "maxSide": 711,
+     "pixels": 1720285
+    }
    }
   }
  ]

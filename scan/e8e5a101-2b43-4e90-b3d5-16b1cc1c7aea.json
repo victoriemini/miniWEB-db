@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/ToonamiSketchBook/Toonami%20-%20SketchBook.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/ToonamiSketchBook/Toonami - SketchBook.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 452,
+     "pixels": 351979
+    }
    }
   }
  ]

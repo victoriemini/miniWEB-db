@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/14/game/ben-10-omniverse-jigsaw/za/ben-10-omniverse-puzzle-uk/yay_we_win.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/images/cnemea/content/14/game/ben-10-omniverse-jigsaw/za/ben-10-omniverse-puzzle-uk/globalsettings.xml",
@@ -84,7 +85,22 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 950,
+     "pixels": 1243424
+    }
    }
   }
  ]

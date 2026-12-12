@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/Stoked-ScrubTheSurf.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/Stoked-ScrubTheSurf.swf",
@@ -49,7 +50,18 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 700,
+     "pixels": 1316016
+    }
    }
   }
  ]

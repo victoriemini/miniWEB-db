@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cdn.turner.com/toon/games/annoying-orange/escape-from-dr-fruitenstein/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/toon/games/annoying-orange/escape-from-dr-fruitenstein/game.swf",
@@ -52,7 +53,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.bigdino.com/goto.php?id=599&action=walkthrough&passvar=Fruits&link=walkthrough,http://www.bigdino.com/goto.php?id=599&link=",
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 119,
+     "big": 40,
+     "maxSide": 1600,
+     "pixels": 10083902
+    }
    }
   },
   {

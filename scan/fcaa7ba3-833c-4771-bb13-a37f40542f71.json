@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/chamyto/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/chamyto/genie.swf",
@@ -27,7 +28,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.mx/68627711"
+    ],
+    "bitmaps": {
+     "count": 19,
+     "big": 7,
+     "maxSide": 1600,
+     "pixels": 3368481
+    }
    }
   },
   {

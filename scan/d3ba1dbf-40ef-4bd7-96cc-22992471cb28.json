@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://localsw/iceboxCN/planetaryForces/main.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localsw/iceboxCN/planetaryForces/main.html",
@@ -53,7 +54,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 680,
+     "pixels": 64536
+    }
    }
   },
   {
@@ -73,7 +83,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 602,
+     "pixels": 42950
+    }
    }
   },
   {
@@ -98,7 +117,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 680,
+     "pixels": 64536
+    }
    }
   },
   {
@@ -118,7 +146,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 602,
+     "pixels": 42950
+    }
    }
   },
   {

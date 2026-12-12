@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/WackyRacesMatchingPairs/Wacky%20Races%20-%20Matching%20Pairs.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/WackyRacesMatchingPairs/Wacky Races - Matching Pairs.swf",
@@ -25,7 +26,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 769,
+     "pixels": 232247
+    }
    }
   }
  ]

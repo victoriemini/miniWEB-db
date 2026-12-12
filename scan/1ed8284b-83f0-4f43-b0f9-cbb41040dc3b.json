@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/GameContainer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/teen-titans-go/calling-all-titans/game.swf",
@@ -27,7 +28,25 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "H",
+     "U",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1664,
+     "big": 68,
+     "maxSide": 4101,
+     "pixels": 34156081
+    }
    }
   },
   {
@@ -48,7 +67,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 9213
+    }
    }
   },
   {
@@ -70,7 +98,16 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 644442
+    }
    }
   },
   {
@@ -96,7 +133,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 261,
+     "big": 0,
+     "maxSide": 89,
+     "pixels": 438231
+    }
    }
   },
   {
@@ -119,7 +168,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 0,
+     "maxSide": 344,
+     "pixels": 40767
+    }
    }
   },
   {
@@ -142,7 +202,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 24,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 138272
+    }
    }
   },
   {
@@ -165,7 +234,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 1,
+     "maxSide": 344,
+     "pixels": 145582
+    }
    }
   },
   {
@@ -188,7 +266,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 60,
+     "big": 5,
+     "maxSide": 344,
+     "pixels": 587202
+    }
    }
   },
   {
@@ -211,7 +301,22 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 392,
+     "pixels": 282238
+    }
    }
   },
   {
@@ -234,7 +339,18 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 1,
+     "maxSide": 343,
+     "pixels": 128697
+    }
    }
   },
   {
@@ -257,7 +373,22 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 10,
+     "maxSide": 510,
+     "pixels": 1369268
+    }
    }
   },
   {
@@ -280,7 +411,20 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 2,
+     "maxSide": 344,
+     "pixels": 424782
+    }
    }
   },
   {
@@ -303,7 +447,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 50,
+     "big": 5,
+     "maxSide": 344,
+     "pixels": 603725
+    }
    }
   },
   {
@@ -326,7 +481,20 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 22,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 213256
+    }
    }
   },
   {
@@ -352,7 +520,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 313,
+     "big": 0,
+     "maxSide": 80,
+     "pixels": 479704
+    }
    }
   },
   {
@@ -378,7 +558,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 248,
+     "big": 0,
+     "maxSide": 143,
+     "pixels": 515850
+    }
    }
   },
   {
@@ -404,7 +596,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 387,
+     "big": 0,
+     "maxSide": 128,
+     "pixels": 653866
+    }
    }
   },
   {
@@ -430,7 +634,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 291,
+     "big": 0,
+     "maxSide": 97,
+     "pixels": 468052
+    }
    }
   },
   {
@@ -453,7 +669,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 34,
+     "big": 5,
+     "maxSide": 342,
+     "pixels": 691262
+    }
    }
   },
   {
@@ -479,7 +706,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 290,
+     "big": 0,
+     "maxSide": 141,
+     "pixels": 530236
+    }
    }
   },
   {
@@ -502,7 +741,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 213439
+    }
    }
   },
   {
@@ -525,7 +775,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 344,
+     "pixels": 93726
+    }
    }
   },
   {
@@ -545,7 +807,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 9213
+    }
    }
   },
   {
@@ -565,7 +836,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 471,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1273584
+    }
    }
   },
   {
@@ -585,7 +865,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 32448
+    }
    }
   },
   {
@@ -605,7 +894,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 441,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1192464
+    }
    }
   },
   {
@@ -625,7 +923,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 400,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1081600
+    }
    }
   },
   {
@@ -645,7 +952,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 349,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 943696
+    }
    }
   },
   {
@@ -665,7 +981,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 678,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1833312
+    }
    }
   },
   {
@@ -685,7 +1010,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 150,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 405600
+    }
    }
   },
   {
@@ -705,7 +1039,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 921,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 2490384
+    }
    }
   },
   {
@@ -725,7 +1068,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 339,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 916656
+    }
    }
   },
   {
@@ -745,7 +1097,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 427,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1154608
+    }
    }
   },
   {
@@ -765,7 +1126,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 637,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1722448
+    }
    }
   },
   {
@@ -785,7 +1155,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 259,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 700336
+    }
    }
   },
   {
@@ -805,7 +1184,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 243,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 657072
+    }
    }
   },
   {
@@ -825,7 +1213,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 283,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 765232
+    }
    }
   },
   {
@@ -845,7 +1242,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 231,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 624624
+    }
    }
   },
   {
@@ -865,7 +1271,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 1,
+     "maxSide": 304,
+     "pixels": 483636
+    }
    }
   },
   {
@@ -885,7 +1300,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 242500
+    }
    }
   },
   {
@@ -911,7 +1335,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 261,
+     "big": 0,
+     "maxSide": 89,
+     "pixels": 438231
+    }
    }
   },
   {
@@ -934,7 +1370,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 0,
+     "maxSide": 344,
+     "pixels": 40767
+    }
    }
   },
   {
@@ -957,7 +1404,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 24,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 138272
+    }
    }
   },
   {
@@ -980,7 +1436,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 1,
+     "maxSide": 344,
+     "pixels": 145582
+    }
    }
   },
   {
@@ -1003,7 +1468,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 60,
+     "big": 5,
+     "maxSide": 344,
+     "pixels": 587202
+    }
    }
   },
   {
@@ -1026,7 +1503,22 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 392,
+     "pixels": 282238
+    }
    }
   },
   {
@@ -1049,7 +1541,18 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 1,
+     "maxSide": 343,
+     "pixels": 128697
+    }
    }
   },
   {
@@ -1072,7 +1575,22 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 10,
+     "maxSide": 510,
+     "pixels": 1369268
+    }
    }
   },
   {
@@ -1095,7 +1613,20 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 2,
+     "maxSide": 344,
+     "pixels": 424782
+    }
    }
   },
   {
@@ -1118,7 +1649,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 50,
+     "big": 5,
+     "maxSide": 344,
+     "pixels": 603725
+    }
    }
   },
   {
@@ -1141,7 +1683,20 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 22,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 213256
+    }
    }
   },
   {
@@ -1167,7 +1722,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 313,
+     "big": 0,
+     "maxSide": 80,
+     "pixels": 479704
+    }
    }
   },
   {
@@ -1193,7 +1760,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 248,
+     "big": 0,
+     "maxSide": 143,
+     "pixels": 515850
+    }
    }
   },
   {
@@ -1219,7 +1798,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 387,
+     "big": 0,
+     "maxSide": 128,
+     "pixels": 653866
+    }
    }
   },
   {
@@ -1245,7 +1836,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 291,
+     "big": 0,
+     "maxSide": 97,
+     "pixels": 468052
+    }
    }
   },
   {
@@ -1268,7 +1871,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 34,
+     "big": 5,
+     "maxSide": 342,
+     "pixels": 691262
+    }
    }
   },
   {
@@ -1294,7 +1908,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 290,
+     "big": 0,
+     "maxSide": 141,
+     "pixels": 530236
+    }
    }
   },
   {
@@ -1317,7 +1943,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 1,
+     "maxSide": 342,
+     "pixels": 213439
+    }
    }
   },
   {
@@ -1340,7 +1977,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 344,
+     "pixels": 93726
+    }
    }
   },
   {
@@ -1370,7 +2019,25 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "H",
+     "U",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1664,
+     "big": 68,
+     "maxSide": 4101,
+     "pixels": 34156081
+    }
    }
   },
   {
@@ -1405,7 +2072,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 471,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1273584
+    }
    }
   },
   {
@@ -1425,7 +2101,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 32448
+    }
    }
   },
   {
@@ -1445,7 +2130,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 441,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1192464
+    }
    }
   },
   {
@@ -1465,7 +2159,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 400,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1081600
+    }
    }
   },
   {
@@ -1485,7 +2188,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 349,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 943696
+    }
    }
   },
   {
@@ -1505,7 +2217,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 678,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1833312
+    }
    }
   },
   {
@@ -1525,7 +2246,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 150,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 405600
+    }
    }
   },
   {
@@ -1545,7 +2275,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 921,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 2490384
+    }
    }
   },
   {
@@ -1565,7 +2304,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 339,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 916656
+    }
    }
   },
   {
@@ -1585,7 +2333,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 427,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1154608
+    }
    }
   },
   {
@@ -1605,7 +2362,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 637,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 1722448
+    }
    }
   },
   {
@@ -1625,7 +2391,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 259,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 700336
+    }
    }
   },
   {
@@ -1645,7 +2420,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 243,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 657072
+    }
    }
   },
   {
@@ -1665,7 +2449,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 283,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 765232
+    }
    }
   },
   {
@@ -1685,7 +2478,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 231,
+     "big": 0,
+     "maxSide": 52,
+     "pixels": 624624
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/Main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cn30/content/1/game/copa-toon-superestrellas/spanish/Copatoon2013.ES/assets/cards.swf",
@@ -25,7 +26,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 8,
+     "maxSide": 329,
+     "pixels": 599792
+    }
    }
   },
   {
@@ -48,7 +58,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 25,
+     "maxSide": 902,
+     "pixels": 5688651
+    }
    }
   },
   {
@@ -71,7 +90,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 3,
+     "maxSide": 900,
+     "pixels": 996841
+    }
    }
   },
   {
@@ -94,7 +122,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 121,
+     "big": 41,
+     "maxSide": 900,
+     "pixels": 9257415
+    }
    }
   },
   {
@@ -120,7 +157,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 900,
+     "pixels": 547800
+    }
    }
   },
   {
@@ -145,7 +191,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 74,
+     "big": 69,
+     "maxSide": 1148,
+     "pixels": 16234927
+    }
    }
   },
   {
@@ -168,7 +223,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 48,
+     "big": 6,
+     "maxSide": 900,
+     "pixels": 2886453
+    }
    }
   },
   {
@@ -191,7 +255,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -246,7 +319,26 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Escape",
+     "Down",
+     "C",
+     "D",
+     "I",
+     "L",
+     "P",
+     "R",
+     "W"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

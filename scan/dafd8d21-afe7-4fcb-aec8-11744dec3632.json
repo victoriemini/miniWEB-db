@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.jp/lazlo/index.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.jp/lazlo/chars/clam.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 138,
+     "pixels": 57132
+    }
    }
   },
   {
@@ -42,7 +52,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -62,7 +81,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -82,7 +110,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -102,7 +139,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 138,
+     "pixels": 57132
+    }
    }
   },
   {
@@ -122,7 +168,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -142,7 +197,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 138,
+     "pixels": 57132
+    }
    }
   },
   {
@@ -162,7 +226,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -182,7 +255,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -407,7 +489,19 @@
     "labels": [
      "Intro",
      "Loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoon.co.jp/cn_schedules/index/cn_program_id:00006",
+     "http://www.cartoon.co.jp/cnp_games/view/0086"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 750,
+     "pixels": 702854
+    }
    }
   },
   {

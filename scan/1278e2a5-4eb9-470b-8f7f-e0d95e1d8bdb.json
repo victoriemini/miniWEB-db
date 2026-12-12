@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/looneyRockClimb/loader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/looneyRockClimb/loader.swf",
@@ -29,7 +30,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 43,
+     "big": 3,
+     "maxSide": 1956,
+     "pixels": 3340107
+    }
    }
   },
   {
@@ -70,7 +80,25 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "D",
+     "S",
+     "W"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 118,
+     "big": 12,
+     "maxSide": 1956,
+     "pixels": 4729555
+    }
    }
   }
  ]

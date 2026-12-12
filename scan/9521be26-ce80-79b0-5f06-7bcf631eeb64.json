@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/eds/toytwister/main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/eds/toytwister/main.swf",
@@ -33,7 +34,23 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/eds/toytwister/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

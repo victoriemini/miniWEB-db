@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.teletoon.com/fun/games/stoked/wipeout/Stoked-WipeoutsWipeouts.swf?baseURL=/fun/games/stoked/wipeout/&gameID=157&createGamePlayURL=/fun/games/common/createGamePlay.php&updateGamePlayURL=/fun/games/common/updateGamePlay.php&showHighScoresURL=/fun/games/common/showHighScores.php&language=En&user=0&xVar=&userName=Guest",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.teletoon.com/fun/games/stoked/wipeout/Stoked-WipeoutsWipeouts.swf",
@@ -37,7 +38,22 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.teletoon.com/fun/games/common/createGamePlay.php;http://www.teletoon.com/fun/games/common/updateGamePlay.php;http://www.teletoon.com/fun/games/common/showHi",
+     "http://www.teletoon.com/fun/games/stoked/wipeout/"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 860,
+     "pixels": 685443
+    }
    }
   }
  ]

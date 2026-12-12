@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.gamesumo.com/game_files/games/Skill/be7382dec6c850ac33d3d64b80ad19081285004707.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.gamesumo.com/game_files/games/Skill/be7382dec6c850ac33d3d64b80ad19081285004707.swf",
@@ -31,7 +32,23 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 5,
+     "maxSide": 740,
+     "pixels": 1435892
+    }
    }
   }
  ]

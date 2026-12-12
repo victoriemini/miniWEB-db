@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/yoko/game/swirlygig/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/yoko/game/swirlygig/game.swf",
@@ -25,7 +26,16 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 356,
+     "pixels": 117480
+    }
    }
   }
  ]

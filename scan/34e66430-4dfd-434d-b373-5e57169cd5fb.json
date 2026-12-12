@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.skyetheguy.com/WPT/bsep4.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.skyetheguy.com/WPT/bsep4.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

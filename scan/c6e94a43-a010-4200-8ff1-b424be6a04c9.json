@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cn.i.cdn.ti.platform.com/cnemea/content/901/game/hoo-flung-dung/uk/hooflungdung/dung.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cn.i.cdn.ti.platform.com/cnemea/content/901/game/hoo-flung-dung/uk/hooflungdung/dung.swf",
@@ -31,7 +32,18 @@
     "labels": [
      "intro",
      "title_intro"
-    ]
+    ],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 4,
+     "maxSide": 742,
+     "pixels": 1442064
+    }
    }
   }
  ]

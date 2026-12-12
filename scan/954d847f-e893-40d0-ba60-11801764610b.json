@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/89089/original/shudder_speed.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/89089/original/shudder_speed.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 54,
+     "big": 27,
+     "maxSide": 720,
+     "pixels": 9361654
+    }
    }
   }
  ]

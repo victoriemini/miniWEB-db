@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/musical-stairs/english/tj-musical-stairs/tomandjerry.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/musical-stairs/english/tj-musical-stairs/tomandjerry.swf",
@@ -27,7 +28,16 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/breakOut/breakOut.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/breakOut/asset.swf",
@@ -35,7 +36,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 16,
+     "maxSide": 1842,
+     "pixels": 5475499
+    }
    }
   },
   {
@@ -91,7 +101,26 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down",
+     "A",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [
+     "http://facebook.com/sharer.php?u=http://www.teletoon.com/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 820,
+     "pixels": 459200
+    }
    }
   }
  ]

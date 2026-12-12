@@ -1,0 +1,11 @@
+{
+ "id": "dcf67dce-69bf-1b06-7446-a018e30bc2b2",
+ "title": "Adventure Time: Candy Scramble",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 4,
+ "flatness": 75.7,
+ "brightness": 84.1,
+ "status": "renders"
+}

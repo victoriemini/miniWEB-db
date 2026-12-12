@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/beastboy.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/beastboy.swf",
@@ -28,7 +29,18 @@
     "labels": [
      "intro",
      "skipLoader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 750,
+     "pixels": 340470
+    }
    }
   }
  ]

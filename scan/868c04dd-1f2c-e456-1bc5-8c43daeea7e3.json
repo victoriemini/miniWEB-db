@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/11/game/trash-n-dash/english/TheRegularShow-TrashNDash_Game-EN/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/339/game/raccogli-e-corri/it/the-regular-show-raccogli-e-corri/achieveGame.swf",
@@ -48,7 +49,23 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "1",
+     "2",
+     "3"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -75,7 +92,20 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://megalopolis-blog.com",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 13,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1044096
+    }
    }
   },
   {
@@ -174,7 +204,16 @@
     "mouse": [],
     "labels": [
      "LOADER"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 8588
+    }
    }
   },
   {
@@ -201,7 +240,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -248,7 +296,23 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "1",
+     "2",
+     "3"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -275,7 +339,20 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://megalopolis-blog.com",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 804096
+    }
    }
   },
   {
@@ -374,7 +451,16 @@
     "mouse": [],
     "labels": [
      "LOADER"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 8588
+    }
    }
   },
   {
@@ -401,7 +487,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

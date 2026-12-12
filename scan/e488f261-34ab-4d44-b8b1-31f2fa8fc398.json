@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/ecomic/en/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/ecomic/en/01.html",
@@ -52,7 +53,24 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://ben10.cartoonnetworkhq.com/templates/common/us/parentsguide.htm",
+     "http://mmo.ben10.net",
+     "http://www.ben10.net",
+     "http://www.ben10.net/about_episode.php",
+     "http://www.ben10.net/fun_comic.php",
+     "http://www.cartoonnetworkasia.com",
+     "http://www.turnoutventures.com"
+    ],
+    "bitmaps": {
+     "count": 71,
+     "big": 53,
+     "maxSide": 1400,
+     "pixels": 17532298
+    }
    }
   },
   {
@@ -72,7 +90,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 889,
+     "pixels": 1369060
+    }
    }
   },
   {
@@ -92,7 +119,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 615,
+     "pixels": 331485
+    }
    }
   },
   {
@@ -112,7 +148,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 463,
+     "pixels": 172699
+    }
    }
   },
   {
@@ -132,7 +177,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 466,
+     "pixels": 172420
+    }
    }
   },
   {
@@ -152,7 +206,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 8,
+     "maxSide": 1376,
+     "pixels": 2568849
+    }
    }
   },
   {
@@ -172,7 +235,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 846,
+     "pixels": 644652
+    }
    }
   },
   {
@@ -192,7 +264,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 822,
+     "pixels": 1041662
+    }
    }
   },
   {
@@ -212,7 +293,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 700,
+     "pixels": 453600
+    }
    }
   },
   {
@@ -232,7 +322,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 775,
+     "pixels": 419026
+    }
    }
   },
   {
@@ -252,7 +351,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 628,
+     "pixels": 972144
+    }
    }
   },
   {
@@ -272,7 +380,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 799,
+     "pixels": 466616
+    }
    }
   },
   {
@@ -292,7 +409,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 754,
+     "pixels": 1060124
+    }
    }
   },
   {
@@ -317,7 +443,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 3,
+     "maxSide": 1375,
+     "pixels": 1070204
+    }
    }
   },
   {
@@ -337,7 +472,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 708,
+     "pixels": 845966
+    }
    }
   },
   {
@@ -357,7 +501,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 1375,
+     "pixels": 1356916
+    }
    }
   },
   {
@@ -377,7 +530,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 1375,
+     "pixels": 651435
+    }
    }
   },
   {
@@ -397,7 +559,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 665,
+     "pixels": 397096
+    }
    }
   },
   {
@@ -417,7 +588,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 681,
+     "pixels": 382275
+    }
    }
   },
   {
@@ -437,7 +617,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 857,
+     "pixels": 600561
+    }
    }
   },
   {
@@ -457,7 +646,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 679,
+     "pixels": 345547
+    }
    }
   },
   {
@@ -477,7 +675,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 472,
+     "pixels": 424783
+    }
    }
   },
   {
@@ -497,7 +704,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 823,
+     "pixels": 603259
+    }
    }
   },
   {
@@ -517,7 +733,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 456,
+     "pixels": 139136
+    }
    }
   },
   {
@@ -537,7 +762,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 656,
+     "pixels": 418178
+    }
    }
   },
   {
@@ -557,7 +791,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 715,
+     "pixels": 470470
+    }
    }
   },
   {
@@ -577,7 +820,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1375,
+     "pixels": 1260769
+    }
    }
   },
   {
@@ -597,7 +849,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 312,
+     "pixels": 116991
+    }
    }
   },
   {
@@ -617,7 +878,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 566,
+     "pixels": 475655
+    }
    }
   },
   {
@@ -637,7 +907,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 632,
+     "pixels": 300832
+    }
    }
   },
   {
@@ -657,7 +936,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 705,
+     "pixels": 582428
+    }
    }
   },
   {
@@ -677,7 +965,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 1375,
+     "pixels": 1269539
+    }
    }
   },
   {
@@ -697,7 +994,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 684,
+     "pixels": 799767
+    }
    }
   },
   {
@@ -717,7 +1023,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 662,
+     "pixels": 401465
+    }
    }
   },
   {
@@ -737,7 +1052,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 5,
+     "maxSide": 1062,
+     "pixels": 967676
+    }
    }
   },
   {
@@ -757,7 +1081,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 32,
+     "big": 1,
+     "maxSide": 677,
+     "pixels": 327397
+    }
    }
   },
   {
@@ -782,7 +1115,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 590,
+     "pixels": 263168
+    }
    }
   },
   {
@@ -802,7 +1144,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 3,
+     "maxSide": 632,
+     "pixels": 646523
+    }
    }
   },
   {
@@ -822,7 +1173,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 624,
+     "pixels": 224640
+    }
    }
   },
   {
@@ -842,7 +1202,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 857,
+     "pixels": 808174
+    }
    }
   },
   {
@@ -862,7 +1231,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 690,
+     "pixels": 391920
+    }
    }
   },
   {
@@ -882,7 +1260,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 788,
+     "pixels": 619368
+    }
    }
   },
   {
@@ -902,7 +1289,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 1375,
+     "pixels": 1081469
+    }
    }
   },
   {
@@ -924,7 +1320,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 812,
+     "pixels": 578956
+    }
    }
   },
   {
@@ -944,7 +1349,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 752,
+     "pixels": 754950
+    }
    }
   },
   {
@@ -964,7 +1378,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1156,
+     "pixels": 619616
+    }
    }
   },
   {
@@ -984,7 +1407,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 926,
+     "pixels": 479668
+    }
    }
   },
   {
@@ -1004,7 +1436,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 836,
+     "pixels": 753819
+    }
    }
   },
   {
@@ -1024,7 +1465,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 838,
+     "pixels": 399726
+    }
    }
   },
   {
@@ -1044,7 +1494,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 1139,
+     "pixels": 703541
+    }
    }
   },
   {
@@ -1064,7 +1523,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1081,
+     "pixels": 447534
+    }
    }
   },
   {
@@ -1084,7 +1552,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 1076,
+     "pixels": 655503
+    }
    }
   },
   {
@@ -1104,7 +1581,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 746,
+     "pixels": 369900
+    }
    }
   },
   {
@@ -1124,7 +1610,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 906,
+     "pixels": 488334
+    }
    }
   },
   {
@@ -1144,7 +1639,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 726,
+     "pixels": 433367
+    }
    }
   },
   {
@@ -1164,7 +1668,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 810,
+     "pixels": 592434
+    }
    }
   },
   {
@@ -1184,7 +1697,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 728,
+     "pixels": 427150
+    }
    }
   },
   {
@@ -1204,7 +1726,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1376,
+     "pixels": 1318208
+    }
    }
   },
   {
@@ -1224,7 +1755,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 707,
+     "pixels": 425360
+    }
    }
   },
   {
@@ -1244,7 +1784,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 1376,
+     "pixels": 931014
+    }
    }
   },
   {
@@ -1264,7 +1813,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 1376,
+     "pixels": 2141056
+    }
    }
   },
   {
@@ -1284,7 +1842,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 595,
+     "pixels": 442680
+    }
    }
   },
   {
@@ -1304,7 +1871,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 484,
+     "pixels": 240265
+    }
    }
   },
   {
@@ -1329,7 +1905,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 2,
+     "maxSide": 1375,
+     "pixels": 2773833
+    }
    }
   },
   {
@@ -1349,7 +1934,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 783,
+     "pixels": 618104
+    }
    }
   },
   {
@@ -1369,7 +1963,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 580,
+     "pixels": 562506
+    }
    }
   },
   {
@@ -1389,7 +1992,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 580,
+     "pixels": 644640
+    }
    }
   },
   {
@@ -1409,7 +2021,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 3,
+     "maxSide": 580,
+     "pixels": 602381
+    }
    }
   },
   {
@@ -1429,7 +2050,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 595,
+     "pixels": 319347
+    }
    }
   },
   {
@@ -1449,7 +2079,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 639,
+     "pixels": 350535
+    }
    }
   },
   {
@@ -1469,7 +2108,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 633,
+     "pixels": 239676
+    }
    }
   },
   {
@@ -1489,7 +2137,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 1192,
+     "pixels": 612456
+    }
    }
   },
   {
@@ -1509,7 +2166,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 1194,
+     "pixels": 1939889
+    }
    }
   },
   {
@@ -1529,7 +2195,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 1191,
+     "pixels": 820821
+    }
    }
   },
   {
@@ -1549,7 +2224,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 657,
+     "pixels": 390258
+    }
    }
   },
   {
@@ -1569,7 +2253,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 595,
+     "pixels": 357668
+    }
    }
   },
   {
@@ -1589,7 +2282,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 5,
+     "maxSide": 830,
+     "pixels": 1936167
+    }
    }
   },
   {
@@ -1609,7 +2311,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 576,
+     "pixels": 226684
+    }
    }
   },
   {
@@ -1629,7 +2340,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 417,
+     "pixels": 225295
+    }
    }
   },
   {
@@ -1649,7 +2369,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 2,
+     "maxSide": 1215,
+     "pixels": 1075658
+    }
    }
   },
   {
@@ -1669,7 +2398,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 524,
+     "pixels": 377583
+    }
    }
   },
   {
@@ -1689,7 +2427,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 633,
+     "pixels": 239274
+    }
    }
   },
   {
@@ -1709,7 +2456,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1190,
+     "pixels": 2021299
+    }
    }
   },
   {
@@ -1729,7 +2485,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 1193,
+     "pixels": 815312
+    }
    }
   },
   {
@@ -1749,7 +2514,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 1204,
+     "pixels": 4252156
+    }
    }
   },
   {
@@ -1769,7 +2543,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 5,
+     "maxSide": 592,
+     "pixels": 1115641
+    }
    }
   },
   {
@@ -1789,7 +2572,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 2,
+     "maxSide": 562,
+     "pixels": 561755
+    }
    }
   },
   {
@@ -1809,7 +2601,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 1,
+     "maxSide": 1195,
+     "pixels": 1002341
+    }
    }
   },
   {
@@ -1848,7 +2649,16 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 650,
+     "pixels": 50050
+    }
    }
   },
   {
@@ -1882,7 +2692,16 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 650,
+     "pixels": 50050
+    }
    }
   },
   {
@@ -1923,7 +2742,23 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/badge/1.0/badgesvc.php",
+     "http://static2.cartoonnetwork.asia/game_badges/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 105,
+     "pixels": 11025
+    }
    }
   },
   {

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/microsites/megasxlr/games/jestersadvance/jestersAdvance.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.co.uk/microsites/megasxlr/games/jestersadvance/jestersAdvance.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 28,
+     "big": 0,
+     "maxSide": 108,
+     "pixels": 81086
+    }
    }
   }
  ]

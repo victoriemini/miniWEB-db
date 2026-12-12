@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/play/arcade/weasel_beattheheat/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/play/beat_the_heat/game.swf",
@@ -25,7 +26,16 @@
     "labels": [
      "Weasel Intro",
      "Weasel Intro 2"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -49,7 +59,16 @@
     "labels": [
      "Weasel Intro",
      "Weasel Intro 2"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -72,7 +91,16 @@
     "labels": [
      "Weasel Intro",
      "Weasel Intro 2"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/monicaskate/loader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/monicaskate/app.swf",
@@ -62,7 +63,24 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 58,
+     "big": 13,
+     "maxSide": 1104,
+     "pixels": 3071969
+    }
    }
   },
   {
@@ -93,7 +111,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 240000
+    }
    }
   }
  ]

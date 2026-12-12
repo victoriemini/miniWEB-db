@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/fosters/cheese-quest-3d/cheese.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "gry.giercownia.pl/gry/w/1259763827_wyprawa_po_ser_3d_saga_o_poszukiwaczach_sera.swf",
@@ -25,7 +26,25 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/fosters/cheesequest3d/tracker.swf?",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 167,
+     "big": 14,
+     "maxSide": 1490,
+     "pixels": 6034668
+    }
    }
   },
   {
@@ -49,7 +68,24 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/fosters/cheesequest3d/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 166,
+     "big": 13,
+     "maxSide": 1490,
+     "pixels": 5689068
+    }
    }
   },
   {
@@ -69,7 +105,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -92,7 +137,24 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/fosters/cheesequest3d/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 164,
+     "big": 12,
+     "maxSide": 1490,
+     "pixels": 5339178
+    }
    }
   }
  ]

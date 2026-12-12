@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/adventure-time/avalaunch/main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/adventure-time/avalaunch/assets.swf",
@@ -24,7 +25,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 28,
+     "big": 15,
+     "maxSide": 884,
+     "pixels": 2461918
+    }
    }
   },
   {
@@ -71,7 +81,18 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -98,7 +119,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

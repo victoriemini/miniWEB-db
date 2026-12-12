@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/tda/chief_ninja_training/Ninja.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/tda/chief_ninja_training/Ninja.swf",
@@ -51,7 +52,22 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 9,
+     "maxSide": 700,
+     "pixels": 4410000
+    }
    }
   }
  ]

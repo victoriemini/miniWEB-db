@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/cavernrun/caverunner.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/cavernrun/caverunner.swf",
@@ -35,7 +36,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "PageUp",
+     "PageDown",
+     "Home",
+     "Delete",
+     "0"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 27,
+     "big": 7,
+     "maxSide": 762,
+     "pixels": 1809292
+    }
    }
   }
  ]

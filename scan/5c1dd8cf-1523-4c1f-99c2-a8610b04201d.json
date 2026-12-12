@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/AvatarCannon.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.gamezhero.com/game/935/0eb/9350eb007b46e702/data/AvatarCannon.swf",
@@ -70,7 +71,24 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "1"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 121,
+     "big": 14,
+     "maxSide": 668,
+     "pixels": 3105018
+    }
    }
   },
   {
@@ -95,7 +113,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

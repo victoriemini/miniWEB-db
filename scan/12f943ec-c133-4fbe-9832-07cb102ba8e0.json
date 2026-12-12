@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/ben10battleforpower/ben10battleforpower.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/battleready/empty.cct",
@@ -63,7 +64,22 @@
     ],
     "labels": [
      "com_indigoentertainment_EPPreloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1604,
+     "pixels": 1604000
+    }
    }
   },
   {
@@ -94,7 +110,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://games.cartoonnetworkasia.com/xml/app/"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -159,7 +186,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 7,
+     "maxSide": 850,
+     "pixels": 1985674
+    }
    }
   }
  ]

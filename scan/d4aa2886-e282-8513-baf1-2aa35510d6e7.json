@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/ben10giantforce/mainapp.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/ben10giantforce/config/config.xml",
@@ -30,7 +31,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 27,
+     "big": 7,
+     "maxSide": 1200,
+     "pixels": 1540438
+    }
    }
   },
   {
@@ -53,7 +63,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 8,
+     "maxSide": 1200,
+     "pixels": 1545382
+    }
    }
   },
   {
@@ -76,7 +95,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 8,
+     "maxSide": 1200,
+     "pixels": 1545382
+    }
    }
   },
   {
@@ -99,7 +127,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 7,
+     "maxSide": 1200,
+     "pixels": 1480523
+    }
    }
   },
   {
@@ -122,7 +159,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 7,
+     "maxSide": 1200,
+     "pixels": 1480523
+    }
    }
   },
   {
@@ -194,7 +240,25 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "0"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.houseind.com/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 144,
+     "big": 37,
+     "maxSide": 1200,
+     "pixels": 8220166
+    }
    }
   },
   {
@@ -217,7 +281,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

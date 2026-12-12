@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cemece.com.ar/work/surfsup/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cemece.com.ar/work/surfsup/index.html",
@@ -32,7 +33,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -52,7 +62,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -76,7 +95,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetworkla.com/spanish/promos/surfs_up/tools/media/su-trailer-esp.flv",
+     "http://www.cemece.com.ar/surfsup/spa/tools/media/surfsupskin.swf",
+     "http://www.sonypictures.com.mx/hotsites/cinema/744/index.html"
+    ],
+    "bitmaps": {
+     "count": 21,
+     "big": 11,
+     "maxSide": 750,
+     "pixels": 2755834
+    }
    }
   }
  ]

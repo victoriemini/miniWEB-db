@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/BillyandthePussCookies/The%20Grim%20Adventures%20Of%20Billy%20&%20Mandy%20-%20Billy%20And%20The%20Puss%20Cookies.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/BillyandthePussCookies/The Grim Adventures Of Billy & Mandy - Billy And The Puss Cookies.swf",
@@ -26,7 +27,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 960000
+    }
    }
   },
   {
@@ -50,7 +60,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 960000
+    }
    }
   }
  ]

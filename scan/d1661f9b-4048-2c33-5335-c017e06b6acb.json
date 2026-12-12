@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://swf4.gamegape.com/2d761494/2d761494.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/kurAirBattle/config/config.xml",
@@ -59,7 +60,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 175,
+     "big": 13,
+     "maxSide": 600,
+     "pixels": 2946998
+    }
    }
   },
   {
@@ -79,7 +93,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

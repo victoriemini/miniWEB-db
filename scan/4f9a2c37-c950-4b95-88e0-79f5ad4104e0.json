@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cnn.net/toonla/english/game_sources/whuzzat.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cnn.net/toonla/english/game_sources/whuzzat.swf",
@@ -26,7 +27,16 @@
     "labels": [
      "introduce",
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -49,7 +59,16 @@
     "labels": [
      "introduce",
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 498,
+     "pixels": 72708
+    }
    }
   }
  ]

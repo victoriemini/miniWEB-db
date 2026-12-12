@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/candy-machine-deluxe/english/candymachinedeluxe/jawbreaker2_gold.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/eds/candymachine/game.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 284,
+     "big": 5,
+     "maxSide": 441,
+     "pixels": 1599116
+    }
    }
   },
   {
@@ -46,7 +56,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 344,
+     "big": 6,
+     "maxSide": 439,
+     "pixels": 1770750
+    }
    }
   },
   {
@@ -66,7 +85,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 290,
+     "big": 5,
+     "maxSide": 441,
+     "pixels": 1712796
+    }
    }
   },
   {
@@ -89,7 +117,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 349,
+     "big": 6,
+     "maxSide": 439,
+     "pixels": 1932239
+    }
    }
   }
  ]

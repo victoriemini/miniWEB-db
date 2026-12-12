@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/gympartner/lightenup/lightenup.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/gympartner/lightenup/lightenup.swf",
@@ -29,7 +30,23 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/gympartner/lightenup/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 5,
+     "maxSide": 700,
+     "pixels": 1412480
+    }
    }
   }
  ]

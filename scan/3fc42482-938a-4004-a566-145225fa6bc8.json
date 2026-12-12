@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/MarvinSnapshot/Looney%20Tunes%20-%20Marvin%20Snapshot.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/MarvinSnapshot/Looney Tunes - Marvin Snapshot.swf",
@@ -24,7 +25,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

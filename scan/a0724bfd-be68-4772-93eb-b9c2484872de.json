@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static3.cartoonnetwork.asia/game/en/fantastic4/rush_crush/thing.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static3.cartoonnetwork.asia/game/en/fantastic4/rush_crush/thing.swf",
@@ -35,7 +36,16 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 66,
+     "big": 6,
+     "maxSide": 1593,
+     "pixels": 2647281
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/loader.dcr --forceTheExitLock 0 --setTheRunMode \"Plugin\"",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/toonla/english/play/samurai_aku_ruins/game.dcr",

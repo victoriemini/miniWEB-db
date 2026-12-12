@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cemece.com.ar/cea/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cemece.com.ar/cea/index.html",
@@ -33,7 +34,20 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com.br/#/game/52040680/",
+     "http://www.cartoonnetwork.com.br/#/game/68634870/",
+     "http://www.cartoonnetwork.com.br/#/game/68794500/"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 2,
+     "maxSide": 1600,
+     "pixels": 1683518
+    }
    }
   }
  ]

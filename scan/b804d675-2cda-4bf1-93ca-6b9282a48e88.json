@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com.br/promos/monica/tools/flash/promo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/promos/monica/tools/flash/promo.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

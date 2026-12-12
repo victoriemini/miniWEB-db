@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/knd/downhillderby/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/knd/downhillderby/game.swf",
@@ -27,7 +28,21 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Right",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 459,
+     "big": 73,
+     "maxSide": 602,
+     "pixels": 20129901
+    }
    }
   },
   {
@@ -55,7 +70,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 8588
+    }
    }
   },
   {
@@ -78,7 +102,21 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Right",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 452,
+     "big": 70,
+     "maxSide": 602,
+     "pixels": 19234741
+    }
    }
   }
  ]

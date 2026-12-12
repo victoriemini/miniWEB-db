@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/toon_cup.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/tbseurope/big/CN_UK/games/toon-cup/UK/demo/assets/assets.xml",
@@ -96,7 +97,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 60,
+     "big": 13,
+     "maxSide": 1286,
+     "pixels": 3913836
+    }
    }
   },
   {
@@ -119,7 +129,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 2,
+     "maxSide": 352,
+     "pixels": 337244
+    }
    }
   },
   {
@@ -145,7 +164,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   },
   {
@@ -168,7 +196,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 38,
+     "big": 0,
+     "maxSide": 248,
+     "pixels": 1894662
+    }
    }
   },
   {
@@ -207,7 +244,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

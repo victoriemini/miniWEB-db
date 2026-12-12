@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/naruto/ninjasurvival/intro_screens.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/naruto/ninjasurvival/bg/bg_01.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 4000,
+     "pixels": 4185600
+    }
    }
   },
   {
@@ -42,7 +52,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 2976,
+     "pixels": 1785600
+    }
    }
   },
   {
@@ -62,7 +81,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 2981,
+     "pixels": 1788600
+    }
    }
   },
   {
@@ -82,7 +110,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 29,
+     "big": 0,
+     "maxSide": 97,
+     "pixels": 116422
+    }
    }
   },
   {
@@ -102,7 +139,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 21,
+     "big": 0,
+     "maxSide": 88,
+     "pixels": 59434
+    }
    }
   },
   {
@@ -122,7 +168,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 32,
+     "big": 0,
+     "maxSide": 530,
+     "pixels": 808497
+    }
    }
   },
   {
@@ -146,7 +201,16 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 5,
+     "maxSide": 602,
+     "pixels": 1041304
+    }
    }
   },
   {
@@ -166,7 +230,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 128,
+     "big": 0,
+     "maxSide": 123,
+     "pixels": 729520
+    }
    }
   },
   {
@@ -193,7 +266,34 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3",
+     "E",
+     "Q",
+     "R",
+     "T",
+     "V",
+     "W",
+     "X"
+    ],
+    "saves": false,
+    "urls": [
+     "http://sketchbooksamurai.com"
+    ],
+    "bitmaps": {
+     "count": 195,
+     "big": 6,
+     "maxSide": 602,
+     "pixels": 2198048
+    }
    }
   },
   {
@@ -213,7 +313,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -238,7 +347,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -258,7 +376,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 37,
+     "big": 1,
+     "maxSide": 598,
+     "pixels": 544290
+    }
    }
   },
   {
@@ -278,7 +405,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -298,7 +434,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 4,
+     "maxSide": 602,
+     "pixels": 852838
+    }
    }
   }
  ]

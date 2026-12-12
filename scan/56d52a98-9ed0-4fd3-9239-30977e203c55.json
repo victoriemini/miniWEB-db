@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/squirrelboy/thesquirrelofsandwich/squirrel.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/squirrelboy/thesquirrelofsandwich/squirrel.swf",
@@ -26,7 +27,23 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/squirrelboy/thesquirrelofsandwich/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 980646
+    }
    }
   }
  ]

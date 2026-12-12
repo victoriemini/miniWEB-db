@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/cake%27s-tough-break-2/uk/caketoughbreak2-en/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/cake's-tough-break-2/uk/caketoughbreak2-en/CakeToughBreak2.swf",
@@ -50,7 +51,19 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 1920,
+     "pixels": 2111780
+    }
    }
   },
   {
@@ -77,7 +90,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   }
  ]

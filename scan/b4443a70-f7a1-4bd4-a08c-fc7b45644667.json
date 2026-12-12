@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cdn.friv.plus/swf/teen-titans-go-party-titans.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cdn.friv.plus/swf/teen-titans-go-party-titans.swf",
@@ -75,7 +76,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://chimangogames.com/",
+     "http://en.wikipedia.org/wiki/ISO_639-1",
+     "http://en.wikipedia.org/wiki/Public_domain?",
+     "http://www.codeandweb.com/texturepacker",
+     "http://www.codeandweb.com/texturepacker-->",
+     "http://www.famfamfam.com/lab/icons/flags/q%E"
+    ],
+    "bitmaps": {
+     "count": 38,
+     "big": 0,
+     "maxSide": 160,
+     "pixels": 38400
+    }
    }
   },
   {
@@ -147,7 +167,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://chimangogames.com/",
+     "http://en.wikipedia.org/wiki/ISO_639-1",
+     "http://en.wikipedia.org/wiki/Public_domain?",
+     "http://www.codeandweb.com/texturepacker",
+     "http://www.codeandweb.com/texturepacker-->",
+     "http://www.famfamfam.com/lab/icons/flags/q%E"
+    ],
+    "bitmaps": {
+     "count": 38,
+     "big": 0,
+     "maxSide": 160,
+     "pixels": 38400
+    }
    }
   }
  ]

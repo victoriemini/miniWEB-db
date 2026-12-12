@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/dexter/stuffedanimals/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/dexter/stuffedanimals/game.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 264,
+     "big": 2,
+     "maxSide": 436,
+     "pixels": 1000783
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 261,
+     "big": 2,
+     "maxSide": 436,
+     "pixels": 1007324
+    }
    }
   }
  ]

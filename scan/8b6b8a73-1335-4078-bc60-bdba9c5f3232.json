@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/powerpuff_girls_z_super_capricious.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.fun8.us/game36/flash5/1.3176_PowerPuffGirlsZSuperCapricious/config/config.xml",
@@ -78,7 +79,24 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "1"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 200,
+     "big": 44,
+     "maxSide": 1200,
+     "pixels": 10995291
+    }
    }
   },
   {
@@ -98,7 +116,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

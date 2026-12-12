@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.adultswim.com/adultswim/games2/game-files/ideavolleyball/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.adultswim.com/adultswim/games2/game-files/ideavolleyball/game.swf",
@@ -30,7 +31,22 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1491150
+    }
    }
   },
   {
@@ -50,7 +66,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

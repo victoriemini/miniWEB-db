@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/battle-bowlers/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/gumball/battle-bowlers/game.swf",
@@ -60,7 +61,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://fontstruct.com/fontstructors/aaronamar",
+     "http://style64.org"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 11,
+     "maxSide": 600,
+     "pixels": 2659200
+    }
    }
   }
  ]

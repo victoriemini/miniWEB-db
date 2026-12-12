@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.gametur.com/games/HongKongPhooeyMahjong.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.gametur.com/games/HongKongPhooeyMahjong.swf",
@@ -26,7 +27,18 @@
     "labels": [
      "loader",
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Q"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 37,
+     "big": 3,
+     "maxSide": 500,
+     "pixels": 877890
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/billymandy/solarwind/solarwind.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/billymandy/solarwind/solarwind.swf",
@@ -25,7 +26,16 @@
     "mouse": [
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 8,
+     "maxSide": 960,
+     "pixels": 1700423
+    }
    }
   }
  ]

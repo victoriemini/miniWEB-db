@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://d2lv662meabn0u.cloudfront.net/cartoonito/dynamic/web_game/00000000/30/desktop_game/krypto_v3.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "d2lv662meabn0u.cloudfront.net/cartoonito/dynamic/web_game/00000000/30/desktop_game/krypto_v3.swf",
@@ -26,7 +27,16 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 29,
+     "big": 11,
+     "maxSide": 1324,
+     "pixels": 5957341
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/tooncup/tooncup2010.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/tooncup/tooncup2010.swf",
@@ -28,7 +29,24 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "X",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 407,
+     "pixels": 155574
+    }
    }
   }
  ]

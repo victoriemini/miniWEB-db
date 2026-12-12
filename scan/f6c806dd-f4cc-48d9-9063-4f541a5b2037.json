@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels%20Games%20international/English/Infernites.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels Games international/English/Infernites.swf",
@@ -30,7 +31,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 19,
+     "maxSide": 600,
+     "pixels": 4560000
+    }
    }
   }
  ]

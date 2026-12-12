@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://www.cartoonnetwork.com/play/adventure/dexter_dexterslabyrinth/game.dcr",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/toon/games/powerplay/dexters_labyrinth/config/instructions.swf",
@@ -25,7 +26,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 1,
+     "maxSide": 432,
+     "pixels": 226880
+    }
    }
   },
   {
@@ -45,7 +55,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 432,
+     "pixels": 142560
+    }
    }
   },
   {

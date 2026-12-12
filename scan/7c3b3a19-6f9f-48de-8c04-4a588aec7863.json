@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://gumball-game.dmti.cloud/en/main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "gumball-game.dmti.cloud/en/assets.swf",
@@ -28,7 +29,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 69,
+     "big": 8,
+     "maxSide": 1919,
+     "pixels": 3028960
+    }
    }
   },
   {
@@ -81,7 +91,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -108,7 +133,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

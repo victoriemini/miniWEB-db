@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/fellowship-of-the-things/demo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/gumball/fellowship-of-the-things/demo.swf",
@@ -56,7 +57,51 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "B",
+     "C",
+     "E",
+     "F",
+     "G",
+     "I",
+     "J",
+     "L",
+     "M",
+     "N",
+     "O",
+     "P",
+     "R",
+     "T",
+     "U",
+     "V",
+     "W",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -97,7 +142,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 32,
+     "big": 7,
+     "maxSide": 800,
+     "pixels": 3014433
+    }
    }
   },
   {
@@ -119,7 +173,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 0,
+     "maxSide": 232,
+     "pixels": 166267
+    }
    }
   },
   {
@@ -141,7 +204,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -168,7 +240,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   },
   {
@@ -222,7 +303,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 93,
+     "big": 11,
+     "maxSide": 800,
+     "pixels": 5699178
+    }
    }
   },
   {
@@ -245,7 +344,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 124,
+     "big": 32,
+     "maxSide": 800,
+     "pixels": 6701213
+    }
    }
   },
   {
@@ -268,7 +376,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 100,
+     "pixels": 41733
+    }
    }
   },
   {
@@ -290,7 +407,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -312,7 +438,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 105,
+     "big": 0,
+     "maxSide": 292,
+     "pixels": 512638
+    }
    }
   },
   {
@@ -334,7 +469,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 131,
+     "big": 0,
+     "maxSide": 184,
+     "pixels": 573035
+    }
    }
   },
   {
@@ -356,7 +500,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 124,
+     "big": 1,
+     "maxSide": 256,
+     "pixels": 613090
+    }
    }
   },
   {
@@ -378,7 +531,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 157,
+     "big": 0,
+     "maxSide": 256,
+     "pixels": 791326
+    }
    }
   },
   {
@@ -400,7 +562,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 121,
+     "big": 0,
+     "maxSide": 229,
+     "pixels": 666857
+    }
    }
   },
   {
@@ -422,7 +593,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 170,
+     "big": 0,
+     "maxSide": 256,
+     "pixels": 933534
+    }
    }
   },
   {
@@ -444,7 +624,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 121,
+     "big": 0,
+     "maxSide": 229,
+     "pixels": 666857
+    }
    }
   },
   {
@@ -591,7 +780,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 59,
+     "big": 0,
+     "maxSide": 64,
+     "pixels": 229766
+    }
    }
   },
   {
@@ -613,7 +811,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 42,
+     "big": 0,
+     "maxSide": 64,
+     "pixels": 160134
+    }
    }
   },
   {
@@ -635,7 +842,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 44,
+     "big": 0,
+     "maxSide": 64,
+     "pixels": 168326
+    }
    }
   },
   {
@@ -657,7 +873,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 27,
+     "big": 0,
+     "maxSide": 64,
+     "pixels": 87902
+    }
    }
   },
   {

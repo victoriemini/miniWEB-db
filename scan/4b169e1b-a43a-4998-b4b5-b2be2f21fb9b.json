@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/walmart.roll.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/walmart.roll.swf",
@@ -25,7 +26,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 0,
+     "maxSide": 225,
+     "pixels": 178282
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.toongames.com/game_files/nick/transformers-prime-puzzles/PuzzleGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.toongames.com/game_files/nick/transformers-prime-puzzles/assetsuitcase/xml/game.xml",
@@ -59,7 +60,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 35,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1084779
+    }
    }
   }
  ]

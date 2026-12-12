@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/sky-streaker/beta3.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/gumball/sky-streaker/beta3.swf",
@@ -52,7 +53,19 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 26,
+     "maxSide": 748,
+     "pixels": 5880933
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/files/games/2078/JohnnyBravo_returntosender.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.co.uk/files/games/2078/JohnnyBravo_returntosender.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 1076,
+     "pixels": 4898450
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 1076,
+     "pixels": 4898450
+    }
    }
   },
   {
@@ -63,7 +82,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 1076,
+     "pixels": 4898450
+    }
    }
   }
  ]

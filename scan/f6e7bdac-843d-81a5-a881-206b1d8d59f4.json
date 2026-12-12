@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.thisispop.com/archive/naruto3/naruto3.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.thisispop.com/archive/naruto3/characters.xml",
@@ -43,7 +44,23 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "1",
+     "M",
+     "Y"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 638,
+     "big": 23,
+     "maxSide": 722,
+     "pixels": 7596895
+    }
    }
   },
   {
@@ -63,7 +80,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/video/gen/test.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -428,7 +456,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 177,
+     "big": 0,
+     "maxSide": 42,
+     "pixels": 312228
+    }
    }
   },
   {
@@ -448,7 +485,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 226,
+     "big": 0,
+     "maxSide": 42,
+     "pixels": 398664
+    }
    }
   },
   {
@@ -468,7 +514,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 474,
+     "big": 0,
+     "maxSide": 42,
+     "pixels": 836136
+    }
    }
   }
  ]

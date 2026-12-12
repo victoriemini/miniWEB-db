@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/RollerCoaster.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/billymandy/rollercoasterofhorrors/levels/dataTracks.xml",
@@ -234,7 +235,29 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "G",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://dsl.org/copyleft/dsl.txt"
+    ],
+    "bitmaps": {
+     "count": 116,
+     "big": 73,
+     "maxSide": 1171,
+     "pixels": 15765581
+    }
    }
   },
   {

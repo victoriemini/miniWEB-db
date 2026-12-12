@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/maxsteel/juego_archivos.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/maxsteel/juego_archivos.swf",
@@ -37,7 +38,18 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.typography.com"
+    ],
+    "bitmaps": {
+     "count": 42,
+     "big": 21,
+     "maxSide": 1680,
+     "pixels": 5504166
+    }
    }
   }
  ]

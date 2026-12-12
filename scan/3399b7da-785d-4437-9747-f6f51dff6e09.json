@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201404_caprisun/bike.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201404_caprisun/bike.swf",
@@ -48,7 +49,22 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 9,
+     "maxSide": 1778,
+     "pixels": 3771715
+    }
    }
   }
  ]

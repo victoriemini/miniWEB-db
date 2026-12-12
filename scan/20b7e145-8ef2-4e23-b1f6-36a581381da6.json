@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/cc_giftime/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/toonla/english/play/cc_giftime/game.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 180,
+     "pixels": 32661
+    }
    }
   },
   {
@@ -47,7 +57,16 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 180,
+     "pixels": 32661
+    }
    }
   }
  ]

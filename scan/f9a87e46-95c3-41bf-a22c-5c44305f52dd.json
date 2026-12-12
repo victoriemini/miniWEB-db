@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.v-ro.com/work/Digi_dojo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.v-ro.com/work/Digi_dojo.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 0,
+     "maxSide": 166,
+     "pixels": 91880
+    }
    }
   }
  ]

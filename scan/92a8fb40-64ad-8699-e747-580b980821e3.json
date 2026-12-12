@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/savagepursuit/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "f.kbhgames.com/2015/10/ben_10_savage_pursuit.swf",
@@ -32,7 +33,30 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "D"
+    ],
+    "saves": false,
+    "urls": [
+     "http://ns.interwoven.com/mediabin/1.0/'><iX:changes><rdf:Bag><rdf:li>tag,2007-10-17T20:03:35Z,1,c</rdf:li></rdf:Bag></iX:changes></rdf:Description></rdf:RDF>",
+     "http://ns.interwoven.com/mediabin/1.0/'><mbn:tag>#MB%:{10AE08F4-D995-4F60-9DD9-1003C80BA97D}TWD-MBAS01:%MB#</mbn:tag></rdf:Description>",
+     "http://www.cartoonnetwork.com/games/ben10/savagepursuit/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 74,
+     "big": 6,
+     "maxSide": 800,
+     "pixels": 1994624
+    }
    }
   },
   {
@@ -63,7 +87,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -103,7 +140,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -133,7 +183,28 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "D"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/ben10/savagepursuit/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 73,
+     "big": 5,
+     "maxSide": 800,
+     "pixels": 1751739
+    }
    }
   },
   {
@@ -168,7 +239,28 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "D"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/ben10/savagepursuit/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 73,
+     "big": 5,
+     "maxSide": 800,
+     "pixels": 1751739
+    }
    }
   },
   {
@@ -188,7 +280,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

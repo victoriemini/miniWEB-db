@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.numuki.com/total-drama/games/up-the-creek.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.numuki.com/total-drama/games/up-the-creek.swf",
@@ -59,7 +60,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 65,
+     "big": 13,
+     "maxSide": 600,
+     "pixels": 1907387
+    }
    }
   }
  ]

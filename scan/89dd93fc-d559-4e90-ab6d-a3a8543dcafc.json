@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/gerald/game/connectdots/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/gerald/game/connectdots/game.swf",
@@ -25,7 +26,16 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 1000,
+     "pixels": 1618768
+    }
    }
   }
  ]

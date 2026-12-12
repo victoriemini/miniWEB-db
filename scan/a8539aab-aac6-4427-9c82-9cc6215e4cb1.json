@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/Flintstones-PaintAPicture.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/Flintstones-PaintAPicture.swf",
@@ -37,7 +38,19 @@
     ],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 736,
+     "pixels": 41676
+    }
    }
   }
  ]

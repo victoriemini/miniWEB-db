@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/EEnESpinStadium/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/EEnESpinStadium/game.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 1,
+     "maxSide": 432,
+     "pixels": 221319
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 1,
+     "maxSide": 432,
+     "pixels": 221319
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonnetwork.com.au/asp/knd/main/index.asp",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ar.atwola.com/file/adsEnd.js",
@@ -39,7 +40,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 2,
+     "maxSide": 818,
+     "pixels": 541818
+    }
    }
   },
   {
@@ -61,7 +71,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 733,
+     "pixels": 508111
+    }
    }
   },
   {
@@ -83,7 +102,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 710,
+     "pixels": 508182
+    }
    }
   },
   {
@@ -105,7 +133,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 733,
+     "pixels": 482792
+    }
    }
   },
   {
@@ -127,7 +164,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 582302
+    }
    }
   },
   {
@@ -149,7 +195,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 1,
+     "maxSide": 607,
+     "pixels": 256826
+    }
    }
   },
   {
@@ -176,7 +231,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 1,
+     "maxSide": 610,
+     "pixels": 282345
+    }
    }
   },
   {
@@ -198,7 +262,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 0,
+     "maxSide": 341,
+     "pixels": 142636
+    }
    }
   },
   {
@@ -220,7 +293,18 @@
     "mouse": [],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/knd/index.html"
+    ],
+    "bitmaps": {
+     "count": 196,
+     "big": 16,
+     "maxSide": 600,
+     "pixels": 3661664
+    }
    }
   },
   {
@@ -240,7 +324,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 240600
+    }
    }
   },
   {
@@ -260,7 +353,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 9,
+     "maxSide": 609,
+     "pixels": 2183200
+    }
    }
   },
   {
@@ -282,7 +384,16 @@
     "mouse": [],
     "labels": [
      "Loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 7,
+     "maxSide": 606,
+     "pixels": 1693024
+    }
    }
   },
   {
@@ -302,7 +413,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1680000
+    }
    }
   },
   {
@@ -324,7 +444,16 @@
     "mouse": [],
     "labels": [
      "Loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 1930000
+    }
    }
   },
   {
@@ -344,7 +473,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1440000
+    }
    }
   },
   {
@@ -371,7 +509,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 619,
+     "pixels": 286144
+    }
    }
   },
   {
@@ -391,7 +538,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -411,7 +567,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 0,
+     "maxSide": 38,
+     "pixels": 27750
+    }
    }
   },
   {

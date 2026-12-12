@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/littlerobots/game/catchmeifyoucan/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/littlerobots/game/catchmeifyoucan/game.swf",
@@ -27,7 +28,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 891825
+    }
    }
   }
  ]

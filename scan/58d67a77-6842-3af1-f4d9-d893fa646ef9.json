@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/eds/namegenerator/eds_6.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/eds/namegenerator/eds_6.swf",
@@ -26,7 +27,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 1267070
+    }
    }
   }
  ]

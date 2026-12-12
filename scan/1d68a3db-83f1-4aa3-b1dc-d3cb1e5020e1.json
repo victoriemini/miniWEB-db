@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/turbo/index_spa.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/turbo/index_por.html",
@@ -68,7 +69,29 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/turbo/enviar_email_padre_por.phpEhttp://virtual.cemece.com.ar/cartoon/turbo/enviar_email_padre_spa.php",
+     "http://virtual.cemece.com.ar/cartoon/turbo/grabar.php",
+     "http://www.cartoonnetworklatam.com/turbo/legalespor.html8http://www.cartoonnetworklatam.com/turbo/legalesspa.html"
+    ],
+    "bitmaps": {
+     "count": 24,
+     "big": 8,
+     "maxSide": 2200,
+     "pixels": 2559410
+    }
    }
   },
   {
@@ -123,7 +146,29 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/turbo/enviar_email_padre_por.phpEhttp://virtual.cemece.com.ar/cartoon/turbo/enviar_email_padre_spa.php",
+     "http://virtual.cemece.com.ar/cartoon/turbo/grabar.php",
+     "http://www.cartoonnetworklatam.com/turbo/legalespor.html8http://www.cartoonnetworklatam.com/turbo/legalesspa.html"
+    ],
+    "bitmaps": {
+     "count": 24,
+     "big": 8,
+     "maxSide": 2200,
+     "pixels": 2559410
+    }
    }
   }
  ]

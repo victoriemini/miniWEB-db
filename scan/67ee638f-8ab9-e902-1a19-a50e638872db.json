@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://syd.gamib.com/x/halZSK/halZSK.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "syd.gamib.com/x/halZSK/card1.swf",
@@ -26,7 +27,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 497000
+    }
    }
   },
   {
@@ -48,7 +58,16 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 257000
+    }
    }
   },
   {
@@ -70,7 +89,16 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 257000
+    }
    }
   },
   {
@@ -97,7 +125,16 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -125,7 +162,18 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -154,7 +202,18 @@
     "labels": [
      "Loader",
      "introload"
-    ]
+    ],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -179,7 +238,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 242,
+     "pixels": 17908
+    }
    }
   },
   {
@@ -207,7 +278,19 @@
      "intro1",
      "intro2",
      "intro3"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://ns.interwoven.com/mediabin/1.0/'>",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 365265
+    }
    }
   },
   {
@@ -232,7 +315,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1672,
+     "pixels": 1855868
+    }
    }
   },
   {
@@ -257,7 +349,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 1672,
+     "pixels": 1834320
+    }
    }
   },
   {
@@ -282,7 +383,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1672,
+     "pixels": 2777944
+    }
    }
   },
   {
@@ -307,7 +417,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 0,
+     "maxSide": 99,
+     "pixels": 24674
+    }
    }
   },
   {
@@ -332,7 +451,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -352,7 +480,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -372,7 +509,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -392,7 +538,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -412,7 +567,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

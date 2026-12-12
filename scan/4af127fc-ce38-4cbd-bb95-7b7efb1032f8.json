@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/koolaid.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201004_koolaid/assets/player.swf",
@@ -39,7 +40,19 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://plugins.longtailvideo.com/",
+     "http://www.longtailvideo.com/players/jw-flv-player/"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -61,7 +74,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 118,
+     "big": 112,
+     "maxSide": 800,
+     "pixels": 14486491
+    }
    }
   },
   {
@@ -83,7 +105,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 114,
+     "big": 103,
+     "maxSide": 1000,
+     "pixels": 11838491
+    }
    }
   },
   {
@@ -105,7 +136,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 104,
+     "big": 94,
+     "maxSide": 631,
+     "pixels": 7610903
+    }
    }
   },
   {
@@ -127,7 +169,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 49,
+     "big": 49,
+     "maxSide": 631,
+     "pixels": 4001900
+    }
    }
   },
   {
@@ -165,7 +216,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201004_koolaid/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.funisinthefizz.com$Clicked"
+    ],
+    "bitmaps": {
+     "count": 51,
+     "big": 38,
+     "maxSide": 1665,
+     "pixels": 4892361
+    }
    }
   }
  ]

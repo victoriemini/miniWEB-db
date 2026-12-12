@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201404_caprisun/bike.html",
@@ -52,7 +53,22 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 9,
+     "maxSide": 1778,
+     "pixels": 3771715
+    }
    }
   },
   {
@@ -103,7 +119,18 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 112,
+     "big": 77,
+     "maxSide": 1778,
+     "pixels": 10546184
+    }
    }
   },
   {
@@ -163,7 +190,37 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ht.cdn.turner.com/toon/big/promos/201404_caprisun/spot.mp4",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/01/incrediblecrew_clip_108_01_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/02/incrediblecrew_clip_107_03_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/02/incrediblecrew_clip_109_01_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/02/incrediblecrew_clip_109_02_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/02/incrediblecrew_music_107_01_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/04/incrediblecrew_clip_108_03_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/04/incrediblecrew_clip_108_04_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/04/incrediblecrew_clip_108_05_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/04/incrediblecrew_clip_110_02_CNVHD.flv",
+     "http://ht2.cdn.turner.com/toon/big/protected_auth_!/cnvideo/2013/04/incrediblecrew_music_108_01_CNVHD.flv",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 29,
+     "big": 7,
+     "maxSide": 1300,
+     "pixels": 2102330
+    }
    }
   },
   {
@@ -213,7 +270,23 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 90,
+     "big": 75,
+     "maxSide": 3073,
+     "pixels": 139701445
+    }
    }
   },
   {
@@ -271,7 +344,27 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ht.cdn.turner.com/toon/big/promos/201404_caprisun/",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 106,
+     "big": 79,
+     "maxSide": 1778,
+     "pixels": 11717592
+    }
    }
   },
   {
@@ -308,7 +401,18 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 48,
+     "big": 42,
+     "maxSide": 1778,
+     "pixels": 5478828
+    }
    }
   },
   {
@@ -362,7 +466,28 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ht.cdn.turner.com/toon/big/promos/201404_caprisun/",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.caprisun.com/kvp"
+    ],
+    "bitmaps": {
+     "count": 32,
+     "big": 9,
+     "maxSide": 1778,
+     "pixels": 3285076
+    }
    }
   },
   {
@@ -385,7 +510,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

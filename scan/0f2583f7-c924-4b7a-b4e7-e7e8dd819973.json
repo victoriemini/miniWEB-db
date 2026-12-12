@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/LeagueOfSuperEvil-AirVoltar.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/LeagueOfSuperEvil-AirVoltar.swf",
@@ -49,7 +50,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 1575,
+     "pixels": 1992567
+    }
    }
   }
  ]

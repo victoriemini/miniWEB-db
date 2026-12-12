@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com.br/promos/turma_monica/tools/flash/turma.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/promos/turma_monica/tools/flash/turma.swf",
@@ -25,7 +26,20 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com.br/",
+     "http://www.cartoonnetwork.com.br/watch/video_clips/sources/monica_new_01.smil",
+     "http://www.monica.com.br/"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 0,
+     "maxSide": 22,
+     "pixels": 1848
+    }
    }
   }
  ]

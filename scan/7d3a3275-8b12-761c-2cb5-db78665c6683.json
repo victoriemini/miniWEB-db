@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/chowder/moldrush/MoldRush.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/chowder/moldrush/Constants.xml",
@@ -56,7 +57,25 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "L",
+     "N",
+     "X"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 409,
+     "big": 6,
+     "maxSide": 2300,
+     "pixels": 7236939
+    }
    }
   },
   {
@@ -81,7 +100,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/TestGame"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

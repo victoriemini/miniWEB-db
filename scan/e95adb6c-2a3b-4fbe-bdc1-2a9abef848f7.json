@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/target_slammin_action/PPF_Target_Slammin_Action_hack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/target_slammin_action/PPF_Target_Slammin_Action.swf",
@@ -32,7 +33,18 @@
     "labels": [
      "intro",
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_2_0.swf"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 850,
+     "pixels": 605017
+    }
    }
   },
   {
@@ -63,7 +75,18 @@
     "labels": [
      "intro",
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_2_0.swf"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 850,
+     "pixels": 605017
+    }
    }
   }
  ]

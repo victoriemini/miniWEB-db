@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201008_nerfsports/AC_RunActiveContent.js",
@@ -63,7 +64,30 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/201008_nerfsports/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.nerf.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 131,
+     "big": 98,
+     "maxSide": 1400,
+     "pixels": 16991975
+    }
    }
   },
   {
@@ -94,7 +118,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -117,7 +150,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

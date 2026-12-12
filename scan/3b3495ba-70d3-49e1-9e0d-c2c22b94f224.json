@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkasia.com/games/flapjack/mad_fling/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetworkasia.com/games/flapjack/mad_fling/game.swf",
@@ -31,7 +32,28 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1"
+    ],
+    "saves": true,
+    "urls": [
+     "http://members.aol.com/fontner",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.fontdiner.com",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 64,
+     "big": 10,
+     "maxSide": 1585,
+     "pixels": 4197079
+    }
    }
   }
  ]

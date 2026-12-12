@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/meatmayor/ppg_rev.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/meatmayor/ppg_rev.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "introduction"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 432,
+     "pixels": 285552
+    }
    }
   },
   {
@@ -45,7 +55,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 432,
+     "pixels": 285552
+    }
    }
   },
   {
@@ -65,7 +84,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 432,
+     "pixels": 285552
+    }
    }
   },
   {
@@ -85,7 +113,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 432,
+     "pixels": 285552
+    }
    }
   },
   {
@@ -105,7 +142,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 432,
+     "pixels": 285552
+    }
    }
   }
  ]

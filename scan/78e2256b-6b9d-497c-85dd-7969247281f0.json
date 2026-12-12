@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/rollerghosterride/rollerghosterride.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/rollerghosterride/rollerghosterride.swf",
@@ -32,7 +33,21 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 71,
+     "big": 20,
+     "maxSide": 1550,
+     "pixels": 5097322
+    }
    }
   }
  ]

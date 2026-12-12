@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201312_nerf_rapidstrike/mainLoader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/analytics/cartoon/ais.js",
@@ -38,7 +39,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 277,
+     "pixels": 35179
+    }
    }
   },
   {
@@ -84,7 +94,21 @@
      "mouseX",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201312_nerf_rapidstrike/",
+     "http://www.cartoonnetwork.com/promos/201312_nerf_rapidstrike/index.html",
+     "http://www.cartoonnetwork.com/redirects/index.html?http://www.hasbro.com/nerf/en_us/",
+     "http://xspf.org/ns/0/\"'<?xml"
+    ],
+    "bitmaps": {
+     "count": 15,
+     "big": 6,
+     "maxSide": 950,
+     "pixels": 2108627
+    }
    }
   },
   {

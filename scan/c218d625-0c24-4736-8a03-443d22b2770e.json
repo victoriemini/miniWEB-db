@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/sewer-sweater-search/LaCajaCN_v0.0.51_RC1_EN.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/gumball/sewer-sweater-search/LaCajaCN_v0.0.51_RC1_EN.swf",
@@ -83,7 +84,25 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://chimangogames.com/",
+     "http://en.wikipedia.org/wiki/ISO_639-1",
+     "http://en.wikipedia.org/wiki/Public_domain?",
+     "http://www.codeandweb.com/texturepacker-->",
+     "http://www.famfamfam.com/lab/icons/flags/q%E"
+    ],
+    "bitmaps": {
+     "count": 90,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

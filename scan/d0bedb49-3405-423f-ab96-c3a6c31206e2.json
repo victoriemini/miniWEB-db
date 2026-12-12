@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://files.gameshero.com/game/49d/037/49d037fc768f36df/data/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.gameshero.com/game/49d/037/49d037fc768f36df/data/game.swf",
@@ -65,7 +66,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://armor.ag/MoreGames\"http://www.facebook.com/ArmorGames",
+     "http://www.fatorcaos.com.br",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 232,
+     "big": 44,
+     "maxSide": 3600,
+     "pixels": 15093818
+    }
    }
   },
   {
@@ -93,7 +113,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.jogosdaescola.com.br/wp-content/uploads/games/custom/S/segura_essas_goiabas.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.jogosdaescola.com.br/wp-content/uploads/games/custom/S/segura_essas_goiabas.swf",
@@ -54,7 +55,20 @@
     "labels": [
      "loading",
      "loading_out"
-    ]
+    ],
+    "keycodes": [
+     "Escape",
+     "Down",
+     "P"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 694,
+     "pixels": 2003424
+    }
    }
   }
  ]

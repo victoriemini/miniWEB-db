@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.boomerangtv.co.uk/dynamic/web_game/00000001/1439/desktop_game/achieveGame.swf",
@@ -53,7 +54,31 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "0",
+     "9",
+     "A",
+     "D",
+     "P",
+     "S",
+     "W",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -80,7 +105,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 67,
+     "big": 19,
+     "maxSide": 750,
+     "pixels": 4457569
+    }
    }
   },
   {
@@ -191,7 +225,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   },
   {
@@ -215,7 +258,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -257,7 +309,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 396,
+     "big": 59,
+     "maxSide": 688,
+     "pixels": 17285240
+    }
    }
   },
   {

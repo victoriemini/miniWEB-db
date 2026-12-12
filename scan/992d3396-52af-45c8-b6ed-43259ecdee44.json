@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com.au/game/chowder/websafe/chowder_websafe.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.au/game/chowder/websafe/chowder_websafe.swf",
@@ -25,7 +26,19 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 47,
+     "big": 12,
+     "maxSide": 1208,
+     "pixels": 5540130
+    }
    }
   }
  ]

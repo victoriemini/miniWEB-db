@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/ben10/foreverdefense/mainBenAF.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/ben10/foreverdefense/Level.xml",
@@ -74,7 +75,25 @@
     "labels": [
      "INTRO",
      "LOADER"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down",
+     "C",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 598747
+    }
    }
   },
   {

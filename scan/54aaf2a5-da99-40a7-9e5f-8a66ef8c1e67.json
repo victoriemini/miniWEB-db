@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/gerald/game/swirlygig/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/gerald/game/swirlygig/game.swf",
@@ -25,7 +26,18 @@
      "Key"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 471848
+    }
    }
   }
  ]

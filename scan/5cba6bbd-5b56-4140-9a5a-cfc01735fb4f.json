@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/teen-titans-go/titanic-heartbreak/titanic-heartbreak.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/teen-titans-go/titanic-heartbreak/titanic-heartbreak.swf",
@@ -73,7 +74,32 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "D",
+     "R",
+     "S",
+     "W"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.linotypelibrary.com",
+     "http://www.shyfonts.comhttp://www.shyfonts.com"
+    ],
+    "bitmaps": {
+     "count": 203,
+     "big": 4,
+     "maxSide": 640,
+     "pixels": 1228800
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/total-drama/total-pandamonium/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/total-drama/total-pandamonium/game.swf",
@@ -57,7 +58,20 @@
     "labels": [
      "intro",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 16,
+     "maxSide": 1615,
+     "pixels": 5769462
+    }
    }
   }
  ]

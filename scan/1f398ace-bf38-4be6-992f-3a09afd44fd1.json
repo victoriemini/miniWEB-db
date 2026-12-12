@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/littlerobots/game/picturepairs/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/littlerobots/game/picturepairs/game.swf",
@@ -26,7 +27,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "S",
+     "T"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 6,
+     "maxSide": 1611,
+     "pixels": 3523957
+    }
    }
   }
  ]

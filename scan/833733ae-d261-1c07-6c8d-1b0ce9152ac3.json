@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-2375/codename-kids-next-door-operation-tommy.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-2375/codename-kids-next-door-operation-tommy.swf",
@@ -29,7 +30,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 72,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 963525
+    }
    }
   },
   {
@@ -55,7 +69,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 68,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 926865
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/adventure-time/flambos-inferno/FlambosInferno.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/adventure-time/flambos-inferno/FlambosInferno.swf",
@@ -64,7 +65,31 @@
     "labels": [
      "loader",
      "podgeSplash"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://localhost/1http://www.kongregate.com/flash/API_AS3_Local.swf",
+     "http://website.com/game/whatever?leaderboard=",
+     "http://www.podgeworld.com/?ref=+http://www.thepodge.co.uk/playfirebug2.html.http://www.thepodge.co.uk/podgeworld.html?ref=",
+     "http://www.thepodge.co.uk",
+     "http://www.thepodge.co.uk/Bhttp://www.thepodge.co.uk/ajax/awardusertournamentpoints_flash.php6http://www.thepodge.co.uk/ajax/gethighscores_flash.php2http://www.thepodg",
+     "http://www.thepodge.co.uk/ajax/getusertournamentdata_flash.php4http://www.thepodge.co.uk/ajax/savehiscore_flash.php2http://www.thepodge.co.uk/ajax/sendshout_flash.php"
+    ],
+    "bitmaps": {
+     "count": 963,
+     "big": 14,
+     "maxSide": 950,
+     "pixels": 6374993
+    }
    }
   }
  ]

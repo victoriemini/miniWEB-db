@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/adventure-time/fionna-fights/FionnaFights.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/fionna-fights/uk/fionnafights-080718-en/javascript/bonus.js",
@@ -211,7 +212,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1228425
+    }
    }
   }
  ]

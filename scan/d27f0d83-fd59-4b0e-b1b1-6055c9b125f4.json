@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static2.cartoonnetwork.asia/game/en/johnny_test/tests_of_time/achievegame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static2.cartoonnetwork.asia/game/en/johnny_test/tests_of_time/achievegame.swf",
@@ -31,7 +32,23 @@
     "labels": [
      "intro",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "P"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 798,
+     "pixels": 1130068
+    }
    }
   }
  ]

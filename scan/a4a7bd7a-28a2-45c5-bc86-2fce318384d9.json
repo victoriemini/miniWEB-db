@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.andkon.com/arcade/shooter/twinpower/twinpower2.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.andkon.com/arcade/shooter/twinpower/twinpower2.swf",
@@ -29,7 +30,24 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 159,
+     "big": 10,
+     "maxSide": 602,
+     "pixels": 3079767
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/344/game/dance-of-doom/uk/danceofdoom-en/dr.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/344/game/dance-of-doom/uk/danceofdoom-en/dr.swf",
@@ -53,7 +54,19 @@
      "mouseX",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 583,
+     "big": 79,
+     "maxSide": 3641,
+     "pixels": 37166937
+    }
    }
   }
  ]

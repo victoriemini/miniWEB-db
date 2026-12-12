@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonnetwork.com.ph/ecard/shows/tom_and_jerry/ecard.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com.ph/ecard/shows/tom_and_jerry/ecard.swf",
@@ -35,7 +36,25 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/ecard/1.0/ecardsvc.php",
+     "http://api.cartoonnetworkasia.com/ecard/exporter/BitmapExporter.php",
+     "http://localhost/BitmapExporter.php"
+    ],
+    "bitmaps": {
+     "count": 26,
+     "big": 13,
+     "maxSide": 602,
+     "pixels": 3188822
+    }
    }
   }
  ]

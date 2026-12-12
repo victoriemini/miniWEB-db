@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ninjago/legendary-ninja-battles/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ninjago/legendary-ninja-battles/game.swf",
@@ -67,7 +68,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 669,
+     "big": 119,
+     "maxSide": 2038,
+     "pixels": 35233614
+    }
    }
   }
  ]

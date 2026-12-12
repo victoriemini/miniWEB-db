@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/TransformersGenerator/Transformers%20-%20Generator.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/TransformersGenerator/Transformers - Generator.swf",
@@ -25,7 +26,18 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 51,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1092642
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/2477/original/cannonball_follies_3_cold_front.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/2477/original/cannonball_follies_3_cold_front.swf",
@@ -29,7 +30,23 @@
     "labels": [
      "loading",
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "Q"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 167,
+     "pixels": 22378
+    }
    }
   }
  ]

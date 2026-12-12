@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/powerpuffSpotTheDifference/powerpuff_girls_z_spot_the_difference.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "api.cartoonnetworkasia.com/crossdomain.xml",
@@ -35,7 +36,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 10,
+     "maxSide": 600,
+     "pixels": 1121477
+    }
    }
   },
   {
@@ -60,7 +70,19 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php",
+     "http://hkinteractive.turner.com/api/tracking/2.0/tracksvc.php"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

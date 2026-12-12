@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/fosters/eggscramble/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.it/games/content/cocoseggscramble/game.swf",
@@ -29,7 +30,19 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 775390
+    }
    }
   },
   {
@@ -52,7 +65,16 @@
     "labels": [
      "loadingGame",
      "loadingThis"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -83,7 +105,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 775390
+    }
    }
   },
   {
@@ -106,7 +140,16 @@
     "labels": [
      "loadingGame",
      "loadingThis"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -136,7 +179,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 543790
+    }
    }
   },
   {
@@ -161,7 +216,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 775390
+    }
    }
   }
  ]

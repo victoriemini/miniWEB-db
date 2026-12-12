@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/krakkenattack/krakken_attack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/krakkenattack/krakken_attack.swf",
@@ -30,7 +31,18 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 30,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 1555286
+    }
    }
   }
  ]

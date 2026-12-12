@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static2.cartoonnetwork.asia/game/en/adventure_time/blind-finned2/blindfinned2.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "api.cartoonnetworkasia.com/crossdomain.xml",
@@ -70,7 +71,22 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracksvc.php5regional_gameplay_20100630/regional_gameplay_20100630",
+     "http://games.cartoonnetworkasia.com/xml/app/",
+     "http://localhost/blindfinned2/"
+    ],
+    "bitmaps": {
+     "count": 300,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

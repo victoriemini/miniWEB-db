@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://CartoonNetwork4Pack/splashback.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "CartoonNetwork4Pack/data/levels.xml",
@@ -40,7 +41,37 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Ctrl",
+     "Space",
+     "0",
+     "1",
+     "2",
+     "7",
+     "8",
+     "9",
+     "B",
+     "C",
+     "D",
+     "F",
+     "H",
+     "R",
+     "V",
+     "W",
+     ",",
+     "."
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/powerplay/index.html"
+    ],
+    "bitmaps": {
+     "count": 280,
+     "big": 107,
+     "maxSide": 800,
+     "pixels": 36563250
+    }
    }
   }
  ]

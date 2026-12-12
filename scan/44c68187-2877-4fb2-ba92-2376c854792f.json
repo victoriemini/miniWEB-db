@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201311_transformers_construct-bots/mainLoader.swf?rand=1234",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201311_transformers_construct-bots/mainLoader.swf",
@@ -28,7 +29,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -73,7 +83,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201311_transformers_construct-bots/",
+     "http://www.cartoonnetwork.com/promos/201311_transformers_construct-bots/index.html",
+     "http://www.cartoonnetwork.com/redirects/index.html?http://www.hasbro.com/transformers/en_us/construct-bots/",
+     "http://xspf.org/ns/0/\"'<?xml"
+    ],
+    "bitmaps": {
+     "count": 100,
+     "big": 3,
+     "maxSide": 950,
+     "pixels": 2654639
+    }
    }
   }
  ]

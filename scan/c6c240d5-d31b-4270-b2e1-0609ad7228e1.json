@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.play-games.com/files/swf/Toonix-Food-Fight_1438629379.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.play-games.com/files/swf/Toonix-Food-Fight_1438629379.swf",
@@ -36,7 +37,26 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "P",
+     "S"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_2_0.swf"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 7,
+     "maxSide": 3124,
+     "pixels": 24500324
+    }
    }
   }
  ]

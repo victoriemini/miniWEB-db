@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cdn.wowsomegames.com/swf/Scooby-Doo-The-Last-Act.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cdn.wowsomegames.com/swf/Scooby-Doo-The-Last-Act.swf",
@@ -28,7 +29,21 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Right",
+     "H",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 17,
+     "maxSide": 3886,
+     "pixels": 12117156
+    }
    }
   }
  ]

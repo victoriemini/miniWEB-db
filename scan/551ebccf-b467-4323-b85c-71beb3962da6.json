@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/LaughTrapped/Squirrel%20Boy%20-%20Laugh%20Trapped.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/LaughTrapped/asia version/cn_5sec_as2.swf",
@@ -26,7 +27,18 @@
      "onMouseDown",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetworkasia.com?cid=sea_matchmove_squirrel_boy_laugh_trapped_20100514"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {
@@ -54,7 +66,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml",
+     "http://www.cartoonnetwork.com/games",
+     "http://www.cartoonnetwork.com/games\">other",
+     "http://www.cartoonnetwork.com/help/privacy.html\">See",
+     "http://www.cartoonnetworkasia.com?cid=sea_matchmove_squirrel_boy_laugh_trapped_20100514"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 2037830
+    }
    }
   },
   {
@@ -88,7 +119,25 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml",
+     "http://www.cartoonnetwork.com/games",
+     "http://www.cartoonnetwork.com/games\">other",
+     "http://www.cartoonnetwork.com/help/privacy.html\">See"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 2037830
+    }
    }
   },
   {

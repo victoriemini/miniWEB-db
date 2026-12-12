@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/labl.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "thisispop.com/archive/cn-minigames/orbit_02/games/labg.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 26,
+     "big": 0,
+     "maxSide": 162,
+     "pixels": 178450
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 157,
+     "pixels": 21285
+    }
    }
   }
  ]

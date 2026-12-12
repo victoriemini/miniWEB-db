@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/total-drama/freezer-burn/Freezer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/total-drama/freezer-burn/Freezer.swf",
@@ -52,7 +53,22 @@
     "labels": [
      "intro",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 669,
+     "pixels": 887103
+    }
    }
   }
  ]

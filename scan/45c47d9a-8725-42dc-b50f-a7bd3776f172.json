@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/games/content/cartoonsoundboard/soundboard.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.it/games/content/cartoonsoundboard/soundboard.swf",
@@ -25,7 +26,16 @@
      "_xmouse",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 121,
+     "big": 7,
+     "maxSide": 2061,
+     "pixels": 3296258
+    }
    }
   },
   {
@@ -49,7 +59,16 @@
      "_xmouse",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 129,
+     "big": 6,
+     "maxSide": 2061,
+     "pixels": 2427456
+    }
    }
   }
  ]

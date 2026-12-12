@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/folders/200806/game_lalazip1414973347970818/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/images/folders/200806/game_lalazip1414973347970818/game.swf",
@@ -52,7 +53,19 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 65,
+     "big": 16,
+     "maxSide": 2167,
+     "pixels": 6126503
+    }
    }
   },
   {

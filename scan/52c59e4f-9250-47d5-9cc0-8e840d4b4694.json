@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/mainLoader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201404_lunchables/loopd.swf",
@@ -57,7 +58,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/201404_Lunchables/",
+     "http://www.cartoonnetwork.com/promos/201404_Lunchables/index.html",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://kids.lunchables.com/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://kids.lunchables.com/k-catch",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 36,
+     "big": 5,
+     "maxSide": 950,
+     "pixels": 1710317
+    }
    }
   },
   {
@@ -77,7 +94,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -97,7 +123,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -117,7 +152,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -153,7 +197,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 160,
+     "pixels": 18560
+    }
    }
   },
   {

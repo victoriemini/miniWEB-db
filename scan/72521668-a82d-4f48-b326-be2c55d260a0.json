@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/Krishna.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/roll_no21/demon_fight_multi/config.xml",
@@ -73,7 +74,31 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down",
+     "Delete"
+    ],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?",
+     "http://7it.gotoandplay.smartfoxserver:SmartFoxClient/uploadFile",
+     "http://api.cartoonnetworkasia.com",
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf",
+     "http://members.aol.com/fontner",
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 16,
+     "big": 3,
+     "maxSide": 4000,
+     "pixels": 11879544
+    }
    }
   },
   {

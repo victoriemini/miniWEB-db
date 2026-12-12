@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/BenSamurai.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ben-10/sumo-slammer-samurai/BenSamurai.swf",
@@ -76,7 +77,19 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 109,
+     "big": 16,
+     "maxSide": 1260,
+     "pixels": 5688315
+    }
    }
   },
   {
@@ -104,7 +117,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 35,
+     "big": 8,
+     "maxSide": 782,
+     "pixels": 1385101
+    }
    }
   },
   {
@@ -127,7 +149,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 38,
+     "big": 10,
+     "maxSide": 912,
+     "pixels": 1818225
+    }
    }
   },
   {
@@ -150,7 +181,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 8,
+     "maxSide": 782,
+     "pixels": 1390345
+    }
    }
   },
   {
@@ -173,7 +213,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 2,
+     "maxSide": 782,
+     "pixels": 358484
+    }
    }
   },
   {
@@ -196,7 +245,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 51,
+     "big": 1,
+     "maxSide": 1300,
+     "pixels": 905705
+    }
    }
   },
   {
@@ -219,7 +277,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 49,
+     "big": 1,
+     "maxSide": 1300,
+     "pixels": 891320
+    }
    }
   },
   {
@@ -242,7 +309,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 37,
+     "big": 1,
+     "maxSide": 1300,
+     "pixels": 782048
+    }
    }
   },
   {
@@ -265,7 +341,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 1,
+     "maxSide": 1300,
+     "pixels": 692427
+    }
    }
   },
   {
@@ -288,7 +373,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 73,
+     "big": 9,
+     "maxSide": 912,
+     "pixels": 1929151
+    }
    }
   },
   {
@@ -311,7 +405,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 51,
+     "big": 8,
+     "maxSide": 912,
+     "pixels": 1707492
+    }
    }
   },
   {
@@ -334,7 +437,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 51,
+     "big": 9,
+     "maxSide": 912,
+     "pixels": 1737500
+    }
    }
   },
   {
@@ -357,7 +469,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 2,
+     "maxSide": 1300,
+     "pixels": 754431
+    }
    }
   },
   {
@@ -377,7 +498,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

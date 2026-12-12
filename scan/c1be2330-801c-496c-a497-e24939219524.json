@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-1729/teen-titans-go-games-tower-lockdown.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-1729/teen-titans-go-games-tower-lockdown.swf",
@@ -53,7 +54,31 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Shift",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.kongregate.com/?src=spon&cm=psychout&haref=psychout",
+     "http://www.kongregate.com/flash/API_AS3_Local.swf",
+     "http://www.kongregate.com/games_for_your_site",
+     "http://www.kongregate.com/games_for_your_site/?src=spon&cm=psychout&haref=psychout",
+     "http://www.kongregate.com/pages/psychout-walkthrough/?src=spon&cm=psychout&haref=psychout"
+    ],
+    "bitmaps": {
+     "count": 45,
+     "big": 7,
+     "maxSide": 683,
+     "pixels": 1935593
+    }
    }
   }
  ]

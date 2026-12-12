@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket_course/ben10_ultimate_cricket_course.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static1.cartoonnetwork.asia/game/en/toon_cricket_ultimate_eleven/ultimate_cricket_course/ben10_ultimate_cricket_course.swf",
@@ -32,7 +33,21 @@
     ],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 6,
+     "maxSide": 1300,
+     "pixels": 1881021
+    }
    }
   }
  ]

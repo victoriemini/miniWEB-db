@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/mushroom-hunting/uk/atmushroomhunting-en-02062016/BubblegumElevator.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/mushroom-hunting/uk/atmushroomhunting-en-02062016/BubblegumElevator.swf",
@@ -78,7 +79,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://chimangogames.com/",
+     "http://en.wikipedia.org/wiki/ISO_639-1",
+     "http://en.wikipedia.org/wiki/Public_domain?",
+     "http://www.codeandweb.com/texturepacker",
+     "http://www.codeandweb.com/texturepacker-->",
+     "http://www.famfamfam.com/lab/icons/flags/q%E"
+    ],
+    "bitmaps": {
+     "count": 168,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

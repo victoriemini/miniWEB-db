@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/tda/braaains/Braaains.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/tda/braaains/Braaains.swf",
@@ -51,7 +52,20 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 7,
+     "maxSide": 2500,
+     "pixels": 9190000
+    }
    }
   }
  ]

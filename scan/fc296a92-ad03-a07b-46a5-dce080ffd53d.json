@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://images.neopets.com/games/g176_v8.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "images.neopets.com/games/g176_v8.swf",
@@ -26,7 +27,21 @@
     "labels": [
      "gotointro",
      "introframe"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://images.neopets.com/games/high_scores/include_movie.swf",
+     "http://www.neopets.com/process_click.phtml?item_id=949",
+     "http://www.neopets.com/process_click.phtml?item_id=949&nc_value=1",
+     "http://www.neopets.com/process_click.phtml?item_id=949&nc_value=2"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 787500
+    }
    }
   },
   {
@@ -46,7 +61,32 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://dev.neopets.com",
+     "http://images.neopets.com",
+     "http://images50.neopets.com",
+     "http://images50.neopets.com/",
+     "http://webdev.neopets.com",
+     "http://webdev.neopets.com/transcontent/gettranslationxml.phtml",
+     "http://www.neopets.com",
+     "http://www.neopets.com/",
+     "http://www.neopets.com/activate.phtml",
+     "http://www.neopets.com/challenges/challenge_list.phtml",
+     "http://www.neopets.com/games/cheatmonster.phtml",
+     "http://www.neopets.com/high_scores/fg_get_info.phtml?game_id=",
+     "http://www.neopets.com/loginpage.phtml",
+     "http://www.neopets.com/nc_track.phtml?type_id",
+     "http://www.neopets.com/signup_age.phtml"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

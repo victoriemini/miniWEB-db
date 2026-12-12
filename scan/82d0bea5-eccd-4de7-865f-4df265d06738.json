@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/jake%27s-tough-break/uk/jakestoughbreak/JakesToughBreak.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/jake's-tough-break/uk/jakestoughbreak/JakesToughBreak.swf",
@@ -46,7 +47,32 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "D",
+     "P",
+     "R",
+     "S",
+     "W"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://megalopolis-blog.com",
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 511,
+     "pixels": 160454
+    }
    }
   },
   {
@@ -90,7 +116,32 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "D",
+     "P",
+     "R",
+     "S",
+     "W"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://megalopolis-blog.com",
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 511,
+     "pixels": 160454
+    }
    }
   }
  ]

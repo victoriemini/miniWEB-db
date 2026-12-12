@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/344/game/escape-from-ninja-dojo/uk/ninjaacademy_cartoonnetwork_en/NinjaAcademy_CartoonNetwork_en.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/344/game/escape-from-ninja-dojo/uk/ninjaacademy_cartoonnetwork_en/NinjaAcademy_CartoonNetwork_en.swf",
@@ -76,7 +77,76 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "A",
+     "C",
+     "D",
+     "F",
+     "G",
+     "I",
+     "L",
+     "M",
+     "N",
+     "P",
+     "Q",
+     "R",
+     "S",
+     "T",
+     "U",
+     "V",
+     "X",
+     "Y"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ads.turbonuke.com/Ads_NinjaAcademy.php",
+     "http://agi.armorgames.com/assets/agi/ABS.swf",
+     "http://agi.armorgames.com/assets/agi/AGI.swf",
+     "http://g\".api.playtomic.com/crossdomain.xml",
+     "http://localhost/",
+     "http://server.cpmstar.com/adviewas3.swf",
+     "http://tinyurl.com/api-create.php?url=http://www.turbonuke.com&referral=twitter",
+     "http://twitter.com/home?status=Look",
+     "http://website.com/game/whatever?leaderboard==Leaderboard",
+     "http://www.addictinggames.com",
+     "http://www.andkon.com/arcade/",
+     "http://www.armorgames.com",
+     "http://www.kongregate.com",
+     "http://www.kongregate.com/flash/API_AS3_Local.swf",
+     "http://www.kongregate.com/games/ArmorGames/corporation-inc",
+     "http://www.kongregate.com/games/ArmorGames/elephant-quest",
+     "http://www.kongregate.com/games/ArmorGames/soviet-rocket-giraffe-go-go-go",
+     "http://www.kongregate.com/games/ArmorGames/sushi-cat-2",
+     "http://www.kongregate.com/games/LongAnimals/coaster-racer",
+     "http://www.kongregate.com/games/LongAnimals/coaster-racer-2"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 7,
+     "maxSide": 750,
+     "pixels": 2335205
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.dan-dare.org/FreeFun/Games/CartoonsMoviesTV/pjinns_mr_men.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.dan-dare.org/FreeFun/Games/CartoonsMoviesTV/pjinns_mr_men.swf",
@@ -47,7 +48,27 @@
     ],
     "labels": [
      "loader_out"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://cms.miniclip.com",
+     "http://miniclip.com",
+     "http://www.miniclip.com",
+     "http://www.miniclip.com/swfcontent/components/"
+    ],
+    "bitmaps": {
+     "count": 21,
+     "big": 5,
+     "maxSide": 590,
+     "pixels": 1071780
+    }
    }
   },
   {
@@ -75,7 +96,32 @@
     "labels": [
      "preload",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ads.miniclip.com/RealMedia/ads/adstream_sx.ads/miniclip.com/mrmen_clicks_UK/142334@x01?deCache=",
+     "http://ads.miniclip.com/RealMedia/ads/adstream_sx.ads/miniclip.com/mrmen_clicks_US/142334@x01?deCache=",
+     "http://ads.miniclip.com/RealMedia/ads/adstream_sx.ads/miniclip.com/mrmen_gameplays/142334@x01?deCache=",
+     "http://www.ilovemrmen.co.uk",
+     "http://www.ilovemrmen.com",
+     "http://www.miniclip.com",
+     "http://www.miniclip.com/",
+     "http://www.miniclip.com/games/",
+     "http://www.miniclip.com/swfcontent/highscore.swf?noCache=",
+     "http://www.miniclip.com/swfcontent/push/didyouknow.swf?cacheBuster"
+    ],
+    "bitmaps": {
+     "count": 23,
+     "big": 4,
+     "maxSide": 590,
+     "pixels": 911863
+    }
    }
   }
  ]

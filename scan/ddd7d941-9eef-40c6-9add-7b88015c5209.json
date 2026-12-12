@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/royal-ruckus/uk/royalruckus-en/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/royal-ruckus/uk/royalruckus-en/Main.swf",
@@ -72,7 +73,26 @@
      "splash_left",
      "splash_right",
      "splash_up"
-    ]
+    ],
+    "keycodes": [
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 3563,
+     "big": 43,
+     "maxSide": 602,
+     "pixels": 30441604
+    }
    }
   },
   {
@@ -100,7 +120,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   }
  ]

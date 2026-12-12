@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.gametur.com/games/XiaolinConcentration.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.gametur.com/games/XiaolinConcentration.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 449,
+     "pixels": 108907
+    }
    }
   }
  ]

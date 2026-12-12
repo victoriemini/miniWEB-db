@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.games-kids.com/files/swf/johnny-test-laser-lab-1433799131.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.games-kids.com/files/swf/johnny-test-laser-lab-1433799131.swf",
@@ -61,7 +62,23 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 1280,
+     "pixels": 1657772
+    }
    }
   }
  ]

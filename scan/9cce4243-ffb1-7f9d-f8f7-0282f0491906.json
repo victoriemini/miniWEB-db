@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/41/game/cul-de-sac-smash/english/eeeculdesac/CDS_Smash.swf",
@@ -39,7 +40,21 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "I",
+     "J",
+     "K",
+     "L"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1019800
+    }
    }
   },
   {
@@ -75,7 +90,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 240000
+    }
    }
   }
  ]

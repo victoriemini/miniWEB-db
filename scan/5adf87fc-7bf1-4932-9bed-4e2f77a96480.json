@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/gameshell.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toon/promos/201110_johnnyenglish/endurance_600/assets/application.xml",
@@ -50,7 +51,22 @@
      "MouseEvent",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 13,
+     "big": 11,
+     "maxSide": 2525,
+     "pixels": 8995959
+    }
    }
   },
   {
@@ -113,7 +129,33 @@
      "mouseX",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://tumblr.com/share?s=&v=3&u=",
+     "http://twitter.com/?status=",
+     "http://www.TweenMax.com",
+     "http://www.apphosts.co.uk/v2/project_php/FC:\\xampp\\htdocs\\endurance_600\\code_base;com\\theppc\\cmstools;CmsVars.as#com.theppc.cmstools:CmsVars/CmsVars",
+     "http://www.bebo.com/c/share?Url=",
+     "http://www.facebook.com/sharer.php?u=",
+     "http://www.facebook.com/sharer.php?u=&http://www.stumbleupon.com/submit?url=",
+     "http://www.google-analytics.com/__utm.gif",
+     "http://www.google-analytics.com/ga.js\"></script>",
+     "http://www.iec.ch",
+     "http://www.myspace.com/Modules/PostTo/Pages/?u=",
+     "http://www.tweenlite.com",
+     "http://www.youtube.com/apiplayer?version=3",
+     "https://ssl.google-analytics.com/__utm.gif"
+    ],
+    "bitmaps": {
+     "count": 56,
+     "big": 7,
+     "maxSide": 554,
+     "pixels": 1451712
+    }
    }
   },
   {
@@ -133,7 +175,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 162,
+     "big": 0,
+     "maxSide": 35,
+     "pixels": 71329
+    }
    }
   },
   {
@@ -201,7 +252,28 @@
      "mouseX",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://twitter.com/?status=",
+     "http://www.TweenMax.com",
+     "http://www.apphosts.co.uk/v2/project_php/+Z:\\code_base;com\\theppc\\cmstools;CmsVars.as#com.theppc.cmstools:CmsVars/CmsVars",
+     "http://www.facebook.com/sharer.php?u=",
+     "http://www.google-analytics.com/__utm.gif",
+     "http://www.google-analytics.com/ga.js\"></script>",
+     "http://www.tweenlite.com",
+     "http://www.youtube.com/apiplayer?version=3",
+     "https://ssl.google-analytics.com/__utm.gif"
+    ],
+    "bitmaps": {
+     "count": 53,
+     "big": 7,
+     "maxSide": 945,
+     "pixels": 2194099
+    }
    }
   },
   {

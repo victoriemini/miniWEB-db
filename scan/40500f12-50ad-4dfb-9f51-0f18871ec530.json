@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/uncle-grandpa/up-to-snow-good/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/uncle-grandpa/up-to-snow-good/game.swf",
@@ -52,7 +53,23 @@
      "SPLASH1",
      "SPLASH2",
      "SPLASH3"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 64,
+     "big": 3,
+     "maxSide": 3359,
+     "pixels": 5923376
+    }
    }
   }
  ]

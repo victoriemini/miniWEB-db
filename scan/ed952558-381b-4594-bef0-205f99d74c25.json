@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/deltora_quest/seven_gems/Deltora_hack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/deltora_quest/seven_gems/Deltora.swf",
@@ -50,7 +51,21 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?",
+     "http://www.TweenMax.com",
+     "http://www.iec.ch",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 7,
+     "maxSide": 640,
+     "pixels": 1558404
+    }
    }
   },
   {
@@ -99,7 +114,21 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?",
+     "http://www.TweenMax.com",
+     "http://www.iec.ch",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 7,
+     "maxSide": 640,
+     "pixels": 1558404
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/billymandy/grimsdownfall/CN_GrimsDownFall.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/billymandy/grimsdownfall/CN_GrimsDownFall.swf",
@@ -68,7 +69,23 @@
     "labels": [
      "CN_GrimsDownFall_PRELOAD",
      "CN_Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 35,
+     "big": 10,
+     "maxSide": 3000,
+     "pixels": 9306626
+    }
    }
   },
   {
@@ -93,7 +110,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/TestGame"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

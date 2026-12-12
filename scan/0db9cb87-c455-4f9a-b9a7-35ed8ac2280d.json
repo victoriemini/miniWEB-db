@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/4349/original/scooby_doo_lost_his_track.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/4349/original/scooby_doo_lost_his_track.swf",
@@ -29,7 +30,25 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "N",
+     "P",
+     "S"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 44,
+     "big": 6,
+     "maxSide": 827,
+     "pixels": 1752301
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.adultswim.com/adultswim/games2/game-files/flameout/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.adultswim.com/adultswim/games2/game-files/flameout/game.swf",
@@ -33,7 +34,21 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 1905257
+    }
    }
   },
   {
@@ -53,7 +68,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

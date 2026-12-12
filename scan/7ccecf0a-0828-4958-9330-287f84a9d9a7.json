@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cemece.com.ar/panini/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cemece.com.ar/panini/index.html",
@@ -39,7 +40,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 954,
+     "pixels": 1018858
+    }
    }
   },
   {

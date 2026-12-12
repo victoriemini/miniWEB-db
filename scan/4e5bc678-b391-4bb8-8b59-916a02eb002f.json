@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/work/sm3/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/work/sm3/index.html",
@@ -38,7 +39,20 @@
     ],
     "labels": [
      "stop para el preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cemece.com.ar/spidey/ClearOverPlaySeekMute.swf",
+     "http://www.umagarestaurant.com/sm3spa-hi.flv",
+     "http://www.umagarestaurant.com/sm3spa-lo.flv"
+    ],
+    "bitmaps": {
+     "count": 62,
+     "big": 30,
+     "maxSide": 15610,
+     "pixels": 15198461
+    }
    }
   },
   {

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201309_telepods/abgo_microsite.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201309_telepods/abgo_microsite.swf",
@@ -58,7 +59,27 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201309_Telepods/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.hasbro.com/starwars/en_US/angry-birds-telepods.cfm?cid=dsp_cnn_swr_nup_300_1013_105"
+    ],
+    "bitmaps": {
+     "count": 52,
+     "big": 14,
+     "maxSide": 565,
+     "pixels": 3045041
+    }
    }
   },
   {
@@ -81,7 +102,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

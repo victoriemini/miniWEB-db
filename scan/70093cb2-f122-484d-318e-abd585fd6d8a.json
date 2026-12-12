@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.adultswim.com/adultswim/games2/game-files/racistcheckers/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.adultswim.com/adultswim/games2/game-files/racistcheckers/game.swf",
@@ -30,7 +31,25 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://etherx.jabber.org/streams",
+     "http://jabber.org/protocol/muc",
+     "http://jabber.org/protocol/muc#admin",
+     "http://jabber.org/protocol/muc#owner",
+     "http://jabber.org/protocol/muc#user",
+     "http://www.adultswim.com",
+     "http://www.adultswim.com/crossdomain.xml",
+     "http://www.jabber.com/streams/flash"
+    ],
+    "bitmaps": {
+     "count": 68,
+     "big": 10,
+     "maxSide": 600,
+     "pixels": 2899484
+    }
    }
   },
   {
@@ -50,7 +69,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

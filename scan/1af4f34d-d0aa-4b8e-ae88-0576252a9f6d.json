@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.numuki.com/total-drama/games/toxic-targets/main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.numuki.com/total-drama/games/toxic-targets/main.swf",
@@ -71,7 +72,20 @@
     "labels": [
      "Preloader",
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Up"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 13,
+     "big": 11,
+     "maxSide": 1150,
+     "pixels": 3116730
+    }
    }
   }
  ]

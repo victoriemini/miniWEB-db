@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/teentitans/oneonone/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/teentitans/oneonone/beastboy.swf",
@@ -27,7 +28,24 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "Y"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 682629
+    }
    }
   },
   {
@@ -52,7 +70,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "C",
+     "Y"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 443400
+    }
    }
   },
   {
@@ -73,7 +103,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 747415
+    }
    }
   },
   {
@@ -98,7 +137,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "N",
+     "R"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 7,
+     "maxSide": 660,
+     "pixels": 1335245
+    }
    }
   },
   {
@@ -123,7 +174,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "B",
+     "R"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 1072,
+     "pixels": 1323785
+    }
    }
   },
   {
@@ -148,7 +211,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "I",
+     "T"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 1400,
+     "pixels": 1755000
+    }
    }
   },
   {
@@ -168,7 +243,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

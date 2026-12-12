@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cemece.com.ar/listerine/promo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cemece.com.ar/listerine/config/config.xml",
@@ -72,7 +73,23 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://blog.greensock.com/tweengroup/",
+     "http://www.TweenLite.com.[",
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 99,
+     "big": 16,
+     "maxSide": 932,
+     "pixels": 4204336
+    }
    }
   },
   {
@@ -107,7 +124,18 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://i.cdn.turner.com/toonla/images/folders/200906/promolisterinemx14zip23010299956639813/acb.flv"
+    ],
+    "bitmaps": {
+     "count": 13,
+     "big": 9,
+     "maxSide": 954,
+     "pixels": 1344101
+    }
    }
   },
   {
@@ -130,7 +158,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

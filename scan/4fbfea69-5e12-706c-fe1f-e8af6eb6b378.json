@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.adultswim.com/adultswim/games2/game-files/flightofthemonarch/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.adultswim.com/adultswim/games2/game-files/flightofthemonarch/game.swf",
@@ -25,7 +26,16 @@
     "mouse": [
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 6,
+     "maxSide": 801,
+     "pixels": 1405536
+    }
    }
   },
   {
@@ -45,7 +55,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

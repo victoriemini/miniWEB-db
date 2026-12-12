@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/SW_TCW_FT/SW_TCW_FT.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/SW_TCW_FT/SW_TCW_FT.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 193,
+     "big": 17,
+     "maxSide": 1787,
+     "pixels": 6438155
+    }
    }
   }
  ]

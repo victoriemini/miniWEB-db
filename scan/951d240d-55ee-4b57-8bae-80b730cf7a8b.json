@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-1580/scooby-doo-games-ghost-chaser.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-1580/scooby-doo-games-ghost-chaser.swf",
@@ -28,7 +29,16 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 7,
+     "maxSide": 1200,
+     "pixels": 1085459
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/deep-sea-snapshot/english/deepseasnapshot/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/deep-sea-snapshot/english/deepseasnapshot/game.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 10,
+     "maxSide": 600,
+     "pixels": 2408588
+    }
    }
   }
  ]

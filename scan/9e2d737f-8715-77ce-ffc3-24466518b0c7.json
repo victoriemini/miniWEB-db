@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/eds/lunchroom/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/eds/lunchroom/assets/xml/global.xml",
@@ -69,7 +70,23 @@
      "intro",
      "loading",
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 70,
+     "big": 4,
+     "maxSide": 852,
+     "pixels": 2147645
+    }
    }
   }
  ]

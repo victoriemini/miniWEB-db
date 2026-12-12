@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/criticalimpact/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/criticalimpact/achieveGame.swf",
@@ -26,7 +27,28 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 763890
+    }
    }
   },
   {
@@ -49,7 +71,26 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 763890
+    }
    }
   },
   {
@@ -69,7 +110,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -92,7 +142,26 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 797640
+    }
    }
   }
  ]

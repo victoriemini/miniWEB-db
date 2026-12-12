@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkasia.com/games/ben10-omniverse/chronopolis/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "api.cartoonnetworkasia.com/crossdomain.xml",
@@ -27,7 +28,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -91,7 +101,38 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "M",
+     "O",
+     "V"
+    ],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?",
+     "http://api.cartoonnetworkasia.com/crossdomain.xml",
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf\"/></Infiltrator>",
+     "http://aws-indigo.cartoonnetwork.asia/chronopolis/",
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 207,
+     "big": 141,
+     "maxSide": 2000,
+     "pixels": 45569770
+    }
    }
   },
   {

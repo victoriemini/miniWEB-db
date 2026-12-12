@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
@@ -33,7 +34,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -68,7 +82,25 @@
     "labels": [
      "INTRO",
      "INTRODUCTION"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/ben10/blockadeblitz/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 20,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 443148
+    }
    }
   },
   {

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201103_SWCWblasters/index.html",
@@ -42,7 +43,16 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -82,7 +92,26 @@
      "MouseEvent",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/cn-201003swcwblasters-sweeps",
+     "http://pollserver.cartoonnetwork.com/poll",
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/POLLSERVER/results/xml/",
+     "http://www.cartoonnetwork.com/legal/privacy.htmlChttp://www.cartoonnetwork.com/promos/201103_SWCWblasters/rules.html",
+     "http://www.cartoonnetwork.com/promos/201103_SWCWblasters/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.hasbro.com/starwars/en_US/",
+     "http://www.cartoonnetwork.com/tv_shows/starwars/index.html=clicked",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 44,
+     "big": 23,
+     "maxSide": 1636,
+     "pixels": 8802955
+    }
    }
   },
   {

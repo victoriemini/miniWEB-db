@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/uncle-grandpa/reckless-road-trip/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/uncle-grandpa/reckless-road-trip/game.swf",
@@ -77,7 +78,36 @@
     "labels": [
      "loading",
      "scripts_Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://apifiles.ngfiles.com/crossdomain.xml",
+     "http://digg.com/submit?url=",
+     "http://link.mochiads.com/linkping.swf",
+     "http://twitter.com/home?status=",
+     "http://twitter.com/home?status=Playing",
+     "http://www.fatorcaos.com.br",
+     "http://www.kongregate.com/flash/API_AS3_Local.swf",
+     "http://www.mochiads.com/static/lib/services/",
+     "http://www.newgrounds.com/account/flashapiQNo",
+     "http://www.ngads.com/adtest.php!com.newgrounds:API/logCustomEvent%com.newgrounds:API/private:encodeData",
+     "http://www.ngads.com/gateway_v2.php",
+     "http://www.reddit.com/submit?url=>http://delicious.com/save?v=5&amp;noui&amp;jump=close&amp;url=",
+     "http://www.stencyl.com",
+     "http://www.stencyl.com/welcome/ref/game/",
+     "http://www.stumbleupon.com/submit?url=",
+     "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business="
+    ],
+    "bitmaps": {
+     "count": 329,
+     "big": 35,
+     "maxSide": 7776,
+     "pixels": 30413677
+    }
    }
   }
  ]

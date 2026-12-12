@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/fangbinquan/20120921/015/as3_preloader.swf?swf_filename=game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "api.cartoonnetwork.com/crossdomain.xml",
@@ -33,7 +34,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -83,7 +93,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up"
+    ],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?&"
+    ],
+    "bitmaps": {
+     "count": 31,
+     "big": 8,
+     "maxSide": 305,
+     "pixels": 992564
+    }
    }
   },
   {
@@ -119,7 +142,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://hkinteractive.turner.com/api/tracking/2.0/tracksvc.php;http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

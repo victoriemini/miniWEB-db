@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/sp/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "livemedia.linkpc.net/materiales/cartoon/promos/childday/publish/br/assets/js/swffit.js",
@@ -50,7 +51,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -98,7 +108,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

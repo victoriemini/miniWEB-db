@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/gormiti/dangersofthedeep/SeaGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/gormiti/dangersofthedeep/SeaGame.swf",
@@ -46,7 +47,21 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.thehutt.de/"
+    ],
+    "bitmaps": {
+     "count": 50,
+     "big": 17,
+     "maxSide": 968,
+     "pixels": 3454248
+    }
    }
   },
   {

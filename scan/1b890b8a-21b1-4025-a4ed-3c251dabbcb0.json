@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/8857/original/johnny_test_dukey_bath.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img-hws.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/8857/original/johnny_test_dukey_bath.swf",
@@ -25,7 +26,18 @@
     "mouse": [],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.kidswb.com"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

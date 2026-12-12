@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.dan-dare.org/FreeFun/Games/CMTVMore/pjinns_wacky_races.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.dan-dare.org/FreeFun/Games/CMTVMore/pjinns_wacky_races.swf",
@@ -26,7 +27,19 @@
     "labels": [
      "Loading",
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://members.aol.com/fontner",
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 80,
+     "big": 8,
+     "maxSide": 4102,
+     "pixels": 30552448
+    }
    }
   }
  ]

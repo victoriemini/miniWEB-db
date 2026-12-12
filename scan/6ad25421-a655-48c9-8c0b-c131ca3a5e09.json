@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/work/os/open_season_main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/work/os/open_season_main.swf",
@@ -23,7 +24,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com.mx/promos/open_season/game.html"
+    ],
+    "bitmaps": {
+     "count": 48,
+     "big": 8,
+     "maxSide": 765,
+     "pixels": 3059724
+    }
    }
   }
  ]

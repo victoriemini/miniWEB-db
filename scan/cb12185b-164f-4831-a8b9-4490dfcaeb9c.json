@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkla.com/english/play/ballet_parking/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/play/ballet_parking/game.swf",
@@ -25,7 +26,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "1"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 18,
+     "big": 4,
+     "maxSide": 1800,
+     "pixels": 1170621
+    }
    }
   },
   {
@@ -48,7 +61,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "1"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 18,
+     "big": 4,
+     "maxSide": 1800,
+     "pixels": 1170621
+    }
    }
   },
   {
@@ -72,7 +97,19 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "1"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 18,
+     "big": 4,
+     "maxSide": 1800,
+     "pixels": 1170621
+    }
    }
   }
  ]

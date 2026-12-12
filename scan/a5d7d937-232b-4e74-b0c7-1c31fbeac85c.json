@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/snowBall.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.teletoon.com/fun/games/johnnyTest/attackOfTheKillerSnowmen/asset.swf",
@@ -38,7 +39,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 900,
+     "pixels": 817355
+    }
    }
   },
   {
@@ -94,7 +106,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://facebook.com/sharer.php?u=http://www.teletoon.com/fun/games/johnnyTest/snowedIn/facebook_"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/hard-hat-hustle/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/332/game/pamietaj-o-kasku/pl/hardhathustle_source_cs4/HardHatHustle_Source_CS4.swf",
@@ -57,7 +58,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 70,
+     "big": 12,
+     "maxSide": 828,
+     "pixels": 4119605
+    }
    }
   },
   {
@@ -116,7 +130,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://g1.api.playtomic.com/playerlevels/thumb.aspx?swfid=",
+     "http://localhost/",
+     "http://website.com/game/whatever?leaderboard==Leaderboard",
+     "https://g\".api.playtomic.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 104,
+     "big": 12,
+     "maxSide": 828,
+     "pixels": 4393358
+    }
    }
   }
  ]

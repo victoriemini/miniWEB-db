@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toon/promos/201401_postpebbles/up_up_up_2-13-14.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/up_up_up_2-13-14.swf",
@@ -46,7 +47,33 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_up019;ord=rf",
+     "http://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_up420;ord=",
+     "http://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_up460;ord=Xhttp://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_",
+     "http://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_up831;ord=",
+     "http://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_up917;ord=Xhttp://4180037.fls.doubleclick.net/activityi;src=4180037;type=upupu394;cat=up_",
+     "http://www.TeamPebbles.com/",
+     "http://www.TweenMax.com",
+     "http://www.iec.ch",
+     "http://www.newgrounds.com",
+     "http://www.tweenlite.com",
+     "https://itunes.apple.com/us/app/team-pebbles-play-games-earn/id730566770?ls=1&mt=8",
+     "https://play.google.com/store/apps/details?id=com.teampebbles"
+    ],
+    "bitmaps": {
+     "count": 207,
+     "big": 43,
+     "maxSide": 3125,
+     "pixels": 13471944
+    }
    }
   }
  ]

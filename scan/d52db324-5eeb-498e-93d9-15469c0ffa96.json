@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ben10creador.cartoonnetworkla.com/es/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ben10creador.cartoonnetwork.cl/crossdomain.xml",
@@ -33338,7 +33339,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 561,
+     "pixels": 266445
+    }
    }
   },
   {
@@ -33386,7 +33396,25 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -33447,7 +33475,21 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 515325
+    }
    }
   },
   {
@@ -33504,7 +33546,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -33524,7 +33580,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -33577,7 +33642,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://dmtla.turner.com/cnla/",
+     "http://i.cdn.turner.com/toonla/images/",
+     "http://www.turner.com/caf/internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 486,
+     "pixels": 164268
+    }
    }
   },
   {
@@ -33630,7 +33711,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 9400
+    }
    }
   },
   {
@@ -33688,7 +33783,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -33708,7 +33817,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -33775,7 +33893,29 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://*function(){",
+     "http://ads.cartoonnetwork.com/html.ng/",
+     "http://aliens.cartoonnetwork.com.ar/sendmail.php",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/521.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/540.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/jua/n/m/a/n/u/e/l/563.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/ten/c/h/i/-/m/x/542.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2",
+     "http://www.cartoonnetwork.com/"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 559326
+    }
    }
   },
   {
@@ -33833,7 +33973,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 663,
+     "pixels": 938647
+    }
    }
   },
   {
@@ -33908,7 +34062,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/video/gen/test.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -33928,7 +34093,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 561,
+     "pixels": 266445
+    }
    }
   },
   {
@@ -33976,7 +34150,25 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -34037,7 +34229,21 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 516615
+    }
    }
   },
   {
@@ -34094,7 +34300,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -34114,7 +34334,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -34167,7 +34396,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://dmtla.turner.com/cnla/",
+     "http://i.cdn.turner.com/toonla/images/",
+     "http://www.turner.com/caf/internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 486,
+     "pixels": 164268
+    }
    }
   },
   {
@@ -34220,7 +34465,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 9400
+    }
    }
   },
   {
@@ -34278,7 +34537,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -34298,7 +34571,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -34365,7 +34647,29 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://*function(){",
+     "http://ads.cartoonnetwork.com/html.ng/",
+     "http://aliens.cartoonnetwork.com.ar/sendmail.php",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/521.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/540.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/jua/n/m/a/n/u/e/l/563.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/ten/c/h/i/-/m/x/542.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2",
+     "http://www.cartoonnetwork.com/"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 559326
+    }
    }
   },
   {
@@ -34423,7 +34727,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 43,
+     "pixels": 1290
+    }
    }
   },
   {
@@ -34498,7 +34816,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/video/gen/test.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -38523,7 +38852,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 561,
+     "pixels": 266445
+    }
    }
   },
   {
@@ -38571,7 +38909,25 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -38632,7 +38988,21 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 516615
+    }
    }
   },
   {
@@ -38689,7 +39059,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -38709,7 +39093,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -38762,7 +39155,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://dmtla.turner.com/cnla/",
+     "http://i.cdn.turner.com/toonla/images/",
+     "http://www.turner.com/caf/internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 486,
+     "pixels": 164268
+    }
    }
   },
   {
@@ -38815,7 +39224,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 9400
+    }
    }
   },
   {
@@ -38873,7 +39296,21 @@
     "labels": [
      "Loader",
      "QueueLoading"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -38893,7 +39330,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -38960,7 +39406,29 @@
     ],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://*function(){",
+     "http://ads.cartoonnetwork.com/html.ng/",
+     "http://aliens.cartoonnetwork.com.ar/sendmail.php",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/521.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/aur/e/l/i/a/n/o/t/o/o/n/540.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/jua/n/m/a/n/u/e/l/563.jpg",
+     "http://i.cartoonnetwork.com/v5cache/CARTOONLA/gamecreator/images2/ten/c/h/i/-/m/x/542.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2",
+     "http://www.cartoonnetwork.com/"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 1,
+     "maxSide": 870,
+     "pixels": 553911
+    }
    }
   },
   {
@@ -39018,7 +39486,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 43,
+     "pixels": 1290
+    }
    }
   },
   {
@@ -39088,7 +39570,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/video/gen/test.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   },
   {
@@ -39126,7 +39619,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://</font></p>",
+     "http://i.cdn.turner.com/toonla/images/gamecreator/images/default_thumb.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 12,
+     "pixels": 288
+    }
    }
   },
   {
@@ -39179,7 +39688,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://</font></p>",
+     "http://i.cdn.turner.com/toonla/images/gamecreator/images/default_thumb.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 12,
+     "pixels": 288
+    }
    }
   },
   {
@@ -39232,7 +39757,23 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://</font></p>",
+     "http://i.cdn.turner.com/toonla/images/gamecreator/images/default_thumb.jpg",
+     "http://i.cdn.turner.com/v5cache/CARTOONLA/gamecreator/images2"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 12,
+     "pixels": 288
+    }
    }
   },
   {

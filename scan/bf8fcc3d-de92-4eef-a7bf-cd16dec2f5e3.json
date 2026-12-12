@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.jocuri-funny.ro/files/swf/tinerii-titani-cautarea-dusmanilor_1403186948.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.jocuri-funny.ro/files/swf/tinerii-titani-cautarea-dusmanilor_1403186948.swf",
@@ -70,7 +71,19 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 381,
+     "big": 53,
+     "maxSide": 848,
+     "pixels": 13930764
+    }
    }
   }
  ]

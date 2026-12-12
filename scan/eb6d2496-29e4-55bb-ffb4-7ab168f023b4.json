@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/tj/whatsthecatch/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/tj/whatsthecatch/cn_files/cn_controller.swf",
@@ -25,7 +26,16 @@
     "labels": [
      "loadingGame",
      "loadingThis"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -53,7 +63,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1371555
+    }
    }
   },
   {
@@ -82,7 +101,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://localhost/oyun/skor.asp",
+     "http://www.fingertime.com/anttracks.php",
+     "http://www.oyunkuzusu.com",
+     "http://www.oyunkuzusu.com/facebook.asp",
+     "http://www.oyunkuzusu.com/skor.asp"
+    ],
+    "bitmaps": {
+     "count": 60,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1451326
+    }
    }
   }
  ]

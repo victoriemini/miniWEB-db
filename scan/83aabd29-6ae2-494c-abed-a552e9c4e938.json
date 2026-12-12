@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/mashil.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "thisispop.com/archive/cn-minigames/orbit_02/games/mashig.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 51,
+     "big": 0,
+     "maxSide": 213,
+     "pixels": 231935
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 157,
+     "pixels": 21285
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/cntester/tf/tf/Tester.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/cntester/tf/tf/game.swf",
@@ -51,7 +52,26 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.hasbro.com/transformers/es_MX/"
+    ],
+    "bitmaps": {
+     "count": 152,
+     "big": 14,
+     "maxSide": 1960,
+     "pixels": 6175929
+    }
    }
   },
   {
@@ -96,7 +116,27 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://games.cartoonnetworkla.com</gameBasePath>",
+     "http://ht.cdn.turner.com/toonla/big</videoBasePath>"
+    ],
+    "bitmaps": {
+     "count": 110,
+     "big": 43,
+     "maxSide": 1302,
+     "pixels": 11922954
+    }
    }
   },
   {
@@ -117,7 +157,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static5.cartoonnetworkasia.com/ecard/shows/2011/ecard.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static5.cartoonnetworkasia.com/ecard/shows/2011/ecard.swf",
@@ -35,7 +36,26 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/ecard/1.0/ecardsvc.php",
+     "http://api.cartoonnetworkasia.com/ecard/exporter/BitmapExporter.php",
+     "http://api.cartoonnetworkasia.com/toonix/2.0/toonixsvc.php?requestType=getToonixThumb&countryCode=",
+     "http://dynamic.cartoonnetworkasia.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 76,
+     "big": 33,
+     "maxSide": 977,
+     "pixels": 9010373
+    }
    }
   }
  ]

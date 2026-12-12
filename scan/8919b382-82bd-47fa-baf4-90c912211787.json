@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201007_secretcode/game/clonewars_shell.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201007_secretcode/game/clonewars.swf",
@@ -37,7 +38,20 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/201007_secretcode_game/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 143,
+     "big": 49,
+     "maxSide": 830,
+     "pixels": 12685752
+    }
    }
   },
   {
@@ -62,7 +76,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 2,
+     "maxSide": 720,
+     "pixels": 875423
+    }
    }
   }
  ]

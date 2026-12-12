@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.pogo.tv/pogo_games_new/harry_rain/harryrain.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.pogo.tv/pogo_games_new/harry_rain/harryrain.swf",
@@ -27,7 +28,16 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 263128
+    }
    }
   }
  ]

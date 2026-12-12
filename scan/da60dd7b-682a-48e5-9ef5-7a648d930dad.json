@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/pokemontoweringlegends.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/pokemontoweringlegends.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 747000
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/Fosters-E-Card.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/Fosters-E-Card.swf",
@@ -37,7 +38,21 @@
      "Intro",
      "Loader",
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 61,
+     "big": 10,
+     "maxSide": 720,
+     "pixels": 1353590
+    }
    }
   }
  ]

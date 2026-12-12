@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/408/game/clarence%27s-amazing-day-out/uk/clarence-amazingdayout-en/clarence.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/408/game/clarence's-amazing-day-out/uk/clarence-amazingdayout-en/clarence.swf",
@@ -57,7 +58,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 29,
+     "big": 28,
+     "maxSide": 768,
+     "pixels": 6679058
+    }
    }
   }
  ]

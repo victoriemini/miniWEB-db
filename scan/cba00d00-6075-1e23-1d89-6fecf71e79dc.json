@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/cc/designworkshop2006/DesignWorkshop.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/cc/designworkshop2006/DesignWorkshop.swf",
@@ -35,7 +36,18 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Backspace"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 144,
+     "big": 2,
+     "maxSide": 404,
+     "pixels": 724320
+    }
    }
   }
  ]

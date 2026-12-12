@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/JusticeLeague-BrinkOfApokolips.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/JusticeLeague-BrinkOfApokolips.swf",
@@ -30,7 +31,16 @@
     ],
     "labels": [
      "Loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 12,
+     "maxSide": 518,
+     "pixels": 1779525
+    }
    }
   }
  ]

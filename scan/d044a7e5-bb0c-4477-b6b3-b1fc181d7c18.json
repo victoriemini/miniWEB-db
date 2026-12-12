@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/microsites_advertiser/uk/nintendo/nesclassics/nesClassic07.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.co.uk/microsites_advertiser/uk/nintendo/nesclassics/nesClassic07.swf",
@@ -26,7 +27,16 @@
     "labels": [
      "intro",
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 100,
+     "big": 3,
+     "maxSide": 760,
+     "pixels": 1701755
+    }
    }
   }
  ]

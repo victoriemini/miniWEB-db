@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonick.com/teentitanciudadbajofuego/gameen.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonick.com/teentitanciudadbajofuego/gameen.swf",
@@ -31,7 +32,26 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "PageUp",
+     "PageDown",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 179,
+     "big": 115,
+     "maxSide": 898,
+     "pixels": 22294970
+    }
    }
   },
   {
@@ -59,7 +79,26 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "PageUp",
+     "PageDown",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 184,
+     "big": 115,
+     "maxSide": 898,
+     "pixels": 22318317
+    }
    }
   },
   {
@@ -87,7 +126,26 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "PageUp",
+     "PageDown",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 184,
+     "big": 115,
+     "maxSide": 898,
+     "pixels": 22311638
+    }
    }
   },
   {
@@ -107,7 +165,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 642,
+     "pixels": 1901476
+    }
    }
   },
   {
@@ -127,7 +194,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 642,
+     "pixels": 1218000
+    }
    }
   },
   {
@@ -147,7 +223,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 840,
+     "pixels": 1283040
+    }
    }
   },
   {
@@ -167,7 +252,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 840,
+     "pixels": 1283040
+    }
    }
   },
   {
@@ -187,7 +281,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 1098,
+     "pixels": 1031242
+    }
    }
   },
   {
@@ -207,7 +310,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 160,
+     "pixels": 11200
+    }
    }
   }
  ]

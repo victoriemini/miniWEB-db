@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.paisdelosjuegos.co.ve/juego/toon-cup-2006.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.paisdelosjuegos.co.ve/juego/toon-cup-2006.swf",
@@ -28,7 +29,25 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 407,
+     "pixels": 155574
+    }
    }
   }
  ]

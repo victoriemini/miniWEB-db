@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://data.733online.com/wp-content/uploads/2014/07/aventura-monica.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "data.733online.com/wp-content/uploads/2014/07/aventura-monica.swf",
@@ -68,7 +69,25 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.codeandweb.com/texturepacker-->"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 2048,
+     "pixels": 14004224
+    }
    }
   }
  ]

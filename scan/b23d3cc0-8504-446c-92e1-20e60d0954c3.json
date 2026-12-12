@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://img.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/5305/original/leapin_ladybugs.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "img.y8.com/cloud/y8-flash-game/contents/item_versions/flash_games/5305/original/leapin_ladybugs.swf",
@@ -28,7 +29,18 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/oojh/leapinladybugs/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1200000
+    }
    }
   }
  ]

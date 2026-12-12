@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.joy.land/uploads/games/game_files/287/legends-of-chima-laval-unleashed.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.joy.land/uploads/games/game_files/287/legends-of-chima-laval-unleashed.swf",
@@ -55,7 +56,34 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://agi.armorgames.com/assets/agi/ABS.swfNC:\\Users\\Daniel",
+     "http://agi.armorgames.com/assets/agi/AGI.swf",
+     "http://armor.ag/MoreGames+LavalUnleashed_fla.Symbol50_12::Symbol50_12%LavalUnleashed_fla.Symbol5_74::frame1&LavalUnleashed_fla.Symbol5_74::frame42)LavalUnleashed_fla.S",
+     "http://link.mochiads.com/linkping.swf",
+     "http://sun-studios.net",
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/games/tools/includes/domains.dat",
+     "http://www.dinohill.com",
+     "http://www.facebook.com/ArmorGames",
+     "http://www.mochiads.com/static/lib/services/",
+     "http://www.playbrassmonkey.com",
+     "http://www.sun-studios.net",
+     "http://www.tweenlite.com",
+     "http://x.mochiads.com/srv/1/"
+    ],
+    "bitmaps": {
+     "count": 97,
+     "big": 23,
+     "maxSide": 1067,
+     "pixels": 8079745
+    }
    }
   }
  ]

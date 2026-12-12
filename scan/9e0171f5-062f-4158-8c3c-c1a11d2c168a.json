@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://swf2.gamegape.com/feb16c4e/feb16c4e.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "swf2.gamegape.com/feb16c4e/feb16c4e.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 5,
+     "maxSide": 654,
+     "pixels": 978866
+    }
    }
   }
  ]

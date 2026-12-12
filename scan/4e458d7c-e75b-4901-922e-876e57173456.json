@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toon/promos/201305_epic/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toon/promos/201305_epic/AchieveDisplay.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -87,7 +97,29 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.away3d.com",
+     "http://www.epicthemovie.com",
+     "http://www.iec.ch",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 97,
+     "big": 66,
+     "maxSide": 2048,
+     "pixels": 22042563
+    }
    }
   }
  ]

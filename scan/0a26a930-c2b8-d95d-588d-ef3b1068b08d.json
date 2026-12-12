@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.adultswim.com/adultswim/games2/game-files/iobject/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.adultswim.com/adultswim/games2/game-files/iobject/game.swf",
@@ -27,7 +28,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 22,
+     "big": 14,
+     "maxSide": 600,
+     "pixels": 3307153
+    }
    }
   },
   {
@@ -47,7 +57,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

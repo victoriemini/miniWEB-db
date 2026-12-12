@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/index.html",
@@ -42,7 +43,25 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://blog.greensock.com/tweengroup/",
+     "http://www.TweenLite.com",
+     "http://www.TweenMax.com",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.diaryofawimpykidmovie.com",
+     "http://www.iec.ch",
+     "http://www.tweenlite.com",
+     "http://www.typography.com"
+    ],
+    "bitmaps": {
+     "count": 33,
+     "big": 32,
+     "maxSide": 1925,
+     "pixels": 12516558
+    }
    }
   },
   {
@@ -70,7 +89,23 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://blog.greensock.com/tweengroup/",
+     "http://www.TweenLite.com",
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.diaryofawimpykidmovie.com",
+     "http://www.tweenlite.com",
+     "http://www.typography.com"
+    ],
+    "bitmaps": {
+     "count": 68,
+     "big": 34,
+     "maxSide": 2492,
+     "pixels": 8836001
+    }
    }
   },
   {
@@ -96,7 +131,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201103_wimpy/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {
@@ -126,7 +172,22 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://blog.greensock.com/tweengroup/",
+     "http://www.TweenLite.com",
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.diaryofawimpykidmovie.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 19,
+     "big": 18,
+     "maxSide": 3201,
+     "pixels": 3563877
+    }
    }
   },
   {
@@ -162,7 +223,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201103_wimpy/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {
@@ -188,7 +260,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201103_wimpy/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {

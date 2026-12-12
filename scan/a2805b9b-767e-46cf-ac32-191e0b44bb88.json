@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/stackyl.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "thisispop.com/archive/cn-minigames/orbit_02/games/stackyg.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 21,
+     "big": 0,
+     "maxSide": 211,
+     "pixels": 145351
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 157,
+     "pixels": 21285
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201409_luckycharms/luckyGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201409_luckycharms/luckyGame.swf",
@@ -66,7 +67,25 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Down",
+     "C"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.away3d.com",
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.luckycharms.com",
+     "http://www.fontdiner.com/"
+    ],
+    "bitmaps": {
+     "count": 75,
+     "big": 22,
+     "maxSide": 5105,
+     "pixels": 14004098
+    }
    }
   }
  ]

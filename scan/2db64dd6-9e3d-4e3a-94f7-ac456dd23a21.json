@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/328/game/romance-on-ice/uk/romanceonice-en/adventuretimeslope.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/328/game/romance-on-ice/uk/romanceonice-en/adventuretimeslope.swf",
@@ -46,7 +47,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 640,
+     "pixels": 394767
+    }
    }
   },
   {
@@ -71,7 +81,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 78,
+     "big": 14,
+     "maxSide": 640,
+     "pixels": 4890142
+    }
    }
   }
  ]

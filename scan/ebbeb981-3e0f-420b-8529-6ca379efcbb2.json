@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201209_hotwheels/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201209_hotwheels/CN_20th_BDay_Microsite_v3.swf",
@@ -40,7 +41,26 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/CN-HotWheels-201209",
+     "http://www.cartoonnetwork.com/help/privacy.html",
+     "http://www.cartoonnetwork.com/legal/privacy.htmlEPromos:",
+     "http://www.cartoonnetwork.com/promos/201209_hotwheels/",
+     "http://www.cartoonnetwork.com/promos/201209_hotwheels/rules.htmlAPromos:",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.hotwheels.com/walltracksCPromos:"
+    ],
+    "bitmaps": {
+     "count": 47,
+     "big": 14,
+     "maxSide": 1770,
+     "pixels": 4889403
+    }
    }
   },
   {

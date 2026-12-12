@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.v-ro.com/work/Stack_n_match.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.v-ro.com/work/Stack_n_match.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 162,
+     "pixels": 220719
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-539/ben-10-spore-attack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-539/ben-10-spore-attack.swf",
@@ -37,7 +38,16 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 56,
+     "big": 20,
+     "maxSide": 1464,
+     "pixels": 4853779
+    }
    }
   }
  ]

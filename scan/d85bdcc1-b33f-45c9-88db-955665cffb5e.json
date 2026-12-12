@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://apac.iframed.cn.dmti.cloud/content/1140/game/code-red/au/ben10omniverse_codered-2019reupload-v2/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "apac.iframed.cn.dmti.cloud/content/1140/game/code-red/au/ben10omniverse_codered-2019reupload-v2/game.swf",
@@ -73,7 +74,21 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.codeandweb.com/texturepacker"
+    ],
+    "bitmaps": {
+     "count": 86,
+     "big": 1,
+     "maxSide": 800,
+     "pixels": 480000
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/ThirdRockRescue/Class%20Of%203000%20-%20Third%20Rock%20Rescue.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/ThirdRockRescue/Class Of 3000 - Third Rock Rescue.swf",
@@ -32,7 +33,22 @@
     "labels": [
      "loader",
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 63,
+     "big": 9,
+     "maxSide": 700,
+     "pixels": 2528403
+    }
    }
   },
   {
@@ -52,7 +68,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

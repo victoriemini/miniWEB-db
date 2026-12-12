@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://arcade.freakz.ro/swf/Hi-Hi-Puffy-AmiYumi-Dish-it-Out.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "arcade.freakz.ro/swf/Hi-Hi-Puffy-AmiYumi-Dish-it-Out.swf",
@@ -26,7 +27,16 @@
     "labels": [
      "intro",
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 32,
+     "big": 13,
+     "maxSide": 600,
+     "pixels": 2474418
+    }
    }
   }
  ]

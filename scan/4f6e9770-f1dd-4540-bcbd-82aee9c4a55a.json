@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/PowerpuffGirls-SlidePuzzle.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/PowerpuffGirls-SlidePuzzle.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 0,
+     "maxSide": 190,
+     "pixels": 397100
+    }
    }
   }
  ]

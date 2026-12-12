@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/hallofgame/suddendeath/preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/hallofgame/suddendeath/FGShell.swf",
@@ -63,7 +64,25 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/tv_shows/hallofgame/vote/index.html",
+     "http://www.styleseven.com"
+    ],
+    "bitmaps": {
+     "count": 138,
+     "big": 55,
+     "maxSide": 1052,
+     "pixels": 13660356
+    }
    }
   },
   {
@@ -89,7 +108,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 710100
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://images.neopets.com/games/g593_v6_99866.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "images.neopets.com/games/g445_v14_92119.swf",
@@ -24,7 +25,20 @@
     "mouse": [],
     "labels": [
      "gotoIntroFrame"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://swf.neopets.com",
+     "http://www.neopets.com/process_click.phtml?item_id=4317",
+     "http://www.neopets.com/process_click.phtml?item_id=4381&noredirect=1&value=1"
+    ],
+    "bitmaps": {
+     "count": 40,
+     "big": 5,
+     "maxSide": 500,
+     "pixels": 1320926
+    }
    }
   },
   {
@@ -51,7 +65,26 @@
     ],
     "labels": [
      "gotoIntroFrame"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://swf.neopets.com",
+     "http://swf.neopets.com/games/fosters2005/video/",
+     "http://swf.neopets.com/sponsors/disney/trailers/findingnemo_high.swf",
+     "http://swf.neopets.com/sponsors/disney/trailers/findingnemo_low.swf",
+     "http://www.iec.ch",
+     "http://www.neopets.com/process_click.phtml?item_id=6743",
+     "http://www.neopets.com/process_click.phtml?item_id=6746&noredirect=1",
+     "http://www.neopets.com/process_click.phtml?item_id=6755&noredirect=1",
+     "http://www.neopets.com/process_click.phtml?item_id=6756&noredirect=1"
+    ],
+    "bitmaps": {
+     "count": 64,
+     "big": 5,
+     "maxSide": 500,
+     "pixels": 1512135
+    }
    }
   },
   {
@@ -71,7 +104,32 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://dev.neopets.com",
+     "http://images.neopets.com",
+     "http://images50.neopets.com",
+     "http://images50.neopets.com/",
+     "http://webdev.neopets.com",
+     "http://webdev.neopets.com/transcontent/gettranslationxml.phtml",
+     "http://www.neopets.com",
+     "http://www.neopets.com/",
+     "http://www.neopets.com/activate.phtml",
+     "http://www.neopets.com/challenges/challenge_list.phtml",
+     "http://www.neopets.com/games/cheatmonster.phtml",
+     "http://www.neopets.com/high_scores/fg_get_info.phtml?game_id=",
+     "http://www.neopets.com/loginpage.phtml",
+     "http://www.neopets.com/nc_track.phtml?type_id",
+     "http://www.neopets.com/signup_age.phtml"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -91,7 +149,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -111,7 +178,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -131,7 +207,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -151,7 +236,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -171,7 +265,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -191,7 +294,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -211,7 +323,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -231,7 +352,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -251,7 +381,19 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://images.neopets.com/games/gaming_system/np6_include_v1.swf",
+     "http://images.neopets.com/games/high_scores/include_movie.swf"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

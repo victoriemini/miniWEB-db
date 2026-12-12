@@ -1,0 +1,11 @@
+{
+ "id": "b5044740-972d-4124-a4fc-575f7cb21e59",
+ "title": "Adventure Time: Righteous Quest",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 15,
+ "flatness": 60.9,
+ "brightness": 136.6,
+ "status": "renders"
+}

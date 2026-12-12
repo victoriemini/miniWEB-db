@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ben-10/swarm-smash/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ben-10/swarm-smash/achieveGame.swf",
@@ -62,7 +63,22 @@
     ],
     "labels": [
      "belly splash"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 427,
+     "big": 215,
+     "maxSide": 620,
+     "pixels": 47768315
+    }
    }
   },
   {
@@ -87,7 +103,16 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {

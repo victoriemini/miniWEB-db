@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://swf5.gamegape.com/58be68fd/58be68fd.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "swf5.gamegape.com/58be68fd/58be68fd.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 480000
+    }
    }
   },
   {
@@ -48,7 +58,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "K",
+     "Y"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 2418,
+     "pixels": 1500870
+    }
    }
   },
   {
@@ -73,7 +95,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "E",
+     "S"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 645855
+    }
    }
   },
   {
@@ -98,7 +132,19 @@
     "mouse": [
      "_xmouse"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "A",
+     "C"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 2,
+     "maxSide": 1686,
+     "pixels": 1181748
+    }
    }
   },
   {
@@ -118,7 +164,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

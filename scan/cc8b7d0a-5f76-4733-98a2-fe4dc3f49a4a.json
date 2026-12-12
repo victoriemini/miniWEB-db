@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://andkon.com/arcade/adventureaction/magnetface/magnetface.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "andkon.com/arcade/adventureaction/magnetface/magnetface.swf",
@@ -31,7 +32,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 583,
+     "big": 130,
+     "maxSide": 911,
+     "pixels": 24917716
+    }
    }
   }
  ]

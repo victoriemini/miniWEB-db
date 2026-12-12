@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-1020/ben-10-alien-force-jetray-in-too-deep.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-1020/ben-10-alien-force-jetray-in-too-deep.swf",
@@ -27,7 +28,16 @@
      "onMouseDown",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 6,
+     "maxSide": 960,
+     "pixels": 1395698
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/fosters/outerspacetrace/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/fosters/outerspacetrace/game.swf",
@@ -31,7 +32,22 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 26,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1306900
+    }
    }
   },
   {
@@ -51,7 +67,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   }
  ]

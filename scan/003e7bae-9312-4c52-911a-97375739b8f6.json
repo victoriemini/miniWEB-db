@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/wedgies/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/index.html",
@@ -110,7 +111,20 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://stage.cartoonnetework.moxieinteractive.com/wedgies",
+     "http://www.cartoonnetwork.com",
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 35,
+     "big": 3,
+     "maxSide": 638,
+     "pixels": 728014
+    }
    }
   },
   {
@@ -156,7 +170,25 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http:///C:/",
+     "http://stage.site.com:8080/afolder/afile.html?var1=123&var2=234&var3=abc#reg"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -189,7 +221,18 @@
     "labels": [
      "At F55 animation should go back to F20 and continue looping until loading completes",
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

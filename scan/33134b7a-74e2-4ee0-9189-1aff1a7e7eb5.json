@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ext.minijuegosgratis.com/clonewarsdroidiego/preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ext.minijuegosgratis.com/clonewarsdroidiego/dogFight.swf",
@@ -34,7 +35,30 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3",
+     "4",
+     "A",
+     "D",
+     "S",
+     "W"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 202,
+     "big": 51,
+     "maxSide": 2880,
+     "pixels": 20690225
+    }
    }
   },
   {
@@ -63,7 +87,19 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://192.168.40.6:8080/lucasfilm/gunship/calls/index.jsp?game=01",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">"
+    ],
+    "bitmaps": {
+     "count": 104,
+     "big": 70,
+     "maxSide": 970,
+     "pixels": 36456988
+    }
    }
   },
   {
@@ -95,7 +131,32 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3",
+     "4",
+     "A",
+     "D",
+     "S",
+     "W"
+    ],
+    "saves": false,
+    "urls": [
+     "http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/"
+    ],
+    "bitmaps": {
+     "count": 181,
+     "big": 54,
+     "maxSide": 1080,
+     "pixels": 13219496
+    }
    }
   },
   {
@@ -121,7 +182,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/StormHawksSquadronXL/main.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/StormHawksSquadronXL/graphics/animations/SHend.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 80,
+     "big": 5,
+     "maxSide": 734,
+     "pixels": 4973466
+    }
    }
   },
   {
@@ -78,7 +88,28 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "X",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 94,
+     "big": 19,
+     "maxSide": 2644,
+     "pixels": 8578463
+    }
    }
   },
   {
@@ -108,7 +139,19 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://files.gamezhero.com/flash/gamezhero2.swf?x=-100&y=-100&from=stormhawks&scale=100&t=1131695977671",
+     "http://www.gamezhero.com/flash/gamezhero.swf?x=100&y=100&from=gamename&scale=100&t=1131695977671"
+    ],
+    "bitmaps": {
+     "count": 94,
+     "big": 19,
+     "maxSide": 2644,
+     "pixels": 8578463
+    }
    }
   },
   {

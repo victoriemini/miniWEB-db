@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://cartoonnetwork.com/games/eds_kart_attack/game.dcr --forceTheExitLock 0",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com/games/eds_kart_attack/game.dcr",

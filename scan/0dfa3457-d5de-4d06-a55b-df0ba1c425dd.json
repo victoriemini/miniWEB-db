@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/toonla/english/play/calendar/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/toonla/english/play/calendar/game.swf",
@@ -23,7 +24,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">"
+    ],
+    "bitmaps": {
+     "count": 70,
+     "big": 6,
+     "maxSide": 502,
+     "pixels": 895454
+    }
    }
   }
  ]

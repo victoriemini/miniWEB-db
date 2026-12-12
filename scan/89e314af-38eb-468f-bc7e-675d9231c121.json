@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.mostfungames.com/wp-content/uploads/games/imported-games/codeofthesamurai.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.mostfungames.com/wp-content/uploads/games/imported-games/codeofthesamurai.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 18,
+     "big": 18,
+     "maxSide": 1786,
+     "pixels": 17639304
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.chuckecheese.com/chuck-e-games/games/golden-gamer/loader600by400.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.chuckecheese.com/chuck-e-games/games/golden-gamer/loader600by400.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

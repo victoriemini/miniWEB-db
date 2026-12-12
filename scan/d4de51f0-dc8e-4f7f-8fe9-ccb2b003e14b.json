@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "apac.iframed.cn.dmti.cloud/content/1228/game/wheels-of-wrath/au/clarence-wheelsofwrath-2019reupload/config.xml",
@@ -38,7 +39,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -69,7 +83,33 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "I",
+     "J",
+     "K",
+     "L"
+    ],
+    "saves": true,
+    "urls": [
+     "http://richprime.net/",
+     "http://www.cartoonnetwork.com/games/eds/culdesacsmash/tracker.swf?",
+     "http://www.richprime.net/hotwheels-cn"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 1025,
+     "pixels": 1262139
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201404_spiderman/SpidermanSite-1.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201404_spiderman/SkinOverPlaySeekMute.swf",
@@ -25,7 +26,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -72,7 +82,28 @@
     ],
     "labels": [
      "galleryIntro"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201404_spiderman",
+     "http://www.cartoonnetwork.com/promos/201404_spiderman/",
+     "http://www.cartoonnetwork.com/redirects/index.html?http://www.hasbro.com/marvel/en_US/?cid=dsp_cnn_spd_sam_0414_001"
+    ],
+    "bitmaps": {
+     "count": 29,
+     "big": 14,
+     "maxSide": 1200,
+     "pixels": 5187182
+    }
    }
   }
  ]

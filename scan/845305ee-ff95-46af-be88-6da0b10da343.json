@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/standalone_vault_core.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toon/promos/201401_postpebbles/assets/swf/bedrock_audio.swf",
@@ -24,7 +25,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -44,7 +54,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -64,7 +83,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 450,
+     "big": 398,
+     "maxSide": 818,
+     "pixels": 85846597
+    }
    }
   },
   {
@@ -84,7 +112,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -107,7 +144,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 0,
+     "maxSide": 360,
+     "pixels": 71813
+    }
    }
   },
   {
@@ -185,7 +231,39 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Up",
+     "Down",
+     "Q",
+     "T",
+     "W",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ads.miniclip.com/RealMedia/ads/adstream_sx.ads/miniclip.com/{id}/{random}@x01",
+     "http://pebblesplay.com/?section=rockthevault&utm_source=Cartoon",
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?",
+     "http://www.google-analytics.com/__utm.gif",
+     "http://www.google-analytics.com/ga.js\"></script>",
+     "http://www.miniclip.com/dev/gm_internal",
+     "http://www.miniclip.com/players/en/resize.php?uid={id}&w={width}&h={height}&type={type}",
+     "http://www.nick.com/common/bumpers/bumperFrameset.jhtml?wBumper=sponsor&advertiser=",
+     "http://www.pebblesplay.com/?utm_source=&&utm_medium=DGE&utm_campaign=Kids_2012",
+     "http://www.pebblesplay.com\\com.pebbles.games.racing.ui.modal:RacingStandaloneGameOverModal/private:onPebblesPlayClickedTcom.pebbles.games.racing.ui.modal:RacingStandal",
+     "http://www.pebblesplay.com^com.pebbles.games.bowling.ui.modal:BowlingStandaloneGameOverModal/private:onPebblesPlayClickedVcom.pebbles.games.bowling.ui.modal:BowlingSta",
+     "http://www.tweenlite.com",
+     "https://ssl.google-analytics.com/__utm.gif"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

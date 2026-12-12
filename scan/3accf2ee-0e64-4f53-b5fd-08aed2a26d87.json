@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/PowerPuffGirlsZ-Puzzle.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/PowerPuffGirlsZ-Puzzle.swf",
@@ -29,7 +30,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 252,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 3642928
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/crashh_hack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/oggy-cockroaches/craaassssh/badge_popup.swf",
@@ -36,7 +37,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1152632
+    }
    }
   },
   {
@@ -65,7 +75,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1152632
+    }
    }
   },
   {

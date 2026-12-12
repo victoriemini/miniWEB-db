@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_downloads.html",
@@ -115,7 +116,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_video.htmlKhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html?skip=trueGhttp://cn3.cartoonn",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/schedule.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -156,7 +172,25 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_video.htmlGhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_games.htmlKhttp://cn3.cartoonnetwo",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/ben10Music.mp3",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/ben10_content.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/main.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/touts.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 487,
+     "pixels": 107157
+    }
    }
   },
   {
@@ -186,7 +220,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_video.htmlHhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html?skip=trueDhttp://cn3.cartoonnetwork",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 5,
+     "maxSide": 1584,
+     "pixels": 1657064
+    }
    }
   },
   {
@@ -221,7 +270,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1023,
+     "pixels": 846569
+    }
    }
   },
   {
@@ -256,7 +319,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 1162,
+     "pixels": 513861
+    }
    }
   },
   {
@@ -291,7 +368,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1204,
+     "pixels": 1224109
+    }
    }
   },
   {
@@ -326,7 +417,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1199,
+     "pixels": 936894
+    }
    }
   },
   {
@@ -364,7 +469,24 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/ben10_video.htmlKhttp://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html?skip=trueGhttp://cn3.cartoonn",
+     "http://cn3.cartoonnetwork.com.ar/invasionalienigena/ar/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/AlienSwarm_trailer_640x360.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 2200,
+     "pixels": 3409182
+    }
    }
   },
   {
@@ -390,7 +512,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/flv/video.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/flv/video2.flvHhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/flv/video3.flvHhttp://i.cdn.turner.c",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/thumbs/thumb1.jpg",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/thumbs/thumb2.jpgKhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-ar/thumbs/thumb3.jpgKhttp://i.cdn.tu"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 0,
+     "maxSide": 28,
+     "pixels": 3024
+    }
    }
   },
   {
@@ -427,7 +563,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_video.htmlGhttp://cn3.cartoonnetwork.com.br/invasaoalienigena/index.html?skip=trueChttp://cn3.cartoonnetwork.c",
+     "http://cn3.cartoonnetwork.com.br/invasaoalienigena/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/schedule.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -468,7 +619,25 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_video.htmlChttp://cn3.cartoonnetwork.com.br/invasaoalienigena/ben10_games.htmlGhttp://cn3.cartoonnetwork.com.b",
+     "http://cn3.cartoonnetwork.com.br/invasaoalienigena/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/ben10Music.mp3",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/ben10_content.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/main.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/touts.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 487,
+     "pixels": 107157
+    }
    }
   },
   {
@@ -498,7 +667,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 5,
+     "maxSide": 1584,
+     "pixels": 1657064
+    }
    }
   },
   {
@@ -533,7 +717,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1023,
+     "pixels": 846569
+    }
    }
   },
   {
@@ -568,7 +766,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 1162,
+     "pixels": 513861
+    }
    }
   },
   {
@@ -603,7 +815,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1204,
+     "pixels": 1224109
+    }
    }
   },
   {
@@ -638,7 +864,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_downloads.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.html",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1199,
+     "pixels": 936894
+    }
    }
   },
   {
@@ -676,7 +916,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_video.htmlDhttp://cn3.cartoonnetwork.com.br/invasionalienigena/ben10_games.htmlHhttp://cn3.cartoonnetwork.com",
+     "http://cn3.cartoonnetwork.com.br/invasionalienigena/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/AlienSwarm_trailer_640x360.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 2200,
+     "pixels": 3409182
+    }
    }
   },
   {
@@ -702,7 +958,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/flv/video.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/flv/video2.flvHhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/flv/video3.flvHhttp://i.cdn.turner.c",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/thumbs/thumb1.jpg",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/thumbs/thumb2.jpgKhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-br/thumbs/thumb3.jpgKhttp://i.cdn.tu"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 0,
+     "maxSide": 28,
+     "pixels": 3024
+    }
    }
   },
   {
@@ -739,7 +1009,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html?http://eng.cartoonnetworkla.com/alienswarm/index.html?skip=true;http://eng.cartoonnetworkla.com/alienswarm/",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/schedule.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -780,7 +1065,25 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html;http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben1",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/ben10Music.mp3",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/ben10_content.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/main.swf",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/touts.xml",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 600,
+     "pixels": 114900
+    }
    }
   },
   {
@@ -810,7 +1113,22 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 5,
+     "maxSide": 1584,
+     "pixels": 1657064
+    }
    }
   },
   {
@@ -845,7 +1163,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1023,
+     "pixels": 846569
+    }
    }
   },
   {
@@ -880,7 +1212,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 1162,
+     "pixels": 513861
+    }
    }
   },
   {
@@ -915,7 +1261,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 1204,
+     "pixels": 1224109
+    }
    }
   },
   {
@@ -950,7 +1310,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben10_downloads.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 1199,
+     "pixels": 936894
+    }
    }
   },
   {
@@ -988,7 +1362,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://eng.cartoonnetworkla.com/alienswarm/ben10_video.html;http://eng.cartoonnetworkla.com/alienswarm/ben10_games.html?http://eng.cartoonnetworkla.com/alienswarm/ben1",
+     "http://eng.cartoonnetworkla.com/alienswarm/index.html",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/schedule.xml",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/AlienSwarm_trailer_640x360.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/swfAssets/bio_",
+     "http://www.fontfont.de"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 2200,
+     "pixels": 3416925
+    }
    }
   },
   {
@@ -1014,7 +1404,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/flv/video.flv",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/flv/video2.flvKhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/flv/video3.flvKhttp://i.cdn.tu",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/thumbs/thumb1.jpg",
+     "http://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/thumbs/thumb2.jpgNhttp://i.cdn.turner.com/toonla/images/ben10/alienswarm-laeng/thumbs/thumb3.jpgNhttp://i"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 0,
+     "maxSide": 28,
+     "pixels": 3024
+    }
    }
   },
   {

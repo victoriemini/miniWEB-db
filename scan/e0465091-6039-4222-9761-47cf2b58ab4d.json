@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/StellarShowdown.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/toon/games/teen-titans-go/stellar-showdown/assets/Actor/BombSheet.xml",
@@ -102,7 +103,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 375,
+     "pixels": 39375
+    }
    }
   }
  ]

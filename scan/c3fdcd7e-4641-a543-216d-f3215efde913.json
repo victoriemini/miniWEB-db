@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/games/olympics/laen/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/toonla/images/games/olympics/es/config/config.xml",
@@ -27,76 +28,23 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
    "path": "i.cdn.turner.com/toonla/images/games/olympics/es/game.swf",
    "size": 153741,
    "sha256": "2c2b0a362b1936b1dd039180becd7a6ad2909c08a18fac049f8c3c25018973fc",
-   "swf": {
-    "version": 10,
-    "width": 850.0,
-    "height": 500.0,
-    "fps": 30.0,
-    "frames": 1,
-    "as": 3,
-    "classes": 145,
-    "packages": [
-     "players",
-     "fl.motion",
-     "ui",
-     "gamemechanics",
-     "obstacles",
-     "objects",
-     "com.luminicbox.log",
-     "controlmechanics",
-     "utils",
-     "gs",
-     "com.reintroducing.sound",
-     "view"
-    ],
-    "loaders": [
-     "ConfigLoader",
-     "ExternalLoader",
-     "LoaderExternalInfo",
-     "LoadingTxt",
-     "PreloaderAsset",
-     "com.reintroducing.sound.SoundChannelInfo",
-     "com.reintroducing.sound.SoundManager",
-     "com.reintroducing.sound.SoundObject",
-     "txt.TextLoader",
-     "ui.UILevelLoadingTransition",
-     "ui.UIPreloaderTransition"
-    ],
-    "families": [],
-    "keys": [
-     "CONTROL",
-     "DOWN",
-     "ENTER",
-     "ESCAPE",
-     "KEY_DOWN",
-     "KEY_UP",
-     "KeyboardEvent",
-     "LEFT",
-     "RIGHT",
-     "SHIFT",
-     "SPACE",
-     "TAB",
-     "UP",
-     "charCode",
-     "keyCode"
-    ],
-    "mouse": [
-     "CLICK",
-     "MOUSE_DOWN",
-     "MOUSE_MOVE",
-     "MOUSE_UP",
-     "MouseEvent",
-     "mouseX"
-    ],
-    "labels": []
-   }
+   "swf_error": "KeyError(99)"
   },
   {
    "path": "i.cdn.turner.com/toonla/images/games/olympics/es/level1.swf",
@@ -115,7 +63,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 264,
+     "pixels": 32736
+    }
    }
   },
   {
@@ -135,7 +92,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -155,7 +121,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 322,
+     "pixels": 40158
+    }
    }
   },
   {
@@ -175,7 +150,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -229,7 +213,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 28,
+     "big": 0,
+     "maxSide": 290,
+     "pixels": 181285
+    }
    }
   },
   {
@@ -283,7 +280,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 37,
+     "big": 1,
+     "maxSide": 414,
+     "pixels": 432029
+    }
    }
   },
   {
@@ -337,7 +347,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 31,
+     "big": 1,
+     "maxSide": 349,
+     "pixels": 243390
+    }
    }
   },
   {
@@ -391,7 +414,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 0,
+     "maxSide": 78,
+     "pixels": 23164
+    }
    }
   },
   {
@@ -442,7 +478,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 46,
+     "big": 6,
+     "maxSide": 1244,
+     "pixels": 1567185
+    }
    }
   },
   {
@@ -475,7 +524,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 1,
+     "maxSide": 1325,
+     "pixels": 1038671
+    }
    }
   },
   {
@@ -500,7 +558,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 49,
+     "big": 10,
+     "maxSide": 1616,
+     "pixels": 4010682
+    }
    }
   },
   {
@@ -525,7 +592,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 46,
+     "big": 6,
+     "maxSide": 914,
+     "pixels": 1609625
+    }
    }
   },
   {
@@ -548,7 +624,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -595,7 +680,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 116,
+     "big": 21,
+     "maxSide": 1218,
+     "pixels": 5480191
+    }
    }
   },
   {
@@ -660,7 +754,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 14,
+     "maxSide": 850,
+     "pixels": 3476345
+    }
    }
   },
   {
@@ -685,7 +797,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -693,69 +814,7 @@
    "size": 153741,
    "sha256": "2c2b0a362b1936b1dd039180becd7a6ad2909c08a18fac049f8c3c25018973fc",
    "main": true,
-   "swf": {
-    "version": 10,
-    "width": 850.0,
-    "height": 500.0,
-    "fps": 30.0,
-    "frames": 1,
-    "as": 3,
-    "classes": 145,
-    "packages": [
-     "players",
-     "fl.motion",
-     "ui",
-     "gamemechanics",
-     "obstacles",
-     "objects",
-     "com.luminicbox.log",
-     "controlmechanics",
-     "utils",
-     "gs",
-     "com.reintroducing.sound",
-     "view"
-    ],
-    "loaders": [
-     "ConfigLoader",
-     "ExternalLoader",
-     "LoaderExternalInfo",
-     "LoadingTxt",
-     "PreloaderAsset",
-     "com.reintroducing.sound.SoundChannelInfo",
-     "com.reintroducing.sound.SoundManager",
-     "com.reintroducing.sound.SoundObject",
-     "txt.TextLoader",
-     "ui.UILevelLoadingTransition",
-     "ui.UIPreloaderTransition"
-    ],
-    "families": [],
-    "keys": [
-     "CONTROL",
-     "DOWN",
-     "ENTER",
-     "ESCAPE",
-     "KEY_DOWN",
-     "KEY_UP",
-     "KeyboardEvent",
-     "LEFT",
-     "RIGHT",
-     "SHIFT",
-     "SPACE",
-     "TAB",
-     "UP",
-     "charCode",
-     "keyCode"
-    ],
-    "mouse": [
-     "CLICK",
-     "MOUSE_DOWN",
-     "MOUSE_MOVE",
-     "MOUSE_UP",
-     "MouseEvent",
-     "mouseX"
-    ],
-    "labels": []
-   }
+   "swf_error": "KeyError(99)"
   },
   {
    "path": "nba.cdn.turner.com/toonla/images/games/olympics/laen/level1.swf",
@@ -774,7 +833,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 264,
+     "pixels": 32736
+    }
    }
   },
   {
@@ -794,7 +862,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -814,7 +891,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 322,
+     "pixels": 40158
+    }
    }
   },
   {
@@ -834,7 +920,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -888,7 +983,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 28,
+     "big": 0,
+     "maxSide": 290,
+     "pixels": 181285
+    }
    }
   },
   {
@@ -942,7 +1050,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 37,
+     "big": 1,
+     "maxSide": 414,
+     "pixels": 432029
+    }
    }
   },
   {
@@ -996,7 +1117,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 31,
+     "big": 1,
+     "maxSide": 349,
+     "pixels": 243390
+    }
    }
   },
   {
@@ -1050,7 +1184,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 0,
+     "maxSide": 78,
+     "pixels": 23164
+    }
    }
   },
   {
@@ -1101,7 +1248,20 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 46,
+     "big": 6,
+     "maxSide": 1244,
+     "pixels": 1567185
+    }
    }
   },
   {
@@ -1134,7 +1294,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 1,
+     "maxSide": 1325,
+     "pixels": 1038671
+    }
    }
   },
   {
@@ -1159,7 +1328,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 49,
+     "big": 10,
+     "maxSide": 1616,
+     "pixels": 4010682
+    }
    }
   },
   {
@@ -1184,7 +1362,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 46,
+     "big": 6,
+     "maxSide": 914,
+     "pixels": 1609625
+    }
    }
   },
   {
@@ -1207,7 +1394,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -1254,7 +1450,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 116,
+     "big": 21,
+     "maxSide": 1218,
+     "pixels": 5480191
+    }
    }
   },
   {
@@ -1319,7 +1524,25 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 14,
+     "maxSide": 850,
+     "pixels": 3476345
+    }
    }
   }
  ]

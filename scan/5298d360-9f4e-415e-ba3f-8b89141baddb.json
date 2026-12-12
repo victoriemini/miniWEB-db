@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/OutofCharmsWay/The%20Life%20And%20Times%20Of%20Juniper%20Lee%20-%20Out%20Of%20Charms%20Way.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/OutofCharmsWay/The Life And Times Of Juniper Lee - Out Of Charms Way.swf",
@@ -34,7 +35,23 @@
     ],
     "labels": [
      "PreLoader"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml",
+     "http://www.cartoonnetwork.com/games/action/juniperlee/outofcharmsway/Racatan_setup.exe"
+    ],
+    "bitmaps": {
+     "count": 698,
+     "big": 96,
+     "maxSide": 2498,
+     "pixels": 29547078
+    }
    }
   },
   {
@@ -54,7 +71,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -74,7 +100,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

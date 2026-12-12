@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/beaned/english/beaned_noninvaded/beaned_noninvaded.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/beaned/english/beaned_noninvaded/beaned_noninvaded.swf",
@@ -29,7 +30,23 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/camplazlo/beaned/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 2160000
+    }
    }
   }
  ]

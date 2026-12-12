@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://thisispop.com/archive/cn-minigames/orbit_02/games/justicel.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "thisispop.com/archive/cn-minigames/orbit_02/games/justicel.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 163,
+     "pixels": 22880
+    }
    }
   }
  ]

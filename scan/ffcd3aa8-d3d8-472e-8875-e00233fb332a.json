@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.nickindia.com/wp-content/uploads/games/TMNT/spinzitsu_spinball/ninjago_spinball.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "legoninjagorush.4t2portfolio.co.uk/index.html",
@@ -30,7 +31,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 99,
+     "big": 48,
+     "maxSide": 400,
+     "pixels": 5322430
+    }
    }
   },
   {
@@ -52,7 +62,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 109,
+     "big": 9,
+     "maxSide": 582,
+     "pixels": 2911524
+    }
    }
   },
   {
@@ -76,7 +95,16 @@
     "mouse": [
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 26,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 1425925
+    }
    }
   },
   {
@@ -98,7 +126,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 106,
+     "big": 4,
+     "maxSide": 400,
+     "pixels": 965502
+    }
    }
   },
   {
@@ -122,7 +159,16 @@
     "mouse": [
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 52,
+     "big": 18,
+     "maxSide": 600,
+     "pixels": 2490882
+    }
    }
   },
   {
@@ -145,7 +191,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 735129
+    }
    }
   },
   {
@@ -167,7 +222,16 @@
     "mouse": [
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1012045
+    }
    }
   },
   {
@@ -191,7 +255,16 @@
     "mouse": [
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 39,
+     "big": 8,
+     "maxSide": 1600,
+     "pixels": 4278721
+    }
    }
   },
   {
@@ -211,7 +284,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 16,
+     "big": 3,
+     "maxSide": 616,
+     "pixels": 622606
+    }
    }
   },
   {
@@ -233,7 +317,18 @@
     "mouse": [
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 82,
+     "big": 14,
+     "maxSide": 681,
+     "pixels": 3394599
+    }
    }
   },
   {
@@ -381,7 +476,22 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

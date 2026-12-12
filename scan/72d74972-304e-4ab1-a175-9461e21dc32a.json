@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://funkypotato.com/gamez/looney-tunes-active-basketball/LTA_Basketball.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "funkypotato.com/gamez/looney-tunes-active-basketball/LTA_Basketball.swf",
@@ -47,7 +48,19 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -72,7 +85,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 384,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 15360000
+    }
    }
   },
   {
@@ -92,7 +114,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 364,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 14560000
+    }
    }
   },
   {
@@ -112,7 +143,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 384,
+     "big": 0,
+     "maxSide": 225,
+     "pixels": 15590000
+    }
    }
   },
   {
@@ -132,7 +172,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 383,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 15320000
+    }
    }
   },
   {
@@ -152,7 +201,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 472,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 18880000
+    }
    }
   },
   {
@@ -172,7 +230,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 397,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 15880000
+    }
    }
   },
   {
@@ -199,7 +266,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -229,7 +305,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 8,
+     "maxSide": 1986,
+     "pixels": 13135480
+    }
    }
   },
   {
@@ -260,7 +345,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 52,
+     "big": 8,
+     "maxSide": 688,
+     "pixels": 2315015
+    }
    }
   },
   {
@@ -287,7 +381,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 250,
+     "pixels": 29250
+    }
    }
   },
   {
@@ -314,7 +417,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

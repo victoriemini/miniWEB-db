@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/336/game/nightmare-in-elmore/uk/nightmare-en/A1_SOURCE%20-%20Gumball%20and%20the%20Cursor%20-%20CS4.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/329/game/le-incroyable-reve-de-gumball/fr/nightmare-fr/A1_SOURCE - Gumball and the Cursor - CS4.swf",
@@ -59,7 +60,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15965344
+    }
    }
   },
   {
@@ -116,7 +132,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15943392
+    }
    }
   },
   {
@@ -173,7 +204,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15860228
+    }
    }
   },
   {
@@ -230,7 +276,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 32,
+     "maxSide": 2000,
+     "pixels": 15879150
+    }
    }
   },
   {
@@ -287,7 +348,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15836651
+    }
    }
   },
   {
@@ -344,7 +420,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15917213
+    }
    }
   },
   {
@@ -401,7 +492,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 314,
+     "big": 33,
+     "maxSide": 2000,
+     "pixels": 15888947
+    }
    }
   },
   {
@@ -460,7 +566,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "M"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apache.org/licenses/LICENSE-2.0.html"
+    ],
+    "bitmaps": {
+     "count": 312,
+     "big": 31,
+     "maxSide": 2000,
+     "pixels": 15521370
+    }
    }
   },
   {
@@ -489,7 +610,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

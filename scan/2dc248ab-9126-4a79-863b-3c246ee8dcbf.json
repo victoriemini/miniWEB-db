@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/adventure-time/one-sweet-roll/OneSweetRoll.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/adventure-time/one-sweet-roll/OneSweetRoll.swf",
@@ -50,7 +51,18 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 43,
+     "big": 17,
+     "maxSide": 1440,
+     "pixels": 5312739
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.jp/game/0026/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.jp/game/0026/game.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 106,
+     "big": 3,
+     "maxSide": 454,
+     "pixels": 493842
+    }
    }
   }
  ]

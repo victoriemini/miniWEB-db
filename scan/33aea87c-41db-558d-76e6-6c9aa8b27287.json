@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-919/codename-kids-next-door-games-rainbow-monkey-rundown.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-919/codename-kids-next-door-games-rainbow-monkey-rundown.swf",
@@ -28,7 +29,18 @@
     ],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/knd/rainbowmoneyrundown/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 18,
+     "big": 13,
+     "maxSide": 800,
+     "pixels": 2147620
+    }
    }
   }
  ]

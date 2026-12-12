@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/matt-hatter-chronicles/limbo-logic/limbo_logic.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/matt-hatter-chronicles/limbo-logic/limbo_logic.swf",
@@ -43,7 +44,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 10,
+     "maxSide": 900,
+     "pixels": 3716552
+    }
    }
   }
  ]

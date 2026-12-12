@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/tang/promo/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/tang/promo/index.html",
@@ -50,7 +51,19 @@
     "labels": [
      "intro",
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.clubtang.com.ar/"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 781,
+     "pixels": 895466
+    }
    }
   },
   {
@@ -94,7 +107,20 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/tang/getCode.php?&nocache=",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.clubtang.com.ar/"
+    ],
+    "bitmaps": {
+     "count": 11,
+     "big": 7,
+     "maxSide": 1398,
+     "pixels": 1803534
+    }
    }
   },
   {
@@ -138,7 +164,20 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/tang/getCode.php?&nocache=",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.clubtang.com.ar/"
+    ],
+    "bitmaps": {
+     "count": 28,
+     "big": 8,
+     "maxSide": 1398,
+     "pixels": 2310788
+    }
    }
   },
   {
@@ -182,7 +221,20 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/tang/getCode.php?&nocache=",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.clubtang.com.ar/"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 8,
+     "maxSide": 1398,
+     "pixels": 2271534
+    }
    }
   },
   {
@@ -226,7 +278,20 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/tang/getCode.php?&nocache=",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.clubtang.com.ar/"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 7,
+     "maxSide": 1398,
+     "pixels": 1820880
+    }
    }
   }
  ]

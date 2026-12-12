@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/thunder.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "1690475900.rsc.cdn77.org/toonami/dynamic/web_game/00000000/7/desktop_game/AC_RunActiveContent.js",
@@ -35,7 +36,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 32,
+     "big": 1,
+     "maxSide": 379,
+     "pixels": 140981
+    }
    }
   },
   {
@@ -75,7 +85,18 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 0,
+     "maxSide": 64,
+     "pixels": 10535
+    }
    }
   },
   {
@@ -115,7 +136,18 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 0,
+     "maxSide": 108,
+     "pixels": 21596
+    }
    }
   },
   {
@@ -138,7 +170,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 36,
+     "big": 7,
+     "maxSide": 600,
+     "pixels": 1445392
+    }
    }
   },
   {
@@ -161,7 +202,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 5,
+     "maxSide": 401,
+     "pixels": 634097
+    }
    }
   },
   {
@@ -184,7 +234,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 38,
+     "big": 1,
+     "maxSide": 564,
+     "pixels": 394703
+    }
    }
   },
   {
@@ -207,7 +266,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 2,
+     "maxSide": 1098,
+     "pixels": 793682
+    }
    }
   },
   {
@@ -241,7 +309,21 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 688,
+     "pixels": 584800
+    }
    }
   },
   {
@@ -276,7 +358,19 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 5,
+     "maxSide": 688,
+     "pixels": 1009600
+    }
    }
   },
   {
@@ -316,7 +410,18 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 735,
+     "pixels": 302085
+    }
    }
   },
   {
@@ -381,7 +486,20 @@
     ],
     "labels": [
      "Loader"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -426,7 +544,19 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 1,
+     "maxSide": 1100,
+     "pixels": 782701
+    }
    }
   },
   {
@@ -459,7 +589,21 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 688,
+     "pixels": 320598
+    }
    }
   },
   {
@@ -482,7 +626,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -526,7 +679,20 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 735,
+     "pixels": 302085
+    }
    }
   },
   {
@@ -574,7 +740,23 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://staging.www.kidswb.com/highscore/amfphp/gateway.php"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

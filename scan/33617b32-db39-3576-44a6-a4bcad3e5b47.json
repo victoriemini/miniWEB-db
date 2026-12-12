@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/FlightHamsters/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/FlightHamsters/game.swf",
@@ -29,7 +30,26 @@
      "onMouseDown",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 18,
+     "big": 6,
+     "maxSide": 1400,
+     "pixels": 2530325
+    }
    }
   }
  ]

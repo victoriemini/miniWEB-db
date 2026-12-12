@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.jocuri-funny.ro/files/swf/Drillionaire-Teen-Titans-Go_1425814674.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.jocuri-funny.ro/files/swf/Drillionaire-Teen-Titans-Go_1425814674.swf",
@@ -65,7 +66,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com",
+     "http://www.typography.com"
+    ],
+    "bitmaps": {
+     "count": 495,
+     "big": 32,
+     "maxSide": 954,
+     "pixels": 7087344
+    }
    }
   }
  ]

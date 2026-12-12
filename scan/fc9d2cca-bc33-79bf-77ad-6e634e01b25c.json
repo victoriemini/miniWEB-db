@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-692/scooby-doo-castle-hassle.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-692/scooby-doo-castle-hassle.swf",
@@ -29,7 +30,26 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Right",
+     "1",
+     "2",
+     "3"
+    ],
+    "saves": false,
+    "urls": [
+     "http://looneytunes2.warnerbros.com"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 502,
+     "pixels": 189254
+    }
    }
   }
  ]

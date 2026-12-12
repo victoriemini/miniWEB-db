@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120424/2.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120424/2.swf",
@@ -64,7 +65,31 @@
      "SPLASH2",
      "SPLASH3",
      "SPLASH4"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down",
+     "P"
+    ],
+    "saves": true,
+    "urls": [
+     "http://jayisgames.com/",
+     "http://link.mochiads.com/linkping.swf",
+     "http://www.coolbuddy.com",
+     "http://www.coolbuddy.com/re/culmination.htm",
+     "http://www.mochiads.com/static/lib/services/",
+     "http://www.newgrounds.com/wiki/flashads/terms/",
+     "http://www.newgrounds.com/wiki/flashapi/commands/",
+     "http://www.ngads.com/adtest.php",
+     "http://www.ngads.com/gateway_v2.php",
+     "http://www.sun-studios.net"
+    ],
+    "bitmaps": {
+     "count": 41,
+     "big": 11,
+     "maxSide": 2336,
+     "pixels": 7661219
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/batman.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/batman.swf",
@@ -30,7 +31,29 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "D",
+     "E",
+     "F",
+     "I",
+     "L",
+     "S"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 79,
+     "big": 19,
+     "maxSide": 1522,
+     "pixels": 6869651
+    }
    }
   }
  ]

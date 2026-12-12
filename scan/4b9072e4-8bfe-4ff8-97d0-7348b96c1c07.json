@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/fuelRun/SmartBomb2.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/ben10/blockadeblitz/achieveGame.swf",
@@ -32,7 +33,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -67,7 +81,25 @@
     "labels": [
      "INTRO",
      "INTRODUCTION"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/ben10/blockadeblitz/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 20,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 443148
+    }
    }
   },
   {
@@ -154,7 +186,29 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Up",
+     "Down",
+     "H",
+     "K",
+     "L",
+     "S",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [
+     "http://cn3.cartoonnetwork.com.ar/resources/config.xml",
+     "http://cn3.cartoonnetworkla.com/messagebroker/amf"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -223,7 +277,28 @@
     ],
     "labels": [
      "com_indigoentertainment_EPPreloader"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf"
+    ],
+    "bitmaps": {
+     "count": 24,
+     "big": 22,
+     "maxSide": 1327,
+     "pixels": 7591921
+    }
    }
   },
   {

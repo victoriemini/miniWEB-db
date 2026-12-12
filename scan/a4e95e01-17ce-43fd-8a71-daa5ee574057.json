@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://images.neopets.com/games/g203_v12.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "images.neopets.com/games/g203_v12.swf",
@@ -26,7 +27,18 @@
     "labels": [
      "gotointro",
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://images.neopets.com/games/high_scores/include_movie.swf"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 1,
+     "maxSide": 400,
+     "pixels": 319200
+    }
    }
   }
  ]

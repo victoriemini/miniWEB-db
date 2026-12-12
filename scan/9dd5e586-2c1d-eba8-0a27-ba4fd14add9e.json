@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cdn.wowsomegames.com/swf/ed_espaciall.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cdn.wowsomegames.com/swf/ed_espaciall.swf",
@@ -29,7 +30,25 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "N",
+     "P"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 290,
+     "pixels": 40600
+    }
    }
   },
   {
@@ -55,7 +74,25 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "N",
+     "P"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 290,
+     "pixels": 40600
+    }
    }
   }
  ]

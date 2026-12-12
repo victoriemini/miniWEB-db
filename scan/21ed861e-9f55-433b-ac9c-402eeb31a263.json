@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toon/promos/201311_angrybirdsgo/abgo_microsite.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/analytics/cartoon/ais.js",
@@ -63,7 +64,28 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://ad.doubleclick.net/ddm/clk/278086058;105302848;k",
+     "http://ad.doubleclick.net/ddm/clk/278094992;105301885;q8http://ad.doubleclick.net/ddm/clk/278094991;105302849;q;3Promos:",
+     "http://www.cartoonnetwork.com/promos/201311_angrybirdsgo/"
+    ],
+    "bitmaps": {
+     "count": 41,
+     "big": 9,
+     "maxSide": 1055,
+     "pixels": 2353477
+    }
    }
   },
   {
@@ -98,7 +120,20 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/201311_angrybirdsgo/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 70,
+     "big": 24,
+     "maxSide": 1428,
+     "pixels": 6805556
+    }
    }
   },
   {
@@ -131,7 +166,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/cavern-flash/english/johnny_test/johnny_test.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/47/game/cavern-flash/english/johnny_test/johnny_test.swf",
@@ -26,7 +27,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 1962,
+     "pixels": 5887852
+    }
    }
   }
  ]

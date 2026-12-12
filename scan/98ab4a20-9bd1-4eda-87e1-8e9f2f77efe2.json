@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/tv_shows/billymandy/shnissugah/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/tv_shows/billymandy/shnissugah/index.html",
@@ -28,7 +29,20 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cartoonorbit.cartoonnetwork.com/servlet/Home",
+     "http://www.cartoonnetwork.com/games/arcade/billymandy/harumscarum/index.html",
+     "http://www.cartoonnetwork.com/tv_shows/billymandy/index.html"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 2,
+     "maxSide": 750,
+     "pixels": 609412
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201309_beywarriors/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201309_beywarriors/index.html",
@@ -57,7 +58,30 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/cn-beywarriors-2013-sweeps",
+     "http://www.beybladebattles.com/",
+     "http://www.cartoonnetwork.com/help/privacy.html",
+     "http://www.cartoonnetwork.com/promos/201309_beywarriors/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?"
+    ],
+    "bitmaps": {
+     "count": 45,
+     "big": 24,
+     "maxSide": 1160,
+     "pixels": 4418644
+    }
    }
   },
   {
@@ -85,7 +109,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

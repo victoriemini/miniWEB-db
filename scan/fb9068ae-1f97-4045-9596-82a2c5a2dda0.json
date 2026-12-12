@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201303_transformers/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201303_transformers/index.html",
@@ -31,7 +32,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -76,7 +86,31 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/cn-201303-transformers",
+     "http://www.cartoonnetwork.com/legal/privacy.htmlOPromos:",
+     "http://www.cartoonnetwork.com/promos/201303_transformers/",
+     "http://www.cartoonnetwork.com/promos/201303_transformers/rules.htmlMPromos:",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.transformers.comrPromos:",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 31,
+     "big": 6,
+     "maxSide": 1770,
+     "pixels": 4901832
+    }
    }
   },
   {

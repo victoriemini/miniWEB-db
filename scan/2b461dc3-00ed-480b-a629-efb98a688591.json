@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://games.cartoonnetwork.asia/cnos/gamecreator2/game/GameCreator.swf?username=&cdnPath=http://static0.cartoonnetwork.asia/game/en/cnos/gamecreator2/&thumbPath=http://gamecreator2.s3.amazonaws.com/production/gc2_thumbs/&basePath=http://games.cartoonnetwork.asia/cnos/gamecreator2/&securityKey=&randomId=5b34c03278aa81530183730",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "gamecreator2.s3.amazonaws.com/crossdomain.xml",
@@ -36,7 +37,19 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetworkasia.com/crossdomain.xml",
+     "https://gamecreator2.s3.amazonaws.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1000,
+     "pixels": 646000
+    }
    }
   },
   {
@@ -62,7 +75,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 1000,
+     "pixels": 646000
+    }
    }
   },
   {

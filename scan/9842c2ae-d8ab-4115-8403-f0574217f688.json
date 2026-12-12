@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/yogiStacker/YogiBearSandwichStacker.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/yogiStacker/translation.xml",
@@ -69,7 +70,26 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.google-analytics.com/__utm.gif",
+     "http://www.google-analytics.com/ga.js\"></script>",
+     "http://www.tweenlite.com",
+     "http://yogibearmovie.warnerbrothers.com/sandwichstacker</font></p>",
+     "https://ssl.google-analytics.com/__utm.gif"
+    ],
+    "bitmaps": {
+     "count": 98,
+     "big": 21,
+     "maxSide": 860,
+     "pixels": 5984359
+    }
    }
   }
  ]

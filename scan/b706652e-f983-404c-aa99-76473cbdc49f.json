@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/regularshow/justaregulargame/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/regularshow/justaregulargame/game.swf",
@@ -52,7 +53,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 14,
+     "maxSide": 1152,
+     "pixels": 3115831
+    }
    }
   },
   {
@@ -95,7 +105,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 22,
+     "big": 14,
+     "maxSide": 1152,
+     "pixels": 3115606
+    }
    }
   }
  ]

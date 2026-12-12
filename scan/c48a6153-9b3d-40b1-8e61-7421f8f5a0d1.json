@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkasia.com/jsp/game/robotboy/depthcharger/robotboy.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetworkasia.com/jsp/game/robotboy/depthcharger/robotboy.swf",
@@ -26,7 +27,28 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/action/robotboy/depthcharger/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1032450
+    }
    }
   }
  ]

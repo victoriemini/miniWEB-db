@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/boomco/swf/Tester.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/boomco/swf/boomco.swf",
@@ -32,7 +33,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://virtual.cemece.com.ar/cartoon/bd/boomco.php:http://virtual.cemece.com.ar/cartoon/bd/boomco_ranking.php",
+     "http://virtual.cemece.com.ar/cartoon/bd/boomco_consulta.php",
+     "http://www.TweenMax.com",
+     "http://www.boom-co.com/es-lam/home/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 48,
+     "big": 18,
+     "maxSide": 1200,
+     "pixels": 3990541
+    }
    }
   },
   {
@@ -86,7 +102,36 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://games.cartoonnetworkla.com</gameBasePath>",
+     "http://ht.cdn.turner.com/toonla/big</videoBasePath>",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/2010190_Boys_Boomco_Brand_Spot_90_HD.flv",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/2010192_Boys_Boomco_Rapid_Madness_20_MASTER.flv",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/2010196_BoomCo_Twisted_Spinner_20_SLA_Master.flv",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/2010199_BoomCo_Blast_tag_75_Online_Master.flv",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/2010226_BoomCo_Dizzy_Blast_90_SLA_2.flv",
+     "http://i.cdn.turner.com/toonla/big/videos/boom_mattel/videito-btnpantalla.flv",
+     "http://www.TweenMax.com",
+     "http://www.boom-co.com/es-lam/home/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 14,
+     "big": 11,
+     "maxSide": 1900,
+     "pixels": 3546231
+    }
    }
   },
   {
@@ -107,7 +152,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

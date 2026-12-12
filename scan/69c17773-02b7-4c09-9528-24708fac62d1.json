@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/200804_fda/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/200804_fda/1serving4U_lyrics.html",
@@ -82,7 +83,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -527,7 +537,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -552,7 +571,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -607,7 +635,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -631,7 +672,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -655,7 +709,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -679,7 +746,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -703,7 +783,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -727,7 +820,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -751,7 +857,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -775,7 +894,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -799,7 +931,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -823,7 +968,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 457,
+     "pixels": 101104
+    }
    }
   },
   {
@@ -847,7 +1005,21 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 0,
+     "maxSide": 125,
+     "pixels": 48935
+    }
    }
   },
   {
@@ -871,7 +1043,19 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/mim/",
+     "http://www.youworkforthem.com"
+    ],
+    "bitmaps": {
+     "count": 16,
+     "big": 2,
+     "maxSide": 1000,
+     "pixels": 1455837
+    }
    }
   },
   {
@@ -895,7 +1079,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 45,
+     "pixels": 1935
+    }
    }
   },
   {
@@ -920,7 +1117,25 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://ht.cdn.turner.com/toon/promos/200804_fda/tools/flv/calories.flv",
+     "http://ht.cdn.turner.com/toon/promos/200804_fda/tools/flv/calories_cap.flv",
+     "http://ht.cdn.turner.com/toon/promos/200804_fda/tools/flv/video1.flv",
+     "http://ht.cdn.turner.com/toon/promos/200804_fda/tools/flv/video1_cap.flv",
+     "http://ht.cdn.turner.com/toon/promos/200804_fda/tools/flv/video2.flv",
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/promos/getanimated/index.html"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 45,
+     "pixels": 1935
+    }
    }
   },
   {
@@ -947,7 +1162,16 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 117,
+     "pixels": 9243
+    }
    }
   },
   {

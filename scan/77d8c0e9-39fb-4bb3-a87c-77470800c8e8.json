@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.teletoon.com/tv/chowder/quiz/quiz_en.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.teletoon.com/tv/chowder/quiz/data/chowder_en.xml",
@@ -32,7 +33,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 240000
+    }
    }
   }
  ]

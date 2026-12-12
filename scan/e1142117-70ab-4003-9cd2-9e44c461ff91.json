@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://emea.iframed.cn.dmti.cloud/content/438/game/housebroken-hero/uk/housebrokenhero/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/438/game/housebroken-hero/uk/housebrokenhero/game.swf",
@@ -28,7 +29,26 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://server.cpmstar.com/adviewas2.swf?contentspotid=3088QECFC4C10",
+     "http://www.iec.ch",
+     "http://www.tastyplay.com",
+     "http://www.tastyplay.com/?ref=imbossible"
+    ],
+    "bitmaps": {
+     "count": 66,
+     "big": 19,
+     "maxSide": 2808,
+     "pixels": 23946434
+    }
    }
   }
  ]

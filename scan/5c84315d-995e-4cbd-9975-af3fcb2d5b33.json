@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://sda.4399.com/4399swf/upload_swf/ftp8/linjun/20120509/6/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "sda.4399.com/4399swf/upload_swf/ftp8/linjun/20120509/6/Finlit.swf",
@@ -65,7 +66,39 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Tab",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "O",
+     "V",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [
+     "http://fls.doubleclick.net/activityi;src=3340595;type=cha-c923;cat=",
+     "http://fls.doubleclick.net/activityi;src=3340595;type=cha-c923;cat=gamec183;ord=",
+     "http://fls.doubleclick.net/activityi;src=3340595;type=cha-c923;cat=gamec559;ord=",
+     "http://www.TweenMax.com",
+     "http://www.adenforshaw.com/BlogResources/GET_GoogleSpreadsheetProxy.php",
+     "http://www.tweenlite.com",
+     "https://spreadsheets.google.com/feeds/list/"
+    ],
+    "bitmaps": {
+     "count": 132,
+     "big": 19,
+     "maxSide": 2000,
+     "pixels": 8022261
+    }
    }
   },
   {
@@ -93,7 +126,16 @@
     "mouse": [],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 271,
+     "pixels": 23306
+    }
    }
   }
  ]

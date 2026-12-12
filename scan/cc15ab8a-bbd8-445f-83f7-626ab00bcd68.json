@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.boomeranghq.net/dynamic/web_game/00000001/1478/desktop_game/BalloonDodgeDash.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.boomeranghq.net/dynamic/web_game/00000001/1478/desktop_game/BalloonDodgeDash.swf",
@@ -39,7 +40,21 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 41,
+     "big": 7,
+     "maxSide": 3419,
+     "pixels": 3145644
+    }
    }
   }
  ]

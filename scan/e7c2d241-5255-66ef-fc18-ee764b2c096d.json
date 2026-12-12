@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://en.zxgame9.com/games/7505.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "en.zxgame9.com/games/7505.swf",
@@ -35,7 +36,25 @@
      "Loading",
      "intro",
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "H",
+     "P"
+    ],
+    "saves": false,
+    "urls": [
+     "http://looneytunes2.warnerbros.com",
+     "http://welcome.to/ShyFonts",
+     "http://www.fontdiner.com",
+     "http://www.rotodesign.com"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 1146,
+     "pixels": 2758776
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/getanimated/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/getanimated/game.html",
@@ -82,7 +83,20 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.nba.com/nba_cares/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.wadesworldfoundation.org/Vhttp://www.cartoonnetwork.com/redirects/third/index_exclude.html?",
+     "http://www.naesp.org/^http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.aahperd.org/naspe/"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 521,
+     "pixels": 49495
+    }
    }
   },
   {
@@ -381,7 +395,16 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 504,
+     "pixels": 246622
+    }
    }
   },
   {
@@ -403,7 +426,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 136,
+     "pixels": 3536
+    }
    }
   },
   {
@@ -455,7 +487,30 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/getanimated",
+     "http://www.cartoonnetwork.com/video/index.html",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 22,
+     "big": 2,
+     "maxSide": 401,
+     "pixels": 259860
+    }
    }
   },
   {
@@ -477,7 +532,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 592,
+     "pixels": 227379
+    }
    }
   },
   {
@@ -499,7 +563,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 1,
+     "maxSide": 420,
+     "pixels": 166511
+    }
    }
   },
   {
@@ -523,7 +596,16 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 1,
+     "maxSide": 320,
+     "pixels": 78735
+    }
    }
   },
   {

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.toongames.com/game_files/games/6teen/bd80f5b517c946b99320216ded8a9d5c1285004667.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.toongames.com/game_files/games/6teen/bd80f5b517c946b99320216ded8a9d5c1285004667.swf",
@@ -28,7 +29,16 @@
     "mouse": [],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 700,
+     "pixels": 666588
+    }
    }
   }
  ]

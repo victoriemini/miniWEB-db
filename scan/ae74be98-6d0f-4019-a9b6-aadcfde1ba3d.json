@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.to14.com/games/game-1255504049.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.to14.com/games/game-1255504049.swf",
@@ -25,7 +26,16 @@
     "mouse": [
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 676,
+     "pixels": 1327636
+    }
    }
   }
  ]

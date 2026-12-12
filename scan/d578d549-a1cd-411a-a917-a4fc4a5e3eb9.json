@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/matchingGame/Preloader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/matchingGame/CartoonNetworkMatchingGameApp.swf",
@@ -40,7 +41,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 47,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1600659
+    }
    }
   },
   {
@@ -81,7 +91,16 @@
      "Preloader",
      "loading_done",
      "loading_loop"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 600506
+    }
    }
   }
  ]

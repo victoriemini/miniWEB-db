@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://d2lv662meabn0u.cloudfront.net/boomerang/dynamic/web_game/00000002/2210/desktop_game/CannonBallFollies01.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "CD1/Soft/503/cannonball_folies.swf",
@@ -24,7 +25,18 @@
     "mouse": [],
     "labels": [
      "finishedloading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://dev.looneytunes.warnerbros.com"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -47,7 +59,16 @@
     "mouse": [],
     "labels": [
      "finishedloading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/cnlatam/content/807/promotion/transformers-robots-in-disguise-2015/cl/tf.promo.2015.1805.es/promo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/images/cnlatam/content/806/promotion/transformers-robots-in-disguise/br/tf.promo.2015.1805.pt/promo.swf",
@@ -52,7 +53,30 @@
     "labels": [
      "intro",
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "O"
+    ],
+    "saves": false,
+    "urls": [
+     "http://event.cartoonnetworkla.com/event/buffer/index.html?country=la&campaign=Transformers&clientTrack=applestore&destLink=https%3A%2F%2Fitunes.apple.com%2Fmx%2Fapp%2F",
+     "http://event.cartoonnetworkla.com/event/buffer/index.html?country=la&campaign=Transformers&clientTrack=playstore&destLink=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%",
+     "http://i.cdn.turner.com/toonla/images/videos/transformers-2015/tfrid_video-por.flv",
+     "http://nba.cdn.turner.com/toonla/images/videos/transformers-2015/tfrid_video-por.flv"
+    ],
+    "bitmaps": {
+     "count": 18,
+     "big": 2,
+     "maxSide": 1900,
+     "pixels": 1739534
+    }
    }
   },
   {
@@ -87,7 +111,16 @@
      "intro",
      "preload",
      "preload_off"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 52,
+     "big": 35,
+     "maxSide": 2178,
+     "pixels": 15357989
+    }
    }
   },
   {
@@ -115,7 +148,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 14,
+     "maxSide": 3696,
+     "pixels": 14819105
+    }
    }
   },
   {
@@ -145,7 +187,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 9,
+     "maxSide": 990,
+     "pixels": 2866799
+    }
    }
   },
   {
@@ -196,7 +247,29 @@
     "labels": [
      "intro",
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "O"
+    ],
+    "saves": false,
+    "urls": [
+     "http://event.cartoonnetworkla.com/event/buffer/index.html?country=la&campaign=Transformers&clientTrack=applestore&destLink=https%3A%2F%2Fitunes.apple.com%2Fmx%2Fapp%2F",
+     "http://event.cartoonnetworkla.com/event/buffer/index.html?country=la&campaign=Transformers&clientTrack=playstore&destLink=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%",
+     "http://i.cdn.turner.com/toonla/images/videos/transformers-2015/tfrid_video.flv"
+    ],
+    "bitmaps": {
+     "count": 18,
+     "big": 2,
+     "maxSide": 1900,
+     "pixels": 1739534
+    }
    }
   },
   {
@@ -231,7 +304,16 @@
      "intro",
      "preload",
      "preload_off"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 52,
+     "big": 35,
+     "maxSide": 2178,
+     "pixels": 15357989
+    }
    }
   },
   {
@@ -259,7 +341,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 23,
+     "big": 14,
+     "maxSide": 3696,
+     "pixels": 14819105
+    }
    }
   },
   {
@@ -289,7 +380,16 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 9,
+     "maxSide": 990,
+     "pixels": 2866799
+    }
    }
   }
  ]

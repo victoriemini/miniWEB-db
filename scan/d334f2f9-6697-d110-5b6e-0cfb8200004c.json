@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/jumping-jelly-beans/english/jumpingjellybeans/laz.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/33/game/jumping-jelly-beans/english/jumpingjellybeans/laz.swf",
@@ -29,7 +30,23 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 8,
+     "maxSide": 645,
+     "pixels": 1942989
+    }
    }
   }
  ]

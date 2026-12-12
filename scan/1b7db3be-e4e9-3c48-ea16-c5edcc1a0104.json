@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/GameContainer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/teentitans/tagteamtitans/datasets.js",
@@ -42,7 +43,31 @@
      "intro1",
      "intro11",
      "intro6"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "I",
+     "U",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 953,
+     "big": 100,
+     "maxSide": 1400,
+     "pixels": 22414777
+    }
    }
   },
   {
@@ -63,7 +88,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 9213
+    }
    }
   },
   {
@@ -85,7 +119,16 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 535722
+    }
    }
   },
   {
@@ -105,7 +148,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 226,
+     "pixels": 9213
+    }
    }
   },
   {
@@ -125,7 +177,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 531,
+     "big": 0,
+     "maxSide": 72,
+     "pixels": 2752704
+    }
    }
   },
   {
@@ -145,7 +206,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 117,
+     "big": 0,
+     "maxSide": 72,
+     "pixels": 606528
+    }
    }
   },
   {
@@ -165,7 +235,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 209,
+     "big": 0,
+     "maxSide": 72,
+     "pixels": 1083456
+    }
    }
   },
   {
@@ -185,7 +264,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 114,
+     "big": 0,
+     "maxSide": 72,
+     "pixels": 590976
+    }
    }
   },
   {
@@ -205,7 +293,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 225,
+     "big": 0,
+     "maxSide": 72,
+     "pixels": 1166400
+    }
    }
   }
  ]

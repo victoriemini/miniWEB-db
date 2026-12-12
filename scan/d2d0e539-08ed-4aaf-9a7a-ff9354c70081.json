@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnemea/content/4/game/frosty-fight/za/adventuretime_0/AdventureTime.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnemea/content/4/game/frosty-fight/za/adventuretime_0/AdventureTime.swf",
@@ -55,7 +56,34 @@
      "MouseEvent",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.facebook.com/crossdomain.xml",
+     "http://apps.facebook.com/gogonative",
+     "http://apps.facebook.com/jungleking",
+     "http://profile.ak.fbcdn.net",
+     "http://www.TweenMax.com",
+     "http://www.gogonative.com",
+     "http://www.gogonative.com/",
+     "http://www.gogonative.com/amfphp/gateway.php",
+     "http://www.gogonative.com/assets/xml/minigame_bonuses.xml",
+     "http://www.google-analytics.com/__utm.gif",
+     "http://www.google-analytics.com/ga.js\"></script>",
+     "http://www.tweenlite.com",
+     "https://ssl.google-analytics.com/__utm.gif"
+    ],
+    "bitmaps": {
+     "count": 127,
+     "big": 31,
+     "maxSide": 3600,
+     "pixels": 14279960
+    }
    }
   }
  ]

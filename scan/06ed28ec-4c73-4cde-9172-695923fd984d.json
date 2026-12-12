@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/tj/trapomatic/tj_trapomatic.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/play/cc_toms_trap_o_matic/game.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 240000
+    }
    }
   },
   {
@@ -52,7 +62,16 @@
      "intro_out",
      "loading",
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 73,
+     "big": 14,
+     "maxSide": 600,
+     "pixels": 3493401
+    }
    }
   },
   {
@@ -83,7 +102,16 @@
      "intro_out",
      "loading",
      "preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 83,
+     "big": 12,
+     "maxSide": 600,
+     "pixels": 3218088
+    }
    }
   }
  ]

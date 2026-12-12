@@ -1,0 +1,11 @@
+{
+ "id": "fd1c061e-99ad-4c9e-a30b-28f57302f14f",
+ "title": "Fight-O-Sphere",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 13,
+ "flatness": 20.3,
+ "brightness": 54.5,
+ "status": "renders"
+}

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonnetwork.com/promos/200808_frootloops/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com/promos/200808_frootloops/AC_RunActiveContent.js",
@@ -52,7 +53,18 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/frootloops"
+    ],
+    "bitmaps": {
+     "count": 26,
+     "big": 8,
+     "maxSide": 980,
+     "pixels": 2803148
+    }
    }
   },
   {
@@ -81,7 +93,19 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/redirects/promos/200808_frootloops/index.html"
+    ],
+    "bitmaps": {
+     "count": 27,
+     "big": 3,
+     "maxSide": 810,
+     "pixels": 932517
+    }
    }
   },
   {
@@ -101,7 +125,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -133,7 +168,19 @@
      "onMouseMove",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/redirects/promos/200808_frootloops/index.html"
+    ],
+    "bitmaps": {
+     "count": 22,
+     "big": 3,
+     "maxSide": 980,
+     "pixels": 1387773
+    }
    }
   },
   {
@@ -170,7 +217,19 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/as_metrics.swf",
+     "http://www.cartoonnetwork.com/redirects/promos/200808_frootloops/index.html"
+    ],
+    "bitmaps": {
+     "count": 21,
+     "big": 3,
+     "maxSide": 980,
+     "pixels": 1563704
+    }
    }
   },
   {

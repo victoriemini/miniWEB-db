@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201311_hasbrotoycentral//toy_central_wish_list.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201311_hasbrotoycentral/toy_central_wish_list.swf",
@@ -36,7 +37,22 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.cartoonnetwork.com/promos/201311_hasbrotoycentral/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://www.hasbro.com",
+     "http://www.tweenlite.com",
+     "http://www.typography.com"
+    ],
+    "bitmaps": {
+     "count": 35,
+     "big": 2,
+     "maxSide": 1347,
+     "pixels": 442789
+    }
    }
   }
  ]

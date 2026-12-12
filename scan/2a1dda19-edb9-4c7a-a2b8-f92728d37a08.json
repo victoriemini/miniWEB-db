@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://event.cartoonnetworkla.com/event/ben-10-omniverse-bandai-2012/mx",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cdn.turner.com/toonla/images/bandai-ben-10-omniverse-2012/assets/swf/main.swf",
@@ -32,7 +33,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com.mx/#/game/345201713/"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 5,
+     "maxSide": 1940,
+     "pixels": 1910524
+    }
    }
   },
   {

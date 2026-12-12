@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/Batman-BatmansUltimateRescue.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/Batman-BatmansUltimateRescue.swf",
@@ -28,7 +29,19 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.enistudio.co.kr",
+     "http://www.gamegape.com"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 1038,
+     "pixels": 1086076
+    }
    }
   }
  ]

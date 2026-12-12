@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonnetwork.com.ph/ecard/shows/courage/ecard_courage.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com.ph/ecard/shows/courage/ecard_courage.swf",
@@ -37,7 +38,25 @@
      "Intro",
      "Loader",
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/ecard/1.0/ecardsvc.php",
+     "http://api.cartoonnetworkasia.com/ecard/exporter/BitmapExporter.php",
+     "http://localhost/BitmapExporter.php"
+    ],
+    "bitmaps": {
+     "count": 49,
+     "big": 11,
+     "maxSide": 369,
+     "pixels": 1009796
+    }
    }
   }
  ]

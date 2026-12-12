@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/fosters/bigshotcheckers/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/fosters/bigshotcheckers/game.swf",
@@ -30,7 +31,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 92,
+     "big": 9,
+     "maxSide": 796,
+     "pixels": 2781202
+    }
    }
   },
   {
@@ -57,7 +70,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com",
+     "http://www.cartoonnetwork.com/crossdomain.xml"
+    ],
+    "bitmaps": {
+     "count": 92,
+     "big": 9,
+     "maxSide": 796,
+     "pixels": 2782334
+    }
    }
   }
  ]

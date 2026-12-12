@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/chowder/givetreesachance/chowder.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "socnhi3.vcmedia.vn/game/7/3/the_gioi_xanh.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 5,
+     "maxSide": 760,
+     "pixels": 1574225
+    }
    }
   },
   {
@@ -45,7 +55,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 760,
+     "pixels": 1814225
+    }
    }
   },
   {
@@ -69,7 +88,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 760,
+     "pixels": 1814225
+    }
    }
   },
   {
@@ -93,7 +121,19 @@
      "onMouseDown",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://83.175.206.70/scripts/cgiip.exe/WService=ati/D%3A%5CAplica%5CWebAti%5CCartoon%5CCartoon_MW.htm?",
+     "http://www.cartoonnetwork.es/microsites/registro/index_exclude.jsp?campanaorigEx=177"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 760,
+     "pixels": 1814225
+    }
    }
   },
   {
@@ -116,7 +156,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 760,
+     "pixels": 1814225
+    }
    }
   },
   {
@@ -140,7 +189,16 @@
      "onMouseDown",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 7,
+     "big": 6,
+     "maxSide": 760,
+     "pixels": 1814225
+    }
    }
   }
  ]

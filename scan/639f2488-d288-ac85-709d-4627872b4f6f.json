@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/camplazlo/paintcanpanic/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/camplazlo/paintcanpanic/game.swf",
@@ -30,7 +31,27 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "L",
+     "M",
+     "P",
+     "W",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 452,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 7402485
+    }
    }
   },
   {
@@ -57,7 +78,27 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "L",
+     "M",
+     "P",
+     "W",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 452,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 7376125
+    }
    }
   },
   {
@@ -84,7 +125,29 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "L",
+     "M",
+     "P",
+     "W",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 452,
+     "big": 8,
+     "maxSide": 600,
+     "pixels": 7181361
+    }
    }
   }
  ]

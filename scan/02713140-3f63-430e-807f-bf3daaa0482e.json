@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cemece.com.ar/natura/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cemece.com.ar/natura/index.html",
@@ -39,7 +40,18 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.jugaconnatura.com.ar"
+    ],
+    "bitmaps": {
+     "count": 15,
+     "big": 8,
+     "maxSide": 955,
+     "pixels": 1587588
+    }
    }
   },
   {

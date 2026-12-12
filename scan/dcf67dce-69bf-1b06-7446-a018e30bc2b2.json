@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/atcandyscramble/candyscramble.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/atcandyscramble/candyscramble.swf",
@@ -29,7 +30,22 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://go.to/disneyfonts",
+     "http://ns.interwoven.com/mediabin/1.0/",
+     "http://www.cartoonnetwork.co.uk/\">Please",
+     "http://www.cartoonnetwork.com/games/tools/includes/domains.dat",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 3987,
+     "big": 31,
+     "maxSide": 2000,
+     "pixels": 25302053
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/cards.swf",
@@ -25,7 +26,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 7,
+     "maxSide": 329,
+     "pixels": 527117
+    }
    }
   },
   {
@@ -48,7 +58,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 21,
+     "big": 21,
+     "maxSide": 902,
+     "pixels": 4525539
+    }
    }
   },
   {
@@ -71,7 +90,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 3,
+     "maxSide": 900,
+     "pixels": 903229
+    }
    }
   },
   {
@@ -94,7 +122,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 96,
+     "big": 33,
+     "maxSide": 900,
+     "pixels": 7140704
+    }
    }
   },
   {
@@ -120,7 +157,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 900,
+     "pixels": 495000
+    }
    }
   },
   {
@@ -145,7 +191,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 68,
+     "big": 59,
+     "maxSide": 1148,
+     "pixels": 14786947
+    }
    }
   },
   {
@@ -168,7 +223,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 39,
+     "big": 5,
+     "maxSide": 900,
+     "pixels": 2311951
+    }
    }
   },
   {
@@ -191,7 +255,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -247,7 +320,26 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Escape",
+     "Down",
+     "C",
+     "D",
+     "I",
+     "L",
+     "P",
+     "R",
+     "W"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

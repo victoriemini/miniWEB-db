@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/microsites/billymandy/games/frightbeforechristmas/Evil_Toys.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.co.uk/microsites/billymandy/games/frightbeforechristmas/Evil_Toys.swf",
@@ -35,7 +36,24 @@
     ],
     "labels": [
      "LOADING"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space"
+    ],
+    "saves": false,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/cn-billymandy",
+     "http://www.cartoonnetwork.com/help/privacy.html"
+    ],
+    "bitmaps": {
+     "count": 876,
+     "big": 27,
+     "maxSide": 1698,
+     "pixels": 21499780
+    }
    }
   },
   {
@@ -55,7 +73,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 114,
+     "pixels": 8664
+    }
    }
   }
  ]

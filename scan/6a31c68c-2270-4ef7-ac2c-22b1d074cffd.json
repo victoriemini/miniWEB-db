@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://files.muratca.com/komik/mode11110000010/1922.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.muratca.com/komik/mode11110000010/1922.swf",
@@ -33,7 +34,24 @@
      "intro",
      "loader",
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 24,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 522999
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://y8.com/games/scooby_doo_and_the_creepy_castle/scooby_doo_and_the_creepy_castle.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/play/creepy_castle/game.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 11,
+     "maxSide": 528,
+     "pixels": 1762732
+    }
    }
   },
   {
@@ -42,7 +52,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 11,
+     "maxSide": 528,
+     "pixels": 1762732
+    }
    }
   },
   {
@@ -62,7 +81,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 11,
+     "maxSide": 528,
+     "pixels": 1762732
+    }
    }
   },
   {
@@ -83,7 +111,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 11,
+     "maxSide": 528,
+     "pixels": 1762732
+    }
    }
   }
  ]

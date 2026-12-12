@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/billymandy/gameofyes/ffb_YES.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/billymandy/gameofyes/ffb_YES.swf",
@@ -28,7 +29,19 @@
     "mouse": [
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "X"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 42,
+     "big": 9,
+     "maxSide": 600,
+     "pixels": 1914245
+    }
    }
   }
  ]

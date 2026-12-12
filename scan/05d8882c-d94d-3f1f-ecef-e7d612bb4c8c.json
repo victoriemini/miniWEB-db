@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/couragethecowardlydognightmarevacation/courage-the-cowardly-dog-games-nightmare-vacation.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/couragethecowardlydognightmarevacation/courage-the-cowardly-dog-games-nightmare-vacation.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 392,
+     "big": 2,
+     "maxSide": 436,
+     "pixels": 1753358
+    }
    }
   },
   {
@@ -43,7 +53,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 404,
+     "big": 3,
+     "maxSide": 440,
+     "pixels": 1951455
+    }
    }
   },
   {
@@ -63,7 +82,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 384,
+     "big": 2,
+     "maxSide": 438,
+     "pixels": 1652603
+    }
    }
   }
  ]

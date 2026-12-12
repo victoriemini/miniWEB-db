@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/promos/201404_caprisun/cat.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/promos/201404_caprisun/cat.swf",
@@ -44,7 +45,18 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201404_caprisun/"
+    ],
+    "bitmaps": {
+     "count": 112,
+     "big": 77,
+     "maxSide": 1778,
+     "pixels": 10546184
+    }
    }
   }
  ]

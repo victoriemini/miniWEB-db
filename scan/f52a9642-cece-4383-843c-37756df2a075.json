@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkhq.com/games/the-grim-adventures-of-billy-and-mandy-battle-of-the-bands/loader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetworkhq.com/games/the-grim-adventures-of-billy-and-mandy-battle-of-the-bands/loader.swf",
@@ -25,7 +26,16 @@
     "mouse": [],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 616,
+     "pixels": 287014
+    }
    }
   }
  ]

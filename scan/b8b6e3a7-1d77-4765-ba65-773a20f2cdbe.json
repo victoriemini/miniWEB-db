@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/embed.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.gamezhero.com/game/872/abc/872abc8a4ade4348/data/data.xml",
@@ -40,7 +41,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 35,
+     "big": 28,
+     "maxSide": 2000,
+     "pixels": 8381209
+    }
    }
   },
   {
@@ -103,7 +113,25 @@
      "MouseEvent",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down",
+     "L",
+     "P",
+     "R"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 1463,
+     "big": 1084,
+     "maxSide": 4000,
+     "pixels": 226792088
+    }
    }
   }
  ]

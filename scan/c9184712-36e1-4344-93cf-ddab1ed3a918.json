@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/as3_preloader.swf?swf_filename=includes/media/games/as3/tdi_wildbeast_hunt.swf&omniture_country=fp",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "apac.iframed.cn.dmti.cloud/content/1963/game/wild-beast-hunt/sa/wild_beast_hunt/as3_preloader.swf",
@@ -28,7 +29,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -53,7 +63,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -91,7 +110,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://\"/membership/check_login_flash.php?&",
+     "http://www.google.com"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 8,
+     "maxSide": 1000,
+     "pixels": 3451323
+    }
    }
   },
   {
@@ -132,7 +163,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://hkinteractive.turner.com/api/tracking/2.0/tracksvc.php;http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

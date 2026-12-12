@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cartoonnetwork.com/promotion/200107.avery/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com/promotion/200107.avery/game.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 0,
+     "maxSide": 54,
+     "pixels": 14190
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/gumball/blind-fooled/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/332/ciuciubabka/game/pl/gumballgame_full_0.61d9c9a0/GumballGame_full.swf",
@@ -67,7 +68,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 10,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 915470
+    }
    }
   },
   {
@@ -133,7 +149,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 14,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 981996
+    }
    }
   },
   {
@@ -198,7 +229,21 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 984189
+    }
    }
   },
   {
@@ -263,7 +308,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 11,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 916156
+    }
    }
   },
   {
@@ -328,7 +388,21 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 14,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 981967
+    }
    }
   },
   {
@@ -393,7 +467,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.ActiveDepth.com/",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 10,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 915470
+    }
    }
   },
   {
@@ -458,7 +547,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 11,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 916592
+    }
    }
   },
   {
@@ -523,7 +627,22 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 10,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 915470
+    }
    }
   },
   {
@@ -588,7 +707,21 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 985279
+    }
    }
   }
  ]

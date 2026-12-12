@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/toon/games/pokemon/breakdownblast/pokemoncollapse.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/toon/games/pokemon/breakdownblast/pokemoncollapse.swf",
@@ -31,7 +32,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1530270
+    }
    }
   },
   {
@@ -59,7 +72,19 @@
      "onMouseDown",
      "onMouseMove"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Shift",
+     "Ctrl"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 25,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1530270
+    }
    }
   }
  ]

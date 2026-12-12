@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/gympartner/frontpagenuisance/monkey.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/gympartner/frontpagenuisance/monkey.swf",
@@ -29,7 +30,23 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/action/gympartner/frontpagenuisance/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 900,
+     "pixels": 544172
+    }
    }
   },
   {
@@ -56,7 +73,18 @@
      "onMouseDown",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.game.24h.com.vn"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 2,
+     "maxSide": 900,
+     "pixels": 544172
+    }
    }
   },
   {
@@ -82,7 +110,23 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/gympartner/frontpagenuisance/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 900,
+     "pixels": 582497
+    }
    }
   }
  ]

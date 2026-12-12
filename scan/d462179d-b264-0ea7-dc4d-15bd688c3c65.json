@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://files.gamezhero.com/game/beb/3d8/beb3d884d3e1a186/data/scoobydoo1000graveyarddash.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.gamezhero.com/game/beb/3d8/beb3d884d3e1a186/data/scoobydoo1000graveyarddash.swf",
@@ -28,7 +29,26 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "Q"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 602,
+     "pixels": 229242
+    }
    }
   }
  ]

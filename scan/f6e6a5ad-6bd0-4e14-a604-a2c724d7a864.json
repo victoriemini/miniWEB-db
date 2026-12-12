@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/starfire.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/starfire.swf",
@@ -25,7 +26,18 @@
     "mouse": [],
     "labels": [
      "skipLoader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com"
+    ],
+    "bitmaps": {
+     "count": 21,
+     "big": 2,
+     "maxSide": 700,
+     "pixels": 933300
+    }
    }
   }
  ]

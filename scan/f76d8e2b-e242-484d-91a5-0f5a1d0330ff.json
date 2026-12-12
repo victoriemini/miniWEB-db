@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ben-10/danger-from-dimension-12/config/gameconfig.xml",
@@ -81,7 +82,23 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Ctrl",
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 30,
+     "big": 23,
+     "maxSide": 2048,
+     "pixels": 20469024
+    }
    }
   }
  ]

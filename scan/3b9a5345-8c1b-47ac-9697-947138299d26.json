@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.andkon.com/arcade/puzzle/toonshift/toonshift.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.andkon.com/arcade/puzzle/toonshift/toonshift.swf",
@@ -28,7 +29,16 @@
     "labels": [
      "levelintro",
      "preloader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 510,
+     "pixels": 83366
+    }
    }
   }
  ]

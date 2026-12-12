@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://www.cartoonnetwork.com/play/arcade/samjack_desertquest/game.dcr --forceTheExitLock 0 --do \"set the centerStage to 1\"",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.br/play/desert_quest/game.dcr",

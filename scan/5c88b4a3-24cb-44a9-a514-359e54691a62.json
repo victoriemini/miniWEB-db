@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/apple/4.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/apple/4.swf",
@@ -28,7 +29,16 @@
     "labels": [
      "loader",
      "splash"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 20,
+     "big": 8,
+     "maxSide": 1453,
+     "pixels": 1483037
+    }
    }
   }
  ]

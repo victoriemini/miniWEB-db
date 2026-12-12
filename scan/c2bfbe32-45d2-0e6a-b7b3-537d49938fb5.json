@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.co.uk/files/games/1863/eee_candyfactory.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.co.uk/files/games/1863/eee_candyfactory.swf",
@@ -31,7 +32,19 @@
     "labels": [
      "intro",
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 9,
+     "pixels": 63
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/scoobyDressUp/ScoobyDooDressUp.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/scoobyDressUp/it/language.xml",
@@ -46,7 +47,16 @@
     "labels": [
      "Loading",
      "Preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 800,
+     "pixels": 1332800
+    }
    }
   },
   {
@@ -101,7 +111,16 @@
     "labels": [
      "Loading",
      "Preload"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 4,
+     "maxSide": 800,
+     "pixels": 1332800
+    }
    }
   },
   {

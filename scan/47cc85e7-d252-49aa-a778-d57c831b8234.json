@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://alienjogos.com.br/ben10/alien-attack/alienattack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "alienjogos.com.br/ben10/alien-attack/alienattack.swf",
@@ -25,7 +26,18 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.bandai.com/ben10/b10_official_game_offer.pdf"
+    ],
+    "bitmaps": {
+     "count": 52,
+     "big": 18,
+     "maxSide": 950,
+     "pixels": 4688186
+    }
    }
   },
   {
@@ -48,7 +60,21 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -73,7 +99,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210720
+    }
    }
   },
   {
@@ -93,7 +128,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 2,
+     "maxSide": 310,
+     "pixels": 285120
+    }
    }
   },
   {
@@ -113,7 +157,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 657340
+    }
    }
   },
   {
@@ -133,7 +186,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 200,
+     "pixels": 35870
+    }
    }
   },
   {
@@ -153,7 +215,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 854140
+    }
    }
   },
   {
@@ -173,7 +244,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 800,
+     "pixels": 809190
+    }
    }
   },
   {
@@ -193,7 +273,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 2,
+     "maxSide": 310,
+     "pixels": 285120
+    }
    }
   },
   {
@@ -213,7 +302,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 879250
+    }
    }
   },
   {
@@ -233,7 +331,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210720
+    }
    }
   },
   {
@@ -253,7 +360,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 798140
+    }
    }
   },
   {
@@ -273,7 +389,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210720
+    }
    }
   },
   {
@@ -293,7 +418,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 630140
+    }
    }
   },
   {
@@ -313,7 +447,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210814
+    }
    }
   },
   {
@@ -333,7 +476,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 628540
+    }
    }
   },
   {
@@ -353,7 +505,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210720
+    }
    }
   },
   {
@@ -373,7 +534,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 730140
+    }
    }
   },
   {
@@ -393,7 +563,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 8,
+     "big": 1,
+     "maxSide": 310,
+     "pixels": 210720
+    }
    }
   },
   {
@@ -413,7 +592,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 631740
+    }
    }
   },
   {
@@ -433,7 +621,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 2,
+     "maxSide": 310,
+     "pixels": 285120
+    }
    }
   },
   {
@@ -453,7 +650,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 800,
+     "pixels": 804540
+    }
    }
   },
   {
@@ -473,7 +679,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 9,
+     "big": 2,
+     "maxSide": 310,
+     "pixels": 285225
+    }
    }
   },
   {
@@ -493,7 +708,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 3,
+     "maxSide": 804,
+     "pixels": 857940
+    }
    }
   }
  ]

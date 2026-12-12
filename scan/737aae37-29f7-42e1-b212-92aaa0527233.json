@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkla.com/english/play/billymandy_reign/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetworkla.com/english/play/billymandy_reign/game.swf",
@@ -28,7 +29,18 @@
     "mouse": [],
     "labels": [
      "loadingloop"
-    ]
+    ],
+    "keycodes": [
+     "N"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 11,
+     "maxSide": 1000,
+     "pixels": 2800000
+    }
    }
   }
  ]

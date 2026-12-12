@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/downhill-dash/english/scoobydownhill-BM.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnpt/content/102/game/downhill-dash/english/scoobydownhill-BM.swf",
@@ -33,7 +34,23 @@
      "loading",
      "splash",
      "storyintro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.playerthree.net"
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 928,
+     "pixels": 676627
+    }
    }
   }
  ]

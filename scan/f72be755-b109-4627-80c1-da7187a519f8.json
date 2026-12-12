@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels%20Games%20international/English/Flexers.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels Games international/English/Flexers.swf",
@@ -25,7 +26,27 @@
      "isDown"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "B",
+     "N",
+     "W",
+     "X",
+     "Z"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 2,
+     "maxSide": 600,
+     "pixels": 560000
+    }
    }
   }
  ]

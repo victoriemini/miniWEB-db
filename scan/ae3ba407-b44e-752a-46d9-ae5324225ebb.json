@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/snowbrawl_fight/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/snowbrawl_fight/game.swf",
@@ -57,7 +58,28 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Ctrl",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 29,
+     "big": 11,
+     "maxSide": 960,
+     "pixels": 2356014
+    }
    }
   }
  ]

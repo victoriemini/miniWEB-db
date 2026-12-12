@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static2.cartoonnetwork.asia/game/en/adventure_time/jake-the-snake/snakeclassics_e.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static2.cartoonnetwork.asia/game/en/adventure_time/jake-the-snake/settings.xml",
@@ -64,7 +65,26 @@
     "labels": [
      "loading",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.novelgames.com"
+    ],
+    "bitmaps": {
+     "count": 1,
+     "big": 0,
+     "maxSide": 15,
+     "pixels": 225
+    }
    }
   }
  ]

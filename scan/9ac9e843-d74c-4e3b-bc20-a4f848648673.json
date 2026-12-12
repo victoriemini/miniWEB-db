@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cdn-us2.cartoonnetworkasia.com/game/en/gumball/candy-cane-climber/CandyCaneClimber201112162030.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cdn-us2.cartoonnetworkasia.com/game/en/gumball/candy-cane-climber/CandyCaneClimber201112162030.swf",
@@ -37,7 +38,19 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

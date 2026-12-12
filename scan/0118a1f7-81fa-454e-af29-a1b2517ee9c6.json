@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://hero108.tv/system/games/chameleon-army-invasion/sources/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "hero108.tv/system/games/chameleon-army-invasion/sources/game.swf",
@@ -28,7 +29,22 @@
     "mouse": [
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Space",
+     "A",
+     "D",
+     "W"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 8,
+     "maxSide": 987,
+     "pixels": 1859172
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-g.r.a.d.u.a.t.e.s/au/operation_graduates/mygame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "tbsila.cdn.turner.com/toonla/images/cnapac/content/1202/game/operation-g.r.a.d.u.a.t.e.s/au/operation_graduates/mygame.swf",
@@ -31,7 +32,24 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "K",
+     "S"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 381,
+     "big": 16,
+     "maxSide": 600,
+     "pixels": 5077765
+    }
    }
   }
  ]

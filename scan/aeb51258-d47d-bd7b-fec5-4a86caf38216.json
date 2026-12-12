@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/games/secretsaturdays/cryptidlab/secretSaturday_loader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/games/secretsaturdays/cryptidlab/secretSaturday.swf",
@@ -30,7 +31,18 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 70,
+     "big": 16,
+     "maxSide": 1670,
+     "pixels": 4278760
+    }
    }
   },
   {
@@ -51,7 +63,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 396442
+    }
    }
   }
  ]

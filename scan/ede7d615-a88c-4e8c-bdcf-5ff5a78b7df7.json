@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com.au/games/generator_rex/rexrider/GRexRacer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com.au/games/generator_rex/rexrider/allText.xml",
@@ -45,7 +46,27 @@
     "labels": [
      "INTRO",
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "Delete"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracksvc.php?path=",
+     "http://www.styleseven.com"
+    ],
+    "bitmaps": {
+     "count": 134,
+     "big": 78,
+     "maxSide": 5915,
+     "pixels": 47053532
+    }
    }
   },
   {

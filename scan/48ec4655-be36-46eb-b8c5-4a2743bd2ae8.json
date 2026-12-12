@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/cntester/staedtler/staedtler/Tester.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/cntester/staedtler/staedtler/promo.swf",
@@ -42,7 +43,21 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://games.cartoonnetworkla.com</gameBasePath>",
+     "http://ht.cdn.turner.com/toonla/big</videoBasePath>",
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 47,
+     "big": 3,
+     "maxSide": 1600,
+     "pixels": 3035053
+    }
    }
   },
   {
@@ -63,7 +78,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

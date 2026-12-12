@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/scoobyHauntedMansion/ScoobyDoo.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/scoobyHauntedMansion/config/config.xml",
@@ -30,7 +31,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 62,
+     "big": 6,
+     "maxSide": 601,
+     "pixels": 1524144
+    }
    }
   },
   {
@@ -101,7 +111,23 @@
     ],
     "labels": [
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "0",
+     "Z",
+     "F11"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 35,
+     "big": 19,
+     "maxSide": 1001,
+     "pixels": 4926038
+    }
    }
   },
   {
@@ -121,7 +147,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

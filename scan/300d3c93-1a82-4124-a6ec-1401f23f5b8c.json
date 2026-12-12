@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201004_3mnexcare/",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201004_3mnexcare/index.html",
@@ -41,7 +42,19 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/201004_3mnexcare/",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://solutions.3m.com/wps/portal/3M/en_US/WW_Nexcare/FirstAidProducts/"
+    ],
+    "bitmaps": {
+     "count": 82,
+     "big": 8,
+     "maxSide": 4694,
+     "pixels": 5347213
+    }
    }
   },
   {

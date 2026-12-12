@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://igrezadecu.com/ben10-alien-creator/ben_10_hero_matrix.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "igrezadecu.com/ben10-alien-creator/ben_10_hero_matrix.swf",
@@ -28,7 +29,20 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://tenint1.turner.com/ben10/",
+     "http://www.cartoonnetwork.com/games/activities/ben10/heromatrix/",
+     "http://www.cartoonnetwork.com/games/activities/ben10/heromatrix/tracker.swf"
+    ],
+    "bitmaps": {
+     "count": 16,
+     "big": 1,
+     "maxSide": 600,
+     "pixels": 107696
+    }
    }
   }
  ]

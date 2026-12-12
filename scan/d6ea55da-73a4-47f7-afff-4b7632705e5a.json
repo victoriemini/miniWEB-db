@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ninjago/fallen-ninja/Ninjago_Fallen_Ninja_With_Achievements.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ninjago/fallen-ninja/Ninjago_Fallen_Ninja_With_Achievements.swf",
@@ -68,7 +69,29 @@
      "onMouseDown",
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Backspace",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "Up",
+     "Down",
+     "Delete"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.codeandweb.com/texturepacker-->",
+     "http://www.tweenlite.com.#com.greensock:OverwriteManager/init"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

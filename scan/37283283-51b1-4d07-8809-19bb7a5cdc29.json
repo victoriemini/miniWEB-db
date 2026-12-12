@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.starwarsgamesonline.com/games/yoda-battle-slash.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.starwarsgamesonline.com/games/yoda-battle-slash.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 63,
+     "big": 8,
+     "maxSide": 700,
+     "pixels": 3477475
+    }
    }
   }
  ]

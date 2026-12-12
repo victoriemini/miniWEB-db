@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ben-10/vilgax-crash/SWFRoot.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ben-10/vilgax-crash/SWFRoot.swf",
@@ -59,7 +60,28 @@
     ],
     "labels": [
      "uk_co_stdio_ben10_Preload"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://doublequick.kerb.co.uk/tracking/session.htm",
+     "http://doublequick.kerb.co.uk/tracking/ticker.htm",
+     "http://doublequick.kerb.co.uk/tracking/trackflash.htm",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.cartoonnetwork.com/",
+     "http://www.cartoonnetwork.com/tv_shows/ben10/"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -120,7 +142,28 @@
     ],
     "labels": [
      "uk_co_stdio_ben10_Preload"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://doublequick.kerb.co.uk/tracking/session.htm",
+     "http://doublequick.kerb.co.uk/tracking/ticker.htm",
+     "http://doublequick.kerb.co.uk/tracking/trackflash.htm",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.cartoonnetwork.com/",
+     "http://www.cartoonnetwork.com/tv_shows/ben10/"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {

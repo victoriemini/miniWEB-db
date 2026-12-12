@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.wizards.com/xs/images/XS_MatchingGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.wizards.com/xs/images/XS_MatchingGame.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 13,
+     "maxSide": 550,
+     "pixels": 1153205
+    }
    }
   }
  ]

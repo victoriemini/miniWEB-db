@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "http://thisispop.com/archive/titans/battleblitz.dcr --setTheRunMode \"Plugin\" --forceTheExitLock 0",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "thisispop.com/archive/titans/battleblitz.dcr",

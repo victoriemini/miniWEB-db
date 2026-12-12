@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/OzzyDrix-MucusMadness.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "files.gamezhero.com/flash/gallery/1.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 12,
+     "big": 0,
+     "maxSide": 70,
+     "pixels": 58800
+    }
    }
   },
   {
@@ -44,7 +54,19 @@
     "mouse": [
      "onPress"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://files.gamezhero.com/flash/gallery/",
+     "http://www.gamezhero.com/randomgame.html?utm_campaign=super_pro2&utm_source="
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -70,7 +92,18 @@
     "mouse": [],
     "labels": [
      "loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://files.gamezhero.com/flash/gamezhero2.swf?x=470&y=345&from=mucusmadness&scale=80&t=1130331836471"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 3,
+     "maxSide": 500,
+     "pixels": 562500
+    }
    }
   }
  ]

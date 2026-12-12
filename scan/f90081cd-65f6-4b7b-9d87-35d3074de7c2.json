@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.havana24.net/flash/teen_titans_go_grab_that_grub_cartoon_network_havana24.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "apifiles.ngfiles.com/crossdomain.xml",
@@ -38,7 +39,18 @@
      "Intro",
      "IntroToGame",
      "Loading"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.nickjr.com/shows/ni-hao-kai-lan/ni-hao-kai-lan-photos.jhtml"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 1,
+     "maxSide": 464,
+     "pixels": 139728
+    }
    }
   },
   {
@@ -112,7 +124,40 @@
     "labels": [
      "loading",
      "scripts_Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://apifiles.ngfiles.com/crossdomain.xml",
+     "http://digg.com/submit?url=",
+     "http://http://www.dinohill.com/",
+     "http://link.mochiads.com/linkping.swf",
+     "http://plus.google.com/u/0/104425856972539712808/posts\"/>",
+     "http://twitter.com/home?status=",
+     "http://twitter.com/home?status=Playing",
+     "http://www.browsergamer.net/stencyl/record.php",
+     "http://www.browsergamer.net/stencyl/score_livello.php",
+     "http://www.dinohill.com\"/>",
+     "http://www.dinohill.com/bugongo.php",
+     "http://www.fatorcaos.com.br",
+     "http://www.havana24.net\"/>",
+     "http://www.havana24.net/bugongo/rankingredir.php?u=",
+     "http://www.kongregate.com/flash/API_AS3_Local.swf",
+     "http://www.mochiads.com/static/lib/services/",
+     "http://www.newgrounds.com/account/flashapiQNo",
+     "http://www.ngads.com/adtest.php!com.newgrounds:API/logCustomEvent%com.newgrounds:API/private:encodeData",
+     "http://www.ngads.com/gateway_v2.php",
+     "http://www.reddit.com/submit?url=>http://delicious.com/save?v=5&amp;noui&amp;jump=close&amp;url="
+    ],
+    "bitmaps": {
+     "count": 275,
+     "big": 37,
+     "maxSide": 2879,
+     "pixels": 11168890
+    }
    }
   },
   {

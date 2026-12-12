@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "origin-prod.cartoond.io/s3-fill/promos/201209_nerf_nstrike/flash/hail_fire_spin.swf",
@@ -24,7 +25,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 34,
+     "big": 34,
+     "maxSide": 550,
+     "pixels": 5610000
+    }
    }
   },
   {
@@ -46,7 +56,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 33,
+     "maxSide": 575,
+     "pixels": 3795000
+    }
    }
   },
   {
@@ -68,7 +87,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 31,
+     "big": 31,
+     "maxSide": 623,
+     "pixels": 5793900
+    }
    }
   },
   {
@@ -127,7 +155,24 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://cgi.cartoonnetwork.com/contests/cn-nerf-nstrike-2012",
+     "http://www.cartoonnetwork.com/legal/privacy.html",
+     "http://www.cartoonnetwork.com/promos/201209_nerf_nstrike/",
+     "http://www.cartoonnetwork.com/promos/201209_nerf_nstrike/index.html",
+     "http://www.cartoonnetwork.com/promos/201209_nerf_nstrike/rules.html",
+     "http://www.cartoonnetwork.com/redirects/third/index_exclude.html?http://nerf.com",
+     "http://xspf.org/ns/0/\"'<?xml"
+    ],
+    "bitmaps": {
+     "count": 24,
+     "big": 5,
+     "maxSide": 950,
+     "pixels": 1426025
+    }
    }
   },
   {
@@ -155,7 +200,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 643,
+     "pixels": 192362
+    }
    }
   },
   {

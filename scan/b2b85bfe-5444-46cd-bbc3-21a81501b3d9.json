@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/cyborg.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/tv_shows/titans/gen1/tools/media/cyborg.swf",
@@ -27,7 +28,18 @@
      "intro1",
      "intro2",
      "skipLoader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com"
+    ],
+    "bitmaps": {
+     "count": 12,
+     "big": 12,
+     "maxSide": 778,
+     "pixels": 2119536
+    }
    }
   }
  ]

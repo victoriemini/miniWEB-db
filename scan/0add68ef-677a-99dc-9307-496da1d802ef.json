@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cdn.wowsomegames.com/swf/Haunts_for_the_Holidays.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cdn.wowsomegames.com/swf/Haunts_for_the_Holidays.swf",
@@ -32,7 +33,28 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Shift",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "H",
+     "P"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.fontdiner.com",
+     "http://www.rotodesign.com"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 12,
+     "maxSide": 1125,
+     "pixels": 3974375
+    }
    }
   }
  ]

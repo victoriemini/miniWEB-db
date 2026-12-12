@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-puzzles/uk/assetsuitcase/PuzzleGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/images/cnemea/content/385/game/transformers-prime-puzzles/uk/assetsuitcase/assetsuitcase/xml/game.xml",
@@ -59,7 +60,19 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 35,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 1084779
+    }
    }
   }
  ]

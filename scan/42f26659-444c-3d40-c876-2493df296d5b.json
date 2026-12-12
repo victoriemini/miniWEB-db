@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-2380/codename-kids-next-door-grounded.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-2380/codename-kids-next-door-grounded.swf",
@@ -26,7 +27,18 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/action/knd/gounded/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 11,
+     "big": 11,
+     "maxSide": 600,
+     "pixels": 2640000
+    }
    }
   }
  ]

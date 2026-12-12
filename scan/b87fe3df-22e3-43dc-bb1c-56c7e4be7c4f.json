@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static0.cartoonnetwork.asia/game/en/ppgz/memory_game/memory_hack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static0.cartoonnetwork.asia/game/en/ppgz/memory_game/memory.swf",
@@ -29,7 +30,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1000502
+    }
    }
   },
   {
@@ -57,7 +67,16 @@
     ],
     "labels": [
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 1000502
+    }
    }
   },
   {

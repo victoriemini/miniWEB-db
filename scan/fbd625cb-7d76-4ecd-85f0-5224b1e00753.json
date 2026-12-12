@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://nba.cdn.turner.com/toonla/toonla/english/promos/10birthday/game01.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "nba.cdn.turner.com/toonla/toonbr/promos/10birthday/game01.swf",
@@ -31,7 +32,22 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 146,
+     "pixels": 34717
+    }
    }
   },
   {
@@ -71,7 +87,22 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 146,
+     "pixels": 34717
+    }
    }
   },
   {
@@ -110,7 +141,22 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 146,
+     "pixels": 34717
+    }
    }
   },
   {

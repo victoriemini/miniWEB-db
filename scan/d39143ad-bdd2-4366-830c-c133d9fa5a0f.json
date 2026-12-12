@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/looneySledEscape/loader.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/looneySledEscape/loader.swf",
@@ -28,7 +29,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 688,
+     "pixels": 1046684
+    }
    }
   },
   {
@@ -74,7 +84,31 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.box2d.org/ns/b2internal",
+     "http://www.box2d.org/ns/b2internal$Box2D.Dynamics:b2DebugDraw/SetSprite",
+     "http://www.box2d.org/ns/b2internal'Box2D.Collision:b2ContactID/b2ContactID",
+     "http://www.box2d.org/ns/b2internal*Box2D.Collision:Features/referenceEdge/get",
+     "http://www.box2d.org/ns/b2internal-Box2D.Dynamics.Contacts:b2CircleContact/Reset",
+     "http://www.box2d.org/ns/b2internal.Box2D.Dynamics.Contacts:b2PolygonContact/Reset",
+     "http://www.box2d.org/ns/b2internal4Box2D.Dynamics.Contacts:b2EdgeAndCircleContact/Reset",
+     "http://www.box2d.org/ns/b2internalQBox2D.Dynamics.Contacts:b2ContactFactory/Box2D.Dynamics.Contacts:b2ContactFactory",
+     "http://www.freesfx.co.uk",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 305,
+     "big": 25,
+     "maxSide": 688,
+     "pixels": 8136510
+    }
    }
   }
  ]

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/Top%20Cat%20-%20Paint%20a%20Picture/Top%20Cat%20-%20Paint%20a%20Picture.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/Top Cat - Paint a Picture/Top Cat - Paint a Picture.swf",
@@ -36,7 +37,19 @@
     ],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 3,
+     "big": 0,
+     "maxSide": 736,
+     "pixels": 41676
+    }
    }
   }
  ]

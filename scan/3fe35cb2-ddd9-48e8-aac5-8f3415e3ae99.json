@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/votatoon_hacked/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "poll.cartoonnetworkla.com/crossdomain.xml",
@@ -27,7 +28,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 29,
+     "big": 0,
+     "maxSide": 47,
+     "pixels": 64061
+    }
    }
   },
   {
@@ -47,7 +57,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -69,7 +88,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -91,7 +119,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -113,7 +150,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -135,7 +181,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -157,7 +212,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -179,7 +243,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -201,7 +274,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -223,7 +305,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -245,7 +336,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -267,7 +367,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -289,7 +398,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -311,7 +429,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -333,7 +460,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -355,7 +491,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -377,7 +522,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -399,7 +553,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -421,7 +584,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -443,7 +615,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -465,7 +646,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -487,7 +677,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -509,7 +708,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -531,7 +739,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -553,7 +770,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -575,7 +801,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -597,7 +832,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -619,7 +863,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -641,7 +894,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -663,7 +925,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -701,7 +972,30 @@
     "labels": [
      "intro",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://poll.cartoonnetworkla.com/PollServServlet?sNFS=CNAR&sView=WEB",
+     "http://poll.cartoonnetworkla.com/PollVoteServlet"
+    ],
+    "bitmaps": {
+     "count": 26,
+     "big": 3,
+     "maxSide": 840,
+     "pixels": 2106120
+    }
    }
   },
   {
@@ -721,7 +1015,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 29,
+     "big": 0,
+     "maxSide": 47,
+     "pixels": 64061
+    }
    }
   },
   {
@@ -747,7 +1050,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -769,7 +1081,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -791,7 +1112,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -813,7 +1143,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -835,7 +1174,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -857,7 +1205,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -879,7 +1236,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -901,7 +1267,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -923,7 +1298,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -945,7 +1329,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -967,7 +1360,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -989,7 +1391,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1011,7 +1422,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -1033,7 +1453,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1055,7 +1484,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1077,7 +1515,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1099,7 +1546,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1121,7 +1577,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1143,7 +1608,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1165,7 +1639,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1187,7 +1670,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1209,7 +1701,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1231,7 +1732,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1253,7 +1763,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 55518
+    }
    }
   },
   {
@@ -1275,7 +1794,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1297,7 +1825,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1319,7 +1856,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1341,7 +1887,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1363,7 +1918,16 @@
     "mouse": [],
     "labels": [
      "Intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 10,
+     "big": 0,
+     "maxSide": 189,
+     "pixels": 38705
+    }
    }
   },
   {
@@ -1401,7 +1965,30 @@
     "labels": [
      "intro",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://poll.cartoonnetworkla.com/PollServServlet.php?sNFS=CNAR&sView=WEB",
+     "http://poll.cartoonnetworkla.com/PollVoteServlet"
+    ],
+    "bitmaps": {
+     "count": 26,
+     "big": 3,
+     "maxSide": 840,
+     "pixels": 2106120
+    }
    }
   }
  ]

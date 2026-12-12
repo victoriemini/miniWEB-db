@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.friv-games-today.com/files/swf/ben-10-saving-sparksville-1473933804.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.friv-games-today.com/files/swf/ben-10-saving-sparksville-1473933804.swf",
@@ -26,7 +27,18 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.fontdiner.com"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 998,
+     "pixels": 1333058
+    }
    }
   }
  ]

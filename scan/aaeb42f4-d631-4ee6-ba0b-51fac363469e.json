@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/GrimKeeper.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/GrimKeeper.swf",
@@ -26,7 +27,18 @@
      "_xmouse",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.dream11.com/game.aspx"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 5,
+     "maxSide": 600,
+     "pixels": 1231875
+    }
    }
   }
  ]

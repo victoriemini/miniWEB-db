@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.starwarsgamesonline.com/games/sith-assault.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.starwarsgamesonline.com/games/sith-assault.swf",
@@ -78,7 +79,30 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "PageUp",
+     "PageDown",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://core.mochibot.com/my/core.swf",
+     "http://www",
+     "http://www.4v4.com/",
+     "http://www.TweenMax.com",
+     "http://www.box2d.org/ns/b2internal,Box2D.Dynamics.Joints:b2MouseJoint/GetTarget,Box2D.Dynamics.Joints:b2MouseJoint/SetTarget.Box2D.Dynamics.Joints:b2MouseJoint/GetMaxF",
+     "http://www.playhub.com/index.php/free-games-for-your-website/",
+     "http://www.playhub.com/walkthrough/7099/Mummy-Blaster.html",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 15,
+     "big": 7,
+     "maxSide": 1284,
+     "pixels": 1955580
+    }
    }
   }
  ]

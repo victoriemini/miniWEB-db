@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "emea.iframed.cn.dmti.cloud/content/1203/game/big-battle/uk/bigbattle-en-211117/levels/level0.xml",
@@ -100,7 +101,26 @@
     ],
     "labels": [
      "STAND_INTRO"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "C",
+     "X",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 162,
+     "big": 17,
+     "maxSide": 602,
+     "pixels": 5284406
+    }
    }
   },
   {
@@ -169,7 +189,26 @@
     ],
     "labels": [
      "STAND_INTRO"
-    ]
+    ],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "C",
+     "X",
+     "Z"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 163,
+     "big": 18,
+     "maxSide": 602,
+     "pixels": 5524406
+    }
    }
   },
   {

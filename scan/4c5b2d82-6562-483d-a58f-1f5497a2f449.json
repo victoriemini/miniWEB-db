@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/toon/games/hangman/hangman1.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/toon/games/hangman/hangman1.swf",
@@ -25,7 +26,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 8,
+     "maxSide": 506,
+     "pixels": 1680843
+    }
    }
   },
   {
@@ -47,7 +57,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 16,
+     "big": 8,
+     "maxSide": 842,
+     "pixels": 1822685
+    }
    }
   },
   {
@@ -69,7 +88,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 10,
+     "maxSide": 522,
+     "pixels": 2125779
+    }
    }
   },
   {
@@ -91,7 +119,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 14,
+     "big": 7,
+     "maxSide": 574,
+     "pixels": 1654305
+    }
    }
   },
   {
@@ -113,7 +150,16 @@
     "mouse": [
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 6,
+     "maxSide": 506,
+     "pixels": 1493960
+    }
    }
   }
  ]

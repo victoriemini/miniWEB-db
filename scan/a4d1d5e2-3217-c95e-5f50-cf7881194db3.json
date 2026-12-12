@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/tj/refrigerraiders/achieveGame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cloud.mariogames.be/mariogames/mariogames-205/tom-and-jerry-refriger-raiders.swf",
@@ -27,7 +28,23 @@
     "mouse": [],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/tj/refrigerraiders/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 8,
+     "maxSide": 800,
+     "pixels": 1280129
+    }
    }
   },
   {
@@ -53,7 +70,23 @@
     "mouse": [],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/tj/refrigerraiders/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 8,
+     "maxSide": 800,
+     "pixels": 1280129
+    }
    }
   },
   {
@@ -78,7 +111,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -103,7 +145,23 @@
     "mouse": [],
     "labels": [
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/arcade/tj/refrigerraiders/tracker.swf?"
+    ],
+    "bitmaps": {
+     "count": 9,
+     "big": 8,
+     "maxSide": 800,
+     "pixels": 1280129
+    }
    }
   }
  ]

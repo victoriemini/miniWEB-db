@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static3.cartoonnetwork.asia/game/en/cnos/ultimate_cricketer/ultimate_cricketer.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static3.cartoonnetwork.asia/game/en/cnos/ultimate_cricketer/ultimate_cricketer.swf",
@@ -33,7 +34,21 @@
     "labels": [
      "intro",
      "splash"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Right",
+     "P"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 11,
+     "big": 5,
+     "maxSide": 1374,
+     "pixels": 1821973
+    }
    }
   }
  ]

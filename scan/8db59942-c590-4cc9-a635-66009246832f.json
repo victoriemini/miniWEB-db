@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static3.cartoonnetwork.asia/game/en/regular_show/garbage-pile/junkmonster_e.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static3.cartoonnetwork.asia/game/en/regular_show/garbage-pile/junkmonster_e.swf",
@@ -57,7 +58,24 @@
     "labels": [
      "loading",
      "preloader"
-    ]
+    ],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.novelgames.com"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 2,
+     "maxSide": 602,
+     "pixels": 487371
+    }
    }
   },
   {

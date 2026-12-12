@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetwork.com/duckdodgers/site.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetwork.com/duckdodgers/site.swf",
@@ -27,7 +28,16 @@
      "introPage",
      "loading",
      "loadingGame"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 19,
+     "big": 3,
+     "maxSide": 790,
+     "pixels": 774185
+    }
    }
   }
  ]

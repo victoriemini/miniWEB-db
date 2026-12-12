@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.tickleu.com/shows/gordon/game/repeatx2/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.tickleu.com/shows/gordon/game/repeatx2/game.swf",
@@ -29,7 +30,19 @@
     "labels": [
      "introtalk",
      "introtalk2"
-    ]
+    ],
+    "keycodes": [
+     "S",
+     "T"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 18,
+     "big": 4,
+     "maxSide": 800,
+     "pixels": 1624778
+    }
    }
   }
  ]

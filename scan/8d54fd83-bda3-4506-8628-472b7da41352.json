@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://swf4.gamegape.com/11886f7f/11886f7f.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "swf4.gamegape.com/11886f7f/11886f7f.swf",
@@ -69,7 +70,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "0",
+     "L",
+     "W"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 502401
+    }
    }
   },
   {
@@ -107,7 +124,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 40,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 973303
+    }
    }
   },
   {
@@ -145,7 +171,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 75,
+     "big": 10,
+     "maxSide": 892,
+     "pixels": 2420935
+    }
    }
   },
   {
@@ -183,7 +218,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 34,
+     "big": 9,
+     "maxSide": 850,
+     "pixels": 1727870
+    }
    }
   },
   {
@@ -221,7 +265,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 5,
+     "maxSide": 1017,
+     "pixels": 912046
+    }
    }
   },
   {
@@ -268,7 +321,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -314,7 +376,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 55,
+     "big": 26,
+     "maxSide": 798,
+     "pixels": 4548665
+    }
    }
   },
   {
@@ -380,7 +451,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "0",
+     "L",
+     "W"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 502401
+    }
    }
   },
   {
@@ -418,7 +505,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 40,
+     "big": 6,
+     "maxSide": 600,
+     "pixels": 973303
+    }
    }
   },
   {
@@ -456,7 +552,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 75,
+     "big": 10,
+     "maxSide": 892,
+     "pixels": 2420935
+    }
    }
   },
   {
@@ -494,7 +599,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 34,
+     "big": 9,
+     "maxSide": 850,
+     "pixels": 1727870
+    }
    }
   },
   {
@@ -532,7 +646,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 5,
+     "maxSide": 1017,
+     "pixels": 912046
+    }
    }
   },
   {
@@ -624,7 +747,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Up",
+     "Down",
+     "1",
+     "L",
+     "W"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 4,
+     "big": 3,
+     "maxSide": 600,
+     "pixels": 502401
+    }
    }
   },
   {
@@ -646,7 +785,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -692,7 +840,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 55,
+     "big": 26,
+     "maxSide": 798,
+     "pixels": 4548665
+    }
    }
   }
  ]

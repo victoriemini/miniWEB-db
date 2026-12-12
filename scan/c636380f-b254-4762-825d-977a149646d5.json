@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cartoonnetwork.com/tools/media/as_metrics.swf",
@@ -22,7 +23,37 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://schema.org",
+     "http://www.amazon.com/Cartoon-Network-Watch/dp/B00DDYQCFW\",\"start_date\":\"2015-07-09T14:00:00\",\"end_date\":\"2118-05-01T18:25:57\",\"os\":\"kindle\",\"price\":\"Free\",\"redirect\":",
+     "http://www.amazon.com/gp/mas/dl/android?p\\u003dcom.turner.stevenrpg\",\"start_date\":\"2015-04-02T14:00:00\",\"end_date\":\"2045-12-12T17:50:41\",\"os\":\"kindle\",\"price\":\"2.99",
+     "http://www.amazon.com/gp/mas/dl/android?p\\u003dcom.turner.ttgfigures\",\"start_date\":\"2016-06-23T19:27:22\",\"end_date\":\"2045-12-12T17:45:22\",\"os\":\"kindle\",\"price\":\"3.99",
+     "http://www.classify.org/safesurf/",
+     "http://www.tvguidelines.org/\"><span",
+     "https://apps.apple.com/app/unleash-the-light/id1434863691?ign-itsct\\u003dstevenuniverse\",\"start_date\":\"2019-12-04T15:53:18\",\"end_date\":\"2119-12-04T15:53:18\",\"os\":\"ios",
+     "https://cartoonnetworkhelp.zendesk.com/hc/en-us",
+     "https://cartoonnetworkhelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=8377783269659\"><span",
+     "https://cartoonnetworkhelp.zendesk.com/hc/en-us/search?utf8=%E2%9C%93&query=closed+captions",
+     "https://cms-api.cartoonnetwork.com",
+     "https://emea.iframed.cn.dmti.cloud/content/328/game/fables-of-ooo-bmo-dreamo/uk/at_beemodreamo-en-08052017/index.html\",\"params_target_id\":2248.0,\"params\":[{\"game_id\":29",
+     "https://i.cartoonnetwork.com/games/adventure-time/bakery-and-bravery/index.html\",\"params_target_id\":4759469.0,\"params\":[{\"game_id\":64026.0,\"params_id\":4759469.0}]}],\"bu",
+     "https://i.cartoonnetwork.com/games/adventure-time/fables-of-ooo-billy-the-giant-hunter/index.html\",\"params_target_id\":670949.0,\"params\":[{\"game_id\":37373.0,\"params_id\":",
+     "https://i.cartoonnetwork.com/games/adventure-time/fables-of-ooo/index.html\",\"params_target_id\":47128.0,\"params\":[{\"game_id\":12619.0,\"params_id\":47128.0}]}],\"burst\":[]",
+     "https://i.cartoonnetwork.com/games/adventure-time/rumble-in-the-nightosphere/index.html\",\"params_target_id\":168.0,\"params\":[{\"game_id\":113.0,\"params_id\":168.0}]}],\"burs",
+     "https://i.cartoonnetwork.com/games/apple-and-onion/messin-round/index.html\",\"params_target_id\":5683337.0,\"params\":[{\"game_id\":67256.0,\"params_id\":5683337.0}]}],\"burst\":",
+     "https://i.cartoonnetwork.com/games/ben-10/alien-rivals/index.html\",\"params_target_id\":7926759.0,\"params\":[{\"game_id\":75864.0,\"params_id\":7926759.0}]}],\"burst\":[],\"contr",
+     "https://i.cartoonnetwork.com/games/ben-10/omnitrix-shadow/index.html\",\"params_target_id\":3421370.0,\"params\":[{\"game_id\":56880.0,\"params_id\":3421370.0}]}],\"burst\":[{\"gam",
+     "https://i.cartoonnetwork.com/games/ben-10/steam-camp/index_en.html\",\"params_target_id\":190.0,\"params\":[{\"game_id\":115.0,\"params_id\":190.0}]}],\"burst\":[],\"control\":[{\"ga"
+    ],
+    "bitmaps": {
+     "count": 8,
+     "big": 8,
+     "maxSide": 31092,
+     "pixels": 3523957659
+    }
    }
   },
   {
@@ -63,7 +94,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 198,
+     "pixels": 44076
+    }
    }
   },
   {
@@ -83,7 +123,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 5,
+     "big": 1,
+     "maxSide": 309,
+     "pixels": 74385
+    }
    }
   },
   {
@@ -111,7 +160,16 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 15,
+     "big": 2,
+     "maxSide": 524,
+     "pixels": 357120
+    }
    }
   },
   {
@@ -134,7 +192,19 @@
      "getCode"
     ],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Left",
+     "Right"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 573,
+     "pixels": 215448
+    }
    }
   },
   {
@@ -154,7 +224,18 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.weirdworldshow.com"
+    ],
+    "bitmaps": {
+     "count": 3,
+     "big": 1,
+     "maxSide": 519,
+     "pixels": 255635
+    }
    }
   },
   {
@@ -174,7 +255,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 519,
+     "pixels": 188397
+    }
    }
   },
   {
@@ -194,7 +284,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 519,
+     "pixels": 188397
+    }
    }
   },
   {
@@ -214,7 +313,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 519,
+     "pixels": 188397
+    }
    }
   },
   {
@@ -248,7 +356,19 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cartoonnetwork.com/tools/media/as_metrics.swf",
+     "http://i.cdn.turner.com/toon/tools/media/as_metrics.swf"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 356,
+     "pixels": 200164
+    }
    }
   },
   {
@@ -272,7 +392,19 @@
     ],
     "labels": [
      "loader"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://cartoonnetwork.com/tools/media/as_metrics.swf",
+     "http://i.cdn.turner.com/toon/tools/media/as_metrics.swf"
+    ],
+    "bitmaps": {
+     "count": 5,
+     "big": 2,
+     "maxSide": 356,
+     "pixels": 200164
+    }
    }
   },
   {

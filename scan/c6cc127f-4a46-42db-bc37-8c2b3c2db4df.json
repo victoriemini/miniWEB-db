@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://media.mariogames.be/mariogames/mariogames-536/ben-10-alien-strike.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "media.mariogames.be/mariogames/mariogames-536/ben-10-alien-strike.swf",
@@ -23,7 +24,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -60,7 +70,21 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Escape",
+     "Space"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.supercartoonnetwork.co.uk/page/loginOrBuy/0,,12354,00.html"
+    ],
+    "bitmaps": {
+     "count": 259,
+     "big": 8,
+     "maxSide": 1024,
+     "pixels": 4176419
+    }
    }
   },
   {

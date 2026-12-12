@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cartoonnetworkla.com/english/play/tools/media/games_play_incrementor.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cartoonnetworkla.com/english/play/tools/media/games_play_incrementor.swf",
@@ -31,7 +32,18 @@
     ],
     "labels": [
      "preload"
-    ]
+    ],
+    "keycodes": [
+     "Space"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 33,
+     "big": 13,
+     "maxSide": 634,
+     "pixels": 2292328
+    }
    }
   }
  ]

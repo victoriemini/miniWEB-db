@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.jeuxclic.com/jeux/game-1254520959.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.jeuxclic.com/jeux/game-1254520959.swf",
@@ -30,7 +31,18 @@
      "Intro",
      "Loader",
      "intro"
-    ]
+    ],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.cartoonnetwork.com/tv_shows/camplazlo/index.html"
+    ],
+    "bitmaps": {
+     "count": 6,
+     "big": 6,
+     "maxSide": 750,
+     "pixels": 1505530
+    }
    }
   }
  ]

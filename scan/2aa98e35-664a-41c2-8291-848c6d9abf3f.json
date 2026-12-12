@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://origin-prod.cartoond.io/s3-fill/promos/201405_loz/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js",
@@ -61,7 +62,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/promos/legendsofoz/"
+    ],
+    "bitmaps": {
+     "count": 10,
+     "big": 3,
+     "maxSide": 1920,
+     "pixels": 2760926
+    }
    }
   },
   {

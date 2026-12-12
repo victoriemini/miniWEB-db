@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/fosters/teamwork/foster-maingame.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/fosters/teamwork/foster-maingame.swf",
@@ -35,7 +36,27 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 61,
+     "big": 5,
+     "maxSide": 1681,
+     "pixels": 2222045
+    }
    }
   },
   {
@@ -67,7 +88,27 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "1",
+     "2",
+     "3"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 61,
+     "big": 5,
+     "maxSide": 1681,
+     "pixels": 2222045
+    }
    }
   }
  ]

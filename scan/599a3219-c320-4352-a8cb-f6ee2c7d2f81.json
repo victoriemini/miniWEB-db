@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/iceboxCN/rabbitAttack/rabbit_attack.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/iceboxCN/rabbitAttack/_cutscenes.swf",
@@ -22,7 +23,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 39,
+     "big": 36,
+     "maxSide": 4094,
+     "pixels": 53616681
+    }
    }
   },
   {
@@ -53,7 +63,46 @@
      "onPress",
      "onRelease"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Space",
+     "A",
+     "D",
+     "S",
+     "W"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.agame.com/",
+     "http://www.egames.jp/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.game.com.cn/moregames/",
+     "http://www.game.com.my/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.games.co.id/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.co.uk/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.com.br/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.de/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.es/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.fr/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.in/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.it/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.nl/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.pl/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.ru/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogames.se/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.girlsgogamestr.com/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.hero108.tv",
+     "http://www.juegosdechicas.com/moregames/?utm_medium=brandedgames_as2&utm_campaign=",
+     "http://www.ojogos.pt/moregames/?utm_medium=brandedgames_as2&utm_campaign="
+    ],
+    "bitmaps": {
+     "count": 7,
+     "big": 4,
+     "maxSide": 768,
+     "pixels": 907196
+    }
    }
   },
   {
@@ -73,7 +122,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

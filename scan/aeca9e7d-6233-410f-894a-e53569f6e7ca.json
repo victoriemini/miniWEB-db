@@ -4,6 +4,7 @@
  "platform": "Shockwave",
  "url": "\"http://www.freegameaccess.com/games/operationsave.dcr\" --do \"member(12).name = '_time control'\" --newScriptName \"time control\" --newScriptType #parent --newScriptText \"property ancestor\" --newScriptText \"on new me, sps\" --newScriptText \"ancestor = new(script('_time control'), sps)\" --newScriptText \"return(me)\" --newScriptText \"on enterFrame me\" --newScriptText \"me.lastMS = min(me.lastMS, the milliseconds - 1)\" --newScriptText \"callAncestor(#enterFrame, me)\"",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.freegameaccess.com/games/operationsave.dcr",

@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://ht.cdn.turner.com/toon/games/flapjack/adventurebound/Flapjack_AdventureBound.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "ht.cdn.turner.com/toon/games/flapjack/adventurebound/Flapjack_AdventureBound.swf",
@@ -56,7 +57,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://dsl.org/copyleft/dsl.txt",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 349,
+     "big": 40,
+     "maxSide": 2400,
+     "pixels": 9815955
+    }
    }
   },
   {
@@ -81,7 +98,18 @@
      "CLICK",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://www.cartoonnetwork.com/games/TestGame"
+    ],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -129,7 +157,23 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://dsl.org/copyleft/dsl.txt",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 278,
+     "big": 35,
+     "maxSide": 2400,
+     "pixels": 8194446
+    }
    }
   },
   {
@@ -179,7 +223,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 344,
+     "big": 35,
+     "maxSide": 2400,
+     "pixels": 8744211
+    }
    }
   }
  ]

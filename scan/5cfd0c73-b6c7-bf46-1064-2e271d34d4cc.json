@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static3.cartoonnetwork.asia/game/en/cnos/snowbrawl2/Snowbrawl2online.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "api.cartoonnetworkasia.com/crossdomain.xml",
@@ -72,7 +73,37 @@
     "labels": [
      "Preloader",
      "intro"
-    ]
+    ],
+    "keycodes": [
+     "Escape",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down",
+     "A",
+     "C",
+     "D",
+     "S",
+     "W",
+     "X",
+     "Z",
+     ",",
+     ".",
+     "/"
+    ],
+    "saves": true,
+    "urls": [
+     "http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf",
+     "http://www.apple.com/DTDs/PropertyList-1.0.dtd\">",
+     "http://www.iec.ch"
+    ],
+    "bitmaps": {
+     "count": 32,
+     "big": 22,
+     "maxSide": 961,
+     "pixels": 6258623
+    }
    }
   }
  ]

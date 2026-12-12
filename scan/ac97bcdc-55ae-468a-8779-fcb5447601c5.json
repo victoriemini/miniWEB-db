@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://localflash/batman_-_ice_cold_getaway.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "localflash/batman_-_ice_cold_getaway.swf",
@@ -29,7 +30,22 @@
     "labels": [
      "intro",
      "toIntro"
-    ]
+    ],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 205,
+     "big": 35,
+     "maxSide": 1017,
+     "pixels": 13158632
+    }
    }
   }
  ]

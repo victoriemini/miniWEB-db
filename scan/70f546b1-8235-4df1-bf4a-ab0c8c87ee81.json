@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/ninjago/the-four-paths/FourPaths.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/ninjago/the-four-paths/config.xml",
@@ -51,7 +52,22 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [
+     "http://updates.kewlbox.com/update/gameRequests.aspx",
+     "http://www.TweenMax.com",
+     "http://www.kewlbox.com",
+     "http://www.kewlbox.com/inGameRequests.aspx",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 100,
+     "big": 13,
+     "maxSide": 1239,
+     "pixels": 4105821
+    }
    }
   },
   {

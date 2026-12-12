@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://cn.i.cdn.ti-platform.com/cnpt/content/12/game/heroine-hoops/english/Ben10_HeroineHoops_Game_EN/heroineHoops.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "cn.i.cdn.ti-platform.com/cnpt/content/12/game/heroine-hoops/english/Ben10_HeroineHoops_Game_EN/heroineHoops.swf",
@@ -26,7 +27,16 @@
      "_xmouse",
      "onMouseDown"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 6,
+     "big": 4,
+     "maxSide": 600,
+     "pixels": 968840
+    }
    }
   }
  ]

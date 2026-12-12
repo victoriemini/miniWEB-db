@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://kdata1.com/2016/06/neptr-out-of-ctrl/index.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "fpdownload2.macromedia.com/get/flashplayer/update/current/xml/version_en_win_pl.xml",
@@ -61,7 +62,22 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Left",
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://flex.apache.org/</dc:description><dc:publisher>Apache"
+    ],
+    "bitmaps": {
+     "count": 135,
+     "big": 61,
+     "maxSide": 910,
+     "pixels": 18279426
+    }
    }
   },
   {

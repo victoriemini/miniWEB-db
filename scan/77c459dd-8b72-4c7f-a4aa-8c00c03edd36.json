@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://www.cemece.com.ar/cntester/pegajosas/pegajosas/Tester.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "www.cemece.com.ar/cntester/pegajosas/pegajosas/promo.swf",
@@ -52,7 +53,30 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://games.cartoonnetworkla.com</gameBasePath>",
+     "http://ht.cdn.turner.com/toonla/big</videoBasePath>",
+     "http://www.TweenMax.com",
+     "http://www.facebook.com/Patitas.Granja.Del.Sol",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 10,
+     "big": 3,
+     "maxSide": 1600,
+     "pixels": 1881535
+    }
    }
   },
   {
@@ -73,7 +97,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]

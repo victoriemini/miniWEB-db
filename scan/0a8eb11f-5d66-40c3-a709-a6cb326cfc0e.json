@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://i.cartoonnetwork.com/games/regularshow/nightmare-athon/game.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "i.cartoonnetwork.com/games/regularshow/nightmare-athon/game.swf",
@@ -50,7 +51,19 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 17,
+     "big": 10,
+     "maxSide": 600,
+     "pixels": 2138964
+    }
    }
   },
   {
@@ -98,7 +111,22 @@
      "MOUSE_DOWN",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [
+     "http://fontforge.sf.net",
+     "http://megalopolis-blog.com"
+    ],
+    "bitmaps": {
+     "count": 17,
+     "big": 10,
+     "maxSide": 600,
+     "pixels": 2138964
+    }
    }
   },
   {

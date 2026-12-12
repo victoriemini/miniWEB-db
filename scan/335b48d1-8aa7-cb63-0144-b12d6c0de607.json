@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/saber.html",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static5.cartoonnetwork.asia/game/en/battle_force5/battle_key_wars/builder.swf",
@@ -60,7 +61,30 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Tab",
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.battleforce5.com",
+     "http://www.cartoonnetwork.com/\\D:\\Projects\\2Advanced\\BattleForce5\\build\\Classes;com\\advanced\\mattel\\bf5\\game\\level;Smoke.as]D:\\Projects\\2Advanced\\BattleForce5\\build\\Cl",
+     "http://www.mattel.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 20,
+     "big": 1,
+     "maxSide": 720,
+     "pixels": 443878
+    }
    }
   },
   {
@@ -82,7 +106,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -111,7 +144,19 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 2,
+     "big": 0,
+     "maxSide": 154,
+     "pixels": 26587
+    }
    }
   },
   {
@@ -133,7 +178,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 58,
+     "big": 0,
+     "maxSide": 175,
+     "pixels": 1225237
+    }
    }
   },
   {
@@ -183,7 +237,28 @@
      "MOUSE_UP",
      "MouseEvent"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://www.TweenMax.com",
+     "http://www.battleforce5.com",
+     "http://www.cartoonnetwork.com/xC:\\Users\\Shane\\Desktop\\2A\\Battleforce5\\Builds\\build.08.25.2009\\build\\Classes;com\\advanced\\mattel\\bf5\\view;ViewManager.as",
+     "http://www.mattel.com",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 25,
+     "big": 0,
+     "maxSide": 720,
+     "pixels": 286294
+    }
    }
   },
   {
@@ -235,7 +310,31 @@
      "MouseEvent",
      "mouseX"
     ],
-    "labels": []
+    "labels": [],
+    "keycodes": [
+     "Enter",
+     "Space",
+     "Left",
+     "Up",
+     "Right",
+     "Down"
+    ],
+    "saves": false,
+    "urls": [
+     "http://service.mattel.com/us/",
+     "http://www.TweenMax.com",
+     "http://www.battleforce5.com",
+     "http://www.cartoonnetwork.com/",
+     "http://www.mattel.com",
+     "http://www.mattel.com/",
+     "http://www.tweenlite.com"
+    ],
+    "bitmaps": {
+     "count": 66,
+     "big": 10,
+     "maxSide": 720,
+     "pixels": 2533247
+    }
    }
   },
   {
@@ -261,7 +360,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   },
   {
@@ -281,7 +389,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 31,
+     "big": 8,
+     "maxSide": 497,
+     "pixels": 896842
+    }
    }
   },
   {
@@ -301,7 +418,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 1,
+     "big": 1,
+     "maxSide": 2000,
+     "pixels": 3000000
+    }
    }
   },
   {
@@ -323,7 +449,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 95,
+     "big": 0,
+     "maxSide": 175,
+     "pixels": 1337158
+    }
    }
   },
   {
@@ -343,7 +478,16 @@
     "families": [],
     "keys": [],
     "mouse": [],
-    "labels": []
+    "labels": [],
+    "keycodes": [],
+    "saves": false,
+    "urls": [],
+    "bitmaps": {
+     "count": 13,
+     "big": 3,
+     "maxSide": 422,
+     "pixels": 539250
+    }
    }
   }
  ]

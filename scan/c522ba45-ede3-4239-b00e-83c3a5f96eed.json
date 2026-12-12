@@ -4,6 +4,7 @@
  "platform": "Flash",
  "url": "http://static3.cartoonnetwork.asia/game/en/ppg/cricket_open_championship/tennis.swf",
  "scanned": "2026-12-11",
+ "v": 2,
  "files": [
   {
    "path": "static3.cartoonnetwork.asia/game/en/ppg/cricket_open_championship/tennis.swf",
@@ -45,7 +46,19 @@
     ],
     "labels": [
      "Preloader"
-    ]
+    ],
+    "keycodes": [
+     "Up",
+     "Down"
+    ],
+    "saves": true,
+    "urls": [],
+    "bitmaps": {
+     "count": 0,
+     "big": 0,
+     "maxSide": 0,
+     "pixels": 0
+    }
    }
   }
  ]
