@@ -5,8 +5,8 @@
  "tested": "2026-12-12",
  "player": "dirplayer 0.8.1",
  "errors": [
-  "no screenshot: log: VM initialized | warning: Loading system font: blob:http://www.cartoonnetwork.com/fb35d5dc-3dec-4b21-b4de-9a64e6190fb8 | debug: [dirplayer] resolveAndLoadMovieXtras: Object"
+  "no screenshot: "
  ],
- "console": 7,
+ "console": 0,
  "status": "error"
 }
