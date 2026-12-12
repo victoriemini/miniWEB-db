@@ -3,5 +3,10 @@
  "title": "The Envelopes, Please!",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: [Flash] disableFlash is set; skipping Ruffle instance for 1 (Lingo Flash calls will safely no-op). | log: Flash member loaded: sprite#160 3:58 37x37 (521 bytes, first=[70,87,83,4], pausedAtStart=true, assertedFrame=-1) | log: [Flash] disableFlash is set; skipping Ruffle instance for 160 (Lingo Flash calls will safely no-op)."
+ ],
+ "console": 13,
+ "status": "error"
 }

@@ -2,6 +2,11 @@
  "id": "dbb21635-b0d5-78d9-a749-c4778a07e698",
  "title": "Battle Ready",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 31,
+ "flatness": 71.1,
+ "brightness": 51.6,
+ "status": "renders"
 }

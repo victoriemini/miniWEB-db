@@ -3,5 +3,10 @@
  "title": "The Cramp Twins: Roof Top Drop",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: No cast def found in file http://thisispop.com/archive/titans/empty_Plasmus.cct for castLib 23 ('char_Plasmus') | log: No cast def found in file http://thisispop.com/archive/titans/empty_shared.cct for castLib 24 ('char_shared') | debug: [dirplayer] resolveAndLoadMovieXtras: Object"
+ ],
+ "console": 18,
+ "status": "error"
 }

@@ -3,5 +3,10 @@
  "title": "Dee Dee Duplication Danger",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 45.9,
+ "brightness": 40.2,
+ "status": "renders"
 }

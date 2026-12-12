@@ -2,6 +2,11 @@
  "id": "ddd27367-97c1-06e7-b5d8-40ea1ea6777b",
  "title": "Cartoon Network: Extreme Pong",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 50.3,
+ "brightness": 27.4,
+ "status": "renders"
 }

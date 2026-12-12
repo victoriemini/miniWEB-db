@@ -3,5 +3,10 @@
  "title": "Hong Kong Phooey: Reservoir Rescue",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

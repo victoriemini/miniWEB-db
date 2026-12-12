@@ -2,6 +2,11 @@
  "id": "6b151e13-2675-4879-bb2b-b99170777e0c",
  "title": "Cartoon Cartoon Summer Resort Episode 4: Disco Dilemma",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 74.7,
+ "brightness": 41.6,
+ "status": "renders"
 }

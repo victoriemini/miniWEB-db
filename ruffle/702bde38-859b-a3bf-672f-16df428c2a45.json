@@ -3,5 +3,10 @@
  "title": "Dastardly and Muttley in Catch the Pigeon",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 108.6,
+ "brightness": 65.7,
+ "status": "renders"
 }

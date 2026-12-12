@@ -2,6 +2,11 @@
  "id": "96d310ac-2216-4f1b-8595-09d8fb3ff6c4",
  "title": "Courage the Dribbling Dog",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 32,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

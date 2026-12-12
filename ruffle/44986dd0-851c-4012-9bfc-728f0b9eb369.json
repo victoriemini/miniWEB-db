@@ -2,6 +2,11 @@
  "id": "44986dd0-851c-4012-9bfc-728f0b9eb369",
  "title": "Christmas in July",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 43.2,
+ "brightness": 26.2,
+ "status": "renders"
 }

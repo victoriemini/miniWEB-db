@@ -3,5 +3,10 @@
  "title": "Toonami: Intruder - Escape Velocity Episode 4",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 22.8,
+ "brightness": 11.4,
+ "status": "renders"
 }

@@ -2,6 +2,11 @@
  "id": "f1288d52-ab6a-d625-9977-5ea90155a93b",
  "title": "Chez Bugs",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: AudioContext created: running | log: VM initialized | warning: Loading system font: blob:http://www.chuckecheese.com/8da48ea6-1b0e-4a1b-8c1a-428a8e4d17b3"
+ ],
+ "console": 6,
+ "status": "error"
 }

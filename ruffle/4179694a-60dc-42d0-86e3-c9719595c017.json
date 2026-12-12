@@ -2,6 +2,11 @@
  "id": "4179694a-60dc-42d0-86e3-c9719595c017",
  "title": "Beyblade",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 17,
+ "flatness": 24.4,
+ "brightness": 11.7,
+ "status": "renders"
 }

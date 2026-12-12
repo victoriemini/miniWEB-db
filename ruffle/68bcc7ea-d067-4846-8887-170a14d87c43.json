@@ -2,6 +2,11 @@
  "id": "68bcc7ea-d067-4846-8887-170a14d87c43",
  "title": "Chelli's Challenge",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 6,
+ "flatness": 81.3,
+ "brightness": 64.0,
+ "status": "renders"
 }

@@ -2,6 +2,11 @@
  "id": "8070e6fb-a662-48d2-838a-4b1367a0ba7b",
  "title": "Crunch and Grind",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: VM initialized | warning: Loading system font: blob:http://www.cartoonnetworkla.com/af3f97ef-dff8-48c4-b40d-307307d544ac | debug: [dirplayer] resolveAndLoadMovieXtras: Object"
+ ],
+ "console": 7,
+ "status": "error"
 }

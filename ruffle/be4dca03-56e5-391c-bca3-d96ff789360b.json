@@ -3,5 +3,10 @@
  "title": "Quick Draw's Old West Shootout",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 15,
+ "flatness": 65.0,
+ "brightness": 38.5,
+ "status": "renders"
 }

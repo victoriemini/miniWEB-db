@@ -3,5 +3,10 @@
  "title": "The Powerpuff Girls: Girl Power",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 81.3,
+ "brightness": 50.5,
+ "status": "renders"
 }

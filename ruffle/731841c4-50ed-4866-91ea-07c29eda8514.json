@@ -2,6 +2,11 @@
  "id": "731841c4-50ed-4866-91ea-07c29eda8514",
  "title": "Boomerang Wacky Races",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 79.6,
+ "brightness": 48.2,
+ "status": "renders"
 }

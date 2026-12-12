@@ -2,6 +2,11 @@
  "id": "aa6c5671-efb2-4e2d-8191-239c8c76acca",
  "title": "Brak's Bean Chomper 2000",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 6,
+ "flatness": 10.8,
+ "brightness": 5.1,
+ "status": "renders"
 }

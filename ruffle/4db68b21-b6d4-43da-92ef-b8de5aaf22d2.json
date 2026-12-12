@@ -3,5 +3,10 @@
  "title": "Operation: Preservation",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 31.7,
+ "brightness": 15.7,
+ "status": "renders"
 }

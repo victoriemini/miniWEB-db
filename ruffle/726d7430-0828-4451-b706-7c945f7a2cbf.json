@@ -3,5 +3,10 @@
  "title": "Dairylea Lunchables Hotdogs Presents Lunchpad Invaders",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 17,
+ "flatness": 57.1,
+ "brightness": 33.5,
+ "status": "renders"
 }

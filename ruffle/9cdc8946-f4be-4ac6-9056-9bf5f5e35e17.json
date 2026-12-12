@@ -2,6 +2,11 @@
  "id": "9cdc8946-f4be-4ac6-9056-9bf5f5e35e17",
  "title": "Cow and Chicken in Bombs Away",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 66.8,
+ "brightness": 66.3,
+ "status": "renders"
 }

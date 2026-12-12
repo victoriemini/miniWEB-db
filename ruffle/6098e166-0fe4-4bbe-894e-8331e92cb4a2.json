@@ -3,5 +3,10 @@
  "title": "Scooby-Doo in the Ghosts of Pirate Beach",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: [Flash] disableFlash is set; skipping Ruffle instance for 2 (Lingo Flash calls will safely no-op). | log: Flash member loaded: sprite#3 1:66 107x78 (1183 bytes, first=[70,87,83,4], pausedAtStart=true, assertedFrame=-1) | log: [Flash] disableFlash is set; skipping Ruffle instance for 3 (Lingo Flash calls will safely no-op)."
+ ],
+ "console": 15,
+ "status": "error"
 }

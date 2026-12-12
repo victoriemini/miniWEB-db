@@ -2,6 +2,11 @@
  "id": "a75538a9-68cd-3502-c42a-119830619470",
  "title": "Courage the Cowardly Dog: Codebreaker",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 99.9,
+ "brightness": 53.5,
+ "status": "renders"
 }

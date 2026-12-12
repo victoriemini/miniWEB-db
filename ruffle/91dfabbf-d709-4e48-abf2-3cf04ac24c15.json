@@ -2,6 +2,11 @@
  "id": "91dfabbf-d709-4e48-abf2-3cf04ac24c15",
  "title": "CNWWWTWF Toon Wrestling",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 108.6,
+ "brightness": 65.7,
+ "status": "renders"
 }

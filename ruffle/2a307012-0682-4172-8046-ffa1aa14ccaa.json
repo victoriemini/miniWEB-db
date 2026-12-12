@@ -2,6 +2,11 @@
  "id": "2a307012-0682-4172-8046-ffa1aa14ccaa",
  "title": "Cartoon Soccer 2002",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 14,
+ "flatness": 53.6,
+ "brightness": 51.2,
+ "status": "renders"
 }

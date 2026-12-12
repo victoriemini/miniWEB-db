@@ -2,6 +2,11 @@
  "id": "3f1c3ab3-4b4a-4617-9759-01c8960a9009",
  "title": "Copa Toon 2003",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 631,
+ "flatness": 76.0,
+ "brightness": 46.2,
+ "status": "renders"
 }

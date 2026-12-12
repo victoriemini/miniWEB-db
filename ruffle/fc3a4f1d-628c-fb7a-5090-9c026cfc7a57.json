@@ -2,6 +2,11 @@
  "id": "fc3a4f1d-628c-fb7a-5090-9c026cfc7a57",
  "title": "Build the Faces of Ed, Edd n Eddy",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 36.5,
+ "brightness": 17.0,
+ "status": "renders"
 }

@@ -2,6 +2,11 @@
  "id": "a040d3f7-d30d-4593-998e-4717f8a6176b",
  "title": "Batman Beyond: Evolution of Evil",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 31.8,
+ "brightness": 17.4,
+ "status": "renders"
 }

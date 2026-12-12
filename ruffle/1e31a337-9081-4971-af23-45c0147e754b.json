@@ -3,5 +3,10 @@
  "title": "Frosties: Rocket-Blader",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 52.9,
+ "brightness": 30.3,
+ "status": "renders"
 }

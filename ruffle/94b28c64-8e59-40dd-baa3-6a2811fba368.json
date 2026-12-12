@@ -2,6 +2,11 @@
  "id": "94b28c64-8e59-40dd-baa3-6a2811fba368",
  "title": "Cartoon Cartoon Summer Resort Episode 1: Pool Problems",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 74.5,
+ "brightness": 41.5,
+ "status": "renders"
 }

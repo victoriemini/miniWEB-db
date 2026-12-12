@@ -2,6 +2,11 @@
  "id": "c2a5e893-0f67-491d-9df8-d008b1e8b12c",
  "title": "Cartoon Parade!",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: VM initialized | warning: Loading system font: blob:http://www.cartoonnetwork.com/ced5a84a-f448-4c38-b1c6-22206d7db586 | debug: [dirplayer] resolveAndLoadMovieXtras: Object"
+ ],
+ "console": 7,
+ "status": "error"
 }

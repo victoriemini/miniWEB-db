@@ -2,6 +2,11 @@
  "id": "e7e2630a-1a39-205e-3705-7f929e6fec55",
  "title": "Clash of the Idiots",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

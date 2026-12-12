@@ -2,6 +2,11 @@
  "id": "5b2e20b4-d9e4-44df-a7e9-859e0376947a",
  "title": "Captain Planet and the Robots of Zarm",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 38.3,
+ "brightness": 17.1,
+ "status": "renders"
 }

@@ -3,5 +3,15 @@
  "title": "The Jetsons: Space Race",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "error: panicked at src/director/file.rs:1131:51:",
+  "called `Result::unwrap()` on an `Err` value: Custom { kind: UnexpectedEof, error: \"failed to read 766526 bytes from offset 1416674\" }",
+  "Error",
+  "exception: RuntimeError: unreachable"
+ ],
+ "console": 37,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "error"
 }

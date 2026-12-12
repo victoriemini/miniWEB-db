@@ -2,6 +2,11 @@
  "id": "e7b4b726-c478-473d-9811-9c86de664aa9",
  "title": "Bean-Bag-Tag",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

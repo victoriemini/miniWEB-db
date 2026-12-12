@@ -3,5 +3,12 @@
  "title": "Fruit Shoot: Shoot the Hoop",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "error: ❌ start_sound failed - couldn't get sound member (datum type: prop_list)"
+ ],
+ "console": 8,
+ "flatness": 45.0,
+ "brightness": 25.2,
+ "status": "renders"
 }

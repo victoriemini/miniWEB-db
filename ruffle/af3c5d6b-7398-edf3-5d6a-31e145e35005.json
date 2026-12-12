@@ -2,6 +2,11 @@
  "id": "af3c5d6b-7398-edf3-5d6a-31e145e35005",
  "title": "Crash Lambding",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 13,
+ "flatness": 49.9,
+ "brightness": 30.3,
+ "status": "renders"
 }

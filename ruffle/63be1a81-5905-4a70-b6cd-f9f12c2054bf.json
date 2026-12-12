@@ -2,6 +2,11 @@
  "id": "63be1a81-5905-4a70-b6cd-f9f12c2054bf",
  "title": "Cow and Chicken: Milk Money Mayhem",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 58.6,
+ "brightness": 35.4,
+ "status": "renders"
 }

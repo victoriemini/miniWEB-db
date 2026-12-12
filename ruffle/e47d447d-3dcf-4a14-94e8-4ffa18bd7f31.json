@@ -2,6 +2,11 @@
  "id": "e47d447d-3dcf-4a14-94e8-4ffa18bd7f31",
  "title": "Blast Zorak",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 12.8,
+ "brightness": 1.6,
+ "status": "renders"
 }

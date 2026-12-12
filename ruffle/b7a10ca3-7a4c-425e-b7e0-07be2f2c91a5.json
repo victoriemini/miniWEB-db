@@ -3,5 +3,10 @@
  "title": "The Jetsons: Longshot Golf",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 16,
+ "flatness": 42.7,
+ "brightness": 25.9,
+ "status": "renders"
 }

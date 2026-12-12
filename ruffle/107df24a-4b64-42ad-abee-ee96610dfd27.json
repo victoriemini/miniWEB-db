@@ -2,6 +2,11 @@
  "id": "107df24a-4b64-42ad-abee-ee96610dfd27",
  "title": "Cow and Chicken in....... Spot the Rock",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 35.0,
+ "brightness": 20.6,
+ "status": "renders"
 }

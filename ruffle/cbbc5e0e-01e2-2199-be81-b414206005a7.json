@@ -3,5 +3,10 @@
  "title": "Johnny Bravo Goes to Hollywood",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 14,
+ "flatness": 123.3,
+ "brightness": 110.6,
+ "status": "renders"
 }

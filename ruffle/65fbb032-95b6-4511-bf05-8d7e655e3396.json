@@ -2,6 +2,11 @@
  "id": "65fbb032-95b6-4511-bf05-8d7e655e3396",
  "title": "Birthday Hunt",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

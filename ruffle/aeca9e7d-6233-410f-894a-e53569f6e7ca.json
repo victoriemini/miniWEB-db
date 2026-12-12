@@ -2,6 +2,11 @@
  "id": "aeca9e7d-6233-410f-894a-e53569f6e7ca",
  "title": "Codename: Kids Next Door - Operation S.A.V.E.",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [
+  "no screenshot: log: VM initialized | warning: Loading system font: blob:http://cartoonnetwork.com/dc9e95be-1bbe-4f14-91f3-e18ae88ecb9b | debug: [dirplayer] resolveAndLoadMovieXtras: Object"
+ ],
+ "console": 7,
+ "status": "error"
 }

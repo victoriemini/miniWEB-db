@@ -2,6 +2,11 @@
  "id": "6344411e-905f-410d-8983-bf16ef8f20e2",
  "title": "Birthday Bumper Ball!!!",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 20,
+ "flatness": 107.8,
+ "brightness": 78.1,
+ "status": "renders"
 }

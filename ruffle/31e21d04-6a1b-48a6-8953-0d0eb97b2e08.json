@@ -3,5 +3,10 @@
  "title": "NBC Birthday Club: Memory Game",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 17,
+ "flatness": 60.2,
+ "brightness": 35.0,
+ "status": "renders"
 }

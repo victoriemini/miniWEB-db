@@ -3,5 +3,10 @@
  "title": "Jammie Dodgers: Mini Jammie Licking",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 43.4,
+ "brightness": 12.6,
+ "status": "renders"
 }

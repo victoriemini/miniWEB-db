@@ -3,5 +3,10 @@
  "title": "Scooby-Doo and the Hollywood Horror Episode 1",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 31.8,
+ "brightness": 11.6,
+ "status": "renders"
 }

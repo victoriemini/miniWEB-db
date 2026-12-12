@@ -2,6 +2,11 @@
  "id": "51977a13-e835-4cce-a6a9-b15b7cd659d6",
  "title": "Cartoon Cartoon Summer Resort Episode 3: Vivian vs. The Volcano",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 8,
+ "flatness": 74.9,
+ "brightness": 41.7,
+ "status": "renders"
 }

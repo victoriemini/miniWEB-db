@@ -2,6 +2,11 @@
  "id": "f1104435-84f1-4042-bc46-ca7d9766e4dc",
  "title": "Courage the Cowardly Dog in \"Bogey Nights\"",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 11,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

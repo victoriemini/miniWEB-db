@@ -2,6 +2,11 @@
  "id": "54600c34-12cc-4cb4-a40b-8cbcec590470",
  "title": "Batman in Crime Wave",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 16,
+ "flatness": 36.7,
+ "brightness": 21.6,
+ "status": "renders"
 }

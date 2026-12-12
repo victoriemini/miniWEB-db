@@ -2,6 +2,11 @@
  "id": "f8b9df98-ea8e-4ca9-07a3-7a0107aa4da0",
  "title": "All Monsters Attack!",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
 }

@@ -2,6 +2,11 @@
  "id": "0077124a-7397-4bde-ac81-cfef864822a6",
  "title": "Chip Shot!",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 9,
+ "flatness": 46.0,
+ "brightness": 37.6,
+ "status": "renders"
 }

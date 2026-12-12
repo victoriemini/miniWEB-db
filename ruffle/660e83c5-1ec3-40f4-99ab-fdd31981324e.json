@@ -3,5 +3,10 @@
  "title": "Half-Pipe Crunch!",
  "ruffle": "nightly-2026-12-09",
  "tested": "2026-12-12",
- "status": "skipped"
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 13,
+ "flatness": 61.5,
+ "brightness": 33.9,
+ "status": "renders"
 }

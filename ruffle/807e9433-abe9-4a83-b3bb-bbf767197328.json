@@ -2,6 +2,11 @@
  "id": "807e9433-abe9-4a83-b3bb-bbf767197328",
  "title": "Cartoon Cartoons: Beach Bungalow",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "status": "skipped"
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 6,
+ "flatness": 91.9,
+ "brightness": 56.6,
+ "status": "renders"
 }
