@@ -5,7 +5,8 @@ ruffle/summary.json; screenshots go to ~/Developer/Projects/miniWEB-shots (local
 A local server answers for every host (Chrome maps all host names to it), serving the files of the game's zip
 the same way miniWEB does. Shockwave games are skipped (DirPlayer is not tested here yet).
 
-Usage: tools/ruffle_check.py [--limit N] [--only id,id] [--wait S] [--again]
+Usage: tools/ruffle_check.py [--limit N] [--only id,id] [--wait S] [--again] [--status error,blank]
+(cdn.ruffle.rs stays on the network: Ruffle fetches Flex/TLF libraries (.swz) from it, as in the app.)
 """
 import argparse, hashlib, http.server, json, os, re, shutil, socketserver, subprocess, sys, tempfile, threading, time
 import urllib.parse, zipfile
@@ -128,7 +129,7 @@ def test(g, wait, tmp):
     cmd = [CHROME, "--no-first-run", "--no-default-browser-check", "--mute-audio", "--remote-debugging-port=9333",
            "--autoplay-policy=no-user-gesture-required", "--window-position=-3000,0", "--window-size=960,720",
            "--disable-features=HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,HttpsFirstModeV2ForTypicallySecureUsers",
-           f"--host-resolver-rules=MAP * 127.0.0.1:{PORT}", f"--user-data-dir={prof}", "--new-window", target]
+           f"--host-resolver-rules=MAP * 127.0.0.1:{PORT}, EXCLUDE cdn.ruffle.rs", f"--user-data-dir={prof}", "--new-window", target]
     chrome = subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         subprocess.run(["node", os.path.join(ROOT, "tools", "cdp_shot.mjs"), "9333", str(wait), shot, logf],
@@ -181,6 +182,7 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--wait", type=float, default=25)
     ap.add_argument("--again", action="store_true")
+    ap.add_argument("--status", help="test again the games with these results, e.g. error,blank")
     a = ap.parse_args()
     games = json.load(open(os.path.join(APP, "assets", "flashpoint", "catalog.json")))["games"]
     if a.only:
@@ -194,7 +196,8 @@ def main():
     for g in games:
         out = os.path.join(OUT, g["id"] + ".json")
         if os.path.exists(out) and not a.again:
-            continue
+            if not a.status or json.load(open(out)).get("status") not in a.status.split(","):
+                continue
         if a.limit and done >= a.limit:
             break
         rec = {"id": g["id"], "title": g["title"], "ruffle": ver, "tested": time.strftime("%Y-%m-%d")}
