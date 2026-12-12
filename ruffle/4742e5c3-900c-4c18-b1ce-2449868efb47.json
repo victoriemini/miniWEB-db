@@ -1,0 +1,23 @@
+{
+ "id": "4742e5c3-900c-4c18-b1ce-2449868efb47",
+ "title": "Powerpuff Girls: Robot Madness",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.gamesxl.com/lib/game/html5/15896/plugin/default/textLayout_2.0.0.232.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.gamesxl.com/lib/game/html5/15896/plugin/default/textLayout_2.0.0.232.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cINFO%c web/src/log_adapter.rs:18%c rsl error! color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cINFO%c web/src/log_adapter.rs:18%c numFailed 0 color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cINFO%c web/src/log_adapter.rs:18%c failedURLs: color: whitesmoke; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.gamesxl.com/lib/game/html5/15896/plugin/default/textLayout_2.0.0.232.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.gamesxl.com/lib/game/html5/15896/plugin/default/textLayout_2.0.0.232.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 45,
+ "flatness": 57.1,
+ "brightness": 150.6,
+ "status": "renders"
+}

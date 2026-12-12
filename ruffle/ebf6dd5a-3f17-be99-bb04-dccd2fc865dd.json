@@ -1,0 +1,11 @@
+{
+ "id": "ebf6dd5a-3f17-be99-bb04-dccd2fc865dd",
+ "title": "Johnny Test: Cavern Flash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 62.4,
+ "brightness": 80.0,
+ "status": "renders"
+}

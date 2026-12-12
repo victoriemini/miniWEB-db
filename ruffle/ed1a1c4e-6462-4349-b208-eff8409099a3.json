@@ -1,0 +1,11 @@
+{
+ "id": "ed1a1c4e-6462-4349-b208-eff8409099a3",
+ "title": "PetiZoo Lala: Laberinto",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 9,
+ "flatness": 60.1,
+ "brightness": 139.9,
+ "status": "renders"
+}

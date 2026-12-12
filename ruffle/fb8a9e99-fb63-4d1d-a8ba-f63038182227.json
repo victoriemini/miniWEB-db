@@ -1,0 +1,11 @@
+{
+ "id": "fb8a9e99-fb63-4d1d-a8ba-f63038182227",
+ "title": "Stack n' Match Featuring Jabber Jaw",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 68.5,
+ "brightness": 70.8,
+ "status": "renders"
+}

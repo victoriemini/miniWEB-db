@@ -1,0 +1,17 @@
+{
+ "id": "1493256d-29ac-44e2-be19-9c41e13d46e0",
+ "title": "Bear to the Air",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=259139269&utmhn=localflash&utmcs=UTF-8&utmsr=960x577&utmsc=24-bit&utmul=pt-br&utmje=0&utmfl=15.0%20r0&utmhid=956227297&utmr=-&utmp=Yogi%20Bear%20-%20Bear%20to%20the%20Air",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=380763657&utmhn=localflash&utmt=event&utme=5(Yogi%20Bear%20-%20Bear%20to%20the%20Air*game*index)&utmcs=UTF-8&utmsr=960x577&utmsc=24-bit&utmul=pt-br&utmje=0&utmfl=15.0%20r",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=1942750638&utmhn=localflash&utmt=event&utme=5(Yogi%20Bear%20-%20Bear%20to%20the%20Air*game*load)(0)&utmcs=UTF-8&utmsr=960x577&utmsc=24-bit&utmul=pt-br&utmje=0&utmfl=15.0%",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=1469167981&utmhn=localflash&utmcs=UTF-8&utmsr=960x577&utmsc=24-bit&utmul=pt-br&utmje=0&utmfl=15.0%20r0&utmhid=956227297&utmr=-&utmp=Yogi%20Bear%20-%20Bear%20to%20the%20Ai",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=1176335392&utmhn=localflash&utmt=event&utme=5(Yogi%20Bear%20-%20Bear%20to%20the%20Air*menu*main)&utmcs=UTF-8&utmsr=960x577&utmsc=24-bit&utmul=pt-br&utmje=0&utmfl=15.0%20r"
+ ],
+ "console": 12,
+ "flatness": 55.2,
+ "brightness": 94.2,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "efdb33c0-997d-48e5-b03c-5125ee7e59fa",
+ "title": "Mixels Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: ReferenceError: _jsmd is not defined"
+ ],
+ "console": 11,
+ "flatness": 67.8,
+ "brightness": 134.1,
+ "status": "renders"
+}

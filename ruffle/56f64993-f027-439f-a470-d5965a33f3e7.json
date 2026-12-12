@@ -1,0 +1,13 @@
+{
+ "id": "56f64993-f027-439f-a470-d5965a33f3e7",
+ "title": "The Powerpuff Girls: Powerpuff Rain",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error running AVM2 frame script: TypeError: Error #1009: Cannot access a property or method of a null object reference."
+ ],
+ "console": 23,
+ "flatness": 58.5,
+ "brightness": 92.6,
+ "status": "renders"
+}

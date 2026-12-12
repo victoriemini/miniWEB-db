@@ -1,0 +1,11 @@
+{
+ "id": "38dd9893-8e27-8cc5-1d89-4a976b01090c",
+ "title": "Johnny Bravo: Return to Sender",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 50.3,
+ "brightness": 118.7,
+ "status": "renders"
+}

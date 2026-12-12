@@ -1,0 +1,11 @@
+{
+ "id": "4e458d7c-e75b-4901-922e-876e57173456",
+ "title": "Bufo's Epic Race",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 501,
+ "flatness": 55.9,
+ "brightness": 84.5,
+ "status": "renders"
+}

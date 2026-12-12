@@ -1,0 +1,12 @@
+{
+ "id": "0fb0767e-009b-4974-8b7a-74cc3b08e873",
+ "title": "Big Fat Awesome House Party",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 3,
+ "flatness": 10.7,
+ "brightness": 33.0,
+ "status": "renders"
+}

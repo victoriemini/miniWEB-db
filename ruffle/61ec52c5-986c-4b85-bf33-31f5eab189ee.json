@@ -1,0 +1,21 @@
+{
+ "id": "61ec52c5-986c-4b85-bf33-31f5eab189ee",
+ "title": "Powerpuff Girls Z: Spot the Difference",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://localflash/play/get_info.php?ran=447\": HttpNotOk(\"Got Unsupported method ('POST')\", 501, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://www.cartoonnetworkasia.com/membership/check_login_flash.php?207100933\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 38,
+ "flatness": 53.5,
+ "brightness": 137.3,
+ "status": "renders"
+}

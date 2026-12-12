@@ -1,0 +1,11 @@
+{
+ "id": "0a8eb11f-5d66-40c3-a709-a6cb326cfc0e",
+ "title": "Regular Show: Nightmare-athon",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 35.5,
+ "brightness": 117.0,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "c1a9d8ad-5659-4853-80b3-a12a9d718232",
+ "title": "Adventure Time: Break the Worm",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"enterFrame\": TypeError: Error #1006: value is not a function."
+ ],
+ "console": 16,
+ "flatness": 59.3,
+ "brightness": 113.5,
+ "status": "renders"
+}

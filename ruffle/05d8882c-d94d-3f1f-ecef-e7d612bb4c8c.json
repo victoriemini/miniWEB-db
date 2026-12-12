@@ -1,0 +1,11 @@
+{
+ "id": "05d8882c-d94d-3f1f-ecef-e7d612bb4c8c",
+ "title": "Nightmare Vacation",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 64.7,
+ "brightness": 102.4,
+ "status": "renders"
+}

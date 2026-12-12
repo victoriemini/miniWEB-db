@@ -1,0 +1,11 @@
+{
+ "id": "cd5d8a3f-bfa3-4e19-9b3a-a16f1cd1193f",
+ "title": "Finn & Bones",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 62,
+ "flatness": 50.1,
+ "brightness": 57.0,
+ "status": "renders"
+}

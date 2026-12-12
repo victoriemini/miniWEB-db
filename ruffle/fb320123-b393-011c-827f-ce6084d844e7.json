@@ -1,0 +1,13 @@
+{
+ "id": "fb320123-b393-011c-827f-ce6084d844e7",
+ "title": "Naruto: Chunin Showdown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error running AVM2 frame script: TypeError: Error #1009: Cannot access a property or method of a null object reference."
+ ],
+ "console": 8,
+ "flatness": 71.8,
+ "brightness": 222.6,
+ "status": "renders"
+}

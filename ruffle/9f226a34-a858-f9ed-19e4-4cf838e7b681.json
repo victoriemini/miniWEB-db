@@ -1,0 +1,14 @@
+{
+ "id": "9f226a34-a858-f9ed-19e4-4cf838e7b681",
+ "title": "Solar Wind",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable ActionSource is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable tracker_AS3 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 12,
+ "flatness": 61.8,
+ "brightness": 100.6,
+ "status": "renders"
+}

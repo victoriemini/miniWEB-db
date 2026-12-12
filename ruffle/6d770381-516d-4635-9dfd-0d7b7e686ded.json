@@ -1,0 +1,11 @@
+{
+ "id": "6d770381-516d-4635-9dfd-0d7b7e686ded",
+ "title": "ThunderCats: The Orb of Madness",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 90,
+ "flatness": 47.1,
+ "brightness": 68.8,
+ "status": "renders"
+}

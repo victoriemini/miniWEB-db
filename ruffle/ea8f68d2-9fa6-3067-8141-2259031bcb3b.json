@@ -1,0 +1,13 @@
+{
+ "id": "ea8f68d2-9fa6-3067-8141-2259031bcb3b",
+ "title": "Storm Hawks: Squadron XL",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character mcInstructions color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 11,
+ "flatness": 56.4,
+ "brightness": 82.9,
+ "status": "renders"
+}

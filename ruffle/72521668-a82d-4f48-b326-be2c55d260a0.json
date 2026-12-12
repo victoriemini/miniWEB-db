@@ -1,0 +1,11 @@
+{
+ "id": "72521668-a82d-4f48-b326-be2c55d260a0",
+ "title": "Demon Fight",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 59.7,
+ "brightness": 88.4,
+ "status": "renders"
+}

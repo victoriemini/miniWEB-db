@@ -1,0 +1,11 @@
+{
+ "id": "89e314af-38eb-468f-bc7e-675d9231c121",
+ "title": "Samurai Jack: Code of the Samurai",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 78.6,
+ "brightness": 75.0,
+ "status": "renders"
+}

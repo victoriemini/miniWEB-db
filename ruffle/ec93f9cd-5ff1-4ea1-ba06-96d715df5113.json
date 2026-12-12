@@ -1,0 +1,11 @@
+{
+ "id": "ec93f9cd-5ff1-4ea1-ba06-96d715df5113",
+ "title": "Dodge Ball",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 20,
+ "flatness": 65.4,
+ "brightness": 203.0,
+ "status": "renders"
+}

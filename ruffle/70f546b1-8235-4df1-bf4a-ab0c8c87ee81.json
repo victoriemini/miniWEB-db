@@ -1,0 +1,15 @@
+{
+ "id": "70f546b1-8235-4df1-bf4a-ab0c8c87ee81",
+ "title": "LEGO Ninjago: The Four Paths",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1603%c Error during netstream load of \"http://i.cartoonnetwork.com/games/ninjago/the-four-paths/commercial(10seconds).flv\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://i.cartoonnetwork.com/games/ninjago/the-four-paths/adKewlbox.jpg\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://i.cartoonnetwork.com/games/ninjago/the-four-paths/adLego.jpg\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 741,
+ "flatness": 10.8,
+ "brightness": 74.5,
+ "status": "renders"
+}

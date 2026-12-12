@@ -1,0 +1,11 @@
+{
+ "id": "e9593529-b438-4497-a7cf-66bb19f51bf0",
+ "title": "Johnny Bravo: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 74.8,
+ "brightness": 123.8,
+ "status": "renders"
+}

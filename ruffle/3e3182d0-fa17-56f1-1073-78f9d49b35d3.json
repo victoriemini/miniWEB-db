@@ -2,12 +2,13 @@
  "id": "3e3182d0-fa17-56f1-1073-78f9d49b35d3",
  "title": "Lemon Break",
  "ruffle": "nightly-2026-12-09",
- "tested": "2026-12-11",
- "errors": [
-  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://frk.gamib.net/localisedtext.xml\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
- ],
- "console": 13,
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 16,
  "flatness": 63.2,
  "brightness": 106.9,
- "status": "renders"
+ "status": "renders",
+ "afterInput": {
+  "changed": 0.0
+ }
 }

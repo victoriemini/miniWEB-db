@@ -1,0 +1,11 @@
+{
+ "id": "b4443a70-f7a1-4bd4-a08c-fc7b45644667",
+ "title": "Party Titans",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 60,
+ "flatness": 47.0,
+ "brightness": 123.8,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "60f071a6-c53c-3d3e-e0b2-904240a5b056",
+ "title": "Zom-B-Gone!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 50.6,
+ "brightness": 60.3,
+ "status": "renders"
+}

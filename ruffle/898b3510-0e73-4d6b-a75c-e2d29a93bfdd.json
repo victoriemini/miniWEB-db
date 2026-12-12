@@ -1,0 +1,11 @@
+{
+ "id": "898b3510-0e73-4d6b-a75c-e2d29a93bfdd",
+ "title": "Regular Show: Battle of the Behemoths",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 70.2,
+ "brightness": 121.3,
+ "status": "renders"
+}

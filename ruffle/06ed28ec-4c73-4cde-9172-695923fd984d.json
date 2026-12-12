@@ -1,0 +1,11 @@
+{
+ "id": "06ed28ec-4c73-4cde-9172-695923fd984d",
+ "title": "Tom's Trap-O-Matic",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 59,
+ "flatness": 38.4,
+ "brightness": 79.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8c28f0a9-ca8f-40db-a1bf-15234de95d43",
+ "title": "Boomerang Memory Tooner",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 23,
+ "flatness": 58.2,
+ "brightness": 121.5,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "885d049b-8df2-4bcb-a08c-915030ad4220",
+ "title": "The Search for Candied Island",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://hkinteractive.turner.com:8032/game/en/flapjack/candied_island/config/config.xml\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 8,
+ "flatness": 48.2,
+ "brightness": 84.7,
+ "status": "renders"
+}

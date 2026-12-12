@@ -1,0 +1,11 @@
+{
+ "id": "b8e07feb-e829-a45c-a003-9d6c132b319a",
+ "title": "Xiaolin Showdown: Sua Ping",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 11,
+ "flatness": 49.1,
+ "brightness": 126.9,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "1bfbb43b-f4d3-42b7-a106-b3a8bb648915",
+ "title": "Spore Attack",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 35,
+ "flatness": 59.3,
+ "brightness": 122.5,
+ "status": "renders"
+}

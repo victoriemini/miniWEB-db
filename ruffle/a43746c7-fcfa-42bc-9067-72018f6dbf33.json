@@ -1,0 +1,21 @@
+{
+ "id": "a43746c7-fcfa-42bc-9067-72018f6dbf33",
+ "title": "Capri Sun Roarin' Waters: Bend the End Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: jQuery is not defined",
+  "exception: ReferenceError: LoginModule is not defined",
+  "exception: ReferenceError: AchievementModule is not defined"
+ ],
+ "console": 32,
+ "flatness": 52.2,
+ "brightness": 130.3,
+ "status": "renders"
+}

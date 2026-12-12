@@ -1,0 +1,11 @@
+{
+ "id": "a80822d6-06f6-48fa-af65-6202485c8b57",
+ "title": "Escape from Ninja Dojo",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 8,
+ "flatness": 60.9,
+ "brightness": 111.5,
+ "status": "renders"
+}

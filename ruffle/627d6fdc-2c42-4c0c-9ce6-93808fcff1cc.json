@@ -1,0 +1,16 @@
+{
+ "id": "627d6fdc-2c42-4c0c-9ce6-93808fcff1cc",
+ "title": "Ben 10 Omniverse: Game Creator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: ReferenceError: nol_t is not defined",
+  "exception: ReferenceError: opxLoad is not defined",
+  "log: %cERROR%c web/src/lib.rs:1306%c Unable to lock Ruffle core color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c web/src/navigator.rs:473%c Asynchronous error occurred: HTTP Status is not OK: Got Not Found status: 404 redirected: false length: 0 color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 10,
+ "flatness": 48.4,
+ "brightness": 109.8,
+ "status": "renders"
+}

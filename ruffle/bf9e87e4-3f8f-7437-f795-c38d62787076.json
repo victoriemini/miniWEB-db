@@ -1,0 +1,11 @@
+{
+ "id": "bf9e87e4-3f8f-7437-f795-c38d62787076",
+ "title": "Mid-Flight Snack",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.8,
+ "brightness": 149.0,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "2db64dd6-9e3d-4e3a-94f7-ac456dd23a21",
+ "title": "Romance on Ice",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 9,
+ "flatness": 77.3,
+ "brightness": 129.3,
+ "status": "renders"
+}

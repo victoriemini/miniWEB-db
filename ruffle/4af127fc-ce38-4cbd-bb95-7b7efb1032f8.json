@@ -1,0 +1,11 @@
+{
+ "id": "4af127fc-ce38-4cbd-bb95-7b7efb1032f8",
+ "title": "Kool-Aid FunFizz",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 6,
+ "flatness": 49.1,
+ "brightness": 92.8,
+ "status": "renders"
+}

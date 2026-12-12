@@ -1,0 +1,11 @@
+{
+ "id": "67a7982d-f1e5-a395-33cf-869ba263f86d",
+ "title": "Hall of the Wild",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 69,
+ "flatness": 51.6,
+ "brightness": 106.2,
+ "status": "renders"
+}

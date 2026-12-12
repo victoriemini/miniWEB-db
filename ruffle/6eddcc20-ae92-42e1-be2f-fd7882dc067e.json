@@ -1,0 +1,11 @@
+{
+ "id": "6eddcc20-ae92-42e1-be2f-fd7882dc067e",
+ "title": "Codename: Kids Next Door Trading Card Game: KND Matching Game",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 7,
+ "flatness": 47.1,
+ "brightness": 77.9,
+ "status": "renders"
+}

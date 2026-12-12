@@ -1,0 +1,13 @@
+{
+ "id": "2f71c065-85cc-85cd-e3b6-d3a4a0d43cab",
+ "title": "Ben 10 Alien Force: Forever Defense",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"complete\": TypeError: Error #1088: The markup in the document following the root element must be well-formed."
+ ],
+ "console": 12,
+ "flatness": 55.7,
+ "brightness": 91.7,
+ "status": "renders"
+}

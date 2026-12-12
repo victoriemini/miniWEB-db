@@ -1,0 +1,13 @@
+{
+ "id": "400a92b6-8cd6-5203-bcad-6f8203c18ab5",
+ "title": "Blockade Blitz",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cWARN%c core/src/avm1/globals/xml.rs:431%c XML parsing error: ill-formed document: expected `</HR>`, but `</BODY>` was found color: orange; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 71,
+ "flatness": 58.4,
+ "brightness": 86.3,
+ "status": "renders"
+}

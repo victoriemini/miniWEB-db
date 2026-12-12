@@ -1,0 +1,13 @@
+{
+ "id": "3b9a5345-8c1b-47ac-9697-947138299d26",
+ "title": "Toon Shift",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm1/globals/movie_clip.rs:819%c MovieClip.createEmptyMovieClip: Too few parameters color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 4,
+ "flatness": 40.7,
+ "brightness": 97.5,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "da60dd7b-682a-48e5-9ef5-7a648d930dad",
+ "title": "Pokémon: Towering Legends",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 63.5,
+ "brightness": 147.1,
+ "status": "renders"
+}

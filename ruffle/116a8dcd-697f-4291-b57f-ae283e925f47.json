@@ -1,0 +1,11 @@
+{
+ "id": "116a8dcd-697f-4291-b57f-ae283e925f47",
+ "title": "Drillionaire",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 48.6,
+ "brightness": 70.0,
+ "status": "renders"
+}

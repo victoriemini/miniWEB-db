@@ -1,0 +1,11 @@
+{
+ "id": "d0f41038-de4c-bb60-c9b1-a779b569f00b",
+ "title": "I Am Weasel: Beat the Heat",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 70.3,
+ "brightness": 91.0,
+ "status": "renders"
+}

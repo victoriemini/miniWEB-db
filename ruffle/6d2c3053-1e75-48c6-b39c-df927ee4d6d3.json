@@ -1,0 +1,11 @@
+{
+ "id": "6d2c3053-1e75-48c6-b39c-df927ee4d6d3",
+ "title": "Toonami: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 61.1,
+ "brightness": 65.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "5dc04f05-a718-460b-a0d9-fe28b62e4b70",
+ "title": "Hall of Game Awards: Sudden Death",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 52.2,
+ "brightness": 84.0,
+ "status": "renders"
+}

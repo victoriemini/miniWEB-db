@@ -1,0 +1,11 @@
+{
+ "id": "d10abeb8-84de-4132-ae3f-7808e5567a94",
+ "title": "Fellowship of the Things",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 13,
+ "flatness": 65.9,
+ "brightness": 115.5,
+ "status": "renders"
+}

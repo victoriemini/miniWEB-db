@@ -1,0 +1,11 @@
+{
+ "id": "b80b9347-5fb4-4100-918c-7371ee3239cb",
+ "title": "The Muppets: Meet & Greet",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 1446,
+ "flatness": 87.1,
+ "brightness": 151.5,
+ "status": "renders"
+}

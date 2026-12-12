@@ -1,0 +1,11 @@
+{
+ "id": "def13d4b-3465-48ad-8c2f-775e301b64b9",
+ "title": "Lucky's Magic Map Adventure",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 25,
+ "flatness": 80.8,
+ "brightness": 92.2,
+ "status": "renders"
+}

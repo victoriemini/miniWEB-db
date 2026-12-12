@@ -1,0 +1,11 @@
+{
+ "id": "e46f754a-13f3-4e2f-9a65-92d7d6a9d020",
+ "title": "The Haunted Mansion",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 48.6,
+ "brightness": 90.1,
+ "status": "renders"
+}

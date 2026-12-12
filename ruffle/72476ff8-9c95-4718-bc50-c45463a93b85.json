@@ -1,0 +1,11 @@
+{
+ "id": "72476ff8-9c95-4718-bc50-c45463a93b85",
+ "title": "Toonami: Reactor Mindburn",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 59,
+ "flatness": 31.2,
+ "brightness": 21.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "9df47050-e8b7-90e5-f73e-727387fc4d1f",
+ "title": "Adventure Bound",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 9,
+ "flatness": 48.3,
+ "brightness": 122.3,
+ "status": "renders"
+}

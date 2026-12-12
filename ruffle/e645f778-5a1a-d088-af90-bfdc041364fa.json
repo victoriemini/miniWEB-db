@@ -1,0 +1,11 @@
+{
+ "id": "e645f778-5a1a-d088-af90-bfdc041364fa",
+ "title": "The Jetsons: Skyway Scurry",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 68.4,
+ "brightness": 71.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "d16c8b20-47ae-4f39-a410-a00c4736bb6f",
+ "title": "Cow and Chicken",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 23,
+ "flatness": 82.4,
+ "brightness": 104.2,
+ "status": "renders"
+}

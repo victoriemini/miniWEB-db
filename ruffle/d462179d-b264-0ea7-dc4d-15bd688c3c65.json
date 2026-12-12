@@ -1,0 +1,11 @@
+{
+ "id": "d462179d-b264-0ea7-dc4d-15bd688c3c65",
+ "title": "Scooby-Doo: 1000 Graveyard Dash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 9,
+ "flatness": 50.1,
+ "brightness": 59.6,
+ "status": "renders"
+}

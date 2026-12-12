@@ -1,0 +1,11 @@
+{
+ "id": "4f6e9770-f1dd-4540-bcbd-82aee9c4a55a",
+ "title": "The Powerpuff Girls: Slide Puzzle",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 63.3,
+ "brightness": 111.9,
+ "status": "renders"
+}

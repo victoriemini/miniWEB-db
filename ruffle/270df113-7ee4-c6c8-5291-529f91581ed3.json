@@ -1,0 +1,11 @@
+{
+ "id": "270df113-7ee4-c6c8-5291-529f91581ed3",
+ "title": "Scooby Snapshot",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 23,
+ "flatness": 71.5,
+ "brightness": 96.5,
+ "status": "renders"
+}

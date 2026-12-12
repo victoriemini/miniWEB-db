@@ -1,0 +1,11 @@
+{
+ "id": "1107ac63-ec9d-4f36-af53-4f6d5107ea9d",
+ "title": "Funk Box",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 98,
+ "flatness": 49.1,
+ "brightness": 124.7,
+ "status": "renders"
+}

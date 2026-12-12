@@ -1,0 +1,14 @@
+{
+ "id": "67bd2b7d-1df1-44ec-b5e9-7ade498307d3",
+ "title": "ThunderCats: Tree of the Ancients",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientBevelFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xffffffff) }, GradientRecord { ratio: 128, color: Color(0xbfbfbf00) }, GradientRecord { ratio: 255, color: Color(0xff6600ff) }], blur_x: 20.0, blur",
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientGlowFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xffff0000) }, GradientRecord { ratio: 255, color: Color(0xff9933ff) }], blur_x: 17.0, blur_y: 17.0, angle: 1.3787994384765625, distance: 5.0, streng"
+ ],
+ "console": 6,
+ "flatness": 70.3,
+ "brightness": 57.4,
+ "status": "renders"
+}

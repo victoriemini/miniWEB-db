@@ -1,0 +1,16 @@
+{
+ "id": "c636380f-b254-4762-825d-977a149646d5",
+ "title": "Cryptids Are Real! Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "warning: Couldn't load Ruffle into IFRAME[http://www.cartoonnetwork.com/tv_shows/promotion_landing_page/tss/cryptidsarereal/poll5.html]: SecurityError: Failed to read a named property 'document' from 'Window': Blocked a frame with origin \"http://origin-prod.cartoond.io\" from accessing a cross-origin",
+  "warning: Couldn't load Ruffle into IFRAME[http://origin-prod.cartoond.io/s3-fill/tv_shows/promotion_landing_page/tss/cryptidsarereal/creatures.html]: SecurityError: Failed to read a named property 'document' from 'Window': Blocked a frame with origin \"http://origin-prod.cartoond.io\" from accessing a",
+  "warning: Couldn't load Ruffle into IFRAME[http://www.cartoonnetwork.com/tv_shows/promotion_landing_page/tss/cryptidsarereal/poll5.html]: SecurityError: Failed to read a named property 'document' from 'Window': Blocked a frame with origin \"http://origin-prod.cartoond.io\" from accessing a cross-origin",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://origin-prod.cartoond.io/data/_masters/Franchises.xml\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 29,
+ "flatness": 57.7,
+ "brightness": 103.3,
+ "status": "renders"
+}

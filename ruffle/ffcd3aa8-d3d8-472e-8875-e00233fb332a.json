@@ -1,0 +1,11 @@
+{
+ "id": "ffcd3aa8-d3d8-472e-8875-e00233fb332a",
+ "title": "Ninjago: Spinjitzu Spinball: Snake Invasion",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 61.4,
+ "brightness": 132.5,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "2782f207-6d11-a512-8eac-d69b1eb44162",
+ "title": "Harvey Birdman: File Frenzy",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 11,
+ "flatness": 49.5,
+ "brightness": 102.5,
+ "status": "renders"
+}

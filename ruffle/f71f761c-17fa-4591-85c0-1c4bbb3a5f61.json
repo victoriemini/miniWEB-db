@@ -1,0 +1,11 @@
+{
+ "id": "f71f761c-17fa-4591-85c0-1c4bbb3a5f61",
+ "title": "Toonami: Reactor Meltdown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 20,
+ "flatness": 65.1,
+ "brightness": 98.5,
+ "status": "renders"
+}

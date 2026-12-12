@@ -1,0 +1,14 @@
+{
+ "id": "983cd9d0-91dd-4807-ae51-f829efe1a086",
+ "title": "Cartoon Network / Hasbro Iron Man 3: Assemblers",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: Cannot read properties of undefined (reading 'hide')"
+ ],
+ "console": 15,
+ "flatness": 53.5,
+ "brightness": 64.6,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "a2458d44-8dd1-4201-8b7a-a3dbea8cd810",
+ "title": "The Life & Times of Juniper Lee: Monster Mayhem!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/display_object/movie_clip.rs:1874%c Unexpected PlaceObject during goto: PlaceObject { version: 2, action: Modify, depth: 4, matrix: Some(Matrix { a: 1.0, b: 0.0, c: 0.0, d: 0.999725341796875, tx: Twips(12359), ty: Twips(8259) }), color_transform: None, ratio: None, name: None"
+ ],
+ "console": 9,
+ "flatness": 52.6,
+ "brightness": 100.5,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "6bf7705a-f83a-45fe-8c9c-ff0439c2f64d",
+ "title": "Sky Streaker",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 31.9,
+ "brightness": 177.6,
+ "status": "renders"
+}

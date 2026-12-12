@@ -1,0 +1,11 @@
+{
+ "id": "d2d0e539-08ed-4aaf-9a7a-ff9354c70081",
+ "title": "Frosty Fight",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 67.0,
+ "brightness": 166.5,
+ "status": "renders"
+}

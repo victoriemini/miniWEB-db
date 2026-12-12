@@ -1,0 +1,11 @@
+{
+ "id": "4b169e1b-a43a-4998-b4b5-b2be2f21fb9b",
+ "title": "Cartoon Network Holiday Countdown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 94.5,
+ "brightness": 78.2,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "44c68187-2877-4fb2-ba92-2376c854792f",
+ "title": "Cartoon Network / Hasbro Transformers Construct-bots",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientGlowFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xffffff00) }, GradientRecord { ratio: 255, color: Color(0x000000ff) }], blur_x: 2.538665771484375, blur_y: 2.538665771484375, angle: 0.7853851318359"
+ ],
+ "console": 8,
+ "flatness": 57.2,
+ "brightness": 63.7,
+ "status": "renders"
+}

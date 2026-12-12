@@ -1,0 +1,11 @@
+{
+ "id": "7af852a0-876a-2143-a58b-b2a9cdab3e8f",
+ "title": "The Looney Tunes Show: There Goes the Neighborhood",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 28,
+ "flatness": 59.1,
+ "brightness": 118.6,
+ "status": "renders"
+}

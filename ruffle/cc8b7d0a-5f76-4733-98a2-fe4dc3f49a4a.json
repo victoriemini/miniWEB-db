@@ -1,0 +1,13 @@
+{
+ "id": "cc8b7d0a-5f76-4733-98a2-fe4dc3f49a4a",
+ "title": "Magnetface",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://andkon.com/arcade/adventureaction/magnetface/tracker.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 44,
+ "flatness": 73.0,
+ "brightness": 111.8,
+ "status": "renders"
+}

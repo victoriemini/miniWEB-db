@@ -1,0 +1,11 @@
+{
+ "id": "0f4f4c1e-83ad-f892-847d-60934003d579",
+ "title": "Critical Impact",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 8,
+ "flatness": 63.3,
+ "brightness": 110.9,
+ "status": "renders"
+}

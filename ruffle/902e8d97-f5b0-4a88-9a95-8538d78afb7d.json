@@ -1,0 +1,11 @@
+{
+ "id": "902e8d97-f5b0-4a88-9a95-8538d78afb7d",
+ "title": "Gwen: Lucha Cibernetica",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 13,
+ "flatness": 32.6,
+ "brightness": 28.3,
+ "status": "renders"
+}

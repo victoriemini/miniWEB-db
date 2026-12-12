@@ -1,0 +1,11 @@
+{
+ "id": "adead7cb-72f9-496d-ad1f-73ab9a5fef96",
+ "title": "Dexter's Laboratory: Don't Press the Button",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 54.8,
+ "brightness": 71.1,
+ "status": "renders"
+}

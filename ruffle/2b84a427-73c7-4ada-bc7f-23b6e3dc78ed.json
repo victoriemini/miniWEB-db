@@ -1,0 +1,13 @@
+{
+ "id": "2b84a427-73c7-4ada-bc7f-23b6e3dc78ed",
+ "title": "Annoying Orange: Escape from Dr. Fruitenstein",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: ReferenceError: cnGameTracking is not defined"
+ ],
+ "console": 5,
+ "flatness": 41.1,
+ "brightness": 37.8,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "954d847f-e893-40d0-ba60-11801764610b",
+ "title": "The Othersiders: Shudder Speed",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 24.8,
+ "brightness": 15.0,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "7e99c5f4-a858-4e17-a681-0df0bf2351aa",
+ "title": "Time Squad: Time Twister",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 67.3,
+ "brightness": 64.4,
+ "status": "renders"
+}

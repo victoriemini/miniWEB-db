@@ -1,0 +1,13 @@
+{
+ "id": "0ff4654f-9e0a-4658-8893-f907f79a34f6",
+ "title": "Blind Fooled",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.lilpodge.com/gumballgame/gumballdomains/domains.dat\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 4,
+ "flatness": 70.6,
+ "brightness": 112.0,
+ "status": "renders"
+}

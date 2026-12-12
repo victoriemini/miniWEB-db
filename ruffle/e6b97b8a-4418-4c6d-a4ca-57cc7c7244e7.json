@@ -1,0 +1,11 @@
+{
+ "id": "e6b97b8a-4418-4c6d-a4ca-57cc7c7244e7",
+ "title": "Bunk Up, Campers",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 56.0,
+ "brightness": 133.8,
+ "status": "renders"
+}

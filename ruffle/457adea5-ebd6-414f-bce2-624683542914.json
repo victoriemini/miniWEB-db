@@ -1,0 +1,11 @@
+{
+ "id": "457adea5-ebd6-414f-bce2-624683542914",
+ "title": "Corner Bumpers",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 19,
+ "flatness": 57.6,
+ "brightness": 43.5,
+ "status": "renders"
+}

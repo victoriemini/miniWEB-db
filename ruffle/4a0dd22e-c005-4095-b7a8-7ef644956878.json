@@ -1,0 +1,14 @@
+{
+ "id": "4a0dd22e-c005-4095-b7a8-7ef644956878",
+ "title": "Ben 10 Ultimate Alien: Cricket Challenge",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://api.cartoonnetworkasia.com/tracking/3.0/tracksvc.php?path=regional_gameplay_20100630/regional_gameplay_20100630\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.cartoonnetworkasia.com/membership/check_login_flash.php?1797040201361\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 12,
+ "flatness": 50.5,
+ "brightness": 61.9,
+ "status": "renders"
+}

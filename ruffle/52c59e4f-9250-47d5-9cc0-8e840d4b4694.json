@@ -1,0 +1,11 @@
+{
+ "id": "52c59e4f-9250-47d5-9cc0-8e840d4b4694",
+ "title": "Kabobulator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 94.7,
+ "brightness": 152.0,
+ "status": "renders"
+}

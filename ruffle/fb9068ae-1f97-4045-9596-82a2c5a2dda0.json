@@ -1,0 +1,14 @@
+{
+ "id": "fb9068ae-1f97-4045-9596-82a2c5a2dda0",
+ "title": "Transformers Prime: Beast Hunters Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: Cannot read properties of undefined (reading 'hide')"
+ ],
+ "console": 26,
+ "flatness": 35.8,
+ "brightness": 57.8,
+ "status": "renders"
+}

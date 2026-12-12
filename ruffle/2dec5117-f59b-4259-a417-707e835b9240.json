@@ -1,0 +1,13 @@
+{
+ "id": "2dec5117-f59b-4259-a417-707e835b9240",
+ "title": "Rapid River Rescue!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf?1797051036173\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 11,
+ "flatness": 41.9,
+ "brightness": 139.1,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "9cce4243-ffb1-7f9d-f8f7-0282f0491906",
+ "title": "Cul-de-Sac Smash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 48.1,
+ "brightness": 109.4,
+ "status": "renders"
+}

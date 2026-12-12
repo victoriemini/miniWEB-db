@@ -1,0 +1,13 @@
+{
+ "id": "02ff2625-15a9-4455-96ca-9bed08259b54",
+ "title": "Super Squad",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://api.cartoonnetworkasia.com/tracking/3.0/tracker_2_0.swf?300661928\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 13,
+ "flatness": 55.5,
+ "brightness": 65.6,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8db0523a-fef0-4182-ab87-349aaf936b84",
+ "title": "Batman: The Brave and the Bold - In the Heat of the Night",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 4,
+ "flatness": 44.1,
+ "brightness": 33.8,
+ "status": "renders"
+}

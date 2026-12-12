@@ -1,0 +1,13 @@
+{
+ "id": "003e7bae-9312-4c52-911a-97375739b8f6",
+ "title": "CN Wedgies Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: SyntaxError: Unexpected token '<'"
+ ],
+ "console": 25,
+ "flatness": 51.8,
+ "brightness": 140.9,
+ "status": "renders"
+}

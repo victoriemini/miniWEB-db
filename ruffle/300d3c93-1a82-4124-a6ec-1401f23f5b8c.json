@@ -1,0 +1,11 @@
+{
+ "id": "300d3c93-1a82-4124-a6ec-1401f23f5b8c",
+ "title": "3M Nexcare",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 17,
+ "flatness": 40.0,
+ "brightness": 162.7,
+ "status": "renders"
+}

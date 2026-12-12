@@ -1,0 +1,14 @@
+{
+ "id": "586268c0-d9ba-4ecf-b33d-5518bcc82c6a",
+ "title": "Chronopolis",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://aws-indigo.cartoonnetwork.asia/chronopolis/backend/controllers/_user_ctrl.php?nocache=h5qvmbtca-b2tnqi8-ckdadj2t0-111ba829d268-164602476576146\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-s",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"complete\": TypeError: Error #1034: Type Coercion failed: cannot convert flash.display::AVM1Movie@00000000000 to flash.display.MovieClip."
+ ],
+ "console": 14,
+ "flatness": 24.2,
+ "brightness": 38.1,
+ "status": "renders"
+}

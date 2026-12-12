@@ -1,0 +1,11 @@
+{
+ "id": "c0adfc85-1f3b-4e17-962a-9c9a497b17da",
+ "title": "Slippery Disc",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 45.1,
+ "brightness": 39.9,
+ "status": "renders"
+}

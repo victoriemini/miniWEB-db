@@ -1,0 +1,11 @@
+{
+ "id": "a15a6767-85bf-4f09-bd5e-8e45c5df5f60",
+ "title": "Bugs Bunny in Elmer's Revenge",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 203,
+ "flatness": 68.7,
+ "brightness": 129.0,
+ "status": "renders"
+}

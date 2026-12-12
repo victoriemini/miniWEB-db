@@ -1,0 +1,11 @@
+{
+ "id": "9035235c-fa9d-4c88-a21c-3cc0ec1a184b",
+ "title": "Alien Unlock 2",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 30,
+ "flatness": 50.2,
+ "brightness": 123.1,
+ "status": "renders"
+}

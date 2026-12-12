@@ -1,0 +1,11 @@
+{
+ "id": "31edd60a-b721-6186-3d94-274c7dc4e3bc",
+ "title": "Xiaolin Showdown: Xiaolin Switcheroo",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 76.2,
+ "brightness": 124.4,
+ "status": "renders"
+}

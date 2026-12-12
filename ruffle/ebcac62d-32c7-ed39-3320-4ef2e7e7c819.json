@@ -1,0 +1,11 @@
+{
+ "id": "ebcac62d-32c7-ed39-3320-4ef2e7e7c819",
+ "title": "Grim's Downfall",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 58.8,
+ "brightness": 41.6,
+ "status": "renders"
+}

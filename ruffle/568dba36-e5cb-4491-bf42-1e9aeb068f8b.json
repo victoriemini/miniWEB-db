@@ -1,0 +1,11 @@
+{
+ "id": "568dba36-e5cb-4491-bf42-1e9aeb068f8b",
+ "title": "Sound Castle",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 13,
+ "flatness": 63.3,
+ "brightness": 143.3,
+ "status": "renders"
+}

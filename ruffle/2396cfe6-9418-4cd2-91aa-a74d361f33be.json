@@ -1,0 +1,11 @@
+{
+ "id": "2396cfe6-9418-4cd2-91aa-a74d361f33be",
+ "title": "Grandpa's Limbo Logic",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 31.5,
+ "brightness": 29.6,
+ "status": "renders"
+}

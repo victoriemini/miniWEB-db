@@ -1,0 +1,14 @@
+{
+ "id": "e02dcb5e-a7a6-4e3d-9315-3be14715118c",
+ "title": "Adventure Time Game Creator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://audience.cartoonnetwork.com/cn/auth/authToken.do\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.cartoonnetwork.com/cnservice/cartoonsvc/content/xml/getContentById.do?contentId=287482&depth=3\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 8,
+ "flatness": 66.7,
+ "brightness": 126.4,
+ "status": "renders"
+}

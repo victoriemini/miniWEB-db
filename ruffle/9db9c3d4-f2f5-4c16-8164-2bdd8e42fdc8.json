@@ -1,0 +1,14 @@
+{
+ "id": "9db9c3d4-f2f5-4c16-8164-2bdd8e42fdc8",
+ "title": "Diary of a Wimpy Kid: Rodrick Rules",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "log: %cERROR%c core/src/loader.rs:1603%c Error during netstream load of \"http://origin-prod.cartoond.io/s3-fill/promos/201103_wimpy/_level0.namer\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 575,
+ "flatness": 79.5,
+ "brightness": 158.7,
+ "status": "renders"
+}

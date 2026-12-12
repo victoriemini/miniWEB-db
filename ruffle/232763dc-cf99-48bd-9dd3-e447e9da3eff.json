@@ -1,0 +1,11 @@
+{
+ "id": "232763dc-cf99-48bd-9dd3-e447e9da3eff",
+ "title": "Pokémon: Pokébios",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 8,
+ "flatness": 67.1,
+ "brightness": 69.0,
+ "status": "renders"
+}

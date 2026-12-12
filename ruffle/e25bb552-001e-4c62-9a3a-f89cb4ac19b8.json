@@ -1,0 +1,15 @@
+{
+ "id": "e25bb552-001e-4c62-9a3a-f89cb4ac19b8",
+ "title": "Vilgax Crash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientGlowFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xff660000) }, GradientRecord { ratio: 117, color: Color(0xff6600ff) }, GradientRecord { ratio: 255, color: Color(0xffff00ff) }], blur_x: 5.0, blur_y",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://doublequick.kerb.co.uk/tracking/session.htm?project=104\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://doublequick.kerb.co.uk/tracking/session.htm?project=104\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 14,
+ "flatness": 45.7,
+ "brightness": 32.5,
+ "status": "renders"
+}

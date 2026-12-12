@@ -1,0 +1,11 @@
+{
+ "id": "adb96061-3df3-456a-940c-5aa1d1eaa998",
+ "title": "Batman: The Cobblebot Caper",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 8,
+ "flatness": 45.8,
+ "brightness": 49.8,
+ "status": "renders"
+}

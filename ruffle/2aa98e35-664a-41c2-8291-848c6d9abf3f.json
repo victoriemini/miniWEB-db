@@ -1,0 +1,15 @@
+{
+ "id": "2aa98e35-664a-41c2-8291-848c6d9abf3f",
+ "title": "Legends of Oz Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: jQuery.cookie is not a function",
+  "log: %cERROR%c core/src/display_object/video.rs:365%c Got error when seeking to video frame 423: Decoder error: InvalidData color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 35,
+ "flatness": 56.5,
+ "brightness": 144.1,
+ "status": "renders"
+}

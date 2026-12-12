@@ -1,0 +1,11 @@
+{
+ "id": "daec3d9e-dd62-15b0-71c7-b332a8defa1d",
+ "title": "Meat the Mayor",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 88.8,
+ "brightness": 150.5,
+ "status": "renders"
+}

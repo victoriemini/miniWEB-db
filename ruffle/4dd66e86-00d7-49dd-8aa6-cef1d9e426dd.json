@@ -1,0 +1,11 @@
+{
+ "id": "4dd66e86-00d7-49dd-8aa6-cef1d9e426dd",
+ "title": "The Grim Adventures of Billy & Mandy: Bone By Bone",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 159,
+ "flatness": 63.9,
+ "brightness": 118.2,
+ "status": "renders"
+}

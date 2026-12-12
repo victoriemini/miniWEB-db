@@ -1,0 +1,11 @@
+{
+ "id": "9ac9e843-d74c-4e3b-bc20-a4f848648673",
+ "title": "Gumball's Candy Cane Climber",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 41.9,
+ "brightness": 110.4,
+ "status": "renders"
+}

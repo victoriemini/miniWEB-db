@@ -1,0 +1,11 @@
+{
+ "id": "9e98dda2-de77-4718-bf49-9c8efc12fcaf",
+ "title": "Dexter's Laboratory: Calculator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.6,
+ "brightness": 78.4,
+ "status": "renders"
+}

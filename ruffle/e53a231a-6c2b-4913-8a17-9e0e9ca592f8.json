@@ -1,0 +1,11 @@
+{
+ "id": "e53a231a-6c2b-4913-8a17-9e0e9ca592f8",
+ "title": "Toonix: Spot the Difference",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 53.5,
+ "brightness": 150.9,
+ "status": "renders"
+}

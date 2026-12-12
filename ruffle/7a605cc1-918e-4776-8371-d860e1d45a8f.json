@@ -1,0 +1,11 @@
+{
+ "id": "7a605cc1-918e-4776-8371-d860e1d45a8f",
+ "title": "Duel of the Duplicates",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 31,
+ "flatness": 62.2,
+ "brightness": 78.5,
+ "status": "renders"
+}

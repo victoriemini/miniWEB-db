@@ -1,0 +1,13 @@
+{
+ "id": "e5066d58-4e20-45d4-9655-4a376d21c1d0",
+ "title": "Ben 10: Hero Matrix",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://igrezadecu.com/ben10-alien-creator/powerindex.xml\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 41,
+ "flatness": 63.5,
+ "brightness": 107.7,
+ "status": "renders"
+}

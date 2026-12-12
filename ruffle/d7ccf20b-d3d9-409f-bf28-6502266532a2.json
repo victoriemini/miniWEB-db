@@ -1,0 +1,11 @@
+{
+ "id": "d7ccf20b-d3d9-409f-bf28-6502266532a2",
+ "title": "NEPTR out of CTRL",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 8,
+ "flatness": 61.4,
+ "brightness": 126.4,
+ "status": "renders"
+}

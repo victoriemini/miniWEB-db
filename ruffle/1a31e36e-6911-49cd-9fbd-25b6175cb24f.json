@@ -1,0 +1,11 @@
+{
+ "id": "1a31e36e-6911-49cd-9fbd-25b6175cb24f",
+ "title": "Bugs Bunny Toonamajig",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 11,
+ "flatness": 84.1,
+ "brightness": 54.2,
+ "status": "renders"
+}

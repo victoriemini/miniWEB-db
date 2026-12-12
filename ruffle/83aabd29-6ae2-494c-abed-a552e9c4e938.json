@@ -1,0 +1,11 @@
+{
+ "id": "83aabd29-6ae2-494c-abed-a552e9c4e938",
+ "title": "The Powerpuff Girls Movie: Mashi-Mojo",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 73.4,
+ "brightness": 81.8,
+ "status": "renders"
+}

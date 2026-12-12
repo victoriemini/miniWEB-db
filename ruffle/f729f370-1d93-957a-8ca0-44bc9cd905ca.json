@@ -1,0 +1,13 @@
+{
+ "id": "f729f370-1d93-957a-8ca0-44bc9cd905ca",
+ "title": "Snow Brawl Fight",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/snowbrawl_fight_v2/AchieveDisplay.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 14,
+ "flatness": 77.7,
+ "brightness": 110.4,
+ "status": "renders"
+}

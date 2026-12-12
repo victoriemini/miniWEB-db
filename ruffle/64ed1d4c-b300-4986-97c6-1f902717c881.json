@@ -1,0 +1,13 @@
+{
+ "id": "64ed1d4c-b300-4986-97c6-1f902717c881",
+ "title": "Star Wars: The Clone Wars - Sith Assault",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://core.mochibot.com/my/core.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 11,
+ "flatness": 36.6,
+ "brightness": 30.4,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "eb15426c-2867-2df1-4dbc-a9d5c7067018",
+ "title": "Big Shot Checkers",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 29,
+ "flatness": 48.6,
+ "brightness": 64.5,
+ "status": "renders"
+}

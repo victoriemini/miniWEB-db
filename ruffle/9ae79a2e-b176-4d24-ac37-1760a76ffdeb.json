@@ -1,0 +1,11 @@
+{
+ "id": "9ae79a2e-b176-4d24-ac37-1760a76ffdeb",
+ "title": "Republic Ace",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 22,
+ "flatness": 61.5,
+ "brightness": 82.2,
+ "status": "renders"
+}

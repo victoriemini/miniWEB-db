@@ -1,0 +1,11 @@
+{
+ "id": "4a2c4562-1c95-491a-8a84-d7026e57a9de",
+ "title": "The Great Gazoo's Guessing Gizmo",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 27,
+ "flatness": 57.9,
+ "brightness": 100.0,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "67fff6f6-1948-4e2e-8b75-a20b06f3b5ef",
+ "title": "Reveal",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 23,
+ "flatness": 40.0,
+ "brightness": 39.2,
+ "status": "renders"
+}

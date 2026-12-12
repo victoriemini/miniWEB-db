@@ -1,0 +1,11 @@
+{
+ "id": "8d54fd83-bda3-4506-8628-472b7da41352",
+ "title": "Rhythm Heroes",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 49.9,
+ "brightness": 89.9,
+ "status": "renders"
+}

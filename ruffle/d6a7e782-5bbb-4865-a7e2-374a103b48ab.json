@@ -1,0 +1,11 @@
+{
+ "id": "d6a7e782-5bbb-4865-a7e2-374a103b48ab",
+ "title": "Collapse",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 19,
+ "flatness": 48.1,
+ "brightness": 37.0,
+ "status": "renders"
+}

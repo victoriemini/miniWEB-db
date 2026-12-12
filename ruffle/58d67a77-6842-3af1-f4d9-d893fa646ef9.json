@@ -1,0 +1,11 @@
+{
+ "id": "58d67a77-6842-3af1-f4d9-d893fa646ef9",
+ "title": "What's Your Ed's Name?",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 33,
+ "flatness": 45.0,
+ "brightness": 149.1,
+ "status": "renders"
+}

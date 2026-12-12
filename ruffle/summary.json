@@ -1,8 +1,27 @@
 {
- "games": 4,
+ "games": 874,
  "byStatus": {
-  "renders": 4
+  "renders": 676,
+  "skipped": 192,
+  "error": 3,
+  "blank": 3
  },
- "blank": [],
- "error": []
+ "blank": [
+  "6d105517-28b5-4545-aa3d-12971d9dffc5",
+  "868c04dd-1f2c-e456-1bc5-8c43daeea7e3",
+  "a34c989c-2d64-46dc-885d-4fd96b657d2b"
+ ],
+ "error": [
+  "2a1dda19-edb9-4c7a-a2b8-f92728d37a08",
+  "89a643e6-505d-466b-b861-dfab1b00da62",
+  "a97a10f8-c355-41a1-a9a9-7967d1e70e9f"
+ ],
+ "afterInput": {
+  "tested": 2,
+  "reacts": 0,
+  "noReaction": [
+   "3e3182d0-fa17-56f1-1073-78f9d49b35d3",
+   "dcf67dce-69bf-1b06-7446-a018e30bc2b2"
+  ]
+ }
 }

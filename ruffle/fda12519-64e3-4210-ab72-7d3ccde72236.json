@@ -1,0 +1,11 @@
+{
+ "id": "fda12519-64e3-4210-ab72-7d3ccde72236",
+ "title": "Cannonball Follies",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 7,
+ "flatness": 57.0,
+ "brightness": 101.8,
+ "status": "renders"
+}

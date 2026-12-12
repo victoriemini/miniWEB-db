@@ -1,0 +1,11 @@
+{
+ "id": "d334f2f9-6697-d110-5b6e-0cfb8200004c",
+ "title": "Jumping Jelly Beans",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 42.0,
+ "brightness": 72.3,
+ "status": "renders"
+}

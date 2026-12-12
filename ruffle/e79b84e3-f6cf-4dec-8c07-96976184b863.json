@@ -1,0 +1,11 @@
+{
+ "id": "e79b84e3-f6cf-4dec-8c07-96976184b863",
+ "title": "Dragon Ball Z",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.3,
+ "brightness": 93.3,
+ "status": "renders"
+}

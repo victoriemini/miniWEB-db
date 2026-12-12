@@ -1,0 +1,11 @@
+{
+ "id": "b356973e-c9c8-4692-ad30-dd52313e7e26",
+ "title": "Looney Tunes Active! Javelin",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 8,
+ "flatness": 53.3,
+ "brightness": 152.0,
+ "status": "renders"
+}

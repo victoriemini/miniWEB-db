@@ -1,0 +1,11 @@
+{
+ "id": "bf8fcc3d-de92-4eef-a7bf-cd16dec2f5e3",
+ "title": "Titans Most Wanted",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 72.7,
+ "brightness": 106.2,
+ "status": "renders"
+}

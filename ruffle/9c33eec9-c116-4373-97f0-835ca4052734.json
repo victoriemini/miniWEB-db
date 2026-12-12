@@ -1,0 +1,11 @@
+{
+ "id": "9c33eec9-c116-4373-97f0-835ca4052734",
+ "title": "6teen: Pseudo-Ku",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 29,
+ "flatness": 71.4,
+ "brightness": 78.1,
+ "status": "renders"
+}

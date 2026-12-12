@@ -1,0 +1,11 @@
+{
+ "id": "1a26f87d-c872-4070-a35d-9604b401a714",
+ "title": "Zit Defence",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 62.2,
+ "brightness": 136.7,
+ "status": "renders"
+}

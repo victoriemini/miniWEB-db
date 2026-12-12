@@ -1,0 +1,11 @@
+{
+ "id": "5e83ca8e-3f09-4f04-8524-02dbad84f7ad",
+ "title": "Johnny Bravo: Love Machine",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 76.4,
+ "brightness": 146.8,
+ "status": "renders"
+}

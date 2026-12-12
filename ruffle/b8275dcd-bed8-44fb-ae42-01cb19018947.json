@@ -1,0 +1,13 @@
+{
+ "id": "b8275dcd-bed8-44fb-ae42-01cb19018947",
+ "title": "Tom and Jerry: Create Your Own E-Card",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://cartoonnetwork.com.ph/ecard/shows/obscene_language.xml\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 13,
+ "flatness": 107.5,
+ "brightness": 132.9,
+ "status": "renders"
+}

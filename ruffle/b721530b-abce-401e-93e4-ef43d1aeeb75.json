@@ -1,0 +1,19 @@
+{
+ "id": "b721530b-abce-401e-93e4-ef43d1aeeb75",
+ "title": "¡Mucha Lucha!: Build Your Own Wrestler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character Body12 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character Plume12 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character Head11 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character HeadDecal11 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character Mask11 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character BodyDecal11 color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character Face12Mouth color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 17,
+ "flatness": 47.3,
+ "brightness": 202.2,
+ "status": "renders"
+}

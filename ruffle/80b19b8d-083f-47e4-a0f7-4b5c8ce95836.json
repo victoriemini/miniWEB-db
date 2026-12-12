@@ -1,0 +1,15 @@
+{
+ "id": "80b19b8d-083f-47e4-a0f7-4b5c8ce95836",
+ "title": "Cartoon Network / Hasbro Nerf N-Strike Blasters",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: jQuery(...).html(...).appendTo is not a function",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"addedToStage\": TypeError: Error #1009: Cannot access a property or method of a null object reference."
+ ],
+ "console": 35,
+ "flatness": 65.4,
+ "brightness": 145.2,
+ "status": "renders"
+}

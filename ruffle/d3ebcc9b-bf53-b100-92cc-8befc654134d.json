@@ -1,0 +1,11 @@
+{
+ "id": "d3ebcc9b-bf53-b100-92cc-8befc654134d",
+ "title": "Operation S.T.A.T.",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 43.8,
+ "brightness": 69.8,
+ "status": "renders"
+}

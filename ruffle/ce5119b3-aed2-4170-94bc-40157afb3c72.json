@@ -1,0 +1,27 @@
+{
+ "id": "ce5119b3-aed2-4170-94bc-40157afb3c72",
+ "title": "Copa Toon Champions",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1533%c Error during AVM2 sound load of \"http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/sounds/ani_foul.mp3\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"ioError\": Error: error loading file: Error #2032: Stream Error",
+  "\tat cb.media::SoundLoader/ioError() color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1533%c Error during AVM2 sound load of \"http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/sounds/ani_freekick_penalty.mp3\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"ioError\": Error: error loading file: Error #2032: Stream Error",
+  "\tat cb.media::SoundLoader/ioError() color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1533%c Error during AVM2 sound load of \"http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/sounds/ani_goal.mp3\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"ioError\": Error: error loading file: Error #2032: Stream Error",
+  "\tat cb.media::SoundLoader/ioError() color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1533%c Error during AVM2 sound load of \"http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/sounds/ani_intercept1.mp3\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"ioError\": Error: error loading file: Error #2032: Stream Error",
+  "\tat cb.media::SoundLoader/ioError() color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1533%c Error during AVM2 sound load of \"http://szhong.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120608/4/assets/sounds/ani_intercept2.mp3\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"ioError\": Error: error loading file: Error #2032: Stream Error",
+  "\tat cb.media::SoundLoader/ioError() color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 73,
+ "flatness": 52.4,
+ "brightness": 32.9,
+ "status": "renders"
+}

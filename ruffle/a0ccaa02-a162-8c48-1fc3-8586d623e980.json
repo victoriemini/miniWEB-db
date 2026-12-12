@@ -1,0 +1,11 @@
+{
+ "id": "a0ccaa02-a162-8c48-1fc3-8586d623e980",
+ "title": "Zap to It!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 69.4,
+ "brightness": 96.2,
+ "status": "renders"
+}

@@ -1,0 +1,12 @@
+{
+ "id": "862f93f9-5815-4c9a-ba2a-c34bd300b67e",
+ "title": "AKA Scratch Game",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 10,
+ "flatness": 72.6,
+ "brightness": 48.2,
+ "status": "renders"
+}

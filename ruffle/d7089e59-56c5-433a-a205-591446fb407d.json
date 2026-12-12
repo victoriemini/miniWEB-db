@@ -1,0 +1,11 @@
+{
+ "id": "d7089e59-56c5-433a-a205-591446fb407d",
+ "title": "Barista Star",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 7,
+ "flatness": 73.5,
+ "brightness": 141.1,
+ "status": "renders"
+}

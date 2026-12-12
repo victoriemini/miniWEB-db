@@ -1,0 +1,11 @@
+{
+ "id": "3fc42482-938a-4004-a566-145225fa6bc8",
+ "title": "Marvin the Martian Snapshot",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 23,
+ "flatness": 67.3,
+ "brightness": 82.0,
+ "status": "renders"
+}

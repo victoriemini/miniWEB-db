@@ -1,0 +1,11 @@
+{
+ "id": "d4aa2886-e282-8513-baf1-2aa35510d6e7",
+ "title": "Humungosaur Giant Force",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 11,
+ "flatness": 68.5,
+ "brightness": 117.0,
+ "status": "renders"
+}

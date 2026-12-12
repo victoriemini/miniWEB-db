@@ -1,0 +1,13 @@
+{
+ "id": "ea9936de-05a1-4395-b798-d2e1d62c59ea",
+ "title": "Cartoon Network / Hasbro Star Wars: The Clone Wars Toy Blasters Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: jQuery(...).html(...).appendTo is not a function"
+ ],
+ "console": 14,
+ "flatness": 45.7,
+ "brightness": 91.8,
+ "status": "renders"
+}

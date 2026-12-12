@@ -1,0 +1,11 @@
+{
+ "id": "5ac8012f-6e15-db94-e5bf-6546142600dd",
+ "title": "Cartoon Network: Ready, IM, Fire!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 18,
+ "flatness": 62.5,
+ "brightness": 176.5,
+ "status": "renders"
+}

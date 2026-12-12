@@ -1,0 +1,11 @@
+{
+ "id": "69c17773-02b7-4c09-9528-24708fac62d1",
+ "title": "Spot the Block Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 0,
+ "flatness": 58.7,
+ "brightness": 85.9,
+ "status": "renders"
+}

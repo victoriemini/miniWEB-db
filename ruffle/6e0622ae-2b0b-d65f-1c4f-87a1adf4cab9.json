@@ -1,0 +1,11 @@
+{
+ "id": "6e0622ae-2b0b-d65f-1c4f-87a1adf4cab9",
+ "title": "Cartoon Cove Mini Golf",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 31,
+ "flatness": 64.2,
+ "brightness": 108.3,
+ "status": "renders"
+}

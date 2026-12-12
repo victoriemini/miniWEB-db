@@ -1,0 +1,11 @@
+{
+ "id": "4b63c084-8ec6-4a8c-8277-edcc9e467191",
+ "title": "Camp Lazlo: Create Your Own E-Card",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 8,
+ "flatness": 56.9,
+ "brightness": 142.6,
+ "status": "renders"
+}

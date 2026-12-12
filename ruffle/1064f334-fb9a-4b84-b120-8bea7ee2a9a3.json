@@ -1,0 +1,14 @@
+{
+ "id": "1064f334-fb9a-4b84-b120-8bea7ee2a9a3",
+ "title": "Spin Master Tenkai Knights Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: Cannot read properties of undefined (reading 'hide')"
+ ],
+ "console": 13,
+ "flatness": 67.4,
+ "brightness": 101.8,
+ "status": "renders"
+}

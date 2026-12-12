@@ -1,0 +1,13 @@
+{
+ "id": "43b00971-67e7-9425-49b0-40c140846665",
+ "title": "Foster's Home for Imaginary Friends Quiz",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://www.neopets.com/transcontent/gettranslationxml.phtml\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 28,
+ "flatness": 70.6,
+ "brightness": 69.1,
+ "status": "renders"
+}

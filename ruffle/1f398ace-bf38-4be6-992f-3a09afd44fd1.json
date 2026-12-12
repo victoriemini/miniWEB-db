@@ -1,0 +1,11 @@
+{
+ "id": "1f398ace-bf38-4be6-992f-3a09afd44fd1",
+ "title": "Little Robots: Picture Pairs",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 37,
+ "flatness": 66.5,
+ "brightness": 180.5,
+ "status": "renders"
+}

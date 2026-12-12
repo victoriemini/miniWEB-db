@@ -1,0 +1,11 @@
+{
+ "id": "8722ec15-7af5-6fad-103e-c1b61863f0e3",
+ "title": "Power Surf",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 19,
+ "flatness": 74.3,
+ "brightness": 131.7,
+ "status": "renders"
+}

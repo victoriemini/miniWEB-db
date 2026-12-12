@@ -1,0 +1,11 @@
+{
+ "id": "36e8217c-f4ef-def4-cf48-41af569bddbb",
+ "title": "Simply Smashing",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 58.8,
+ "brightness": 150.7,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "44115b19-17ac-4083-bc4d-ad696ef316fe",
+ "title": "Avery: Cargo.Zip Click-N-Match",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 78.1,
+ "brightness": 101.8,
+ "status": "renders"
+}

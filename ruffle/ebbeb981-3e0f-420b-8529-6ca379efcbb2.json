@@ -1,0 +1,13 @@
+{
+ "id": "ebbeb981-3e0f-420b-8529-6ca379efcbb2",
+ "title": "Cartoon Network 20th Birthday / Mattel Hot Wheels Wall Tracks",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')"
+ ],
+ "console": 11,
+ "flatness": 68.6,
+ "brightness": 146.9,
+ "status": "renders"
+}

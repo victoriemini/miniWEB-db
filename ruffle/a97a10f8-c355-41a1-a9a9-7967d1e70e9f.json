@@ -1,0 +1,11 @@
+{
+ "id": "a97a10f8-c355-41a1-a9a9-7967d1e70e9f",
+ "title": "Codename: Kids Next Door",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "no screenshot: "
+ ],
+ "console": 0,
+ "status": "error"
+}

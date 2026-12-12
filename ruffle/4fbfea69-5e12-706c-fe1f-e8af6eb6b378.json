@@ -1,0 +1,11 @@
+{
+ "id": "4fbfea69-5e12-706c-fe1f-e8af6eb6b378",
+ "title": "Flight of the Monarch",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 57.2,
+ "brightness": 109.5,
+ "status": "renders"
+}

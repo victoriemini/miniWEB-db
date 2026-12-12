@@ -1,0 +1,13 @@
+{
+ "id": "639f2488-d288-ac85-709d-4627872b4f6f",
+ "title": "Paintcan Panic",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: Loading SWF file http://ht.cdn.turner.com/toon/games/camplazlo/paintcanpanic/game.swf"
+ ],
+ "console": 5,
+ "flatness": 54.5,
+ "brightness": 146.1,
+ "status": "renders"
+}

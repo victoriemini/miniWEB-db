@@ -1,0 +1,11 @@
+{
+ "id": "9690f814-006d-4660-a988-91c8f8a8c59a",
+ "title": "Courage the Cowardly Dog: Calculator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.0,
+ "brightness": 77.1,
+ "status": "renders"
+}

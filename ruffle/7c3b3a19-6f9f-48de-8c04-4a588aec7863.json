@@ -1,0 +1,13 @@
+{
+ "id": "7c3b3a19-6f9f-48de-8c04-4a588aec7863",
+ "title": "The Gumball Games",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"complete\": TypeError: Error #1009: Cannot access a property or method of a null object reference."
+ ],
+ "console": 33,
+ "flatness": 59.4,
+ "brightness": 81.3,
+ "status": "renders"
+}

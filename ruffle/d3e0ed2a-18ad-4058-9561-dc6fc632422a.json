@@ -1,0 +1,11 @@
+{
+ "id": "d3e0ed2a-18ad-4058-9561-dc6fc632422a",
+ "title": "Mônica No Mundo Perdido",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 68.1,
+ "brightness": 64.4,
+ "status": "renders"
+}

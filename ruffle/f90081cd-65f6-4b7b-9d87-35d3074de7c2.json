@@ -1,0 +1,13 @@
+{
+ "id": "f90081cd-65f6-4b7b-9d87-35d3074de7c2",
+ "title": "Teen Titans Go! Grab that Grub",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.ngads.com/gateway_v2.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 16,
+ "flatness": 44.6,
+ "brightness": 126.3,
+ "status": "renders"
+}

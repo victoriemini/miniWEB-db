@@ -1,0 +1,15 @@
+{
+ "id": "3a8b9800-95fd-41bd-b13b-0947b7dad886",
+ "title": "Oggy and the Cockroaches: Craaa-ssssh!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/tag_utils.rs:83%c Error running definition tag: PlaceObject, got Couldn't read SWF: unexpected end of file color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/tag_utils.rs:83%c Error running definition tag: PlaceObject, got Couldn't read SWF: unexpected end of file color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://api.cartoonnetworkasia.com/tracking/3.0/tracker_2_0.swf?827922989\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 124,
+ "flatness": 69.8,
+ "brightness": 122.4,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "0f2583f7-c924-4b7a-b4e7-e7e8dd819973",
+ "title": "Air Voltar",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 81,
+ "flatness": 61.2,
+ "brightness": 132.7,
+ "status": "renders"
+}

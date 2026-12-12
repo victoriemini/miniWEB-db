@@ -1,0 +1,11 @@
+{
+ "id": "cd1e3df9-bbd8-4e96-a714-e50654426de6",
+ "title": "Courage the Cowardly Dog: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 66.3,
+ "brightness": 69.4,
+ "status": "renders"
+}

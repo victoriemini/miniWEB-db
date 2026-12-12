@@ -1,0 +1,11 @@
+{
+ "id": "298be1b5-197e-445e-bef0-01306bff9122",
+ "title": "Upchuck Unleashed!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 53.3,
+ "brightness": 73.9,
+ "status": "renders"
+}

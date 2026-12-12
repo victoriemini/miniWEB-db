@@ -1,0 +1,13 @@
+{
+ "id": "13e608b7-75c4-4f82-97f2-4e09efc768bc",
+ "title": "Galactic Champions",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientBevelFilter(GradientFilter { colors: [GradientRecord { ratio: 36, color: Color(0x00000000) }, GradientRecord { ratio: 128, color: Color(0x00000000) }, GradientRecord { ratio: 210, color: Color(0x000000ff) }], blur_x: 19.133636"
+ ],
+ "console": 11,
+ "flatness": 50.7,
+ "brightness": 81.4,
+ "status": "renders"
+}

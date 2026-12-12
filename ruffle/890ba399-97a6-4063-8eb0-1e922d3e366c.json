@@ -1,0 +1,12 @@
+{
+ "id": "890ba399-97a6-4063-8eb0-1e922d3e366c",
+ "title": "Aniluxe Animator (Courage, Mojo Jojo, Tweety)",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "player": "dirplayer 0.8.1",
+ "errors": [],
+ "console": 7,
+ "flatness": 47.6,
+ "brightness": 33.8,
+ "status": "renders"
+}

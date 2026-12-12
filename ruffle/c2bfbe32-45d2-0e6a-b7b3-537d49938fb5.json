@@ -1,0 +1,11 @@
+{
+ "id": "c2bfbe32-45d2-0e6a-b7b3-537d49938fb5",
+ "title": "Candy Factory",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 10,
+ "flatness": 44.7,
+ "brightness": 99.7,
+ "status": "renders"
+}

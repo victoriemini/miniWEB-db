@@ -1,0 +1,11 @@
+{
+ "id": "baa81f1b-cd48-4cf9-98d0-b29909bf3dcc",
+ "title": "Gordon the Garden Gnome: Repeat Repeat",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 69,
+ "flatness": 61.3,
+ "brightness": 183.7,
+ "status": "renders"
+}

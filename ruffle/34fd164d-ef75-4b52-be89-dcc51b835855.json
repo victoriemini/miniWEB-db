@@ -1,0 +1,11 @@
+{
+ "id": "34fd164d-ef75-4b52-be89-dcc51b835855",
+ "title": "Rainy Day Friends",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 16,
+ "flatness": 66.7,
+ "brightness": 171.8,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "584a45d3-60d3-415d-9e64-8e99628a7619",
+ "title": "Justice League: Brink of Apokolips",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 41.5,
+ "brightness": 48.5,
+ "status": "renders"
+}

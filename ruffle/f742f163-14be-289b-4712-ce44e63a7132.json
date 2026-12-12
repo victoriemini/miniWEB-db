@@ -1,0 +1,11 @@
+{
+ "id": "f742f163-14be-289b-4712-ce44e63a7132",
+ "title": "Splash Master",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 55.3,
+ "brightness": 131.6,
+ "status": "renders"
+}

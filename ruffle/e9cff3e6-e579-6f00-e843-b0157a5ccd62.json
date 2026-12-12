@@ -1,0 +1,11 @@
+{
+ "id": "e9cff3e6-e579-6f00-e843-b0157a5ccd62",
+ "title": "Scooby Trap",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 45.6,
+ "brightness": 52.5,
+ "status": "renders"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "77c459dd-8b72-4c7f-a4aa-8c00c03edd36",
+ "title": "Patitas Pegajosas Edición Limitada",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/pegajosas/pegajosas/topbanner.png\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/pegajosas/pegajosas/footer.png\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/pegajosas/pegajosas/background.jpg\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 20,
+ "flatness": 32.6,
+ "brightness": 145.9,
+ "status": "renders"
+}

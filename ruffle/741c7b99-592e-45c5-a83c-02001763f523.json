@@ -1,0 +1,11 @@
+{
+ "id": "741c7b99-592e-45c5-a83c-02001763f523",
+ "title": "Peppa Pig's SwirlyGig",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 52,
+ "flatness": 68.2,
+ "brightness": 212.1,
+ "status": "renders"
+}

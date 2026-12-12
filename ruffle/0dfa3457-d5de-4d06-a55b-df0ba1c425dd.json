@@ -1,0 +1,11 @@
+{
+ "id": "0dfa3457-d5de-4d06-a55b-df0ba1c425dd",
+ "title": "Make a Calendar 2005",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 63.3,
+ "brightness": 65.4,
+ "status": "renders"
+}

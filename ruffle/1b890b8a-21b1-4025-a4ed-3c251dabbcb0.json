@@ -1,0 +1,11 @@
+{
+ "id": "1b890b8a-21b1-4025-a4ed-3c251dabbcb0",
+ "title": "Johnny Test: Dukey Bath",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 64.3,
+ "brightness": 175.0,
+ "status": "renders"
+}

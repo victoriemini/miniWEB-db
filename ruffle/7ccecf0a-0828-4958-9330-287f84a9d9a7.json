@@ -1,0 +1,13 @@
+{
+ "id": "7ccecf0a-0828-4958-9330-287f84a9d9a7",
+ "title": "Cartoon Network / Panini Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://cemece.com.ar/panini/SkinOverPlaySeekStop.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 30,
+ "flatness": 70.1,
+ "brightness": 121.6,
+ "status": "renders"
+}

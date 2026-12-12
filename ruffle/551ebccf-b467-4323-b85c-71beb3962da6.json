@@ -1,0 +1,11 @@
+{
+ "id": "551ebccf-b467-4323-b85c-71beb3962da6",
+ "title": "Laugh Trapped",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 27,
+ "flatness": 32.3,
+ "brightness": 62.2,
+ "status": "renders"
+}

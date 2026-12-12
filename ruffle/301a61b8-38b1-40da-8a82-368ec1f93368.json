@@ -1,0 +1,13 @@
+{
+ "id": "301a61b8-38b1-40da-8a82-368ec1f93368",
+ "title": "O Labirinto do Blu",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: Loading SWF file http://nba.cdn.turner.com/toonla/images/folders/200810/terrorgameptzip2155336037465062/game.PT.swf"
+ ],
+ "console": 5,
+ "flatness": 62.6,
+ "brightness": 131.6,
+ "status": "renders"
+}

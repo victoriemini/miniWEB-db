@@ -1,0 +1,13 @@
+{
+ "id": "75fdc6cc-8a76-51f9-9e46-8159ac569fc1",
+ "title": "Ben 10 Sliders",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://www.neopets.com/transcontent/gettranslationxml.phtml\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 25,
+ "flatness": 70.2,
+ "brightness": 98.7,
+ "status": "renders"
+}

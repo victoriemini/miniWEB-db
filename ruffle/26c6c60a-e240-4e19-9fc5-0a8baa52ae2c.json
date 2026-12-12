@@ -1,0 +1,11 @@
+{
+ "id": "26c6c60a-e240-4e19-9fc5-0a8baa52ae2c",
+ "title": "Raven Mindteaser",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 31,
+ "flatness": 36.2,
+ "brightness": 36.8,
+ "status": "renders"
+}

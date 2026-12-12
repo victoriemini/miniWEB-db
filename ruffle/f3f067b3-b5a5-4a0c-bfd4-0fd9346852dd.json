@@ -1,0 +1,11 @@
+{
+ "id": "f3f067b3-b5a5-4a0c-bfd4-0fd9346852dd",
+ "title": "Sound Castle 2",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 13,
+ "flatness": 61.1,
+ "brightness": 77.0,
+ "status": "renders"
+}

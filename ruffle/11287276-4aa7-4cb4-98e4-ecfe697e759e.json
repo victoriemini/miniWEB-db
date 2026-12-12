@@ -1,0 +1,24 @@
+{
+ "id": "11287276-4aa7-4cb4-98e4-ecfe697e759e",
+ "title": "Toon Cup 2012",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://sda.4399.com/4399swf/upload_swf/ftp8/yuanwen/20120614/1/textLayout_2.0.0.232.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error loading AVM2 ABC: VerifyError: Error #1014: Class flashx.textLayout.elements::IFormatResolver could not be found. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable HighscoresClose_btn is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable SeededOpen_btn is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable HighscoresClose_up is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable SeededOpen_up is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable SeededMessage_mc is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable CNSeeded_xml is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable Font1 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable AppMeasurement is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable Main is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 20,
+ "flatness": 69.2,
+ "brightness": 229.9,
+ "status": "renders"
+}

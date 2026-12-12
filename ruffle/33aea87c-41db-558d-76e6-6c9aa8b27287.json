@@ -1,0 +1,11 @@
+{
+ "id": "33aea87c-41db-558d-76e6-6c9aa8b27287",
+ "title": "Rainbow Monkey Rundown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 66.3,
+ "brightness": 201.6,
+ "status": "renders"
+}

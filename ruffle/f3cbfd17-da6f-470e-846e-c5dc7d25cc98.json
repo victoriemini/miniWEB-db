@@ -1,0 +1,11 @@
+{
+ "id": "f3cbfd17-da6f-470e-846e-c5dc7d25cc98",
+ "title": "Top Cat: Paint a Picture",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 68.4,
+ "brightness": 190.9,
+ "status": "renders"
+}

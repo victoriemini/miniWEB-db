@@ -1,0 +1,11 @@
+{
+ "id": "94b505b6-639f-76ff-34b3-3d36ff3d7eec",
+ "title": "Cannonbolt Pinball: Ghostfreak's Revenge",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 7,
+ "flatness": 58.2,
+ "brightness": 95.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "49895d58-22a5-4b7f-bcef-4b592f0d8690",
+ "title": "Hamtaro: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 70.7,
+ "brightness": 127.0,
+ "status": "renders"
+}

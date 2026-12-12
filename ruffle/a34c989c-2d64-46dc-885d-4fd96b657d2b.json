@@ -1,0 +1,13 @@
+{
+ "id": "a34c989c-2d64-46dc-885d-4fd96b657d2b",
+ "title": "Sym-Bionic Titan: Teenage Warriors",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/loader.swf\": HttpNotOk(\"Got Unsupported method ('POST')\", 501, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 4,
+ "flatness": 0.0,
+ "brightness": 0.0,
+ "status": "blank"
+}

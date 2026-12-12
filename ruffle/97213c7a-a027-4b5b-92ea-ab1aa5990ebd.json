@@ -1,0 +1,11 @@
+{
+ "id": "97213c7a-a027-4b5b-92ea-ab1aa5990ebd",
+ "title": "Regular Show: Winging It",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 40.0,
+ "brightness": 163.2,
+ "status": "renders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "89b763fc-7951-0210-5d43-5bf8c7a1463f",
+ "title": "Attack of the Puppybots",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character main.swf color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character main.swf color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 19,
+ "flatness": 62.3,
+ "brightness": 124.2,
+ "status": "renders"
+}

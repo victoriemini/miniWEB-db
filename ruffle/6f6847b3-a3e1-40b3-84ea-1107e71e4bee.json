@@ -1,0 +1,11 @@
+{
+ "id": "6f6847b3-a3e1-40b3-84ea-1107e71e4bee",
+ "title": "Mushroom Hunting",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 59,
+ "flatness": 33.2,
+ "brightness": 102.7,
+ "status": "renders"
+}

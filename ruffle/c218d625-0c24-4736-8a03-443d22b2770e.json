@@ -1,0 +1,11 @@
+{
+ "id": "c218d625-0c24-4736-8a03-443d22b2770e",
+ "title": "Sewer Sweater Search",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 36,
+ "flatness": 52.7,
+ "brightness": 102.6,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "82e8def2-bd02-0f2d-9440-5f3ce57247ad",
+ "title": "Cartoon Snapshot",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 7,
+ "flatness": 72.9,
+ "brightness": 132.4,
+ "status": "renders"
+}

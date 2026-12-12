@@ -1,0 +1,11 @@
+{
+ "id": "cc070ef3-d1b9-45c9-ae6c-cda0dafe1ac2",
+ "title": "The Powerpuff Girls Movie: Lab Grab",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 73.4,
+ "brightness": 82.1,
+ "status": "renders"
+}

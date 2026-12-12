@@ -1,0 +1,11 @@
+{
+ "id": "2ddf65a9-65cc-4713-96e3-7dc99ad1d479",
+ "title": "Invisible Chasers",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 32,
+ "flatness": 54.0,
+ "brightness": 81.5,
+ "status": "renders"
+}

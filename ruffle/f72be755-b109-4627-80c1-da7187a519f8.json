@@ -1,0 +1,13 @@
+{
+ "id": "f72be755-b109-4627-80c1-da7187a519f8",
+ "title": "LEGO Mixels: The Flexers Game",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://ia801007.us.archive.org/25/items/mixels-flash-games-international/Mixels%20Games%20international/English/tracker.swf?1797048469204\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-"
+ ],
+ "console": 6,
+ "flatness": 60.0,
+ "brightness": 104.5,
+ "status": "renders"
+}

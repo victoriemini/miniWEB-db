@@ -1,0 +1,11 @@
+{
+ "id": "34de1d7e-46e9-4503-b2bf-f34e2e5ff804",
+ "title": "Cow and Chicken: Calculator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 78.1,
+ "brightness": 88.9,
+ "status": "renders"
+}

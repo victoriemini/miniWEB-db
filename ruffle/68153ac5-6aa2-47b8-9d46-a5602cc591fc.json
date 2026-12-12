@@ -1,0 +1,11 @@
+{
+ "id": "68153ac5-6aa2-47b8-9d46-a5602cc591fc",
+ "title": "Suitcase Sling",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 68.9,
+ "brightness": 138.4,
+ "status": "renders"
+}

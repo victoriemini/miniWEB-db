@@ -1,0 +1,11 @@
+{
+ "id": "40500f12-50ad-4dfb-9f51-0f18871ec530",
+ "title": "Up to Snow Good",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 84.2,
+ "brightness": 144.8,
+ "status": "renders"
+}

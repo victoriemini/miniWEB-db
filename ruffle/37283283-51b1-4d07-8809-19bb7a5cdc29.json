@@ -1,0 +1,11 @@
+{
+ "id": "37283283-51b1-4d07-8809-19bb7a5cdc29",
+ "title": "Yoda Battle Slash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 51.0,
+ "brightness": 37.4,
+ "status": "renders"
+}

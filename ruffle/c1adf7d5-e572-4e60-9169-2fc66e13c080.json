@@ -1,0 +1,13 @@
+{
+ "id": "c1adf7d5-e572-4e60-9169-2fc66e13c080",
+ "title": "B. Happy Episode 3: The Case of the Bawling Baby",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: ReferenceError: showNav is not defined"
+ ],
+ "console": 5,
+ "flatness": 37.2,
+ "brightness": 27.6,
+ "status": "renders"
+}

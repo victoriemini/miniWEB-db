@@ -1,0 +1,11 @@
+{
+ "id": "77d8c0e9-39fb-4bb3-a87c-77470800c8e8",
+ "title": "Chowder Quiz",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 67.3,
+ "brightness": 166.0,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "5d911e1c-d6fe-bc55-a7ce-4963f99f5571",
+ "title": "Fred Fredburger's Game of Yes",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 65.2,
+ "brightness": 89.4,
+ "status": "renders"
+}

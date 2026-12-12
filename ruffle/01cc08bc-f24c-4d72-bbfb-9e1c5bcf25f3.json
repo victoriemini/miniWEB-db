@@ -1,0 +1,11 @@
+{
+ "id": "01cc08bc-f24c-4d72-bbfb-9e1c5bcf25f3",
+ "title": "Max Steel: N-Tek Training",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 46.5,
+ "brightness": 74.6,
+ "status": "renders"
+}

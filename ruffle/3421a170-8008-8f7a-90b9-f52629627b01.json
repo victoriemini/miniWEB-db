@@ -1,0 +1,11 @@
+{
+ "id": "3421a170-8008-8f7a-90b9-f52629627b01",
+ "title": "Ed, Edd n Eddy's Candy Machine Deluxe",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 71.4,
+ "brightness": 123.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "792e68d5-eba2-4fed-bd58-6226403eba87",
+ "title": "Pokémon: Catch 'Em All",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 63.1,
+ "brightness": 86.3,
+ "status": "renders"
+}

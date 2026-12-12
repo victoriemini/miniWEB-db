@@ -1,0 +1,11 @@
+{
+ "id": "efb3e0e0-1106-24d8-a2dd-58eb4a6eefdf",
+ "title": "Xmas Problem",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 6,
+ "flatness": 57.0,
+ "brightness": 61.3,
+ "status": "renders"
+}

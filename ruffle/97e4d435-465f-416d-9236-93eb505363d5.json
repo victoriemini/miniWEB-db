@@ -1,0 +1,11 @@
+{
+ "id": "97e4d435-465f-416d-9236-93eb505363d5",
+ "title": "Gravity Z",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 59.1,
+ "brightness": 93.5,
+ "status": "renders"
+}

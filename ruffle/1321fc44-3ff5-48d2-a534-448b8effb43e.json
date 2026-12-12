@@ -1,0 +1,11 @@
+{
+ "id": "1321fc44-3ff5-48d2-a534-448b8effb43e",
+ "title": "Firehouse Tales: Catch Me If You Can",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 695,
+ "flatness": 68.8,
+ "brightness": 146.4,
+ "status": "renders"
+}

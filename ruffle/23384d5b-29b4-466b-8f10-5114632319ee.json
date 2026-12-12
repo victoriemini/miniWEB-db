@@ -1,0 +1,15 @@
+{
+ "id": "23384d5b-29b4-466b-8f10-5114632319ee",
+ "title": "Cartoon Network / Hasbro Star Wars Angry Birds Jenga",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "exception: TypeError: Cannot read properties of undefined (reading 'split')",
+  "exception: TypeError: Cannot read properties of undefined (reading 'hide')",
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 103,
+ "flatness": 51.8,
+ "brightness": 56.7,
+ "status": "renders"
+}

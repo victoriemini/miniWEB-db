@@ -1,0 +1,13 @@
+{
+ "id": "2207ebaf-b00e-4267-847c-172a9c73206f",
+ "title": "Level Up: Pickle Farmer",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 25,
+ "flatness": 59.5,
+ "brightness": 98.7,
+ "status": "renders"
+}

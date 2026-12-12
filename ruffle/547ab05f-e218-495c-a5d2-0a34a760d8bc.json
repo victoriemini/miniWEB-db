@@ -1,0 +1,11 @@
+{
+ "id": "547ab05f-e218-495c-a5d2-0a34a760d8bc",
+ "title": "The Powerpuff Girls: Calculator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 67.2,
+ "brightness": 73.2,
+ "status": "renders"
+}

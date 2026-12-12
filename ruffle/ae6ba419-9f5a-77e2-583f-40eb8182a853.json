@@ -1,0 +1,13 @@
+{
+ "id": "ae6ba419-9f5a-77e2-583f-40eb8182a853",
+ "title": "Ben 10: Omnitrix Unleashed",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://ht.cdn.turner.com/toon/games/ben10/omnitrixunleashed/stats.xml\": HttpNotOk(\"Got Unsupported method ('POST')\", 501, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 23,
+ "flatness": 67.1,
+ "brightness": 110.6,
+ "status": "renders"
+}

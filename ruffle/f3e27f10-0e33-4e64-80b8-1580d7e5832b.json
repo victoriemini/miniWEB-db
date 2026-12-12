@@ -1,0 +1,11 @@
+{
+ "id": "f3e27f10-0e33-4e64-80b8-1580d7e5832b",
+ "title": "Frogg Rocket",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 19,
+ "flatness": 77.8,
+ "brightness": 89.1,
+ "status": "renders"
+}

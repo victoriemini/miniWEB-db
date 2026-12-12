@@ -1,0 +1,11 @@
+{
+ "id": "b43a1aef-6466-4486-9d40-7d57504f896c",
+ "title": "Class Spirits",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 26,
+ "flatness": 63.3,
+ "brightness": 57.3,
+ "status": "renders"
+}

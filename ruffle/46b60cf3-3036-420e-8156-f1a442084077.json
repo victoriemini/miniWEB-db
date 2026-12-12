@@ -1,0 +1,11 @@
+{
+ "id": "46b60cf3-3036-420e-8156-f1a442084077",
+ "title": "Trial by Fire",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 65.6,
+ "brightness": 106.9,
+ "status": "renders"
+}

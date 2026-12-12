@@ -1,0 +1,11 @@
+{
+ "id": "b242d4ed-57ec-4c5e-95f4-ff5f54d116e9",
+ "title": "The Problem Solverz: Tomb of Nefertiti",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 12,
+ "flatness": 48.5,
+ "brightness": 107.6,
+ "status": "renders"
+}

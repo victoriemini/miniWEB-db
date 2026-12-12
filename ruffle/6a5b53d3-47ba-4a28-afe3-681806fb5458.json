@@ -1,0 +1,11 @@
+{
+ "id": "6a5b53d3-47ba-4a28-afe3-681806fb5458",
+ "title": "Transformers: Robots in Disguise",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 67.2,
+ "brightness": 114.2,
+ "status": "renders"
+}

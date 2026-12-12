@@ -1,0 +1,13 @@
+{
+ "id": "84f8f6b6-8d19-ca4f-791c-b0e55fcd65f0",
+ "title": "Dropple",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/display_object/video.rs:365%c Got error when seeking to video frame 0: Attempted to seek to omitted frame 0 without prior decoded frame color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 637,
+ "flatness": 38.0,
+ "brightness": 52.4,
+ "status": "renders"
+}

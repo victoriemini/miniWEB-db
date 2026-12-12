@@ -1,0 +1,11 @@
+{
+ "id": "9c1da14d-a0aa-44d2-8931-ce340e3d099e",
+ "title": "These Lumps",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 33.2,
+ "brightness": 136.4,
+ "status": "renders"
+}

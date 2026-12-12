@@ -1,0 +1,11 @@
+{
+ "id": "2f0767e7-b29e-41c2-9f58-370b2ea15db2",
+ "title": "Holiday Hero Match-Up",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 67.8,
+ "brightness": 111.6,
+ "status": "renders"
+}

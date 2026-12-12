@@ -1,0 +1,11 @@
+{
+ "id": "3d642c2a-52f4-4a4d-bb6b-2d0363d5eaf2",
+ "title": "Blind Finned 2",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 12,
+ "flatness": 56.1,
+ "brightness": 115.4,
+ "status": "renders"
+}

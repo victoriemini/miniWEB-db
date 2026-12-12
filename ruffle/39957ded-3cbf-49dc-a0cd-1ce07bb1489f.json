@@ -1,0 +1,11 @@
+{
+ "id": "39957ded-3cbf-49dc-a0cd-1ce07bb1489f",
+ "title": "The Great Grinch Time Pinch",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 82.7,
+ "brightness": 136.5,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "bb736c5f-9b28-4b11-b81e-a11ce8f99a92",
+ "title": "Krypto the Superdog: X-Ray Fetch",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.2,
+ "brightness": 229.9,
+ "status": "renders"
+}

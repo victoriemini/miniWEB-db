@@ -1,0 +1,13 @@
+{
+ "id": "52b7e3e0-e75c-44d4-b250-a30d10b3ec42",
+ "title": "Ben 10 / How to Train Your Dragon Child's Day Invasion Marathon",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/2.0.0.232/textLayout_2.0.0.232.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 26,
+ "flatness": 34.2,
+ "brightness": 85.8,
+ "status": "renders"
+}

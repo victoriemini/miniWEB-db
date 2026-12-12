@@ -1,0 +1,11 @@
+{
+ "id": "cb5f946e-98c4-45c3-b0fa-ca96ea203ba0",
+ "title": "Tickle-U Play Timer",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 12.2,
+ "brightness": 253.5,
+ "status": "renders"
+}

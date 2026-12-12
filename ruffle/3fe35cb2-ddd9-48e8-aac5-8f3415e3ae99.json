@@ -1,0 +1,11 @@
+{
+ "id": "3fe35cb2-ddd9-48e8-aac5-8f3415e3ae99",
+ "title": "Botfight",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 124,
+ "flatness": 68.6,
+ "brightness": 201.4,
+ "status": "renders"
+}

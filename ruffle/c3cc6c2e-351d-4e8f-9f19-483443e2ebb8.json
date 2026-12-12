@@ -1,0 +1,11 @@
+{
+ "id": "c3cc6c2e-351d-4e8f-9f19-483443e2ebb8",
+ "title": "The Powerpuff Girls: Cartoon Snapshot 2",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 87.0,
+ "brightness": 102.5,
+ "status": "renders"
+}

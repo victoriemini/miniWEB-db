@@ -1,0 +1,13 @@
+{
+ "id": "f98bff38-372d-4db1-9925-c0c5f26847a6",
+ "title": "Dodge Brawl",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error dispatching event \"init\": TypeError: Error #1009: Cannot access a property or method of a null object reference."
+ ],
+ "console": 7,
+ "flatness": 26.8,
+ "brightness": 35.9,
+ "status": "renders"
+}

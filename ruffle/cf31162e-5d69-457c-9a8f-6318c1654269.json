@@ -1,0 +1,27 @@
+{
+ "id": "cf31162e-5d69-457c-9a8f-6318c1654269",
+ "title": "Gulliver's Big Photo Match",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://cdn.ruffle.rs/pub/swz/tlf/1.0.0.595/textLayout_1.0.0.595.swz\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://origin-prod.cartoond.io/s3-fill/promos/201011_gullivers/textLayout_1.0.0.595.swz\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error loading AVM2 ABC: VerifyError: Error #1014: Class flashx.textLayout.container::ContainerController could not be found. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable endLevel_51 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable logo_43 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable star2_45 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable found_mc_37 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable timer_mc_36 is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable ActionSource is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable over_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable up_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable fist_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable music_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable photo_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/avm2.rs:702%c Error attempting to lookup AVM2 symbol class: ReferenceError: Error #1065: Variable wrong_sound is not defined. color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 23,
+ "flatness": 68.6,
+ "brightness": 105.5,
+ "status": "renders"
+}

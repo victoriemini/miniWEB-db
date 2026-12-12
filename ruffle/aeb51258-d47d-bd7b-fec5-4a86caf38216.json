@@ -1,0 +1,11 @@
+{
+ "id": "aeb51258-d47d-bd7b-fec5-4a86caf38216",
+ "title": "Cryptid Lab",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 11,
+ "flatness": 52.3,
+ "brightness": 65.5,
+ "status": "renders"
+}

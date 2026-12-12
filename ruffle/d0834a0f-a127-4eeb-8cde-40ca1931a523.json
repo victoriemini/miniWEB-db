@@ -1,0 +1,11 @@
+{
+ "id": "d0834a0f-a127-4eeb-8cde-40ca1931a523",
+ "title": "Ninjago: Spinjitzu Snakedown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 63.6,
+ "brightness": 113.1,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "a383635f-f409-4dcc-afbf-4191494612fc",
+ "title": "Star Wars: The Clone Wars - Galaxy of Heroes",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 15,
+ "flatness": 50.1,
+ "brightness": 51.9,
+ "status": "renders"
+}

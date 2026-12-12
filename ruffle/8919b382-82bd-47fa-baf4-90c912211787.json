@@ -1,0 +1,11 @@
+{
+ "id": "8919b382-82bd-47fa-baf4-90c912211787",
+ "title": "Star Wars: The Clone Wars - Galactic Battle Game",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 31.5,
+ "brightness": 47.5,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "079512d0-b574-482f-b957-c539b91ee07b",
+ "title": "Haunted House Prank",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.google-analytics.com/__utm.gif?utmwv=4.3as&utmn=1543549064&utmhn=apac.iframed.cn.dmti.cloud&utmt=event&utme=5(Haunted%20House%20Prank*Page%20Viewed*Title%20Screen%20(First%20Load%271)(0)&utmcs=UTF-8&utmsr=960x577&utmsc"
+ ],
+ "console": 31,
+ "flatness": 48.6,
+ "brightness": 43.3,
+ "status": "renders"
+}

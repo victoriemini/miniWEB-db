@@ -1,0 +1,11 @@
+{
+ "id": "d6ea55da-73a4-47f7-afff-4b7632705e5a",
+ "title": "Ninjago: Fallen Ninja",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 30,
+ "flatness": 48.6,
+ "brightness": 34.0,
+ "status": "renders"
+}

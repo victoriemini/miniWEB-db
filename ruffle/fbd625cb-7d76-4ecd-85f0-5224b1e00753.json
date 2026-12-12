@@ -1,0 +1,11 @@
+{
+ "id": "fbd625cb-7d76-4ecd-85f0-5224b1e00753",
+ "title": "Robotic Birthday",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 4,
+ "flatness": 52.3,
+ "brightness": 69.5,
+ "status": "renders"
+}

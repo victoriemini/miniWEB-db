@@ -1,0 +1,11 @@
+{
+ "id": "cd0955c4-2578-e1a7-2a1f-2486f813c80d",
+ "title": "Johnny Test: Johnny's Deep Sea Snapshots",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 17,
+ "flatness": 50.0,
+ "brightness": 115.1,
+ "status": "renders"
+}

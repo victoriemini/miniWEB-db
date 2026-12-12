@@ -1,0 +1,11 @@
+{
+ "id": "e0465091-6039-4222-9761-47cf2b58ab4d",
+ "title": "Stellar Showdown",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 86,
+ "flatness": 84.2,
+ "brightness": 178.6,
+ "status": "renders"
+}

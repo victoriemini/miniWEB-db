@@ -1,0 +1,11 @@
+{
+ "id": "7fd990be-f6bf-4d1d-9339-35baad72b153",
+ "title": "Nightmare in Elmore",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 7,
+ "flatness": 45.3,
+ "brightness": 161.1,
+ "status": "renders"
+}

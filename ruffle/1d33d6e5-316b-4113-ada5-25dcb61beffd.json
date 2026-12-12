@@ -1,0 +1,11 @@
+{
+ "id": "1d33d6e5-316b-4113-ada5-25dcb61beffd",
+ "title": "Pokémon Snapshot",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 83.2,
+ "brightness": 106.3,
+ "status": "renders"
+}

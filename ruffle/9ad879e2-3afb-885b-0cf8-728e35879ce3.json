@@ -1,0 +1,11 @@
+{
+ "id": "9ad879e2-3afb-885b-0cf8-728e35879ce3",
+ "title": "Chowder: Give Trees a Chance",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 82.2,
+ "brightness": 67.9,
+ "status": "renders"
+}

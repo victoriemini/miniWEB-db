@@ -1,0 +1,13 @@
+{
+ "id": "33134b7a-74e2-4ee0-9189-1aff1a7e7eb5",
+ "title": "Star Wars: The Clone Wars - Droids Over Iego",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientGlowFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0x33495c00) }, GradientRecord { ratio: 255, color: Color(0x33495cff) }], blur_x: 10.0, blur_y: 10.0, angle: 1.5707855224609375, distance: 8.0, streng"
+ ],
+ "console": 5,
+ "flatness": 34.4,
+ "brightness": 42.8,
+ "status": "renders"
+}

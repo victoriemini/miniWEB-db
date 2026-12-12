@@ -1,0 +1,11 @@
+{
+ "id": "b894c137-7b8d-424e-81a9-96581052ebb7",
+ "title": "Roll Out",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 94,
+ "flatness": 65.8,
+ "brightness": 107.6,
+ "status": "renders"
+}

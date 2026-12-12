@@ -1,0 +1,11 @@
+{
+ "id": "4c76b365-8451-8bf5-80ab-cff22f254739",
+ "title": "Wilt's Wash N' Swoosh",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 65.4,
+ "brightness": 179.4,
+ "status": "renders"
+}

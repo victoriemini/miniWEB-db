@@ -1,0 +1,11 @@
+{
+ "id": "48f04c35-b5bf-2555-7a7f-c33d817ea1f1",
+ "title": "Outer Space Trace",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 11,
+ "flatness": 47.7,
+ "brightness": 75.6,
+ "status": "renders"
+}

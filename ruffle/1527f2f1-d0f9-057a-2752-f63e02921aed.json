@@ -1,0 +1,11 @@
+{
+ "id": "1527f2f1-d0f9-057a-2752-f63e02921aed",
+ "title": "Lighten Up",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 74.4,
+ "brightness": 64.1,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "02c395e1-142e-4ee7-babf-2b3973021fa2",
+ "title": "Apple Fetch with Finn and Jake",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 11,
+ "flatness": 64.9,
+ "brightness": 115.9,
+ "status": "renders"
+}

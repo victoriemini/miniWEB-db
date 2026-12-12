@@ -1,0 +1,11 @@
+{
+ "id": "2d83d118-802c-4d00-b7d9-f529b991f854",
+ "title": "Ed, Edd n Eddy: Create Your Own E-Card",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 8,
+ "flatness": 67.2,
+ "brightness": 158.7,
+ "status": "renders"
+}

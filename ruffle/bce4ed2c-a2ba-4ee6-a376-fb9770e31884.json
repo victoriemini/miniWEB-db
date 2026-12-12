@@ -1,0 +1,20 @@
+{
+ "id": "bce4ed2c-a2ba-4ee6-a376-fb9770e31884",
+ "title": "Jet Ray In Too Deep",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://www.cartoonnetworkasia.com/membership/check_login_flash.php?754053914\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:1125%c Error during LoadVars load of \"http://api.cartoonnetworkasia.com/tracking/2.0/tracksvc.php\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 38,
+ "flatness": 60.7,
+ "brightness": 75.4,
+ "status": "renders"
+}

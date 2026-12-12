@@ -1,0 +1,13 @@
+{
+ "id": "9fdc5b9f-b484-434f-bbb3-85e76f04ca72",
+ "title": "Star Wars: The Clone Wars - Game Creator",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"https://audience.cartoonnetwork.com/cn/auth/authToken.do\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 9,
+ "flatness": 25.2,
+ "brightness": 34.2,
+ "status": "renders"
+}

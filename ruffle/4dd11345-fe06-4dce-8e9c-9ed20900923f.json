@@ -1,0 +1,14 @@
+{
+ "id": "4dd11345-fe06-4dce-8e9c-9ed20900923f",
+ "title": "Cannonball Follies 2",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://img-hws.y8.com/games/med/HSScripts.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://img-hws.y8.com/games/med/HSMinScore.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 12,
+ "flatness": 65.5,
+ "brightness": 71.8,
+ "status": "renders"
+}

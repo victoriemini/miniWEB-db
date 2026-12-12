@@ -1,0 +1,11 @@
+{
+ "id": "92a8fb40-64ad-8699-e747-580b980821e3",
+ "title": "Savage Pursuit",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 43,
+ "flatness": 68.8,
+ "brightness": 102.7,
+ "status": "renders"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "78fe8fb1-fa2e-4973-a44d-ed4bbdfe460a",
+ "title": "Cartoon Network Lowdown / Bakugan Battle Brawlers Game Microsite - Dominate the Arena!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 98,
+ "flatness": 61.0,
+ "brightness": 42.5,
+ "status": "renders"
+}

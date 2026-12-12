@@ -1,0 +1,11 @@
+{
+ "id": "7ef1f155-9a9f-44d8-b00f-58349532af24",
+ "title": "The Jetsons: Paint A Picture",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.9,
+ "brightness": 196.1,
+ "status": "renders"
+}

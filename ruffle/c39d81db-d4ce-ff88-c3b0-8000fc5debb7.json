@@ -1,0 +1,11 @@
+{
+ "id": "c39d81db-d4ce-ff88-c3b0-8000fc5debb7",
+ "title": "Power Splash",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 19,
+ "flatness": 74.0,
+ "brightness": 104.5,
+ "status": "renders"
+}

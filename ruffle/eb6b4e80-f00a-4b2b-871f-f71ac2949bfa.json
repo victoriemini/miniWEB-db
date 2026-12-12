@@ -1,0 +1,14 @@
+{
+ "id": "eb6b4e80-f00a-4b2b-871f-f71ac2949bfa",
+ "title": "Transformers Prime: Puzzles",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.toongames.com/game_files/nick/transformers-prime-puzzles/assetsuitcase/images/1.jpgimages/2.jpgimages/3.jpgimages/4.jpgimages/5.jpgimages/6.jpgimages/7.jpgimages/8.jpgimages/9.jpgimages/10.jpgimages/11.jpgimages/12.jpg",
+  "log: %cERROR%c core/src/loader.rs:1338%c Error during URLLoader load of \"http://www.toongames.com/game_files/nick/transformers-prime-puzzles/assetsuitcase/images/1.jpgimages/2.jpgimages/3.jpgimages/4.jpgimages/5.jpgimages/6.jpgimages/7.jpgimages/8.jpgimages/9.jpgimages/10.jpgimages/11.jpgimages/12.j"
+ ],
+ "console": 12,
+ "flatness": 21.7,
+ "brightness": 4.2,
+ "status": "renders"
+}

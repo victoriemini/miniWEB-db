@@ -1,0 +1,11 @@
+{
+ "id": "2a10b444-2d12-48fb-8a8e-c646c74b3359",
+ "title": "Sakura Cardcaptors: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 71.5,
+ "brightness": 122.2,
+ "status": "renders"
+}

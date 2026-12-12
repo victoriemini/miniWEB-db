@@ -1,0 +1,13 @@
+{
+ "id": "027d5e39-30b9-4648-8f24-7cb0cf3cfd92",
+ "title": "Adventure Time: Jake the Snake",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://api.cartoonnetworkasia.com/tracking/3.0/tracker_3_0.swf?1797038479501\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 9,
+ "flatness": 36.2,
+ "brightness": 92.6,
+ "status": "renders"
+}

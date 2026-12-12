@@ -1,0 +1,11 @@
+{
+ "id": "766a6b2d-bd6b-4d18-bcba-a0a37e11634e",
+ "title": "Johnny Test: Laser Lab",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 5,
+ "flatness": 62.8,
+ "brightness": 109.0,
+ "status": "renders"
+}

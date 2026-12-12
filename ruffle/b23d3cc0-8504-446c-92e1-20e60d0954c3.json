@@ -1,0 +1,11 @@
+{
+ "id": "b23d3cc0-8504-446c-92e1-20e60d0954c3",
+ "title": "Leapin' Ladybugs",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 67.7,
+ "brightness": 168.3,
+ "status": "renders"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "8db59942-c590-4cc9-a635-66009246832f",
+ "title": "Garbage Pile",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/avm2.rs:702%c Error running AVM2 construction for movie clip: ReferenceError: Error #1065: Variable GlobalObjects is not defined."
+ ],
+ "console": 10,
+ "flatness": 68.4,
+ "brightness": 149.3,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "f6e6a5ad-6bd0-4e14-a604-a2c724d7a864",
+ "title": "Starfire Scrapbook",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 31,
+ "flatness": 62.8,
+ "brightness": 81.2,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ce3731ad-aea7-44a2-b553-3d7ee21fc51c",
+ "title": "The Grim Adventures of Billy & Mandy: Evil Switch",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 52.2,
+ "brightness": 87.7,
+ "status": "renders"
+}

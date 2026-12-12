@@ -1,0 +1,12 @@
+{
+ "id": "89a643e6-505d-466b-b861-dfab1b00da62",
+ "title": "The Mr. Men Show Microsite",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/loader.swf\": HttpNotOk(\"Got Unsupported method ('POST')\", 501, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "no screenshot: g: %cNew Ruffle instance created (Version: 0.9.0-nightly.2026.12.9 | WebAssembly extensions: ON | Used renderer: wgpu-webgl) background: #37528C; color: #FFAD33 | log: Loading SWF file http://www.cartoonnetwork.com/games/symbionictitan/teenagewarriors/achieveGame.swf | agewarriors/loader.swf\": HttpNotOk(\"Got Unsupported method ('POST')\", 501, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 4,
+ "status": "error"
+}

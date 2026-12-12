@@ -1,0 +1,13 @@
+{
+ "id": "b82dd7d8-4d46-4ed2-ab16-513de1705b0c",
+ "title": "Cartoon Network / Hasbro Nerf Sports Microsite - It's Nerf or Nothin'!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 52,
+ "flatness": 35.9,
+ "brightness": 15.8,
+ "status": "renders"
+}

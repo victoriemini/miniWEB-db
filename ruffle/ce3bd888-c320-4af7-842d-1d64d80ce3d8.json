@@ -1,0 +1,11 @@
+{
+ "id": "ce3bd888-c320-4af7-842d-1d64d80ce3d8",
+ "title": "Upgrade Space Battle",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 20,
+ "flatness": 22.8,
+ "brightness": 28.0,
+ "status": "renders"
+}

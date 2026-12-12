@@ -1,0 +1,11 @@
+{
+ "id": "b45c6cd3-b87e-48d0-8c62-db389d06b256",
+ "title": "Baby Looney Tunes: Paint a Picture",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 3,
+ "flatness": 69.3,
+ "brightness": 193.5,
+ "status": "renders"
+}

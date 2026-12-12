@@ -1,0 +1,11 @@
+{
+ "id": "56d52a98-9ed0-4fd3-9239-30977e203c55",
+ "title": "The Squirrel of Sandwich",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 61.1,
+ "brightness": 143.1,
+ "status": "renders"
+}

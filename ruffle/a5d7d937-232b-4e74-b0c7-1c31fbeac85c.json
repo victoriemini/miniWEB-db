@@ -1,0 +1,11 @@
+{
+ "id": "a5d7d937-232b-4e74-b0c7-1c31fbeac85c",
+ "title": "Johnny Test: Attack of the Killer Snowmen",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 10,
+ "flatness": 65.1,
+ "brightness": 106.1,
+ "status": "renders"
+}

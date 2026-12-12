@@ -1,0 +1,11 @@
+{
+ "id": "0370abc8-4894-44cc-ea33-4933df1e154d",
+ "title": "City Under Fire",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 19,
+ "flatness": 31.3,
+ "brightness": 43.7,
+ "status": "renders"
+}

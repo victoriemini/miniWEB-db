@@ -1,0 +1,11 @@
+{
+ "id": "525cbf15-6394-4e47-a574-dc7d7503c75e",
+ "title": "Gerald McBoing Boing: Repeat Repeat",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 69,
+ "flatness": 51.8,
+ "brightness": 140.1,
+ "status": "renders"
+}

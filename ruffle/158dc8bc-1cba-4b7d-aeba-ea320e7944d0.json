@@ -1,0 +1,11 @@
+{
+ "id": "158dc8bc-1cba-4b7d-aeba-ea320e7944d0",
+ "title": "Soaker Game",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 74.2,
+ "brightness": 123.3,
+ "status": "renders"
+}

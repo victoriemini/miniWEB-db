@@ -1,0 +1,13 @@
+{
+ "id": "adae1f8a-78f6-4426-976a-7181b0b14779",
+ "title": "Angry Birds Star Wars 2 Telepods",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/streams.rs:889%c Unrecognized file signature: [0, 0, 0] color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 520,
+ "flatness": 61.7,
+ "brightness": 131.3,
+ "status": "renders"
+}

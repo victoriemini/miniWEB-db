@@ -1,0 +1,11 @@
+{
+ "id": "7dd2ae09-d0f0-42e1-8acd-7e1d6f6dc041",
+ "title": "Courage's Halloween",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 4,
+ "flatness": 42.5,
+ "brightness": 45.6,
+ "status": "renders"
+}

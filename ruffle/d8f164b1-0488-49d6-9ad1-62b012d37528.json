@@ -1,0 +1,11 @@
+{
+ "id": "d8f164b1-0488-49d6-9ad1-62b012d37528",
+ "title": "Krypto the Superdog: Heroes Unleashed",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 63.4,
+ "brightness": 125.2,
+ "status": "renders"
+}

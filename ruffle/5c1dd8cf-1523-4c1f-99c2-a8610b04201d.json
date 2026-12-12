@@ -1,0 +1,11 @@
+{
+ "id": "5c1dd8cf-1523-4c1f-99c2-a8610b04201d",
+ "title": "Toonix: Grubby Runaway",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 16,
+ "flatness": 57.4,
+ "brightness": 119.8,
+ "status": "renders"
+}

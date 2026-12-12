@@ -1,0 +1,14 @@
+{
+ "id": "a9fb0447-f11c-4784-b80f-ae6ef6b46596",
+ "title": "Froot Loops Eco-Venture: Discover what you can do!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "exception: ReferenceError: s is not defined",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/as_metrics.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 11,
+ "flatness": 64.9,
+ "brightness": 116.7,
+ "status": "renders"
+}

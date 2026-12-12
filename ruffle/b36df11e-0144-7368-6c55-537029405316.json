@@ -1,0 +1,13 @@
+{
+ "id": "b36df11e-0144-7368-6c55-537029405316",
+ "title": "Cavern Run",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientBevelFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0x000000ff) }, GradientRecord { ratio: 128, color: Color(0xbcbcbc00) }, GradientRecord { ratio: 226, color: Color(0x000000ff) }], blur_x: 6.76995849"
+ ],
+ "console": 17,
+ "flatness": 72.8,
+ "brightness": 89.9,
+ "status": "renders"
+}

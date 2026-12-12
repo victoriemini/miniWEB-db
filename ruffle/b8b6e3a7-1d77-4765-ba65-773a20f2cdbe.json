@@ -1,0 +1,14 @@
+{
+ "id": "b8b6e3a7-1d77-4765-ba65-773a20f2cdbe",
+ "title": "ThunderCats: Sword of Omens",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientGlowFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xffff0000) }, GradientRecord { ratio: 255, color: Color(0xff9933ff) }], blur_x: 14.0, blur_y: 14.0, angle: 1.3787994384765625, distance: 5.0, streng",
+  "log: %cWARN%c render/wgpu/src/filters.rs:297%c Unsupported filter GradientBevelFilter(GradientFilter { colors: [GradientRecord { ratio: 0, color: Color(0xffffffff) }, GradientRecord { ratio: 128, color: Color(0xbfbfbf00) }, GradientRecord { ratio: 255, color: Color(0xff6600ff) }], blur_x: 20.0, blur"
+ ],
+ "console": 6,
+ "flatness": 56.8,
+ "brightness": 42.5,
+ "status": "renders"
+}

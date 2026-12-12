@@ -1,0 +1,22 @@
+{
+ "id": "a6aacbbd-2626-4453-9fa6-ba807b1523a7",
+ "title": "Ben 10: The Alien Device",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/gui.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/coreLocations.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_city.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_park.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_ambient.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_common.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/sounds_core.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_idletheme1.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_suspensetheme3.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cartoonnetwork.com/games/ben10/the-alien-device/assets/music_map.swf\": FetchError(\"Got JS error\") color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 14,
+ "flatness": 15.9,
+ "brightness": 3.6,
+ "status": "renders"
+}

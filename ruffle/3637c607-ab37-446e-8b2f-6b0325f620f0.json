@@ -1,0 +1,13 @@
+{
+ "id": "3637c607-ab37-446e-8b2f-6b0325f620f0",
+ "title": "Alert Area 003 Mucus Madness!",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://files.gamezhero.com/flash/gallery/3.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 11,
+ "flatness": 26.8,
+ "brightness": 8.4,
+ "status": "renders"
+}

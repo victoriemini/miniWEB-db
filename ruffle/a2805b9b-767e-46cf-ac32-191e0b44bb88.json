@@ -1,0 +1,11 @@
+{
+ "id": "a2805b9b-767e-46cf-ac32-191e0b44bb88",
+ "title": "The Powerpuff Girls Movie: Stack'N'Match",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 74.4,
+ "brightness": 81.5,
+ "status": "renders"
+}

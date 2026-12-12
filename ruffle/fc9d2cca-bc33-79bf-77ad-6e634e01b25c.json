@@ -1,0 +1,13 @@
+{
+ "id": "fc9d2cca-bc33-79bf-77ad-6e634e01b25c",
+ "title": "Scooby-Doo: Castle Hassle",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://media.mariogames.be/mariogames/mariogames-692/HSScripts2.swf\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 21,
+ "flatness": 56.2,
+ "brightness": 79.1,
+ "status": "renders"
+}

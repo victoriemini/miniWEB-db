@@ -1,0 +1,15 @@
+{
+ "id": "48ec4655-be36-46eb-b8c5-4a2743bd2ae8",
+ "title": "Staedtler: Bigger and Stronger",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/staedtler/staedtler/background.jpg\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/staedtler/staedtler/topbanner.png\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/loader.rs:868%c Error during movie loading of \"http://www.cemece.com.ar/cntester/staedtler/staedtler/footer.png\": HttpNotOk(\"Got Not Found\", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 13,
+ "flatness": 36.0,
+ "brightness": 153.5,
+ "status": "renders"
+}

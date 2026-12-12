@@ -1,0 +1,11 @@
+{
+ "id": "cdcb10f1-7f48-4a5c-a25f-26f66024aa78",
+ "title": "Batman's Ultimate Rescue",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-11",
+ "errors": [],
+ "console": 51,
+ "flatness": 97.7,
+ "brightness": 199.9,
+ "status": "renders"
+}

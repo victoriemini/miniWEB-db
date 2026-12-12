@@ -1,0 +1,20 @@
+{
+ "id": "e1142117-70ab-4003-9cd2-9e44c461ff91",
+ "title": "Teen Titans Go! Housebroken Hero",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character updateAddBtn color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character replaceBtn color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character minBtn color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character maxBtn color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character addGems color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character gameLoaded color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character gameStarted color: red; background: #444 color: gray; font-style: italic color: inherit",
+  "log: %cERROR%c core/src/library.rs:229%c Tried to instantiate a non-registered character gameEnded color: red; background: #444 color: gray; font-style: italic color: inherit"
+ ],
+ "console": 24,
+ "flatness": 72.9,
+ "brightness": 122.7,
+ "status": "renders"
+}

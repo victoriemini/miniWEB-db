@@ -1,0 +1,11 @@
+{
+ "id": "38325a94-cdde-41fa-b8bd-f91896b0586c",
+ "title": "Pokémon: Slide Puzzler",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 3,
+ "flatness": 62.1,
+ "brightness": 98.9,
+ "status": "renders"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "d0bedb49-3405-423f-ab96-c3a6c31206e2",
+ "title": "Level Up: Creeping Doom",
+ "ruffle": "nightly-2026-12-09",
+ "tested": "2026-12-12",
+ "errors": [],
+ "console": 6,
+ "flatness": 52.4,
+ "brightness": 109.0,
+ "status": "renders"
+}
