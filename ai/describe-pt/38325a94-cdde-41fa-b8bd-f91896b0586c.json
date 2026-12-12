@@ -1,0 +1,8 @@
+{
+ "id": "38325a94-cdde-41fa-b8bd-f91896b0586c",
+ "title": "Pokémon: Slide Puzzler",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Complete a imagem do Pikachu usando o menor número de movimentos.",
+ "review": "local-ai"
+}

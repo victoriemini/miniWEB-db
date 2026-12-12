@@ -1,0 +1,8 @@
+{
+ "id": "0f5f5859-7e58-47f9-acb8-5c789f90d0f0",
+ "title": "Toonami Big Shot Video Director",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Crie um vídeo musical épico usando elementos Toonami.",
+ "review": "local-ai"
+}

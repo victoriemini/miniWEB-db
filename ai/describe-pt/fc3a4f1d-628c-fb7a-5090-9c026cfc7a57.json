@@ -1,0 +1,8 @@
+{
+ "id": "fc3a4f1d-628c-fb7a-5090-9c026cfc7a57",
+ "title": "Build the Faces of Ed, Edd n Eddy",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "skipped": "no description",
+ "review": "local-ai"
+}

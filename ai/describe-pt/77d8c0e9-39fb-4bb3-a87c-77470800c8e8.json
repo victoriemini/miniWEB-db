@@ -1,0 +1,8 @@
+{
+ "id": "77d8c0e9-39fb-4bb3-a87c-77470800c8e8",
+ "title": "Chowder Quiz",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Qual personagem da Cidade de Amêndoa você é? Faça o questionário Chowder para descobrir.",
+ "review": "local-ai"
+}

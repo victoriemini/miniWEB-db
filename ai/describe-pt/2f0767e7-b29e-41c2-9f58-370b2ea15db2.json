@@ -1,0 +1,8 @@
+{
+ "id": "2f0767e7-b29e-41c2-9f58-370b2ea15db2",
+ "title": "Holiday Hero Match-Up",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Vire as cartas e tente combinar duas cartas com a mesma imagem. Encontre todas as parcerias antes que o tempo esgote-se!",
+ "review": "local-ai"
+}

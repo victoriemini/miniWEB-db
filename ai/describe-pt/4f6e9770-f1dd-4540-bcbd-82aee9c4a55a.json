@@ -1,0 +1,8 @@
+{
+ "id": "4f6e9770-f1dd-4540-bcbd-82aee9c4a55a",
+ "title": "The Powerpuff Girls: Slide Puzzle",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Complete o desenho das garotas com o menor número de movimentos.",
+ "review": "local-ai"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "49895d58-22a5-4b7f-bcef-4b592f0d8690",
+ "title": "Hamtaro: Slide Puzzler",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Complete a imagem do Hamtaro em movimentos mínimos.",
+ "review": "local-ai"
+}

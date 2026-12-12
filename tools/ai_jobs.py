@@ -2,7 +2,8 @@
 """Local-AI jobs over miniWEB's Flashpoint catalog (Ollama on this Mac; no paid API). Results are drafts for review.
 
   describe-pt  Brazilian Portuguese translation of each game's catalog description -> ai/describe-pt/<id>.json
-  controls     downloads each Flash game, pulls the readable texts about keys and mouse out of its SWFs (no AI),
+  controls     EXPERIMENTAL (poor results with a 7B model: instructions are usually static text, drawn as glyphs,
+               which this script cannot read). Downloads each Flash game, pulls the readable texts about keys and mouse out of its SWFs (no AI),
                then asks the model for a key -> action list, using also the key codes of scan/<id>.json
                -> ai/controls/<id>.json
 Resumes anywhere (a game with a result is skipped). Usage: tools/ai_jobs.py <job> [--limit N] [--only id,id]
@@ -51,7 +52,7 @@ def job_describe(g, model):
         return {"skipped": "no description"}
     r = ask(model, "Translate this video game description into Brazilian Portuguese. Keep names of games, "
                    "characters and shows as they are. Answer JSON {\"pt\": \"...\"}.\n\n" + desc[:3000])
-    return {"pt": r.get("pt", "")}
+    return {"review": "local-ai", "pt": r.get("pt", "")}
 
 
 def job_controls(g, model, tmp):
@@ -70,12 +71,16 @@ def job_controls(g, model, tmp):
               "Key codes the game code tests (may include unused or cheat keys): " + (", ".join(keys) or "none") + "\n"
               "Texts found inside the game files (some are instructions shown to the player):\n- "
               + "\n- ".join(texts) + "\n\n"
-              "Using only this evidence, answer JSON {\"controls\": [{\"keys\": [\"Left\", \"Right\"], \"action\": "
-              "\"walk\"}], \"mouse\": \"what the mouse does, or empty\", \"confidence\": \"low|medium|high\"}. "
-              "Key names: Left, Right, Up, Down, Space, Enter, Shift, Ctrl, Escape, P, Mouse, letters. "
-              "Do not invent controls without evidence.")
+              "Using only this evidence, answer JSON {\"controls\": [{\"keys\": [KEY, ...], \"action\": ACTION, "
+              "\"evidence\": THE TEXT ABOVE THAT SHOWS IT}], \"mouse\": \"what the mouse does, or empty\", "
+              "\"confidence\": \"low|medium|high\"}. KEY is one of: Left, Right, Up, Down, Space, Enter, Shift, Ctrl, "
+              "Escape, Mouse, or a letter or digit. Every control needs a text above as evidence; a key code alone is "
+              "not enough to know its action. If the texts do not say what the keys do, answer an empty controls list "
+              "and confidence low.")
     r = ask(model, prompt)
-    return {"texts": len(texts), "keys": keys, "evidence": texts[:20], "controls": r.get("controls", []),
+    ctl = [c for c in r.get("controls", []) if isinstance(c, dict) and c.get("evidence")
+           and any(c["evidence"][:40].lower() in t.lower() or t.lower()[:40] in c["evidence"].lower() for t in texts)]
+    return {"review": "local-ai", "texts": len(texts), "keys": keys, "evidence": texts[:20], "controls": ctl,
             "mouse": r.get("mouse", ""), "confidence": r.get("confidence", "low")}
 
 

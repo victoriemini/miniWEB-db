@@ -1,0 +1,8 @@
+{
+ "id": "f1288d52-ab6a-d625-9977-5ea90155a93b",
+ "title": "Chez Bugs",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Tem que atender todos os clientes no restaurante do Bugs Bunny!",
+ "review": "local-ai"
+}

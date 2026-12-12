@@ -1,0 +1,8 @@
+{
+ "id": "f7595428-496e-413c-bb6e-6944880d903b",
+ "title": "Astro Quiz",
+ "model": "qwen2.5:7b",
+ "date": "2026-12-12",
+ "pt": "Teste seu conhecimento sobre quadrinhos.",
+ "review": "local-ai"
+}
