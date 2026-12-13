@@ -1,0 +1,11 @@
+{
+ "id": "05d8882c-d94d-3f1f-ecef-e7d612bb4c8c",
+ "title": "Nightmare Vacation",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Nightmare Vacation",
+ "genre": "adventure"
+}

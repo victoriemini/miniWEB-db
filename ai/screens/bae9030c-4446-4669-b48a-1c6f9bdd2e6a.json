@@ -1,0 +1,11 @@
+{
+ "id": "bae9030c-4446-4669-b48a-1c6f9bdd2e6a",
+ "title": "Cartoon Network Coloring: Arbok",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "coloring",
+ "logo_visible": true,
+ "text": "Pokémon Gotta Catch 'em All",
+ "genre": "coloring"
+}

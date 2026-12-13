@@ -1,0 +1,11 @@
+{
+ "id": "65db95e7-06d5-4aaa-ab38-179e4f79cb98",
+ "title": "Hasbro Toy Central",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Drag & Drop the toys from the trains to your wishlist",
+ "genre": "other"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ccdbb1b2-bb97-47f0-80c5-e92ec52d82e6",
+ "title": "Dance of Doom",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Dance of Doom",
+ "genre": "shooter"
+}

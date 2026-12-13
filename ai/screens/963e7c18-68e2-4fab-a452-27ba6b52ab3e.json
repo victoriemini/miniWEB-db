@@ -1,0 +1,11 @@
+{
+ "id": "963e7c18-68e2-4fab-a452-27ba6b52ab3e",
+ "title": "Penguin: Venice Menace",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Penguin Venice Menace",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "5c84315d-995e-4cbd-9975-af3fcb2d5b33",
+ "title": "Cha-Ching Saver",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "WARNING\nSign up now to save your badges,\npoints and progress.",
+ "genre": "unknown"
+}

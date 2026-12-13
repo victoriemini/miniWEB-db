@@ -1,0 +1,11 @@
+{
+ "id": "653ee05f-8dc7-ed0e-8bbd-985fee2a9268",
+ "title": "Coco's Egg Scramble",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Coco’s Egg Scramble",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "1d33d6e5-316b-4113-ada5-25dcb61beffd",
+ "title": "Pokémon Snapshot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "TAKE PICTURES AND HAVE FUN!",
+ "genre": "unknown"
+}

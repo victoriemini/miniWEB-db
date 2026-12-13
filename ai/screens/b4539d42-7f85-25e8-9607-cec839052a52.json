@@ -1,0 +1,11 @@
+{
+ "id": "b4539d42-7f85-25e8-9607-cec839052a52",
+ "title": "Foster's Home for Imaginary Friends: Jump-n-Grind REMIX",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Foster's Jump-N-Grind Remix",
+ "genre": "sports"
+}

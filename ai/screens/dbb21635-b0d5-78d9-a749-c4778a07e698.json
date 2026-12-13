@@ -1,0 +1,11 @@
+{
+ "id": "dbb21635-b0d5-78d9-a749-c4778a07e698",
+ "title": "Battle Ready",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "BEN 10\nBATTLE READY",
+ "genre": "unknown"
+}

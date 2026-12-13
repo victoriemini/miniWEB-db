@@ -1,0 +1,11 @@
+{
+ "id": "2ddf65a9-65cc-4713-96e3-7dc99ad1d479",
+ "title": "Invisible Chasers",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "INVISIBLE CHASERS",
+ "genre": "racing"
+}

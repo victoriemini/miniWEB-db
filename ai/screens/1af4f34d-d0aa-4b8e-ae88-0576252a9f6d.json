@@ -1,0 +1,11 @@
+{
+ "id": "1af4f34d-d0aa-4b8e-ae88-0576252a9f6d",
+ "title": "Toxic Targets",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "TOXIC TARGETS",
+ "genre": "shooter"
+}

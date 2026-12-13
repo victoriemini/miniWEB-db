@@ -1,0 +1,11 @@
+{
+ "id": "efb3e0e0-1106-24d8-a2dd-58eb4a6eefdf",
+ "title": "Xmas Problem",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "XMAS PROBLEM",
+ "genre": "unknown"
+}

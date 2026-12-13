@@ -1,0 +1,11 @@
+{
+ "id": "b3c988a8-2ff6-4b51-aa01-ff9c666074cf",
+ "title": "Cartoon Network Coloring: Augie Doggy and Doggie Daddy",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Outlaw Dawgs",
+ "genre": "coloring"
+}

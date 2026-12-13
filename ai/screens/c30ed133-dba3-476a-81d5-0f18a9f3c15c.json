@@ -1,0 +1,11 @@
+{
+ "id": "c30ed133-dba3-476a-81d5-0f18a9f3c15c",
+ "title": "Cartoon Network Coloring: Cow and Chicken",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Art Network",
+ "genre": "coloring"
+}

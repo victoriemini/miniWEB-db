@@ -1,0 +1,11 @@
+{
+ "id": "be4dca03-56e5-391c-bca3-d96ff789360b",
+ "title": "Quick Draw's Old West Shootout",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": false,
+ "text": "1. At the beginning of the game, a coin toss determines who goes first. This player is the leader.\n2. The leader always picks the spot from which to shoot.\n3. If the leader makes the shot, the follower has to shoot from the same spot.\n4. If the leader misses, the follower becomes the leader.\n5. Players receive a letter anytime they miss a shot.\n6. The first player to receive all the letters to 'HORSE' loses.",
+ "genre": "shooter"
+}

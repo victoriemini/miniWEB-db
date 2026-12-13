@@ -1,0 +1,11 @@
+{
+ "id": "e68fe5eb-34fe-4ec5-9024-b4cd7855829a",
+ "title": "The Banana Splits in \"Fleegle's Frolics.\"",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Go",
+ "genre": "puzzle"
+}

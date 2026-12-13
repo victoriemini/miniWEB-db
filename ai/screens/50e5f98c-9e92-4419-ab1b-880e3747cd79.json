@@ -1,0 +1,11 @@
+{
+ "id": "50e5f98c-9e92-4419-ab1b-880e3747cd79",
+ "title": "Codename: Kids Next Door - Escape Mission",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "ESCAPE MISSION",
+ "genre": "action"
+}

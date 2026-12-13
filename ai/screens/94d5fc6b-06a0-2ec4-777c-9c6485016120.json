@@ -1,0 +1,11 @@
+{
+ "id": "94d5fc6b-06a0-2ec4-777c-9c6485016120",
+ "title": "Foster's Home for Imaginary Friends: Door to Door",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Door to Door",
+ "genre": "puzzle"
+}

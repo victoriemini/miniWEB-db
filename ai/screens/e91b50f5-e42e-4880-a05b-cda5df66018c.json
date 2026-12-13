@@ -1,0 +1,11 @@
+{
+ "id": "e91b50f5-e42e-4880-a05b-cda5df66018c",
+ "title": "Paint War",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Paint War",
+ "genre": "shooter"
+}

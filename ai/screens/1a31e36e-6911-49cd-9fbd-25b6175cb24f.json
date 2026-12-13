@@ -1,0 +1,11 @@
+{
+ "id": "1a31e36e-6911-49cd-9fbd-25b6175cb24f",
+ "title": "Bugs Bunny Toonamajig",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Toonamagig",
+ "genre": "puzzle"
+}

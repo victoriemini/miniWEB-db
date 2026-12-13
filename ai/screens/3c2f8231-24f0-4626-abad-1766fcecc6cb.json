@@ -1,0 +1,11 @@
+{
+ "id": "3c2f8231-24f0-4626-abad-1766fcecc6cb",
+ "title": "I Am Weasel: The World Has Gone Bananas",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Press any key to start",
+ "genre": "unknown"
+}

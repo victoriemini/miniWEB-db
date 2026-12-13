@@ -1,0 +1,11 @@
+{
+ "id": "5922c6aa-a2b2-411f-ad3d-c8780a2995f2",
+ "title": "Slide Puzzler: Featuring Scooby-Doo",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Slide Puzzler Featuring Scooby-Doo",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "a4d1d5e2-3217-c95e-5f50-cf7881194db3",
+ "title": "Refriger-Raiders",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Refrigerator Raiders",
+ "genre": "platformer"
+}

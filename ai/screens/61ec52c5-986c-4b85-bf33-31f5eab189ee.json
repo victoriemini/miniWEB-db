@@ -1,0 +1,11 @@
+{
+ "id": "61ec52c5-986c-4b85-bf33-31f5eab189ee",
+ "title": "Powerpuff Girls Z: Spot the Difference",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Power Puff Girls Z Spot the Difference",
+ "genre": "puzzle"
+}

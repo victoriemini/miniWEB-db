@@ -1,0 +1,11 @@
+{
+ "id": "4fbfea69-5e12-706c-fe1f-e8af6eb6b378",
+ "title": "Flight of the Monarch",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Flight of the MONARCH\nLonging to soar like his lost family, the Monarch’s dreams take flight.",
+ "genre": "other"
+}

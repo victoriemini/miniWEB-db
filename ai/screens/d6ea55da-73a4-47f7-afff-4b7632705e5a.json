@@ -1,0 +1,11 @@
+{
+ "id": "d6ea55da-73a4-47f7-afff-4b7632705e5a",
+ "title": "Ninjago: Fallen Ninja",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Fallen Ninja",
+ "genre": "shooter"
+}

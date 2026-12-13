@@ -1,0 +1,11 @@
+{
+ "id": "2aa98e35-664a-41c2-8291-848c6d9abf3f",
+ "title": "Legends of Oz Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "The Wicked Witch of the West",
+ "genre": "other"
+}

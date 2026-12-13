@@ -1,0 +1,11 @@
+{
+ "id": "d578d549-a1cd-411a-a917-a4fc4a5e3eb9",
+ "title": "Disparo A Los Latidos Del Corazon",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Disparo - A Los Latidos Del Corazon",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "c2af79af-8890-4a4a-a9b2-6756ddef9ee4",
+ "title": "Reyes De Las Olas Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "REYES LAS OLAS\nUna historia real. Agosto del 2007",
+ "genre": "other"
+}

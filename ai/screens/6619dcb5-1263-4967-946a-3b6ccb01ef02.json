@@ -1,0 +1,11 @@
+{
+ "id": "6619dcb5-1263-4967-946a-3b6ccb01ef02",
+ "title": "Shadow Mission",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Young Justice Shadow Mission",
+ "genre": "shooter"
+}

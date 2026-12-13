@@ -1,0 +1,11 @@
+{
+ "id": "a5a49dfd-f2eb-2eba-8279-ee41179255ba",
+ "title": "Naruto 101",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Naruto 101",
+ "genre": "quiz"
+}

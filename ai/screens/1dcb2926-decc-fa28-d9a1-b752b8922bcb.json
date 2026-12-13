@@ -1,0 +1,11 @@
+{
+ "id": "1dcb2926-decc-fa28-d9a1-b752b8922bcb",
+ "title": "Foster's Home for Imaginary Friends: Gallery of Imagination",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Foster's Home for Imaginary Friends Gallery of Imagination",
+ "genre": "unknown"
+}

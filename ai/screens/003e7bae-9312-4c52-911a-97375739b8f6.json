@@ -1,0 +1,11 @@
+{
+ "id": "003e7bae-9312-4c52-911a-97375739b8f6",
+ "title": "CN Wedgies Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "loading",
+ "logo_visible": true,
+ "text": "Loading",
+ "genre": "unknown"
+}

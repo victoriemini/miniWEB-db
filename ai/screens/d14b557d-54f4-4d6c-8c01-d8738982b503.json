@@ -1,0 +1,11 @@
+{
+ "id": "d14b557d-54f4-4d6c-8c01-d8738982b503",
+ "title": "Skatoony: Truckatoony",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Skeltoon Truckadoony",
+ "genre": "simulation"
+}

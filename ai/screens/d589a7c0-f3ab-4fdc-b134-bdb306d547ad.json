@@ -1,0 +1,11 @@
+{
+ "id": "d589a7c0-f3ab-4fdc-b134-bdb306d547ad",
+ "title": "The Big Picture",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "THE BIG PICTURE",
+ "genre": "unknown"
+}

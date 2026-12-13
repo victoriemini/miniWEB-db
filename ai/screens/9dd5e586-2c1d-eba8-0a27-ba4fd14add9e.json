@@ -1,0 +1,11 @@
+{
+ "id": "9dd5e586-2c1d-eba8-0a27-ba4fd14add9e",
+ "title": "Ed, Edd n Eddy in \"Nightmare in Space\"",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ed, Edd n Eddy \"Nightmare in Space\"",
+ "genre": "other"
+}

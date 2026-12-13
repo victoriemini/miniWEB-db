@@ -1,0 +1,11 @@
+{
+ "id": "f6e7bdac-843d-81a5-a881-206b1d8d59f4",
+ "title": "Battle for Leaf Village",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Naruto Battle for Leaf Village",
+ "genre": "fighting"
+}

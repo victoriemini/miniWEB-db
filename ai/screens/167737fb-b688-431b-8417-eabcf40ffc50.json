@@ -1,0 +1,11 @@
+{
+ "id": "167737fb-b688-431b-8417-eabcf40ffc50",
+ "title": "Fred's Bowling Nightmare",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": false,
+ "text": "You play Fred. Use the arrow keys to move around Bedrock and smash those balls to bits. Avoid those pesky bowling balls or it’s gutterballs for Fred. Power Fred by feeding him his favorite foods. Clear the entire level to move on to the next one.",
+ "genre": "action"
+}

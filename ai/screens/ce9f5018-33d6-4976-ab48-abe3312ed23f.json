@@ -1,0 +1,11 @@
+{
+ "id": "ce9f5018-33d6-4976-ab48-abe3312ed23f",
+ "title": "Touché Turtle: Black is the Knight",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Touché Turtle Black is the Knight",
+ "genre": "platformer"
+}

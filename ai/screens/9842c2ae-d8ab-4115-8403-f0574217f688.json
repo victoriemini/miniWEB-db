@@ -1,0 +1,11 @@
+{
+ "id": "9842c2ae-d8ab-4115-8403-f0574217f688",
+ "title": "Yogi Bear: Sandwich Stacker",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "SANDWICH STACKER PLAY GAME",
+ "genre": "puzzle"
+}

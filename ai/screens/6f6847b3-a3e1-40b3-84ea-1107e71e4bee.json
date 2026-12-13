@@ -1,0 +1,11 @@
+{
+ "id": "6f6847b3-a3e1-40b3-84ea-1107e71e4bee",
+ "title": "Mushroom Hunting",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Mushroom HUNTING",
+ "genre": "puzzle"
+}

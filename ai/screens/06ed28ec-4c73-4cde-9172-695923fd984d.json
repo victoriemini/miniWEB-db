@@ -1,0 +1,11 @@
+{
+ "id": "06ed28ec-4c73-4cde-9172-695923fd984d",
+ "title": "Tom's Trap-O-Matic",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Tom's Trap-o-matic",
+ "genre": "puzzle"
+}

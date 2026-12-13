@@ -1,0 +1,11 @@
+{
+ "id": "e17f8ddc-212d-40eb-8cca-0bf4b16cecf8",
+ "title": "Hot Wheels Battle Force 5 - Battlekey Wars: Reverb Blast",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Battlekey Wars",
+ "genre": "shooter"
+}

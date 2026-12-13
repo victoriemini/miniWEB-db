@@ -1,0 +1,11 @@
+{
+ "id": "d0114fe4-9449-56a1-7be8-ff99b563c340",
+ "title": "Scooby-Doo!: Instamatic Monsters 2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Scooby-Doo! Instamatic Monsters",
+ "genre": "adventure"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "639f2488-d288-ac85-709d-4627872b4f6f",
+ "title": "Paintcan Panic",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "PAINT CAN PANIC",
+ "genre": "coloring"
+}

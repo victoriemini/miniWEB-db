@@ -1,0 +1,11 @@
+{
+ "id": "3dadc56f-963e-49f7-9bd1-5dfd1b5ba8c3",
+ "title": "Bedrock Jackpot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Level 1",
+ "genre": "unknown"
+}

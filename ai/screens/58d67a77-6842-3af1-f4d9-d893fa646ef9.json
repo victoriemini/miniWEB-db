@@ -1,0 +1,11 @@
+{
+ "id": "58d67a77-6842-3af1-f4d9-d893fa646ef9",
+ "title": "What's Your Ed's Name?",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "WHAT'S YOUR EDS NAME?",
+ "genre": "quiz"
+}

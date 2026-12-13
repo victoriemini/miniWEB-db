@@ -1,0 +1,11 @@
+{
+ "id": "d668e7a6-1a62-350d-69b4-2c09fa2691cf",
+ "title": "Snowball Crush",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Snowball Crush",
+ "genre": "other"
+}

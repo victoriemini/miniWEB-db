@@ -1,0 +1,11 @@
+{
+ "id": "ebcac62d-32c7-ed39-3320-4ef2e7e7c819",
+ "title": "Grim's Downfall",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "grim downfall",
+ "genre": "platformer"
+}

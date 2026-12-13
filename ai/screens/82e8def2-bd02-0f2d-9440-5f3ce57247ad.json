@@ -1,0 +1,11 @@
+{
+ "id": "82e8def2-bd02-0f2d-9440-5f3ce57247ad",
+ "title": "Cartoon Snapshot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "In a city called Townsville, the action never stops. With the likes of the Powerpuff Girls as residents, each day is filled with some new adventure.\nYour job as photographer for the \"Townsville Daily\" is to catch the action on film.",
+ "genre": "unknown"
+}

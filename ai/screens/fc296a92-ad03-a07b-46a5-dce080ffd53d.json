@@ -1,0 +1,11 @@
+{
+ "id": "fc296a92-ad03-a07b-46a5-dce080ffd53d",
+ "title": "Codename Kids Next Door Quiz",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "On Friday, Dec. 6, at 10 p.m. [e/p], Cartoon Network introduces five-year-olds who are dedicated to freeing kids from the tyrannical rule of adults! To achieve their goal, they have taken numbers instead of names and formed a secret organization… The Kids Next Door!",
+ "genre": "unknown"
+}

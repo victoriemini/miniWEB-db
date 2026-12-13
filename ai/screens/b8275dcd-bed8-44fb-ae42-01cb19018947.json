@@ -1,0 +1,11 @@
+{
+ "id": "b8275dcd-bed8-44fb-ae42-01cb19018947",
+ "title": "Tom and Jerry: Create Your Own E-Card",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "E-Card Tom and Jerry, create your own E-card, start",
+ "genre": "other"
+}

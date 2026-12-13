@@ -1,0 +1,11 @@
+{
+ "id": "29bba829-0d7f-4998-b289-4ebadbfd03b3",
+ "title": "Hair Bear Super Salon Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Hair Salon",
+ "genre": "coloring"
+}

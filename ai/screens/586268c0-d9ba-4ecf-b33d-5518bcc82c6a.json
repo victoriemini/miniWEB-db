@@ -1,0 +1,11 @@
+{
+ "id": "586268c0-d9ba-4ecf-b33d-5518bcc82c6a",
+ "title": "Chronopolis",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "error",
+ "logo_visible": true,
+ "text": "Connection failed! Your game may not be loaded properly.",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "4c074214-8ef3-4551-a85d-c77e8d675431",
+ "title": "Kirby 64: The Crystal Shards",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Blue Square",
+ "genre": "other"
+}

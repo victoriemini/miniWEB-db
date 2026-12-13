@@ -1,0 +1,11 @@
+{
+ "id": "c0cb6716-b260-4b71-ad9f-e202e79f1d32",
+ "title": "Pokémon Diamond and Pearl: Breakdown Blast",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Pokémon Diamond Pearl Breakdown Blast",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "f140bc10-d51b-4429-83ef-1f2efa38f695",
+ "title": "Surf or Sink",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Emma's learning to surf! Help her stay balanced on her surfboard and ride the wave without wiping out!",
+ "genre": "sports"
+}

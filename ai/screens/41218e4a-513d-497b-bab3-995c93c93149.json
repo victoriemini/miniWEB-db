@@ -1,0 +1,11 @@
+{
+ "id": "41218e4a-513d-497b-bab3-995c93c93149",
+ "title": "Tickle Scooby!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Level 1",
+ "genre": "puzzle"
+}

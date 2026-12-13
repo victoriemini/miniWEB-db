@@ -1,0 +1,11 @@
+{
+ "id": "8bbd2d11-76e6-40c5-8252-f823b0ca1b18",
+ "title": "Beywarriors Shotgun Steel Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Zombie Attack",
+ "genre": "shooter"
+}

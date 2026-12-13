@@ -1,0 +1,11 @@
+{
+ "id": "d2d0e539-08ed-4aaf-9a7a-ff9354c70081",
+ "title": "Frosty Fight",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Frosty Fight",
+ "genre": "action"
+}

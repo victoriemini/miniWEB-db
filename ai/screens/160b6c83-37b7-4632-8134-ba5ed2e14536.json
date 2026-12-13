@@ -1,0 +1,11 @@
+{
+ "id": "160b6c83-37b7-4632-8134-ba5ed2e14536",
+ "title": "Keep it Tidy Johnny!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "KEEP IT TIDYJOHNNY!",
+ "genre": "other"
+}

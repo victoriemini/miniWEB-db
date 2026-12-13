@@ -1,0 +1,11 @@
+{
+ "id": "31e21d04-6a1b-48a6-8953-0d0eb97b2e08",
+ "title": "NBC Birthday Club: Memory Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Level 1",
+ "genre": "puzzle"
+}

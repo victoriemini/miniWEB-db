@@ -1,0 +1,11 @@
+{
+ "id": "951d240d-55ee-4b57-8bae-80b730cf7a8b",
+ "title": "Scooby-Doo!: Ghost Chaser",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Boomerang Scooby-Doo! Ghost Chaser!",
+ "genre": "adventure"
+}

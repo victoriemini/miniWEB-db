@@ -1,0 +1,11 @@
+{
+ "id": "3315dc02-119f-4d84-8e1b-3ec25cb7092c",
+ "title": "My Gym Partner's a Monkey: Monkey Mail",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "My Gym Partner's A Monkey\nMonkeys Mail\nSTART",
+ "genre": "other"
+}

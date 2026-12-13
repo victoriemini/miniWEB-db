@@ -1,0 +1,11 @@
+{
+ "id": "c1a9d8ad-5659-4853-80b3-a12a9d718232",
+ "title": "Adventure Time: Break the Worm",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Adventure Time\nBREAK THE WORM",
+ "genre": "puzzle"
+}

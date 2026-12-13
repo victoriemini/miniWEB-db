@@ -1,0 +1,11 @@
+{
+ "id": "e70da6e2-de52-4237-9aa1-5a2b1c8a39a8",
+ "title": "Harry and His Bucket Full of Dinosaurs: Put it Together",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "PUT IT TOGETHER\nChoose a Puzzle",
+ "genre": "puzzle"
+}

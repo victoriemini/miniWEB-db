@@ -1,0 +1,11 @@
+{
+ "id": "78d7f49e-c62c-92ed-6410-4b307443dba1",
+ "title": "Foster's Home for Imaginary Friends - A Friend in NEED",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "A Friend in NEED",
+ "genre": "platformer"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8919b382-82bd-47fa-baf4-90c912211787",
+ "title": "Star Wars: The Clone Wars - Galactic Battle Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Galactic Battle Game",
+ "genre": "shooter"
+}

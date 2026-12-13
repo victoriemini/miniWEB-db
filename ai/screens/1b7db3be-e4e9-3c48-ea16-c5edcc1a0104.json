@@ -1,0 +1,11 @@
+{
+ "id": "1b7db3be-e4e9-3c48-ea16-c5edcc1a0104",
+ "title": "Tag-Team Titans",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "TAG-TEAM TITANS",
+ "genre": "shooter"
+}

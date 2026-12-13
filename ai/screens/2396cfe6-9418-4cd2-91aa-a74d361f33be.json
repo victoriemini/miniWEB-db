@@ -1,0 +1,11 @@
+{
+ "id": "2396cfe6-9418-4cd2-91aa-a74d361f33be",
+ "title": "Grandpa's Limbo Logic",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Grandpa's Limbo Logic",
+ "genre": "puzzle"
+}

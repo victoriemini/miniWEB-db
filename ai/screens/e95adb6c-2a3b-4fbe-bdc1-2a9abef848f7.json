@@ -1,0 +1,11 @@
+{
+ "id": "e95adb6c-2a3b-4fbe-bdc1-2a9abef848f7",
+ "title": "The Powerpuff Girls: Target Slammin' Action",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "The Powerpuff Girls Target Slammin' Action",
+ "genre": "action"
+}

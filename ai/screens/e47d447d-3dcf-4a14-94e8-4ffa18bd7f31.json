@@ -1,0 +1,11 @@
+{
+ "id": "e47d447d-3dcf-4a14-94e8-4ffa18bd7f31",
+ "title": "Blast Zorak",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Beam",
+ "genre": "shooter"
+}

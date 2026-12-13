@@ -1,0 +1,11 @@
+{
+ "id": "e53a231a-6c2b-4913-8a17-9e0e9ca592f8",
+ "title": "Toonix: Spot the Difference",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "TOONIX spot the difference",
+ "genre": "puzzle"
+}

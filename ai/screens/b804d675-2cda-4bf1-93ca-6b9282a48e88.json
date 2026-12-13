@@ -1,0 +1,11 @@
+{
+ "id": "b804d675-2cda-4bf1-93ca-6b9282a48e88",
+ "title": "Turma da Mônica: Promo Cartoon Network",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Repita a sequência de cores jogar",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "6bdb6760-e77f-4a16-b9c1-b389c1201492",
+ "title": "Cartoon Network Coloring: Daffy Duck",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Network",
+ "genre": "coloring"
+}

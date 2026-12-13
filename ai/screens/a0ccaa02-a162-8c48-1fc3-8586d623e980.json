@@ -1,0 +1,11 @@
+{
+ "id": "a0ccaa02-a162-8c48-1fc3-8586d623e980",
+ "title": "Zap to It!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Zap to It!",
+ "genre": "shooter"
+}

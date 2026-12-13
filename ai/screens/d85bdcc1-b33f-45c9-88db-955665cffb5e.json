@@ -1,0 +1,11 @@
+{
+ "id": "d85bdcc1-b33f-45c9-88db-955665cffb5e",
+ "title": "Ben 10 Omniverse: Code Red",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "BEN 10\nCODE RED",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8e864eb5-73c3-4c46-808d-818554ec9a6f",
+ "title": "Ben 10: Create Your Own E-Card",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "BEN 10\nCREATE YOUR OWN E-CARD\nSTART",
+ "genre": "coloring"
+}

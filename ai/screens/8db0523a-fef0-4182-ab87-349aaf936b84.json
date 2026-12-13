@@ -1,0 +1,11 @@
+{
+ "id": "8db0523a-fef0-4182-ab87-349aaf936b84",
+ "title": "Batman: The Brave and the Bold - In the Heat of the Night",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Batman: In the Heat of the Night!",
+ "genre": "unknown"
+}

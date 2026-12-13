@@ -1,0 +1,11 @@
+{
+ "id": "2db64dd6-9e3d-4e3a-94f7-ac456dd23a21",
+ "title": "Romance on Ice",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Romance on Ice",
+ "genre": "puzzle"
+}

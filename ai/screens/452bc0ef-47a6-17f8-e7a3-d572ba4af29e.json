@@ -1,0 +1,11 @@
+{
+ "id": "452bc0ef-47a6-17f8-e7a3-d572ba4af29e",
+ "title": "Ben 10: Alien Maker",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Welcome to BEN10 ALIEN MAKER",
+ "genre": "other"
+}

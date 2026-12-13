@@ -1,0 +1,11 @@
+{
+ "id": "50e7d013-66b3-4b01-9782-15bccd69e9d5",
+ "title": "Cartoon Network Coloring: Space Ghost",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "ART NETWORK",
+ "genre": "coloring"
+}

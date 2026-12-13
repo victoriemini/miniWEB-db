@@ -1,0 +1,11 @@
+{
+ "id": "13e608b7-75c4-4f82-97f2-4e09efc768bc",
+ "title": "Galactic Champions",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Ben 10 Galactic Champions",
+ "genre": "unknown"
+}

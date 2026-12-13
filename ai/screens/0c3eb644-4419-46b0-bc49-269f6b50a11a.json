@@ -1,0 +1,11 @@
+{
+ "id": "0c3eb644-4419-46b0-bc49-269f6b50a11a",
+ "title": "Adventure Time: Righteous Quest 2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Shmozowz! You can earn awesome badges just for playing games.\nIt's easy. Check there to find out how to get each badae.",
+ "genre": "unknown"
+}

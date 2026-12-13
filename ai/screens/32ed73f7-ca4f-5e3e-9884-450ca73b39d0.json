@@ -1,0 +1,11 @@
+{
+ "id": "32ed73f7-ca4f-5e3e-9884-450ca73b39d0",
+ "title": "Snowfort Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "PICK 1 OR 2 PLAYER GAME\n1 PLAYER\n2 PLAYER",
+ "genre": "unknown"
+}

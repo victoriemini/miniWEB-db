@@ -1,0 +1,11 @@
+{
+ "id": "0acbb0b5-c6a9-849f-9651-0d67a2cf4500",
+ "title": "Park Strikers",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Park Strikers",
+ "genre": "sports"
+}

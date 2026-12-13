@@ -1,0 +1,11 @@
+{
+ "id": "72d74972-304e-4ab1-a175-9461e21dc32a",
+ "title": "Looney Tunes Active! Basketball",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Looney Tunes Basketball",
+ "genre": "sports"
+}

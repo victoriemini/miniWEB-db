@@ -1,0 +1,11 @@
+{
+ "id": "e46f754a-13f3-4e2f-9a65-92d7d6a9d020",
+ "title": "The Haunted Mansion",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "The Haunted Mansion",
+ "genre": "adventure"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "890ba399-97a6-4063-8eb0-1e922d3e366c",
+ "title": "Aniluxe Animator (Courage, Mojo Jojo, Tweety)",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Aniluxe",
+ "genre": "unknown"
+}

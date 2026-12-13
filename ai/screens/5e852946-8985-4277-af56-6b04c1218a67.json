@@ -1,0 +1,11 @@
+{
+ "id": "5e852946-8985-4277-af56-6b04c1218a67",
+ "title": "Fashion Face Off",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Welcome to the official BETA test demo for 'Fashion Face-Off!' A Beta Test is not a finished game. It’s only used to test out parts of a game to see if they work well or not. I need your help with this game. I want to know if it is too easy, too hard, you find any problems with it, or any ideas you have for it. Post any info you have on the forums in the 'Fashion Face-Off' section! Now remember, this is only a test! If you want instructions, press the button below. Otherwise, click the green button at the bottom of the screen to start the game!",
+ "genre": "dress-up"
+}

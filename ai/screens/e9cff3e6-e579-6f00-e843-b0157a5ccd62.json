@@ -1,0 +1,11 @@
+{
+ "id": "e9cff3e6-e579-6f00-e843-b0157a5ccd62",
+ "title": "Scooby Trap",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Scooby Trap PLAY",
+ "genre": "puzzle"
+}

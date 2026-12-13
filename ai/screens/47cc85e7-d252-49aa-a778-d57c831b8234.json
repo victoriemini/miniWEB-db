@@ -1,0 +1,11 @@
+{
+ "id": "47cc85e7-d252-49aa-a778-d57c831b8234",
+ "title": "Ben 10 Alien Force: Alien Attack",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Play All 10 Alien Battle Games\nCollect all 10 mini figures and complete all levels to unlock a bonus game",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "08889b09-296e-8941-c7b2-d232e7abe4a6",
+ "title": "Sylvester and Tweety: Ski-Daddle!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Instructions\nHit the slopes and help Sylvester catch Tweety!\nUse the left and right arrow keys to help Sylvester avoid obstacles. You can use the space bar, which makes Sylvester jump. The up arrow speeds him down; the down arrow slows him down.",
+ "genre": "platformer"
+}

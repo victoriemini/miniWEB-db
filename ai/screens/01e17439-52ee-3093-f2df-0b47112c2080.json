@@ -1,0 +1,11 @@
+{
+ "id": "01e17439-52ee-3093-f2df-0b47112c2080",
+ "title": "Chaos Tag",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Chaos Tag",
+ "genre": "sports"
+}

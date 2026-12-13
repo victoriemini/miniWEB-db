@@ -1,0 +1,11 @@
+{
+ "id": "fc9d2cca-bc33-79bf-77ad-6e634e01b25c",
+ "title": "Scooby-Doo: Castle Hassle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Scooby-Doo Castle Hassle",
+ "genre": "puzzle"
+}

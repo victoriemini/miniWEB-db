@@ -1,0 +1,11 @@
+{
+ "id": "16bfd136-50ca-73ce-dae4-bc6eb14b264a",
+ "title": "Ed, Edd n Eddy: Jawbreaker Mine",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ed, Edd n Eddy Jawbreaker Mine",
+ "genre": "platformer"
+}

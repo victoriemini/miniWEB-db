@@ -1,0 +1,11 @@
+{
+ "id": "55540d8e-8821-44a6-ba39-67aa0b9b5541",
+ "title": "Cartoon Network Puzzles: Adventure Time",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "CN Puzzles",
+ "genre": "puzzle"
+}

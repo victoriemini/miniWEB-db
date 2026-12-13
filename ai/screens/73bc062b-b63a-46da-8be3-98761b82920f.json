@@ -1,0 +1,11 @@
+{
+ "id": "73bc062b-b63a-46da-8be3-98761b82920f",
+ "title": "Dragon Ball Z Tournament",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Dragon Ball Z Tournament",
+ "genre": "fighting"
+}

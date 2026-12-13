@@ -1,0 +1,11 @@
+{
+ "id": "c1a97d61-7713-4022-b3e6-93f1c6f6b5b9",
+ "title": "Teen Titans: One-on-One",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Teen Titans One-on-One",
+ "genre": "unknown"
+}

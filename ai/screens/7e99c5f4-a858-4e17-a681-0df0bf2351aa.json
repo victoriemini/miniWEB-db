@@ -1,0 +1,11 @@
+{
+ "id": "7e99c5f4-a858-4e17-a681-0df0bf2351aa",
+ "title": "Time Squad: Time Twister",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Time Squad Time Twister",
+ "genre": "shooter"
+}

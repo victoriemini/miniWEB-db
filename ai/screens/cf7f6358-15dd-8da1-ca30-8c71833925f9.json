@@ -1,0 +1,11 @@
+{
+ "id": "cf7f6358-15dd-8da1-ca30-8c71833925f9",
+ "title": "Scooby-Doo!: Crystal Cove Online",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Scooby-Doo! Crystal Cove Online",
+ "genre": "unknown"
+}

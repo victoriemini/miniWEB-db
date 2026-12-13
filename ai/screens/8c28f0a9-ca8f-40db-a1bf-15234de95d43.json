@@ -1,0 +1,11 @@
+{
+ "id": "8c28f0a9-ca8f-40db-a1bf-15234de95d43",
+ "title": "Boomerang Memory Tooner",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Memory Tooner",
+ "genre": "puzzle"
+}

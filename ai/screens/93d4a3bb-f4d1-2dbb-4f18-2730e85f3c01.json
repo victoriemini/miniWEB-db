@@ -1,0 +1,11 @@
+{
+ "id": "93d4a3bb-f4d1-2dbb-4f18-2730e85f3c01",
+ "title": "Ed, Edd n Eddy: Spin Stadium",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ed, Edd n Eddy Spin Stadium",
+ "genre": "sports"
+}

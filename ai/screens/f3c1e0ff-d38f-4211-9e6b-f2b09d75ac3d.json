@@ -1,0 +1,11 @@
+{
+ "id": "f3c1e0ff-d38f-4211-9e6b-f2b09d75ac3d",
+ "title": "Mobile Suit Gundam Wing: Wing Assault",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": false,
+ "text": "Tireze and his army of mobile do's are aboard the space station Libra preparing to destroy Earth. You before the Five Gundam warriors destroy Libra before Tireze and his minions get to Earth.\n\nMove the Gundams across the battle's grid toward the enemy's space station while protecting Earth from the invaders. When you confront the enemy in battle you will need to choose a weapon and decide to attack or defend.\n\nChoose wisely and good luck!",
+ "genre": "shooter"
+}

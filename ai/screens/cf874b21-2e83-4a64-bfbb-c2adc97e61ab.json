@@ -1,0 +1,11 @@
+{
+ "id": "cf874b21-2e83-4a64-bfbb-c2adc97e61ab",
+ "title": "Cartoon Network Coloring: Quick Draw McGraw",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Wild West Showdown",
+ "genre": "shooter"
+}

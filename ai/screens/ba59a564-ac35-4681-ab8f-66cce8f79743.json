@@ -1,0 +1,11 @@
+{
+ "id": "ba59a564-ac35-4681-ab8f-66cce8f79743",
+ "title": "Johnny Bravo's Lunch Line!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Rules - It’s the lunch hour and Johnny Bravo is in charge of serving the hungry crowd! Use your up/down arrow keys to move Johnny and press the [space] bar key to serve a tray to the counter before they reach Johnny. Be sure not to send a lunch tray down an empty counter! You’ll have 2 tries to complete all 2 levels. Good Luck!",
+ "genre": "puzzle"
+}

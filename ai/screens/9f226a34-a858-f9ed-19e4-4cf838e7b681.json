@@ -1,0 +1,11 @@
+{
+ "id": "9f226a34-a858-f9ed-19e4-4cf838e7b681",
+ "title": "Solar Wind",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Solar Wind",
+ "genre": "other"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8ad8726a-30d8-470f-8471-d9b038cd6a6c",
+ "title": "¡Lucha Caliente!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "loading",
+ "logo_visible": true,
+ "text": "Loading...",
+ "genre": "unknown"
+}

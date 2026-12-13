@@ -1,0 +1,11 @@
+{
+ "id": "92a8fb40-64ad-8699-e747-580b980821e3",
+ "title": "Savage Pursuit",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Savage Pursuit",
+ "genre": "shooter"
+}

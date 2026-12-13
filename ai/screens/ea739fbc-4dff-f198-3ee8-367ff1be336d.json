@@ -1,0 +1,11 @@
+{
+ "id": "ea739fbc-4dff-f198-3ee8-367ff1be336d",
+ "title": "Downhill Derby",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "KND - Kids Next Door Downhill Derby",
+ "genre": "racing"
+}

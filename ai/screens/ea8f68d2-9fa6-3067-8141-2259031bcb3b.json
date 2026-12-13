@@ -1,0 +1,11 @@
+{
+ "id": "ea8f68d2-9fa6-3067-8141-2259031bcb3b",
+ "title": "Storm Hawks: Squadron XL",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Storm Hawks Squadron XL",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "5adf87fc-7bf1-4932-9bed-4e2f77a96480",
+ "title": "Johnny English: Endurance",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Johnny English Endurance",
+ "genre": "unknown"
+}

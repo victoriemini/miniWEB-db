@@ -1,0 +1,11 @@
+{
+ "id": "a43746c7-fcfa-42bc-9067-72018f6dbf33",
+ "title": "Capri Sun Roarin' Waters: Bend the End Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CAPRISUN ROARIN' WATERS VIDEO ADVENTURE Click on a video to start!",
+ "genre": "interactive video"
+}

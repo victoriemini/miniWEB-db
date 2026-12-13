@@ -1,0 +1,11 @@
+{
+ "id": "67bd2b7d-1df1-44ec-b5e9-7ade498307d3",
+ "title": "ThunderCats: Tree of the Ancients",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "ThunderCats Tree of the Ancients",
+ "genre": "action"
+}

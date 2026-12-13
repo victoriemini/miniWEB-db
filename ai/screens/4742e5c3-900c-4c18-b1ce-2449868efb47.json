@@ -1,0 +1,11 @@
+{
+ "id": "4742e5c3-900c-4c18-b1ce-2449868efb47",
+ "title": "Powerpuff Girls: Robot Madness",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Powerpuff Girls Robot Madness",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "d10abeb8-84de-4132-ae3f-7808e5567a94",
+ "title": "Fellowship of the Things",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Fellowship of the Things",
+ "genre": "unknown"
+}

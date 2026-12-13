@@ -1,0 +1,11 @@
+{
+ "id": "95c69982-2fc3-4b1e-ace5-923c69ce388c",
+ "title": "Looney Tunes Active! Slalom",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "slalom",
+ "genre": "sports"
+}

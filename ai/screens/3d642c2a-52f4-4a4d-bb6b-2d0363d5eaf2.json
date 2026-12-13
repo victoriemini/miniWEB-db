@@ -1,0 +1,11 @@
+{
+ "id": "3d642c2a-52f4-4a4d-bb6b-2d0363d5eaf2",
+ "title": "Blind Finned 2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Blind Finned 2",
+ "genre": "unknown"
+}

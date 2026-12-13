@@ -1,0 +1,11 @@
+{
+ "id": "9e98dda2-de77-4718-bf49-9c8efc12fcaf",
+ "title": "Dexter's Laboratory: Calculator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Network LA.com",
+ "genre": "puzzle"
+}

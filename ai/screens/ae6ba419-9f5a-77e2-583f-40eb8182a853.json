@@ -1,0 +1,11 @@
+{
+ "id": "ae6ba419-9f5a-77e2-583f-40eb8182a853",
+ "title": "Ben 10: Omnitrix Unleashed",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ben 10 Omnitrix Unleashed",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ac291d3a-08a6-4958-9fb1-15ccf8eb632e",
+ "title": "Get Animated Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "THE GET ANIMATED TOUR IS HERE!",
+ "genre": "unknown"
+}

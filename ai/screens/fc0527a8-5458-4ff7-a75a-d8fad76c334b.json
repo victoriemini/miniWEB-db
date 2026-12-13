@@ -1,0 +1,11 @@
+{
+ "id": "fc0527a8-5458-4ff7-a75a-d8fad76c334b",
+ "title": "Ben 10 Omniverse: Galactic Monsters Collection",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ben 10 Galactic Monsters Collection",
+ "genre": "gameplay"
+}

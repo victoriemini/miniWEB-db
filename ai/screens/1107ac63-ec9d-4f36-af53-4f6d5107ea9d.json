@@ -1,0 +1,11 @@
+{
+ "id": "1107ac63-ec9d-4f36-af53-4f6d5107ea9d",
+ "title": "Funk Box",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Funk Box",
+ "genre": "unknown"
+}

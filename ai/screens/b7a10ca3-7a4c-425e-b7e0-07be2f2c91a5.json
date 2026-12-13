@@ -1,0 +1,11 @@
+{
+ "id": "b7a10ca3-7a4c-425e-b7e0-07be2f2c91a5",
+ "title": "The Jetsons: Longshot Golf",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Game",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "f742f163-14be-289b-4712-ce44e63a7132",
+ "title": "Splash Master",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "SPLASH MASTER",
+ "genre": "puzzle"
+}

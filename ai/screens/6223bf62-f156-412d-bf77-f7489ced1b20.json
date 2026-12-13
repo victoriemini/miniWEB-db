@@ -1,0 +1,11 @@
+{
+ "id": "6223bf62-f156-412d-bf77-f7489ced1b20",
+ "title": "Firehouse Tales: Coloring Book",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "FIREHOUSE TALES",
+ "genre": "coloring"
+}

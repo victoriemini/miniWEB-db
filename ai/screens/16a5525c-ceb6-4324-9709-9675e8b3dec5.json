@@ -1,0 +1,11 @@
+{
+ "id": "16a5525c-ceb6-4324-9709-9675e8b3dec5",
+ "title": "Atomic Betty and the Space Invaders",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Atomic Betty and the Space Invaders",
+ "genre": "shooter"
+}

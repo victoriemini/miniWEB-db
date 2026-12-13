@@ -1,0 +1,11 @@
+{
+ "id": "97e4d435-465f-416d-9236-93eb505363d5",
+ "title": "Gravity Z",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Gravity Z",
+ "genre": "platformer"
+}

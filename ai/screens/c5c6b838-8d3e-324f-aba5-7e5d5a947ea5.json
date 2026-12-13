@@ -1,0 +1,11 @@
+{
+ "id": "c5c6b838-8d3e-324f-aba5-7e5d5a947ea5",
+ "title": "Hong Kong Phooey: Mahjong",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Hong Kong Phoey Mahjong",
+ "genre": "puzzle"
+}

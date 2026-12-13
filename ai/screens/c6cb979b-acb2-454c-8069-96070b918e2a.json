@@ -1,0 +1,11 @@
+{
+ "id": "c6cb979b-acb2-454c-8069-96070b918e2a",
+ "title": "Duck Dodgers Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Urgent Message: Martian attack imminent! Report back next week to play!",
+ "genre": "shooter"
+}

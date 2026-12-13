@@ -1,0 +1,11 @@
+{
+ "id": "6b81082e-fec4-4f5e-837f-843502722873",
+ "title": "Cartoon Network / Hasbro Nerf Rapid Strike CS-18",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "NERF Rapidstrike CS-18",
+ "genre": "shooter"
+}

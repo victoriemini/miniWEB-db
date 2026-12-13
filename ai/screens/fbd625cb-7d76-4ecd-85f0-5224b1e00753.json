@@ -1,0 +1,11 @@
+{
+ "id": "fbd625cb-7d76-4ecd-85f0-5224b1e00753",
+ "title": "Robotic Birthday",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Robotic BIRTHDAY",
+ "genre": "unknown"
+}

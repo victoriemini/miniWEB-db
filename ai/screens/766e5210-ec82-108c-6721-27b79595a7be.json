@@ -1,0 +1,11 @@
+{
+ "id": "766e5210-ec82-108c-6721-27b79595a7be",
+ "title": "Crazy Experiment",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Crazy Experiment, Dee Dee has broken into Dexter’s Lab and messed up his experiment. Help Dexter put it back together before the goo spills. Use the pieces given to connect the tubes. You must pass through each special glass brick. If a mess gets in your way, use the chemical beaker to evaporate the mess. Extra points are given for speed, passing corner tiles or making a loop.",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "a8539aab-aac6-4427-9c82-9cc6215e4cb1",
+ "title": "The Flintstones: Paint a Picture",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Paint a Picture",
+ "genre": "coloring"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "0db9cb87-c455-4f9a-b9a7-35ed8ac2280d",
+ "title": "Scooby-Doo Lost His Track",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Scooby Doo Lost His Track",
+ "genre": "adventure"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "a4392551-9e8c-4ef8-9c2b-ffca9b9d88c6",
+ "title": "The Flintstones: Matching Pairs",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "The Flintstones Matching Pairs",
+ "genre": "quiz"
+}

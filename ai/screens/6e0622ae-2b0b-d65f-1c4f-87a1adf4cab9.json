@@ -1,0 +1,11 @@
+{
+ "id": "6e0622ae-2b0b-d65f-1c4f-87a1adf4cab9",
+ "title": "Cartoon Cove Mini Golf",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Cove Mini Golf",
+ "genre": "sports"
+}

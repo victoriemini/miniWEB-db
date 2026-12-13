@@ -1,0 +1,11 @@
+{
+ "id": "d5836df9-f268-44c3-abd6-a00cc27cc0e7",
+ "title": "Battle Bowlers",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Battle Bowlers",
+ "genre": "sports"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "75fdc6cc-8a76-51f9-9e46-8159ac569fc1",
+ "title": "Ben 10 Sliders",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Ben 10 Sliders",
+ "genre": "gameplay"
+}

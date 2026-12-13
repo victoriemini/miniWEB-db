@@ -1,0 +1,11 @@
+{
+ "id": "a1319fa5-e8e2-4340-a6d1-37345e2cf001",
+ "title": "Turma da Mônica em Aventura no Skate",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Aventura no Skate",
+ "genre": "sports"
+}

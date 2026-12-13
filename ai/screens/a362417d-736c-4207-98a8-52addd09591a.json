@@ -1,0 +1,11 @@
+{
+ "id": "a362417d-736c-4207-98a8-52addd09591a",
+ "title": "Tom and Jerry Colour",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "TOM & JERRIE",
+ "genre": "coloring"
+}

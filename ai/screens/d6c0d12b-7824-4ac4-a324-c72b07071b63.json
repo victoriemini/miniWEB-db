@@ -1,0 +1,11 @@
+{
+ "id": "d6c0d12b-7824-4ac4-a324-c72b07071b63",
+ "title": "Ninjago: Ninja Code",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "NINJA CODE",
+ "genre": "action"
+}

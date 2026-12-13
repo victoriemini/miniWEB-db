@@ -1,0 +1,11 @@
+{
+ "id": "b5044740-972d-4124-a4fc-575f7cb21e59",
+ "title": "Adventure Time: Righteous Quest",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Adventure Time with Finn & Jake RIGHTEOUS QUEST",
+ "genre": "unknown"
+}

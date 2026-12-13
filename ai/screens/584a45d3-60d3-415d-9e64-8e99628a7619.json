@@ -1,0 +1,11 @@
+{
+ "id": "584a45d3-60d3-415d-9e64-8e99628a7619",
+ "title": "Justice League: Brink of Apokolips",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "BRINK OF APOKALYPS\nHelp the Justice League foil Darkseid’s plans to destroy the Earth!",
+ "genre": "other"
+}

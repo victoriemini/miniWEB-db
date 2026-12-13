@@ -1,0 +1,11 @@
+{
+ "id": "e8e5a101-2b43-4e90-b3d5-16b1cc1c7aea",
+ "title": "Toonami Sketchbook",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Toonami Sketchbooks",
+ "genre": "coloring"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ed1a1c4e-6462-4349-b208-eff8409099a3",
+ "title": "PetiZoo Lala: Laberinto",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Pet Zoo Lala Laberinto",
+ "genre": "puzzle"
+}

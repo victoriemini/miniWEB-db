@@ -1,0 +1,11 @@
+{
+ "id": "116a8dcd-697f-4291-b57f-ae283e925f47",
+ "title": "Drillionaire",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "START",
+ "genre": "puzzle"
+}

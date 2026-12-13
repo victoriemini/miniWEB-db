@@ -1,0 +1,11 @@
+{
+ "id": "5ac8012f-6e15-db94-e5bf-6546142600dd",
+ "title": "Cartoon Network: Ready, IM, Fire!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Ready I'm Fire!",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "1ed8284b-83f0-4f43-b0f9-cbb41040dc3b",
+ "title": "Calling All Titans!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Calling All Titans!",
+ "genre": "action"
+}

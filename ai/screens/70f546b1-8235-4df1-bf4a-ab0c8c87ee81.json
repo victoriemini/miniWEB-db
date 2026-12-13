@@ -1,0 +1,11 @@
+{
+ "id": "70f546b1-8235-4df1-bf4a-ab0c8c87ee81",
+ "title": "LEGO Ninjago: The Four Paths",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "NINJAGO",
+ "genre": "unknown"
+}

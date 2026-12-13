@@ -1,0 +1,11 @@
+{
+ "id": "88c470f2-ca88-46cd-bb04-0be13445df0e",
+ "title": "Looney Tunes Futbol Frenzy",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Looney Tunes Football Frenzy",
+ "genre": "sports"
+}

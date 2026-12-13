@@ -1,0 +1,11 @@
+{
+ "id": "cb5f946e-98c4-45c3-b0fa-ca96ea203ba0",
+ "title": "Tickle-U Play Timer",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "00:00\nSET | START\nPLAY TIMER",
+ "genre": "unknown"
+}

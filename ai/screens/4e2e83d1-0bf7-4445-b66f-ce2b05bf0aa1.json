@@ -1,0 +1,11 @@
+{
+ "id": "4e2e83d1-0bf7-4445-b66f-ce2b05bf0aa1",
+ "title": "The Laughing Cow: Bungee Dippin' Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "BUNGEE DIPPIN' GAME\ninstructions let's play!",
+ "genre": "unknown"
+}

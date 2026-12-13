@@ -1,0 +1,11 @@
+{
+ "id": "33617b32-db39-3576-44a6-a4bcad3e5b47",
+ "title": "Codename: Kids Next Door - Flight of the Hamsters",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Flight of the Hamsters",
+ "genre": "unknown"
+}

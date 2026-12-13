@@ -1,0 +1,11 @@
+{
+ "id": "dcc24a62-c4ee-41b5-94ad-7855ad554828",
+ "title": "Cartoon Network Puzzles: Ben 10 #2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Cartoon Network Puzzles Click on a thumbnail to start a puzzle.",
+ "genre": "puzzle"
+}

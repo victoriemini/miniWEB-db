@@ -1,0 +1,11 @@
+{
+ "id": "653fdb8d-260e-45be-8ef1-db75fb4d166b",
+ "title": "Cartoon Network Coloring: Yogi Bear",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Cartoon Network",
+ "genre": "coloring"
+}

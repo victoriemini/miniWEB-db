@@ -1,0 +1,11 @@
+{
+ "id": "898b3510-0e73-4d6b-a75c-e2d29a93bfdd",
+ "title": "Regular Show: Battle of the Behemoths",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "BATTLE OF THE BEHEMOTH",
+ "genre": "shooter"
+}

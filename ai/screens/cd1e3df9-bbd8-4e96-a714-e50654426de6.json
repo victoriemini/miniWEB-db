@@ -1,0 +1,11 @@
+{
+ "id": "cd1e3df9-bbd8-4e96-a714-e50654426de6",
+ "title": "Courage the Cowardly Dog: Slide Puzzler",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "COURAGE THE COWARDLY DOG\nSLIDE PUZZLER\nSTART",
+ "genre": "puzzle"
+}

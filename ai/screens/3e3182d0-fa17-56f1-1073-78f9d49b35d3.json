@@ -1,0 +1,11 @@
+{
+ "id": "3e3182d0-fa17-56f1-1073-78f9d49b35d3",
+ "title": "Lemon Break",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Adventure Time Lemon Break",
+ "genre": "other"
+}

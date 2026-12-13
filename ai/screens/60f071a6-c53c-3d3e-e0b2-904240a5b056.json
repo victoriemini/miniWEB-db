@@ -1,0 +1,11 @@
+{
+ "id": "60f071a6-c53c-3d3e-e0b2-904240a5b056",
+ "title": "Zom-B-Gone!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "ZOM-B-GONE!",
+ "genre": "shooter"
+}

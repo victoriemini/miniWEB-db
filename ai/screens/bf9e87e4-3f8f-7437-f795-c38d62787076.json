@@ -1,0 +1,11 @@
+{
+ "id": "bf9e87e4-3f8f-7437-f795-c38d62787076",
+ "title": "Mid-Flight Snack",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Mid-Flight Snack",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "67fff6f6-1948-4e2e-8b75-a20b06f3b5ef",
+ "title": "Reveal",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "0:00",
+ "genre": "puzzle"
+}

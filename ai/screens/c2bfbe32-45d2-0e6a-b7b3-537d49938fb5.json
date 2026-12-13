@@ -1,0 +1,11 @@
+{
+ "id": "c2bfbe32-45d2-0e6a-b7b3-537d49938fb5",
+ "title": "Candy Factory",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "PLAY\nINSTRUCTIONS",
+ "genre": "shooter"
+}

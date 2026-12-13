@@ -1,0 +1,11 @@
+{
+ "id": "7a605cc1-918e-4776-8371-d860e1d45a8f",
+ "title": "Duel of the Duplicates",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Duel of The Duplicates",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "894592f2-456d-1fda-ab73-cbd061be3435",
+ "title": "Scooby-Doo and the Creepy Castle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Scooby-Doo and the Creepy Castle",
+ "genre": "adventure"
+}

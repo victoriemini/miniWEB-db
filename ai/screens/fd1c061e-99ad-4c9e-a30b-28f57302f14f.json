@@ -1,0 +1,11 @@
+{
+ "id": "fd1c061e-99ad-4c9e-a30b-28f57302f14f",
+ "title": "Fight-O-Sphere",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Adventure Time\nFight-O-Sphere",
+ "genre": "shooter"
+}

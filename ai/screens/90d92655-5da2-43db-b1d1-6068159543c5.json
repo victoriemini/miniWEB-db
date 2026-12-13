@@ -1,0 +1,11 @@
+{
+ "id": "90d92655-5da2-43db-b1d1-6068159543c5",
+ "title": "School House Rush",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "School House Rush",
+ "genre": "platformer"
+}

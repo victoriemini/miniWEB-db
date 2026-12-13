@@ -1,0 +1,11 @@
+{
+ "id": "9fdc5b9f-b484-434f-bbb3-85e76f04ca72",
+ "title": "Star Wars: The Clone Wars - Game Creator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "FRIDAYS AT 9P (E/P)\nPLAY NOW!\nBUILD NOW!",
+ "genre": "shooter"
+}

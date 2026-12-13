@@ -1,0 +1,11 @@
+{
+ "id": "d044a7e5-bb0c-4477-b6b3-b1fc181d7c18",
+ "title": "NES Classics Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "NES Classics, Game Boy Advance SP",
+ "genre": "other"
+}

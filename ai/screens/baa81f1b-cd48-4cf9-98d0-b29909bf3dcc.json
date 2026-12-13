@@ -1,0 +1,11 @@
+{
+ "id": "baa81f1b-cd48-4cf9-98d0-b29909bf3dcc",
+ "title": "Gordon the Garden Gnome: Repeat Repeat",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Gordon The Garden GNOME\nRepeat\nIf you'd like to play with a lot of help, click here\nIf you'd like to play without help, click here",
+ "genre": "unknown"
+}

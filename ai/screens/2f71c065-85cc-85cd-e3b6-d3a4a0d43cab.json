@@ -1,0 +1,11 @@
+{
+ "id": "2f71c065-85cc-85cd-e3b6-d3a4a0d43cab",
+ "title": "Ben 10 Alien Force: Forever Defense",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Ben 10 Alien Force Forever Defense",
+ "genre": "shooter"
+}

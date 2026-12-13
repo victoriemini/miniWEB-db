@@ -1,0 +1,11 @@
+{
+ "id": "4dd66e86-00d7-49dd-8aa6-cef1d9e426dd",
+ "title": "The Grim Adventures of Billy & Mandy: Bone By Bone",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "BONE BY BONE",
+ "genre": "unknown"
+}

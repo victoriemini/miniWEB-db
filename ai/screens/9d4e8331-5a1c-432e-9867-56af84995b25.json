@@ -1,0 +1,11 @@
+{
+ "id": "9d4e8331-5a1c-432e-9867-56af84995b25",
+ "title": "The Amazing World of Gumball: Jigsaw",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "The Amazing World of Gumball Jigsaw",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "a13e074f-89b9-474b-82a9-53b440522efc",
+ "title": "Cartoon Network Coloring: Wartortle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Pokémon Gotta Catch 'em All!",
+ "genre": "coloring"
+}

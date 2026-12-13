@@ -1,0 +1,11 @@
+{
+ "id": "97f44ee4-0b8e-4fc7-a75d-3a0156f13042",
+ "title": "High Flying Halloween",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "High Flying Halloween",
+ "genre": "platformer"
+}

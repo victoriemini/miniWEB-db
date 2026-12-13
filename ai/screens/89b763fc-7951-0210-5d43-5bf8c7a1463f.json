@@ -1,0 +1,11 @@
+{
+ "id": "89b763fc-7951-0210-5d43-5bf8c7a1463f",
+ "title": "Attack of the Puppybots",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Attack of the Puppybots",
+ "genre": "shooter"
+}

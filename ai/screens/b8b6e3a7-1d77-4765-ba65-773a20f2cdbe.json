@@ -1,0 +1,11 @@
+{
+ "id": "b8b6e3a7-1d77-4765-ba65-773a20f2cdbe",
+ "title": "ThunderCats: Sword of Omens",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "ThunderCats Sword of Omens",
+ "genre": "action"
+}

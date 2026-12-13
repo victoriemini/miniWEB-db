@@ -1,0 +1,11 @@
+{
+ "id": "77d8c0e9-39fb-4bb3-a87c-77470800c8e8",
+ "title": "Chowder Quiz",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Chowder",
+ "genre": "quiz"
+}

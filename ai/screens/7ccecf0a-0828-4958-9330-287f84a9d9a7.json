@@ -1,0 +1,11 @@
+{
+ "id": "7ccecf0a-0828-4958-9330-287f84a9d9a7",
+ "title": "Cartoon Network / Panini Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "ALBUM DE ABERTURA",
+ "genre": "collecting"
+}

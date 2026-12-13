@@ -1,0 +1,11 @@
+{
+ "id": "cd5d8a3f-bfa3-4e19-9b3a-a16f1cd1193f",
+ "title": "Finn & Bones",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Finn & Bones",
+ "genre": "platformer"
+}

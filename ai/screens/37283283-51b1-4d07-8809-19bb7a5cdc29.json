@@ -1,0 +1,11 @@
+{
+ "id": "37283283-51b1-4d07-8809-19bb7a5cdc29",
+ "title": "Yoda Battle Slash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "YODA BATTLE SLASH",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "410f8991-7c8b-45fb-82b7-fff0a47c1a41",
+ "title": "Samurai Jack: Aku's Ruins",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Press any key to start",
+ "genre": "unknown"
+}

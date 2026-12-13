@@ -1,0 +1,11 @@
+{
+ "id": "b23d3cc0-8504-446c-92e1-20e60d0954c3",
+ "title": "Leapin' Ladybugs",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Leapin Ladybugs",
+ "genre": "gameplay"
+}

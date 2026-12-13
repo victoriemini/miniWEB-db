@@ -1,0 +1,11 @@
+{
+ "id": "45c47d9a-8725-42dc-b50f-a7bd3776f172",
+ "title": "Cartoon Soundboard",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Cartoon Soundboard",
+ "genre": "music game"
+}

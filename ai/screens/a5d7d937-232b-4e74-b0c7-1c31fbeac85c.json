@@ -1,0 +1,11 @@
+{
+ "id": "a5d7d937-232b-4e74-b0c7-1c31fbeac85c",
+ "title": "Johnny Test: Attack of the Killer Snowmen",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Johnny Test Attack of the Killer Snowmen",
+ "genre": "shooter"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "903f46fe-de76-4d8d-b481-d30714b7aa1e",
+ "title": "Ben 10 Invasión Alienigena Promoción",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "BEN 10: INVASIÓN ALIENÍGENA",
+ "genre": "shooter"
+}

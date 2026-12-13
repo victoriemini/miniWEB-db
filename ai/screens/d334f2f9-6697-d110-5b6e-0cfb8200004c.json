@@ -1,0 +1,11 @@
+{
+ "id": "d334f2f9-6697-d110-5b6e-0cfb8200004c",
+ "title": "Jumping Jelly Beans",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CAMP LAZIS\nJumping Jelly Beans",
+ "genre": "platformer"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "e876a739-1cf1-413f-8b99-1dd9a875ea8e",
+ "title": "Johnny English: Aviation",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Johnny English Aviation",
+ "genre": "unknown"
+}

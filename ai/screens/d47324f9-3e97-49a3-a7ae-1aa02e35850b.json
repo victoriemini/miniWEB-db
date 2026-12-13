@@ -1,0 +1,11 @@
+{
+ "id": "d47324f9-3e97-49a3-a7ae-1aa02e35850b",
+ "title": "The Jetsons: Space Soccer",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CLICK TO START and USE THE ARROW KEYS TO MANEUVER AROUND THE OBSTACLES.\nUSE THE SPACE BAR TO SHOOT. WHEN YOU ARE WITHIN SCORING DISTANCE, THE \"SHOOT\" SIGN LET'S YOU KNOW IT.\nBEWARE OF YOUR FUEL LEVELS, IT RUNS OUT RATHER QUICKLY. ...HAVE FUN! \nCLICK TO START A NEW GAME",
+ "genre": "shooter"
+}

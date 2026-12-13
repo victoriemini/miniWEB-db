@@ -1,0 +1,11 @@
+{
+ "id": "4edecda3-1998-4363-a7b4-498178c34131",
+ "title": "Help Help - It's the Hair Bear Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "What's this… Mr Peevy and Botch are on the proud again and this time they are determined to get the Hair Bear Bunch to clean up their act.",
+ "genre": "unknown"
+}

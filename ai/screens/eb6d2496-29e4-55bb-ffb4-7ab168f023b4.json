@@ -1,0 +1,11 @@
+{
+ "id": "eb6d2496-29e4-55bb-ffb4-7ab168f023b4",
+ "title": "Tom and Jerry in What's the Catch?",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Tom and Jerry in What’s the Catch?",
+ "genre": "puzzle"
+}

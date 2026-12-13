@@ -1,0 +1,11 @@
+{
+ "id": "2fa0cebf-bef4-4994-8411-2744481f6d20",
+ "title": "Penguin: Fish and Chips",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "PENGUIN\nFISH AND CHIPS\nPLAY GAME\nINSTRUCTIONS",
+ "genre": "unknown"
+}

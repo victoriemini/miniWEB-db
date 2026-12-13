@@ -1,0 +1,11 @@
+{
+ "id": "23b9e884-e577-4857-9073-70a61a3030ac",
+ "title": "Snack Attack",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Game",
+ "genre": "unknown"
+}

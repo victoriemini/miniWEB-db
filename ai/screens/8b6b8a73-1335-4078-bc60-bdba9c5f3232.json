@@ -1,0 +1,11 @@
+{
+ "id": "8b6b8a73-1335-4078-bc60-bdba9c5f3232",
+ "title": "Powerpuff Girls Z: Super Capricious",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Super Caprocious",
+ "genre": "dress-up"
+}

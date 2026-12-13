@@ -1,0 +1,11 @@
+{
+ "id": "c0adfc85-1f3b-4e17-962a-9c9a497b17da",
+ "title": "Slippery Disc",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Cyberpunk Racer",
+ "genre": "racing"
+}

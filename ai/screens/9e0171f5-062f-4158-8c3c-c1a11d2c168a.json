@@ -1,0 +1,11 @@
+{
+ "id": "9e0171f5-062f-4158-8c3c-c1a11d2c168a",
+ "title": "Big Worm",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Big Worm",
+ "genre": "unknown"
+}

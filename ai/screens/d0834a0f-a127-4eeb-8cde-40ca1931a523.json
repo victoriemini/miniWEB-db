@@ -1,0 +1,11 @@
+{
+ "id": "d0834a0f-a127-4eeb-8cde-40ca1931a523",
+ "title": "Ninjago: Spinjitzu Snakedown",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "NINJAGO Spinjitzu Snekedown PLAY",
+ "genre": "action"
+}

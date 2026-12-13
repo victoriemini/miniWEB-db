@@ -1,0 +1,11 @@
+{
+ "id": "cc8b7d0a-5f76-4733-98a2-fe4dc3f49a4a",
+ "title": "Magnetface",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Magnet Face",
+ "genre": "puzzle"
+}

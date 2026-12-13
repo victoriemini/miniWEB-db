@@ -1,0 +1,11 @@
+{
+ "id": "26c6c60a-e240-4e19-9fc5-0a8baa52ae2c",
+ "title": "Raven Mindteaser",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Teen Titans Mindteaser",
+ "genre": "puzzle"
+}

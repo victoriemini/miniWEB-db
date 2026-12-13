@@ -1,0 +1,11 @@
+{
+ "id": "60d2adae-695d-1234-e731-213c40b88fe3",
+ "title": "Meteor Mayhem!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Game started",
+ "genre": "unknown"
+}

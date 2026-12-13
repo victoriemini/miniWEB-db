@@ -1,0 +1,11 @@
+{
+ "id": "daec3d9e-dd62-15b0-71c7-b332a8defa1d",
+ "title": "Meat the Mayor",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "HERE THE MAYOR",
+ "genre": "shooter"
+}

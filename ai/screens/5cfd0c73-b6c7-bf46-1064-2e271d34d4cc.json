@@ -1,0 +1,11 @@
+{
+ "id": "5cfd0c73-b6c7-bf46-1064-2e271d34d4cc",
+ "title": "Snow Brawl 2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Snow Brawl 2",
+ "genre": "other"
+}

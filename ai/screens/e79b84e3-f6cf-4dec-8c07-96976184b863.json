@@ -1,0 +1,11 @@
+{
+ "id": "e79b84e3-f6cf-4dec-8c07-96976184b863",
+ "title": "Dragon Ball Z",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Dragon Ball Z",
+ "genre": "unknown"
+}

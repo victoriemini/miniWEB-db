@@ -1,0 +1,11 @@
+{
+ "id": "02c395e1-142e-4ee7-babf-2b3973021fa2",
+ "title": "Apple Fetch with Finn and Jake",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Apple Fetch with Finn & Jake",
+ "genre": "platformer"
+}

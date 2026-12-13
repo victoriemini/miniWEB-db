@@ -1,0 +1,11 @@
+{
+ "id": "d0f41038-de4c-bb60-c9b1-a779b569f00b",
+ "title": "I Am Weasel: Beat the Heat",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Beat the Heat Ice Cream Weasel",
+ "genre": "unknown"
+}

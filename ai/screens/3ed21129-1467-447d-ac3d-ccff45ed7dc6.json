@@ -1,0 +1,11 @@
+{
+ "id": "3ed21129-1467-447d-ac3d-ccff45ed7dc6",
+ "title": "The Banana Splits in \"Bingo Blasts Off.\"",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Go",
+ "genre": "puzzle"
+}

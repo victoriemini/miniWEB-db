@@ -1,0 +1,11 @@
+{
+ "id": "c3cc6c2e-351d-4e8f-9f19-483443e2ebb8",
+ "title": "The Powerpuff Girls: Cartoon Snapshot 2",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "In a city called Townsville, the action never stops. With the likes of the Powerpuff Girls as residents, each day is filled with some new adventure.\nYour job as photographer for the Townsville Daily is to catch the action on film.",
+ "genre": "unknown"
+}

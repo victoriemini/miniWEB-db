@@ -1,0 +1,11 @@
+{
+ "id": "9521be26-ce80-79b0-5f06-7bcf631eeb64",
+ "title": "Toy Twister",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "TOY TWISTER",
+ "genre": "racing"
+}

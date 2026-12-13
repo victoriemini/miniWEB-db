@@ -1,0 +1,11 @@
+{
+ "id": "732ee737-5f46-a3b9-50e3-50ee33fbc0b1",
+ "title": "Bus Stop Blitz",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "TIME = 7:30 AM",
+ "genre": "puzzle"
+}

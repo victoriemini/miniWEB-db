@@ -1,0 +1,11 @@
+{
+ "id": "954d847f-e893-40d0-ba60-11801764610b",
+ "title": "The Othersiders: Shudder Speed",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Shudder Speed\nCAUTION: This game might be really scary for some of you. Don't say we didn't warn you!",
+ "genre": "horror"
+}

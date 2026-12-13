@@ -1,0 +1,11 @@
+{
+ "id": "d27f0d83-fd59-4b0e-b1b1-6055c9b125f4",
+ "title": "Johnny Test: Tests of Time",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Tests of Time, Johnny Test, START, INSTRUCTIONS, LEVEL SELECT",
+ "genre": "puzzle"
+}

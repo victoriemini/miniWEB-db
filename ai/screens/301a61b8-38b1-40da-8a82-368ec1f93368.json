@@ -1,0 +1,11 @@
+{
+ "id": "301a61b8-38b1-40da-8a82-368ec1f93368",
+ "title": "O Labirinto do Blu",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "O Labirinto do Blu",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "17bdb5aa-ac10-4fd5-b504-7a04c248797f",
+ "title": "Tom and Jerry: Food Free-For-All",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Tom and Jerry Food Free-for-All",
+ "genre": "unknown"
+}

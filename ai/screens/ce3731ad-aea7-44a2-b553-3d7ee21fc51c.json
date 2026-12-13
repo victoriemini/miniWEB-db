@@ -1,0 +1,11 @@
+{
+ "id": "ce3731ad-aea7-44a2-b553-3d7ee21fc51c",
+ "title": "The Grim Adventures of Billy & Mandy: Evil Switch",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Evil Switch",
+ "genre": "action"
+}

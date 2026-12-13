@@ -1,0 +1,11 @@
+{
+ "id": "581e5044-24b7-42b2-87a6-91996e229be8",
+ "title": "Cartoon Network Coloring: Pikachu",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Pokémon\n Gotta catch 'em all!",
+ "genre": "coloring"
+}

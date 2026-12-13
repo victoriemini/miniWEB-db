@@ -1,0 +1,11 @@
+{
+ "id": "741c7b99-592e-45c5-a83c-02001763f523",
+ "title": "Peppa Pig's SwirlyGig",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "SWIRLYGIG",
+ "genre": "coloring"
+}

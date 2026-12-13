@@ -1,0 +1,11 @@
+{
+ "id": "72521668-a82d-4f48-b326-be2c55d260a0",
+ "title": "Demon Fight",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Demon Fight",
+ "genre": "shooter"
+}

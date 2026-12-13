@@ -1,0 +1,11 @@
+{
+ "id": "8db59942-c590-4cc9-a635-66009246832f",
+ "title": "Garbage Pile",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Regular Show Garbage Pile",
+ "genre": "unknown"
+}

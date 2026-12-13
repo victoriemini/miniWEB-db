@@ -1,0 +1,11 @@
+{
+ "id": "33134b7a-74e2-4ee0-9189-1aff1a7e7eb5",
+ "title": "Star Wars: The Clone Wars - Droids Over Iego",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Droids Over LEGO",
+ "genre": "shooter"
+}

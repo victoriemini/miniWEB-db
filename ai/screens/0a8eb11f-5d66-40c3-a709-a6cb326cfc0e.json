@@ -1,0 +1,11 @@
+{
+ "id": "0a8eb11f-5d66-40c3-a709-a6cb326cfc0e",
+ "title": "Regular Show: Nightmare-athon",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "REGULAR SHOW NIGHTMARE-ATHON",
+ "genre": "unknown"
+}

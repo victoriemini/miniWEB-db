@@ -1,0 +1,11 @@
+{
+ "id": "08d74909-97e9-4d85-964e-250f9b34f06b",
+ "title": "Gwen 10: Jet Ski Dash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Gwen to Jet Ski DASH",
+ "genre": "racing"
+}

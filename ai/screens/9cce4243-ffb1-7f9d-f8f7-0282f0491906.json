@@ -1,0 +1,11 @@
+{
+ "id": "9cce4243-ffb1-7f9d-f8f7-0282f0491906",
+ "title": "Cul-de-Sac Smash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CUL-DE-SAC SMASH",
+ "genre": "racing"
+}

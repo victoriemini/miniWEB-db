@@ -1,0 +1,11 @@
+{
+ "id": "671d5ab1-6d49-4675-9702-57ef8f528184",
+ "title": "Ben 10 Alien Swarm: Swarm Smash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ben 10 Alien Swarm Swarm Smash",
+ "genre": "shooter"
+}

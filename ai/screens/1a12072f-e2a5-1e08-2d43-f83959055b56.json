@@ -1,0 +1,11 @@
+{
+ "id": "1a12072f-e2a5-1e08-2d43-f83959055b56",
+ "title": "Dexter's Laboratory - Snapshot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Dexter’s Laboratory has entrusted you with his instant PhotoEye XS camera. Here’s your chance to show him what a GENIUS photographer you are. Arrange the photo you want, then snap your shot!",
+ "genre": "unknown"
+}

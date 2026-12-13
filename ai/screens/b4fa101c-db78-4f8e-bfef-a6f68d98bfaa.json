@@ -1,0 +1,11 @@
+{
+ "id": "b4fa101c-db78-4f8e-bfef-a6f68d98bfaa",
+ "title": "Cartoon Network Coloring: Bugs Bunny",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "TWO",
+ "genre": "coloring"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "b87fe3df-22e3-43dc-bb1c-56c7e4be7c4f",
+ "title": "Powerpuff Girls Z: Memory Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Powerpuff Girls Z Memory Game",
+ "genre": "memory"
+}

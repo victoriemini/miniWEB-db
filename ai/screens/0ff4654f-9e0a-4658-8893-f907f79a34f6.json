@@ -1,0 +1,11 @@
+{
+ "id": "0ff4654f-9e0a-4658-8893-f907f79a34f6",
+ "title": "Blind Fooled",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Blind Fooled",
+ "genre": "platformer"
+}

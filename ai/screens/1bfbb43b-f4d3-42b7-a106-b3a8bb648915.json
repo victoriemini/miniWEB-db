@@ -1,0 +1,11 @@
+{
+ "id": "1bfbb43b-f4d3-42b7-a106-b3a8bb648915",
+ "title": "Spore Attack",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "SPORE ATTACK",
+ "genre": "platformer"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ae3ba407-b44e-752a-46d9-ae5324225ebb",
+ "title": "Snowbrawl Fight!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "SnowBrawl Fight!",
+ "genre": "fighting"
+}

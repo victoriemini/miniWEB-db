@@ -1,0 +1,11 @@
+{
+ "id": "845305ee-ff95-46af-be88-6da0b10da343",
+ "title": "Pebbles Rock the Vault",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Peebles Rock The Vault",
+ "genre": "puzzle"
+}

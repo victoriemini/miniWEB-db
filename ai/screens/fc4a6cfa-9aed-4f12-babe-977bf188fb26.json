@@ -1,0 +1,11 @@
+{
+ "id": "fc4a6cfa-9aed-4f12-babe-977bf188fb26",
+ "title": "The Mr. Men Show: Mr. Bump Pinball",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Mr. Bump Pinball",
+ "genre": "pinball"
+}

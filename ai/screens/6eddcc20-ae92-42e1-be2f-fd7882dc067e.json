@@ -1,0 +1,11 @@
+{
+ "id": "6eddcc20-ae92-42e1-be2f-fd7882dc067e",
+ "title": "Codename: Kids Next Door Trading Card Game: KND Matching Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "KND Matching Game\nTest your matching skills! Turn over cards to find a match. Match them all to reveal a special KIDS NEXT DOOR picture",
+ "genre": "puzzle"
+}

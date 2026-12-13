@@ -1,0 +1,11 @@
+{
+ "id": "e7c0d0eb-1b7f-41df-b936-4948bd02124e",
+ "title": "Third Rock Rescue",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Third Rock Rescue",
+ "genre": "action"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ae74be98-6d0f-4019-a9b6-aadcfde1ba3d",
+ "title": "George of the Jungle: Swingin' Kingdom",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "George of the Jungle, Swingin' Kingdom, PLAY",
+ "genre": "platformer"
+}

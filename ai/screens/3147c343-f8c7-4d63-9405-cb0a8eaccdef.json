@@ -1,0 +1,11 @@
+{
+ "id": "3147c343-f8c7-4d63-9405-cb0a8eaccdef",
+ "title": "Cartoon Network Coloring: Roadrunner",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Looney Tunes",
+ "genre": "coloring"
+}

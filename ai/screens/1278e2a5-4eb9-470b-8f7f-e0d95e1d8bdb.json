@@ -1,0 +1,11 @@
+{
+ "id": "1278e2a5-4eb9-470b-8f7f-e0d95e1d8bdb",
+ "title": "Looney Tunes: The Rock Climb",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Looney Tunes Rock Climb",
+ "genre": "platformer"
+}

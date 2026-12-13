@@ -1,0 +1,11 @@
+{
+ "id": "83aabd29-6ae2-494c-abed-a552e9c4e938",
+ "title": "The Powerpuff Girls Movie: Mashi-Mojo",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "MASHI-MOJO",
+ "genre": "unknown"
+}

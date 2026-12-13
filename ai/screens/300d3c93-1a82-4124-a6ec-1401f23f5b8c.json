@@ -1,0 +1,11 @@
+{
+ "id": "300d3c93-1a82-4124-a6ec-1401f23f5b8c",
+ "title": "3M Nexcare",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Play It Safe\nSEE IF YOU CAN FIND THE UNSAFE ACTIVITIES AND HELP LEARN HOW TO BE SAFER IN THE PARK!",
+ "genre": "educational"
+}

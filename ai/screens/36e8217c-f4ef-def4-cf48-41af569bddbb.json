@@ -1,0 +1,11 @@
+{
+ "id": "36e8217c-f4ef-def4-cf48-41af569bddbb",
+ "title": "Simply Smashing",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Simply Smashing",
+ "genre": "unknown"
+}

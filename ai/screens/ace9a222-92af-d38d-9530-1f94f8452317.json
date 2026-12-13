@@ -1,0 +1,11 @@
+{
+ "id": "ace9a222-92af-d38d-9530-1f94f8452317",
+ "title": "Scooby-Doo! Downhill Dash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Scooby-Doo! Downhill Dash",
+ "genre": "racing"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "daf0aa94-ed2b-43bb-bf7a-2d77f9a69c3a",
+ "title": "Dragon Ball Z: Mission to Namek",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Space Invaders",
+ "genre": "shooter"
+}

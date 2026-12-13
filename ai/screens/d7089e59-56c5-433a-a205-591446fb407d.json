@@ -1,0 +1,11 @@
+{
+ "id": "d7089e59-56c5-433a-a205-591446fb407d",
+ "title": "Barista Star",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Barista Star",
+ "genre": "puzzle"
+}

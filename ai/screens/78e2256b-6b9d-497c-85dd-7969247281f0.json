@@ -1,0 +1,11 @@
+{
+ "id": "78e2256b-6b9d-497c-85dd-7969247281f0",
+ "title": "Roller Ghoster Ride",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Roller Ghost Ride",
+ "genre": "racing"
+}

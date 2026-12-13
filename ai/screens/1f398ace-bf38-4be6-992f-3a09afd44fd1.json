@@ -1,0 +1,11 @@
+{
+ "id": "1f398ace-bf38-4be6-992f-3a09afd44fd1",
+ "title": "Little Robots: Picture Pairs",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Little Boogys, Picture Pairs, If you’d like to play with a lot of help, click here. If you’d like to play without help, click here.",
+ "genre": "educational"
+}

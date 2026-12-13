@@ -1,0 +1,11 @@
+{
+ "id": "66b1624a-ba48-40d1-8604-aff78e285ff1",
+ "title": "Super Cat Climber",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CAPRISUN ROARIN' WATERS\nSUPER CAT CLIMBER\nHow high can you climb?",
+ "genre": "platformer"
+}

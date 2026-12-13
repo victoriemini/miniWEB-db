@@ -1,0 +1,11 @@
+{
+ "id": "7ef1f155-9a9f-44d8-b00f-58349532af24",
+ "title": "The Jetsons: Paint A Picture",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Hai să picțăm",
+ "genre": "coloring"
+}

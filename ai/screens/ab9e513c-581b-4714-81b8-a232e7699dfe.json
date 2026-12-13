@@ -1,0 +1,11 @@
+{
+ "id": "ab9e513c-581b-4714-81b8-a232e7699dfe",
+ "title": "Total Drama Action: Braaains!!!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "BRAAINS!!!",
+ "genre": "shooter"
+}

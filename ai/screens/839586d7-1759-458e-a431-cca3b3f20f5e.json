@@ -1,0 +1,11 @@
+{
+ "id": "839586d7-1759-458e-a431-cca3b3f20f5e",
+ "title": "Pebbles Up Up Up",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Team Pebbles UP UP UP",
+ "genre": "puzzle"
+}

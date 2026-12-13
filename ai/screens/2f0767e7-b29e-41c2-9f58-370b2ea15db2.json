@@ -1,0 +1,11 @@
+{
+ "id": "2f0767e7-b29e-41c2-9f58-370b2ea15db2",
+ "title": "Holiday Hero Match-Up",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "HOLIDAY HERO MATCH-UP",
+ "genre": "match-up"
+}

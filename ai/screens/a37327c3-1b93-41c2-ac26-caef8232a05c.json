@@ -1,0 +1,11 @@
+{
+ "id": "a37327c3-1b93-41c2-ac26-caef8232a05c",
+ "title": "Yoko! Jakamoko! Toto! Chase 'N' Trace",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Chase N' Trace",
+ "genre": "unknown"
+}

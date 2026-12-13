@@ -1,0 +1,11 @@
+{
+ "id": "43b00971-67e7-9425-49b0-40c140846665",
+ "title": "Foster's Home for Imaginary Friends Quiz",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Foster's Home for Imaginary Friends",
+ "genre": "unknown"
+}

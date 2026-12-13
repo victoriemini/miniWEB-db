@@ -1,0 +1,11 @@
+{
+ "id": "b43a1aef-6466-4486-9d40-7d57504f896c",
+ "title": "Class Spirits",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Class Spirits",
+ "genre": "unknown"
+}

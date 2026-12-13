@@ -1,0 +1,11 @@
+{
+ "id": "f56c7915-0417-fba0-89fe-510c273400b6",
+ "title": "Ed, Edd n Eddy in Kart Attack!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Ed, Edd n Eddy in Kart Attack!",
+ "genre": "racing"
+}

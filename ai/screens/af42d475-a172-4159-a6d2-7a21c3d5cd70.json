@@ -1,0 +1,11 @@
+{
+ "id": "af42d475-a172-4159-a6d2-7a21c3d5cd70",
+ "title": "Boomerang Pet Parlour",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Welcome to the Boomerang Pet Parlour\nDress up Boomerang’s Virtual Puppy in silly hats or funny shoes in our CUSTOMIZE room and send a photo to a friend.\nOr if you think he needs a bit of a wash and a haircut, check out the GROOMING room instead.",
+ "genre": "dress-up"
+}

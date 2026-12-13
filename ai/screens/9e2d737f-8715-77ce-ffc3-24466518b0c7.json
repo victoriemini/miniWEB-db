@@ -1,0 +1,11 @@
+{
+ "id": "9e2d737f-8715-77ce-ffc3-24466518b0c7",
+ "title": "Lunchroom Rumble",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Lunchroom Rumble",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "9690f814-006d-4660-a988-91c8f8a8c59a",
+ "title": "Courage the Cowardly Dog: Calculator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CartoonNetwork LA.com",
+ "genre": "quiz"
+}

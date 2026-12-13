@@ -1,0 +1,11 @@
+{
+ "id": "6ddf4c98-3ed9-6e88-ae8e-a8ce1e98554f",
+ "title": "Johnny Bravo: Bad Hair Day",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Johnny Bravo Bad Hair Day",
+ "genre": "dress-up"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "2de5be6f-3783-4cca-4d30-f9dbf1b02604",
+ "title": "Scooby-Doo: Mine Madness",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Scooby-Doo Mine Madness",
+ "genre": "adventure"
+}

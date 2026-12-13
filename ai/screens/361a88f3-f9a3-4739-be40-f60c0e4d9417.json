@@ -1,0 +1,11 @@
+{
+ "id": "361a88f3-f9a3-4739-be40-f60c0e4d9417",
+ "title": "Pizzageddon: The Search for Larry",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Pizza Geddon",
+ "genre": "shooter"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "52c59e4f-9250-47d5-9cc0-8e840d4b4694",
+ "title": "Kabobulator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "error": "TimeoutError('timed out')"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ef4c2547-938d-4def-9322-18983c57e8fd",
+ "title": "Foster's Home for Imaginary Friends: Create Your Own E-Card",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Create your own e-card {START}",
+ "genre": "dress-up"
+}

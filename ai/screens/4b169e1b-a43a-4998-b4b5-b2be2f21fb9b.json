@@ -1,0 +1,11 @@
+{
+ "id": "4b169e1b-a43a-4998-b4b5-b2be2f21fb9b",
+ "title": "Cartoon Network Holiday Countdown",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Network Holiday Countdown",
+ "genre": "unknown"
+}

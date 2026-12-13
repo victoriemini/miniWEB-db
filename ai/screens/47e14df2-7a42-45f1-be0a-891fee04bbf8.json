@@ -1,0 +1,11 @@
+{
+ "id": "47e14df2-7a42-45f1-be0a-891fee04bbf8",
+ "title": "The Powerpuff Girls: Create Your Own E-Card",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "The Powerpuff Girls",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "b45c6cd3-b87e-48d0-8c62-db389d06b256",
+ "title": "Baby Looney Tunes: Paint a Picture",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Paint a Picture",
+ "genre": "coloring"
+}

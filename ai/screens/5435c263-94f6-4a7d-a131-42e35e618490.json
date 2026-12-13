@@ -1,0 +1,11 @@
+{
+ "id": "5435c263-94f6-4a7d-a131-42e35e618490",
+ "title": "Penguin: Sushi Samurai",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Penguin Sushi Samurai",
+ "genre": "unknown"
+}

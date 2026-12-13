@@ -1,0 +1,11 @@
+{
+ "id": "a7e551f0-448a-1b44-f440-e5bf877a6484",
+ "title": "Dexter's Laboratory: Runaway Robot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": false,
+ "text": "Help Dexter find his missing robot!\nLook for special pairs of glasses hidden throughout Dexter’s house. Once you collect all of them, you can discover the robot’s secret location.\nAlso keep an eye out for a battery pack, which you will need to recharge the robot and win the game.\nUse your MOUSE to move from room to room. Click the DEXTER ICON to access your inventory.",
+ "genre": "puzzle"
+}

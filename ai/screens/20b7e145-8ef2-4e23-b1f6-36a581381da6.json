@@ -1,0 +1,11 @@
+{
+ "id": "20b7e145-8ef2-4e23-b1f6-36a581381da6",
+ "title": "Gift Time",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Gift Time",
+ "genre": "dress-up"
+}

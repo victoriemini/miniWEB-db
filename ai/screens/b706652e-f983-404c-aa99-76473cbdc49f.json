@@ -1,0 +1,11 @@
+{
+ "id": "b706652e-f983-404c-aa99-76473cbdc49f",
+ "title": "Regular Show: Just a Regular Game",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "JUST A REGULAR GAME",
+ "genre": "unknown"
+}

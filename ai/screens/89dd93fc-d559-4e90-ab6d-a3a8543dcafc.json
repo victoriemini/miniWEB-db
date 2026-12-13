@@ -1,0 +1,11 @@
+{
+ "id": "89dd93fc-d559-4e90-ab6d-a3a8543dcafc",
+ "title": "Gerald McBoing Boing: Chase 'N' Trace",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Chase N' Trace",
+ "genre": "puzzle"
+}

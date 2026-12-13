@@ -1,0 +1,11 @@
+{
+ "id": "89e314af-38eb-468f-bc7e-675d9231c121",
+ "title": "Samurai Jack: Code of the Samurai",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Samurai Jack, Code of the Samurai, Play",
+ "genre": "action"
+}

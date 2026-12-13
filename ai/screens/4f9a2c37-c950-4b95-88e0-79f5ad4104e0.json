@@ -1,0 +1,11 @@
+{
+ "id": "4f9a2c37-c950-4b95-88e0-79f5ad4104e0",
+ "title": "Whuzzat?",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Fred",
+ "genre": "unknown"
+}

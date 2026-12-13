@@ -1,0 +1,11 @@
+{
+ "id": "69c17773-02b7-4c09-9528-24708fac62d1",
+ "title": "Spot the Block Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "SPOT The Block\nGet your food facts first",
+ "genre": "quiz"
+}

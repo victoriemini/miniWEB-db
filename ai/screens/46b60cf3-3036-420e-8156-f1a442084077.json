@@ -1,0 +1,11 @@
+{
+ "id": "46b60cf3-3036-420e-8156-f1a442084077",
+ "title": "Trial by Fire",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Trial by Fire",
+ "genre": "platformer"
+}

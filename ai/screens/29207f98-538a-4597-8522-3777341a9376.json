@@ -1,0 +1,11 @@
+{
+ "id": "29207f98-538a-4597-8522-3777341a9376",
+ "title": "Trick or Treat Beat!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Trick or Treat!",
+ "genre": "unknown"
+}

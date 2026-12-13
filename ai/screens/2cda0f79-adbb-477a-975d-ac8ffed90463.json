@@ -1,0 +1,11 @@
+{
+ "id": "2cda0f79-adbb-477a-975d-ac8ffed90463",
+ "title": "Teen Titans Fan Club: Which Teen Titan Are You?",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Which Teen Titan Are You? Take the quiz and get a character cring!",
+ "genre": "quiz"
+}

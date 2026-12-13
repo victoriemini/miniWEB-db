@@ -1,0 +1,11 @@
+{
+ "id": "992d3396-52af-45c8-b6ed-43259ecdee44",
+ "title": "Chowder: Web Safety Soufflé",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Chowder's Web Safety Soufflé",
+ "genre": "educational"
+}

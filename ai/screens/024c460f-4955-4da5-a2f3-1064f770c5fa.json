@@ -1,0 +1,11 @@
+{
+ "id": "024c460f-4955-4da5-a2f3-1064f770c5fa",
+ "title": "Cartoon Network Video MiXiT",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "loading",
+ "logo_visible": true,
+ "text": "LOADING...",
+ "genre": "unknown"
+}

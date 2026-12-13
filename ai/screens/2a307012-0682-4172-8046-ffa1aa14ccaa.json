@@ -1,0 +1,11 @@
+{
+ "id": "2a307012-0682-4172-8046-ffa1aa14ccaa",
+ "title": "Cartoon Soccer 2002",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Soccer 2002",
+ "genre": "sports"
+}

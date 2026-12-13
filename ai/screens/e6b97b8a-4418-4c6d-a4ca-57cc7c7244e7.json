@@ -1,0 +1,11 @@
+{
+ "id": "e6b97b8a-4418-4c6d-a4ca-57cc7c7244e7",
+ "title": "Bunk Up, Campers",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "CAMP LAZIS\nBunk Up. Campers!\nTake Our Quiz to Find Out Which Cabin is Best For You to Bunk In During Your Stay With Us!",
+ "genre": "quiz"
+}

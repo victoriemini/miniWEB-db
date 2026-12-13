@@ -1,0 +1,8 @@
+{
+ "id": "867c510b-79cd-461f-9a44-8915a7f26102",
+ "title": "BoomCo: iPásala Boom!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "error": "JSONDecodeError('Unterminated string starting at: line 4 column 26 (char 71)')"
+}

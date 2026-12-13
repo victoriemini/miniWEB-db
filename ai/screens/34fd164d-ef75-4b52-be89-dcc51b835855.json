@@ -1,0 +1,11 @@
+{
+ "id": "34fd164d-ef75-4b52-be89-dcc51b835855",
+ "title": "Rainy Day Friends",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Rainy Day Friends",
+ "genre": "other"
+}

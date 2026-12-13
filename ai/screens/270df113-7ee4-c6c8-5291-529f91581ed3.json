@@ -1,0 +1,11 @@
+{
+ "id": "270df113-7ee4-c6c8-5291-529f91581ed3",
+ "title": "Scooby Snapshot",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "Scooby, Shaggy and the whole gang are putting together a scrap book of their adventures but they need your help! As the gang’s photographer, set up and take photos for the scrap book. Use your imagination to make the craziest, creepiest, or goofiest scenes you can think of. Good Luck!!!!!",
+ "genre": "unknown"
+}

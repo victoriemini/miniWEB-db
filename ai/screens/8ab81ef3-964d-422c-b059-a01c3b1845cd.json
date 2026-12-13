@@ -1,0 +1,11 @@
+{
+ "id": "8ab81ef3-964d-422c-b059-a01c3b1845cd",
+ "title": "Toonami: Confrontation",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Toonami\nCONFRONTATION",
+ "genre": "shooter"
+}

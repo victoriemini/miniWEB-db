@@ -1,0 +1,11 @@
+{
+ "id": "432b3c5c-c9f0-4754-885b-ffe4c294460b",
+ "title": "Awesomest Battle in History",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Clarence Awesomest Battle in History",
+ "genre": "shooter"
+}

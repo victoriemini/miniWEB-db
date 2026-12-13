@@ -1,0 +1,11 @@
+{
+ "id": "2207ebaf-b00e-4267-847c-172a9c73206f",
+ "title": "Level Up: Pickle Farmer",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "Pickle Farmer",
+ "genre": "shooter"
+}

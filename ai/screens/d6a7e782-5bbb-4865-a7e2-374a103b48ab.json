@@ -1,0 +1,11 @@
+{
+ "id": "d6a7e782-5bbb-4865-a7e2-374a103b48ab",
+ "title": "Collapse",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "0",
+ "genre": "puzzle"
+}

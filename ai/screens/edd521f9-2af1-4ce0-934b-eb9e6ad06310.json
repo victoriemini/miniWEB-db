@@ -1,0 +1,11 @@
+{
+ "id": "edd521f9-2af1-4ce0-934b-eb9e6ad06310",
+ "title": "Desert Dash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CAPRISUN ROARIN' WATERS\nDESERT DASH\nHow far can you run in the sun?",
+ "genre": "racing"
+}

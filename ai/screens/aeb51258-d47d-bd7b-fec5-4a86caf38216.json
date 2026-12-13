@@ -1,0 +1,11 @@
+{
+ "id": "aeb51258-d47d-bd7b-fec5-4a86caf38216",
+ "title": "Cryptid Lab",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "CRYPTID LAB",
+ "genre": "unknown"
+}

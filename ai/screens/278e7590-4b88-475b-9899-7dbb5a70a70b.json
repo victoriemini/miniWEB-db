@@ -1,0 +1,11 @@
+{
+ "id": "278e7590-4b88-475b-9899-7dbb5a70a70b",
+ "title": "Toon Cup 2010",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "instructions",
+ "logo_visible": true,
+ "text": "TOON CUP 2010 Instructions [type Function]",
+ "genre": "sports"
+}

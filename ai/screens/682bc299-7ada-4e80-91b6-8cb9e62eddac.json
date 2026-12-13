@@ -1,0 +1,11 @@
+{
+ "id": "682bc299-7ada-4e80-91b6-8cb9e62eddac",
+ "title": "Cartoon Network Coloring: The Hillbilly Bears",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "Pinky and the Brain",
+ "genre": "coloring"
+}

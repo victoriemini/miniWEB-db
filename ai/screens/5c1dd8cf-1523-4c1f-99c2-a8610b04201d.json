@@ -1,0 +1,11 @@
+{
+ "id": "5c1dd8cf-1523-4c1f-99c2-a8610b04201d",
+ "title": "Toonix: Grubby Runaway",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Grubby Runaway",
+ "genre": "platformer"
+}

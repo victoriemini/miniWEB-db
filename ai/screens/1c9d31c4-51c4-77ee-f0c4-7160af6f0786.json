@@ -1,0 +1,11 @@
+{
+ "id": "1c9d31c4-51c4-77ee-f0c4-7160af6f0786",
+ "title": "Ben to the Rescue",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "BEN TO THE RESCUE",
+ "genre": "action"
+}

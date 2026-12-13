@@ -1,0 +1,11 @@
+{
+ "id": "cc15ab8a-bbd8-445f-83f7-626ab00bcd68",
+ "title": "Mr. Bean Balloon Dodge Dash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "MrBean Balloon Dodge Dash! ENTER",
+ "genre": "arcade"
+}

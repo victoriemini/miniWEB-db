@@ -1,0 +1,11 @@
+{
+ "id": "737aae37-29f7-42e1-b212-92aaa0527233",
+ "title": "One Day's Reign",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "ONE DAY'S REIGN",
+ "genre": "adventure"
+}

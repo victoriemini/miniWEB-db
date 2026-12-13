@@ -1,0 +1,11 @@
+{
+ "id": "477adf52-9a60-253d-53e5-86172b29357c",
+ "title": "Ben 10 Ultimate Alien: Hero Hoops",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Hero Hoops",
+ "genre": "sports"
+}

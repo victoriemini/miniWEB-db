@@ -1,0 +1,11 @@
+{
+ "id": "ffcd3aa8-d3d8-472e-8875-e00233fb332a",
+ "title": "Ninjago: Spinjitzu Spinball: Snake Invasion",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "LEGO NINJAGO SPINJITZU SNAKE INVASION",
+ "genre": "shooter"
+}

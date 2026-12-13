@@ -1,0 +1,11 @@
+{
+ "id": "df7347ec-eea2-42e9-bf9c-3d896de4d4ca",
+ "title": "Skatoony: Balloon Buzz",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": false,
+ "text": "A simple blue square",
+ "genre": "other"
+}

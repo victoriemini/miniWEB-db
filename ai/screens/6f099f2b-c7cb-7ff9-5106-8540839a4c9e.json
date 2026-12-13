@@ -1,0 +1,11 @@
+{
+ "id": "6f099f2b-c7cb-7ff9-5106-8540839a4c9e",
+ "title": "Dexter's Bubble Juggle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "INSTRUCTIONS PLAY",
+ "genre": "unknown"
+}

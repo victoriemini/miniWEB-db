@@ -1,0 +1,11 @@
+{
+ "id": "31edd60a-b721-6186-3d94-274c7dc4e3bc",
+ "title": "Xiaolin Showdown: Xiaolin Switcheroo",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "XiaoLin Switcheroo",
+ "genre": "puzzle"
+}

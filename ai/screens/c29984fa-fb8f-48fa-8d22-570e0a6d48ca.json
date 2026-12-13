@@ -1,0 +1,11 @@
+{
+ "id": "c29984fa-fb8f-48fa-8d22-570e0a6d48ca",
+ "title": "Total Drama Action: Chef's Ninja Training",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "CHEF'S NINJA TRAINING",
+ "genre": "action"
+}

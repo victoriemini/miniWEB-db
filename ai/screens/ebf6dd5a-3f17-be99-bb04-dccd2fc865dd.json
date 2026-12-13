@@ -1,0 +1,11 @@
+{
+ "id": "ebf6dd5a-3f17-be99-bb04-dccd2fc865dd",
+ "title": "Johnny Test: Cavern Flash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "Johnny Test Cavern Flash",
+ "genre": "adventure"
+}

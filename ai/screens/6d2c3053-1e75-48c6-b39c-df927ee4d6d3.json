@@ -1,0 +1,11 @@
+{
+ "id": "6d2c3053-1e75-48c6-b39c-df927ee4d6d3",
+ "title": "Toonami: Slide Puzzler",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Toonami Slide Puzzler",
+ "genre": "puzzle"
+}

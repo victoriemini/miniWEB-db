@@ -1,0 +1,11 @@
+{
+ "id": "7c3b3a19-6f9f-48de-8c04-4a588aec7863",
+ "title": "The Gumball Games",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "The Gumball Games 1 Player 2 Players",
+ "genre": "other"
+}

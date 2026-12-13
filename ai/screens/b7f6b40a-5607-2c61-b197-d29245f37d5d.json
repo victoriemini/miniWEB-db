@@ -1,0 +1,11 @@
+{
+ "id": "b7f6b40a-5607-2c61-b197-d29245f37d5d",
+ "title": "Codename: Kids Next Door - Code Breaker",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "title",
+ "logo_visible": true,
+ "text": "KND - Kids Next Door",
+ "genre": "unknown"
+}

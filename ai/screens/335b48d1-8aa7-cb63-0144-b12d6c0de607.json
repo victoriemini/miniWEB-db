@@ -1,0 +1,11 @@
+{
+ "id": "335b48d1-8aa7-cb63-0144-b12d6c0de607",
+ "title": "Hot Wheels Battle Force 5 - Battlekey Wars: Saber Smash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Battle Force 5\nDelete the greatest threat Earth has ever known!",
+ "genre": "shooter"
+}

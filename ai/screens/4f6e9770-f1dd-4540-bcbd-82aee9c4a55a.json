@@ -1,0 +1,11 @@
+{
+ "id": "4f6e9770-f1dd-4540-bcbd-82aee9c4a55a",
+ "title": "The Powerpuff Girls: Slide Puzzle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "The Powerpuff Girls Slide Puzzle",
+ "genre": "puzzle"
+}

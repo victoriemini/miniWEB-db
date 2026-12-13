@@ -1,0 +1,11 @@
+{
+ "id": "c71c85b4-2988-427a-b78f-1a34f69d040e",
+ "title": "Get it Together!",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "GET IT TOGETHER!",
+ "genre": "puzzle"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "adae1f8a-78f6-4426-976a-7181b0b14779",
+ "title": "Angry Birds Star Wars 2 Telepods",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Angry Birds",
+ "genre": "puzzle"
+}

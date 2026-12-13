@@ -1,0 +1,11 @@
+{
+ "id": "8006b4cc-31b6-4a13-a4a7-23328120180c",
+ "title": "Batman: The Brave and the Bold - Game Creator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "PLAY NOW! BUILD NOW!",
+ "genre": "unknown"
+}

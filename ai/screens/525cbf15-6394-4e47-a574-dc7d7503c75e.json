@@ -1,0 +1,11 @@
+{
+ "id": "525cbf15-6394-4e47-a574-dc7d7503c75e",
+ "title": "Gerald McBoing Boing: Repeat Repeat",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Gerald McBoing-Boing\nIf you'd like to play with a lot of help, click here\nRepeat Repeat\nIf you'd like to play without help, click here",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "8ae71ebb-6efd-4c42-87ea-e98135bb05ea",
+ "title": "Storm Hawks: Crystal Flight",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Storm Hawks Crystal Flight",
+ "genre": "shooter"
+}

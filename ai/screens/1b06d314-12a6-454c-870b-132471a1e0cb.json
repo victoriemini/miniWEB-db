@@ -1,0 +1,11 @@
+{
+ "id": "1b06d314-12a6-454c-870b-132471a1e0cb",
+ "title": "Total Drama Action: Blast the Cast",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "BLAST THE CAST",
+ "genre": "shooter"
+}

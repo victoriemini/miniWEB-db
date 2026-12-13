@@ -1,0 +1,11 @@
+{
+ "id": "4a2c4562-1c95-491a-8a84-d7026e57a9de",
+ "title": "The Great Gazoo's Guessing Gizmo",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Hullo, Dum-Dums! I have journeyed across galaxies from my fair planet Zeto to share with you the fruit of my sorcery. There are but three simple rules:",
+ "genre": "quiz"
+}

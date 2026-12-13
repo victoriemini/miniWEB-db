@@ -1,0 +1,11 @@
+{
+ "id": "547ab05f-e218-495c-a5d2-0a34a760d8bc",
+ "title": "The Powerpuff Girls: Calculator",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "The Powerpuff Girls",
+ "genre": "unknown"
+}

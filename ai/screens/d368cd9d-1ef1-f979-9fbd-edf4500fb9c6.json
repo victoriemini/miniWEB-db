@@ -1,0 +1,11 @@
+{
+ "id": "d368cd9d-1ef1-f979-9fbd-edf4500fb9c6",
+ "title": "Bot Brigade",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "blank",
+ "logo_visible": false,
+ "text": "",
+ "genre": "unknown"
+}

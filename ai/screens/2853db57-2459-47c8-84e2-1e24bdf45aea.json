@@ -1,0 +1,11 @@
+{
+ "id": "2853db57-2459-47c8-84e2-1e24bdf45aea",
+ "title": "Ultimate Cricketer",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Ultimate Cricket",
+ "genre": "sports"
+}

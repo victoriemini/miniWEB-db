@@ -1,0 +1,11 @@
+{
+ "id": "232763dc-cf99-48bd-9dd3-e447e9da3eff",
+ "title": "Pokémon: Pokébios",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "ASH\nSee Description for this character.",
+ "genre": "dress-up"
+}

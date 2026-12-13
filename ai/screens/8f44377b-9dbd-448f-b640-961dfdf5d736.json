@@ -1,0 +1,11 @@
+{
+ "id": "8f44377b-9dbd-448f-b640-961dfdf5d736",
+ "title": "Hoversword Hustle",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "HoverSword Hustle",
+ "genre": "platformer"
+}

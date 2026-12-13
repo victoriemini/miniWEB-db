@@ -1,0 +1,11 @@
+{
+ "id": "ecbec81c-7ea3-440d-a037-bec755b7edce",
+ "title": "Island Hopper",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "loading",
+ "logo_visible": true,
+ "text": "LOADING GAME",
+ "genre": "unknown"
+}

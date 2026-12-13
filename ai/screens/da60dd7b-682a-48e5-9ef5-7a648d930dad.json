@@ -1,0 +1,11 @@
+{
+ "id": "da60dd7b-682a-48e5-9ef5-7a648d930dad",
+ "title": "Pokémon: Towering Legends",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Pokémon Towering Legends",
+ "genre": "unknown"
+}

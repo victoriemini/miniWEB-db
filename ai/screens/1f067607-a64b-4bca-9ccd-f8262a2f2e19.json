@@ -1,0 +1,11 @@
+{
+ "id": "1f067607-a64b-4bca-9ccd-f8262a2f2e19",
+ "title": "Up the Creek",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Up the Creek",
+ "genre": "unknown"
+}

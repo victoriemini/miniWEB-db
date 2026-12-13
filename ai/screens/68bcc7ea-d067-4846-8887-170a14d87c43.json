@@ -1,0 +1,11 @@
+{
+ "id": "68bcc7ea-d067-4846-8887-170a14d87c43",
+ "title": "Chelli's Challenge",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Chelli's Challenge\nMatch the bags to win!",
+ "genre": "matching"
+}

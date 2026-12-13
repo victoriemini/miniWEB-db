@@ -1,0 +1,11 @@
+{
+ "id": "c39d81db-d4ce-ff88-c3b0-8000fc5debb7",
+ "title": "Power Splash",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "POWER SPLASH\nBEN 10",
+ "genre": "shooter"
+}

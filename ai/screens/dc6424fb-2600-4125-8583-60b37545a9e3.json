@@ -1,0 +1,11 @@
+{
+ "id": "dc6424fb-2600-4125-8583-60b37545a9e3",
+ "title": "Cartoon Network 2006 Upfront Microsite",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Cartoon Network, U.S.A.",
+ "genre": "unknown"
+}

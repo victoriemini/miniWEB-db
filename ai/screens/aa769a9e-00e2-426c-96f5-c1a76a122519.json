@@ -1,0 +1,11 @@
+{
+ "id": "aa769a9e-00e2-426c-96f5-c1a76a122519",
+ "title": "Cartoon Network Puzzles: The Marvelous Misadventures of Flapjack",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "menu",
+ "logo_visible": true,
+ "text": "CN Puzzles",
+ "genre": "puzzle"
+}

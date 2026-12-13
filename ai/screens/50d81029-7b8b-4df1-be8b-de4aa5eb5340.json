@@ -1,0 +1,11 @@
+{
+ "id": "50d81029-7b8b-4df1-be8b-de4aa5eb5340",
+ "title": "Ben 10 Ultimate Alien: Galactic Challenge",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Ben 10 Ultimate Alien Galactic Challenge",
+ "genre": "unknown"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ce5119b3-aed2-4170-94bc-40157afb3c72",
+ "title": "Copa Toon Champions",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "gameplay",
+ "logo_visible": true,
+ "text": "Copa Teen Champions\nCreating defense...",
+ "genre": "sports"
+}

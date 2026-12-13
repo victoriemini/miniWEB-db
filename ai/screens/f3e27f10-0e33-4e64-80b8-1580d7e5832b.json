@@ -1,0 +1,11 @@
+{
+ "id": "f3e27f10-0e33-4e64-80b8-1580d7e5832b",
+ "title": "Frogg Rocket",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "Frogger Rocket, League of Super Evil",
+ "genre": "other"
+}

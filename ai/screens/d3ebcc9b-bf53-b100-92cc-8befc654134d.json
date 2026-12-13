@@ -1,0 +1,11 @@
+{
+ "id": "d3ebcc9b-bf53-b100-92cc-8befc654134d",
+ "title": "Operation S.T.A.T.",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "OPERATION: S.T.A.T. stop the adult takeover",
+ "genre": "unknown"
+}

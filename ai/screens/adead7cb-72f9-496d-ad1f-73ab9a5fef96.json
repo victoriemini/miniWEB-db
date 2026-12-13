@@ -1,0 +1,11 @@
+{
+ "id": "adead7cb-72f9-496d-ad1f-73ab9a5fef96",
+ "title": "Dexter's Laboratory: Don't Press the Button",
+ "model": "gemma3:4b",
+ "review": "local-ai",
+ "date": "2026-12-12",
+ "screen": "intro",
+ "logo_visible": true,
+ "text": "DEXTERS’ LABORATORY\nDON’T TOUCH THAT BUTTON, YOU HAVE NO IDEA WHAT IT DOES",
+ "genre": "unknown"
+}
